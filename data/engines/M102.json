@@ -1,0 +1,460 @@
+{
+ "key": "M102",
+ "code": "M102",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "1980 to 1982",
+ "year": 1980,
+ "size": "3.2 L",
+ "story": "BMW's first turbocharged six-cylinder, made from the 3.2 litre M30 for the top 7 Series, the 745i.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron, seven-bearing crankshaft (M30 base)"
+  },
+  {
+   "k": "Turbo",
+   "v": "One KKK K27 turbo with air-to-air intercooler, about 0.6 bar"
+  },
+  {
+   "k": "Compression",
+   "v": "7.0:1"
+  },
+  {
+   "k": "Weight",
+   "v": "225 kg"
+  }
+ ],
+ "known_for": [
+  "Not offered in right-hand drive cars; South Africa got a 745i with the M88 engine instead"
+ ],
+ "firsts": [
+  {
+   "year": 1980,
+   "what": "BMW's first turbocharged six-cylinder engine"
+  }
+ ],
+ "before": "M30",
+ "after": "M106",
+ "doubts": [
+  "Rod length not taken for the turbo version.",
+  "Firing order not listed for M102 by name.",
+  "Power: one English line says 188 kW, the others and the German table say 185 kW",
+  "German page runs this version to 1983",
+  "Coolant amount not found.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Worked out from the M30 it is built on.",
+  "Dish crown worked out from the low compression.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M30",
+  "https://de.wikipedia.org/wiki/BMW_M30",
+  "https://www.unixnerd.co.uk/m30.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-BMW-M10-M30-11311262273.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 89.0,
+   "stroke": 86.0,
+   "bore_spacing": 100,
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "timing_drive": "chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "turbo": {
+    "after": "none",
+    "count": 1,
+    "scrolls": 1,
+    "cooler": "air",
+    "drive": "pressure",
+    "bar": 0.6,
+    "lag": 1.5,
+    "size": 1.08,
+    "top": 5200,
+    "about": {
+     "lead": "The first BMW six with a turbo in series. One large turbo, and an engine with low compression, so that the fuel does not burn too early under pressure.",
+     "answer": "Nothing much: the wheels are large and the compression is low, so the car pulls gently at first and then hard. The automatic gearbox was meant to hide the gap.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with one inlet"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Boost",
+       "v": "0.6 bar at most; most power came at 0.5 bar"
+      },
+      {
+       "k": "Flap opened by",
+       "v": "The pressure in the intake itself, above 0.6 bar"
+      },
+      {
+       "k": "Extra valve",
+       "v": "Lets pressed air back to the inlet when you lift the pedal"
+      },
+      {
+       "k": "Cooling",
+       "v": "Oil and air, no coolant"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air; takes out up to 40 degrees"
+      },
+      {
+       "k": "Maker",
+       "v": "KKK, type K27"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "Another source gives 0.7 bar.",
+      "We draw the flap in the turbine housing; we did not find a drawing that shows it."
+     ],
+     "sources": [
+      "https://ateupwithmotor.com/model-histories/luxury-personal-luxury/1980-1986-bmw-745i-e23/",
+      "https://paultan.org/2008/01/24/the-m102-m106-in-the-bmw-745i-turbo/"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "spring",
+    "guides": 1
+   },
+   "piston": {
+    "crown": "dish",
+    "pockets": 0,
+    "made": "cast"
+   },
+   "block": "iron",
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "water",
+        0,
+        146,
+        58
+       ],
+       [
+        "alt",
+        184,
+        96,
+        36
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "steer",
+        176,
+        -66,
+        54
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "ac",
+        -198,
+        -22,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 5200,
+  "red_line": null,
+  "built": "Built from the measures of the M30B33LAE (745i turbo): bore 89 mm, stroke 86 mm. Not known, so worked out: rod length, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron, seven-bearing crankshaft (M30 base)",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "89 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "535 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "7 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "86 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons with a hollow crown to lower the compression for the turbo.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "89 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "86 mm"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Crown",
+     "v": "hollow, for low compression"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One overhead camshaft",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A double chain runs from the crankshaft to the single camshaft. A sprung plunger presses a tensioning rail, with a plain guide rail on the other side.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one, in the head"
+    },
+    {
+     "k": "Tensioner",
+     "v": "sprung plunger"
+    },
+    {
+     "k": "Rails",
+     "v": "one guide, one tensioning"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Three V-belts run round the crank pulley. The first turns the water pump and alternator, the second the steering pump, the third the air conditioning. The alternator sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft, together with the vibration damper: a heavy ring on a layer of rubber that calms the twisting of the crankshaft.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition"
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One KKK K27 turbo with air-to-air intercooler, about 0.6 bar"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M102 (M30B32LAE)",
+   "cc": 3210,
+   "bore": 89.0,
+   "stroke": 86.0,
+   "kw": 185,
+   "rpm": 5200,
+   "nm": 380,
+   "cars": "745i E23",
+   "years": "1980 to 1982"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "note": "Blue is the coolant sold today for BMWs built before 2018; the factory fill of the time may differ."
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "key": "M30",
+ "code": "M30",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1968 to 1995",
+ "year": 1968,
+ "size": "2.5 to 3.5 L",
+ "story": "BMW's long-lived big six. It arrived in 1968 in the large saloons and coupes and stayed in production for more than a quarter of a century, from 2.5 to 3.5 litres.",
+ "m": false,
+ "photo": {
+  "image": "engine/M30",
+  "caption": "M30 engine on display in the BMW Museum",
+  "author": "Nathanael Burton (CC BY-SA 2.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:M30_BMW-Museum_IMG20141113_(cropped).jpg",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium cross-flow, one overhead camshaft, two valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Chain and rocker arms"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Carburettors, later Bosch injection and Motronic"
+  },
+  {
+   "k": "Turbo",
+   "v": "None; the M102 and M106 versions of the 745i had one"
+  },
+  {
+   "k": "Compression",
+   "v": "8.0 to 10.0 to 1"
+  },
+  {
+   "k": "Weight",
+   "v": "192 to 212 kg"
+  }
+ ],
+ "known_for": [
+  "Named by Ward's as one of the top engines of the 20th century",
+  "Basis for the M88 racing six"
+ ],
+ "before": "M337",
+ "after": "M60",
+ "doubts": [
+  "Rod 135 mm from a forum post and aftermarket sets.",
+  "de.wikipedia says many versions use a duplex chain.",
+  "Compression 8.0 to 10.0 by version.",
+  "End year: 1994 (fam list) or 1995 (English page).",
+  "M30B33V bore and stroke 89 by 88 mm gives 3295 cc as listed on the English page.",
+  "Power figures vary by market and catalyst; the usual European figure is given.",
+  "Coolant amount for E3, E9, E12, E23 and E24 cars not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Double row from German Wikipedia and parts lists.",
+  "Tensioner side and crown shape worked out.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: No catalyst is drawn; the engine is older than BMW's catalysts.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_M30",
+  "https://en.wikipedia.org/wiki/BMW_M30",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.unixnerd.co.uk/m30.html",
+  "https://forums.mye28.com/viewtopic.php?p=113209",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/5_series_e34/530i_m30_sal/3_technical_data/17__cooling_system_(m30)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e34_m30/",
+  "https://workshop-manuals.com/bmw/7_series_e32/730il_m30_sal/3_technical_data/17__cooling_system_(m30)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e32_m30/",
+  "https://workshop-manuals.com/bmw/5_series_e34/530i_m30_sal/3_technical_data/11__engine_(m30)/53__thermostat_and_connections/1_td__thermostat_and_connections_m30/",
+  "https://workshop-manuals.com/bmw/5_series_e34/530i_m30_sal/3_technical_data/17__cooling_system_(m30)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e34_m30/",
+  "https://workshop-manuals.com/bmw/5_series_e34/530i_m30_sal/3_technical_data/11__engine_(m30)/40__oil_supply/2_td__oil_supply_m30_b_30_m_b_35_m/",
+  "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-BMW-M10-M30-11311262273.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 92.0,
+   "stroke": 86.0,
+   "rod": 135,
+   "bore_spacing": 100,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "timing_drive": "chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "spring",
+    "guides": 1
+   },
+   "piston": {
+    "crown": "dome",
+    "pockets": 0,
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "axis": [
+     0.436,
+     -0.84,
+     0.1
+    ],
+    "start": [
+     34,
+     -71.4,
+     46
+    ]
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "water",
+        0,
+        146,
+        58
+       ],
+       [
+        "alt",
+        184,
+        96,
+        36
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "steer",
+        176,
+        -66,
+        54
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "ac",
+        -198,
+        -22,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 6000,
+  "red_line": null,
+  "built": "Built from the measures of the M30B35: bore 92 mm, stroke 86 mm, rod 135 mm. Not known, so worked out: valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "92 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "572 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium cross-flow, one overhead camshaft, two valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "9 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "86 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "135 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons whose raised crowns fit the shaped combustion chamber.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "92 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "86 mm"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Crown",
+     "v": "raised"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One overhead camshaft",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Chain and rocker arms"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A double chain runs from the crankshaft to the single camshaft. A sprung plunger presses a tensioning rail, with a plain guide rail on the other side.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one, in the head"
+    },
+    {
+     "k": "Tensioner",
+     "v": "sprung plunger"
+    },
+    {
+     "k": "Rails",
+     "v": "one guide, one tensioning"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Three V-belts run round the crank pulley. The first turns the water pump and alternator, the second the steering pump, the third the air conditioning. The alternator sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft, together with the vibration damper: a heavy ring on a layer of rubber that calms the twisting of the crankshaft.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Carburettors, later Bosch injection and Motronic"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "None; the M102 and M106 versions of the 745i had one"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "M30B25",
+   "cc": 2494,
+   "bore": 86,
+   "stroke": 71.6,
+   "kw": 110,
+   "rpm": 6000,
+   "nm": 211,
+   "cars": "2500 E3, 525 E12 (carburettor)",
+   "years": "1968 to 1981"
+  },
+  {
+   "code": "M30B25",
+   "cc": 2494,
+   "bore": 86,
+   "stroke": 71.6,
+   "kw": 110,
+   "nm": 215,
+   "cars": "525i E28, 725i E23",
+   "years": "1981 to 1987"
+  },
+  {
+   "code": "M30B28",
+   "cc": 2788,
+   "bore": 86,
+   "stroke": 80,
+   "kw": 125,
+   "rpm": 6000,
+   "nm": 235,
+   "cars": "2800 E3, 2800 CS (carburettor)",
+   "years": "1968 to 1979"
+  },
+  {
+   "code": "M30B28",
+   "cc": 2788,
+   "bore": 86,
+   "stroke": 80,
+   "kw": 135,
+   "rpm": 5800,
+   "nm": 240,
+   "cars": "528i, 628CSi, 728i",
+   "years": "1979 to 1987"
+  },
+  {
+   "code": "M30B30",
+   "cc": 2986,
+   "bore": 89,
+   "stroke": 80,
+   "kw": 135,
+   "rpm": 5800,
+   "nm": 255,
+   "cars": "3.0 CS and saloons, 630CS, 730",
+   "years": "1971 to 1979"
+  },
+  {
+   "code": "M30B30",
+   "cc": 2986,
+   "bore": 89,
+   "stroke": 80,
+   "kw": 138,
+   "rpm": 5800,
+   "nm": 260,
+   "cars": "730i E32, 530i E34",
+   "years": "1986 to 1995"
+  },
+  {
+   "code": "M30B32",
+   "cc": 3210,
+   "bore": 89,
+   "stroke": 86,
+   "kw": 145,
+   "rpm": 5500,
+   "nm": 285,
+   "cars": "3.0 CSL, 633CSi, 733i, 732i",
+   "years": "1973 to 1986"
+  },
+  {
+   "code": "M30B33V",
+   "cc": 3295,
+   "bore": 89,
+   "stroke": 88,
+   "kw": 140,
+   "rpm": 5500,
+   "nm": 289,
+   "cars": "3.3 L E3",
+   "years": "1973 to 1975"
+  },
+  {
+   "code": "M30B34",
+   "cc": 3430,
+   "bore": 92,
+   "stroke": 86,
+   "kw": 160,
+   "rpm": 5500,
+   "nm": 310,
+   "cars": "635CSi, 735i, 535i E28",
+   "years": "1982 to 1988"
+  },
+  {
+   "code": "M30B35",
+   "cc": 3430,
+   "bore": 92,
+   "stroke": 86,
+   "kw": 155,
+   "rpm": 5700,
+   "nm": 305,
+   "cars": "735i E32, 535i E34, 635CSi",
+   "years": "1986 to 1992"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "5.75 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "12.0 to 12.5 litres in the E32 and E34",
+   "note": "12.5 litres with air conditioning. Blue is the coolant sold today for BMWs built before 2018; the factory fill of the time may differ. Thermostat starts to open at 80 degrees C. Cap opens at 2 bar."
+  }
+ ]
+}

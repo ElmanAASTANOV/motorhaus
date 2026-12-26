@@ -1,0 +1,613 @@
+{
+ "key": "N57",
+ "code": "N57",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Diesel",
+ "years": "2008 to 2019",
+ "year": 2008,
+ "size": "3.0 L",
+ "story": "An all-aluminium straight-six diesel that replaced both the M57 six and the M67 V8. With three turbos it reached 280 kW from 3 litres.",
+ "m": false,
+ "photo": {
+  "image": "engine/N57",
+  "caption": "N57D30A diesel in a BMW engine bay",
+  "author": "Estonia94",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_N57D30A.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium with dry liners, leaning 30 degrees"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium in two parts, two overhead camshafts, four valves per cylinder; chain at the flywheel end"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Bosch common rail, piezo injectors, 1800 to 2200 bar"
+  },
+  {
+   "k": "Turbo",
+   "v": "One, two or three turbochargers with variable geometry"
+  },
+  {
+   "k": "Compression",
+   "v": "16.5:1"
+  },
+  {
+   "k": "Red line",
+   "v": "5400 rpm"
+  }
+ ],
+ "known_for": [
+  "Some police cars caught fire in Britain after long idling followed by high speed; BMW said civilian cars needed no action",
+  "The three-turbo M550d and 750d were recalled in 2018 for wrong exhaust cleaning software"
+ ],
+ "before": "M57",
+ "after": "B57",
+ "doubts": [
+  "Rod 138 mm from an aftermarket maker.",
+  "Firing order not listed for this engine by name in the sources read.",
+  "en.wikipedia infobox gives redline 5400.",
+  "Sources end production in 2019 or 2020.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Piston details worked out from common diesel practice.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "The belts are drawn as in the first N57. From 2011 it has a belt with ribs on one side and another layout."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N57",
+  "https://de.wikipedia.org/wiki/BMW_N57",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1306%20N57TU%20Engine/N57TU%20Engine.pdf",
+  "https://fcp-engineering.com/en/n47-n57-m57/2431-bmw-n57b30a-b-c-fcp-h-beam-steel-connecting-rods-138mm.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://cararac.com/coolant/bmw/3-series.html",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://cararac.com/coolant/bmw/7-series.html",
+  "https://cararac.com/coolant/bmw/x5.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "rod": 138,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_drive": "chain",
+   "timing_side": "rear",
+   "injection": "direct",
+   "fuel": "Diesel",
+   "turbo": {
+    "after": "filter",
+    "count": 1,
+    "lag": 0.8,
+    "sets": [
+     {
+      "name": "One turbo",
+      "car": "530d",
+      "kw": 190,
+      "vanes": true,
+      "drive": "electric",
+      "cooler": "air"
+     },
+     {
+      "name": "Two in stages",
+      "car": "535d",
+      "kw": 230,
+      "lag": 1.0,
+      "cooler": "air",
+      "kind": "stages",
+      "high": 1,
+      "low": 1,
+      "at": [
+       1500,
+       3250,
+       4200
+      ],
+      "drive": "vacuum",
+      "count": 2,
+      "vanesHigh": true
+     },
+     {
+      "name": "Three (M550d)",
+      "car": "M550d",
+      "kw": 280,
+      "kind": "stages",
+      "high": 2,
+      "low": 1,
+      "vanesHigh": true,
+      "at": [
+       1500,
+       2700,
+       4400
+      ],
+      "drive": "electric",
+      "cooler": "water",
+      "coolerAt": "intake",
+      "count": 3,
+      "bar": 3.5,
+      "lag": 1.0,
+      "sizeHigh": 0.6
+     }
+    ],
+    "top": 5400,
+    "about": {
+     "lead": "The N57 comes with one, two or three turbos. The version with three, in the M550d, was the first of its kind in a car: two small ones with movable vanes and one large one.",
+     "answer": "The vanes narrow the way at low revs, so even a little gas hits the wheel fast. With three turbos the first small one works from just above idle, the large one joins at about 1,500 rpm and the second small one at about 2,700 rpm.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "One, two or three"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Just above idle (M550d)",
+       "v": "The first small turbo works alone"
+      },
+      {
+       "k": "From about 1,500 rpm",
+       "v": "The large one joins"
+      },
+      {
+       "k": "From about 2,700 rpm",
+       "v": "The second small one joins, up to 5,400 rpm"
+      },
+      {
+       "k": "Boost of the M550d",
+       "v": "3.5 bar at most"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air; air to coolant on the M550d"
+      },
+      {
+       "k": "Maker",
+       "v": "BorgWarner on the M550d: two BV45 and one B2"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "We could not tell if the 3.5 bar are above the air outside or counted from zero.",
+      "For the version with two turbos we use the engine speeds of the M57.",
+      "The place of the three turbos is simplified."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1306%20N57TU%20Engine/N57TU%20Engine.pdf",
+      "https://www.auto-motor-und-sport.de/technik/turboaufladung-als-trilogie/",
+      "https://www.automotiveworld.com/news/borgwarner-introduces-first-three-stage-turbocharging-system-for-maximum-power-diesel-engines/",
+      "https://de.wikipedia.org/wiki/BMW_N57",
+      "https://en.wikipedia.org/wiki/BMW_N57"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "shaft-then-cams",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2,
+    "cam_gears": true,
+    "to": "intake"
+   },
+   "piston": {
+    "crown": "omega",
+    "pockets": 0,
+    "skirt": "full",
+    "coated": true,
+    "jets": true,
+    "gallery": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 6,
+      "double": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "tens",
+        88,
+        55,
+        29
+       ],
+       [
+        "water",
+        2,
+        119,
+        45
+       ],
+       [
+        "roller",
+        118,
+        122,
+        27
+       ],
+       [
+        "alt",
+        248,
+        193,
+        30
+       ],
+       [
+        "ac",
+        189,
+        64,
+        54,
+        "back"
+       ],
+       [
+        "steer",
+        182,
+        -60,
+        57
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 5400,
+  "red_line": 5400,
+  "built": "Built from the measures of the N57D30O1: bore 84 mm, stroke 90 mm, rod 138 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Injectors"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium with dry liners, leaning 30 degrees",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium in two parts, two overhead camshafts, four valves per cylinder; chain at the flywheel end",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "16.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "90 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "5,400 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "138 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 16 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "90 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "16.2 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "deep diesel bowl"
+    },
+    {
+     "k": "Cooling",
+     "v": "channel fed by oil jet"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "The drive sits at the rear. A lower chain runs from the crankshaft to the fuel pump sprocket, and an upper chain runs from there to the intake cam. Gears turn the exhaust cam. Each chain has a plastic guide rail and a hydraulic tensioner.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two single sleeve chains"
+    },
+    {
+     "k": "Position",
+     "v": "rear, flywheel end"
+    },
+    {
+     "k": "Middle sprocket",
+     "v": "fuel pump"
+    },
+    {
+     "k": "Exhaust cam",
+     "v": "driven by gear"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic"
+    },
+    {
+     "k": "Where",
+     "v": "Back of the engine"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the water pump, alternator, air conditioning and steering pump. The belt has ribs on both sides, so its back can turn a wheel too. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel injection",
+   "text": "Fuel goes into hot, tightly pressed air and lights by itself.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Bosch common rail, piezo injectors, 1800 to 2200 bar"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One, two or three turbochargers with variable geometry"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder. The version with three turbos cools the air with water instead.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 150,
+   "rpm": 3750,
+   "nm": 430,
+   "cars": "325d E90, 525d F10",
+   "years": "2010 to 2013"
+  },
+  {
+   "code": "N57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 180,
+   "rpm": 4000,
+   "nm": 540,
+   "cars": "330d E90, 530d F10, 730d F01, X5 E70",
+   "years": "2008 to 2014"
+  },
+  {
+   "code": "N57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 190,
+   "rpm": 4000,
+   "nm": 560,
+   "cars": "330d F30, 530d F10, X5 F15",
+   "years": "from 2011"
+  },
+  {
+   "code": "N57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 225,
+   "rpm": 4400,
+   "nm": 600,
+   "cars": "740d F01, X5 xDrive40d E70",
+   "years": "2009 to 2015"
+  },
+  {
+   "code": "N57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 230,
+   "rpm": 4400,
+   "nm": 630,
+   "cars": "335d F30, 535d F10, 640d F12",
+   "years": "from 2011"
+  },
+  {
+   "code": "N57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 280,
+   "nm": 740,
+   "cars": "M550d F10, 750d F01, X5 M50d",
+   "years": "2012 to 2018"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "7.2 litres in the 330d F30",
+   "note": "10 to 10.6 litres in the 530d F10, 8.9 in the 730d F01, 12.6 in the X5 F15 30d. All from a third-party list (CarAraC)."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "key": "eDrive5",
+ "code": "eDrive 5th gen",
+ "layout": "Electric motor",
+ "kind": "Electric",
+ "turbo": false,
+ "fuel": "Electric",
+ "years": "2021 to today",
+ "year": 2021,
+ "story": "The fifth generation of BMW's electric drive puts motor, power electronics and single-speed gearbox in one housing. Its motors are excited by electric current instead of magnets, so they need no rare earth metals.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Type",
+   "v": "Current-excited synchronous motor"
+  },
+  {
+   "k": "Drive unit",
+   "v": "Motor, inverter and single-speed gearbox in one housing"
+  },
+  {
+   "k": "Efficiency",
+   "v": "93 percent, as claimed by BMW"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing, Germany"
+  }
+ ],
+ "known_for": [
+  "BMW states about 30 percent more power density than the system before it",
+  "In the i4 M50 the rear motor gives 230 kW and the front 190 kW"
+ ],
+ "doubts": [
+  "No piston geometry: electric motor.",
+  "Motor codes HA0001N0 and HA0002N0 are listed on the German iX page; 'HA000 series' is a label for them",
+  "The 2020 iX3 also used this generation; no fetched source states it, so years start in 2021",
+  "Coolant amount not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_i4",
+  "https://en.wikipedia.org/wiki/BMW_iX",
+  "https://de.wikipedia.org/wiki/BMW_iX",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://static.nhtsa.gov/odi/tsbs/2026/MC-11030059-0001.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "motor",
+   "bore": 1,
+   "stroke": 1,
+   "fuel": "Electric"
+  },
+  "order": [],
+  "order_known": false,
+  "top_rpm": 6000,
+  "red_line": null,
+  "built": "This motor is a plain example of its kind, not measured from the real one.",
+  "focus": [
+   {
+    "id": "stator",
+    "name": "Stator"
+   },
+   {
+    "id": "copper",
+    "name": "Copper windings"
+   },
+   {
+    "id": "rotor",
+    "name": "Rotor"
+   },
+   {
+    "id": "magnets",
+    "name": "Magnets"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "stator",
+   "name": "Stator",
+   "text": "The part that stands still. Current in its copper windings makes a magnetic field that turns.",
+   "shows": "stator"
+  },
+  {
+   "id": "copper",
+   "name": "Copper windings",
+   "text": "They carry the current. The glow in the picture shows where the field is strongest at that moment.",
+   "shows": "copper"
+  },
+  {
+   "id": "rotor",
+   "name": "Rotor",
+   "text": "The part that turns. It follows the field and drives the car without a clutch.",
+   "shows": "rotor"
+  },
+  {
+   "id": "magnets",
+   "name": "Magnets",
+   "text": "They sit inside the rotor and give it its own field.",
+   "shows": "magnets"
+  }
+ ],
+ "versions": [
+  {
+   "code": "HA000 series",
+   "kw": 250,
+   "cars": "i4 eDrive40 (rear motor)",
+   "years": "from 2021"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green), mixed 50:50 with water",
+   "note": "The rear electric drive unit has a coolant circuit (BMW bulletin SI B12 05 23)."
+  }
+ ]
+}

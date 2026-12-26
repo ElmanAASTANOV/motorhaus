@@ -1,0 +1,139 @@
+{
+ "key": "variable-m",
+ "name": "Variable M Differential Lock",
+ "short": "A pump in the cage presses the plates as soon as one wheel spins. From free to fully locked.",
+ "story": "It locks harder the faster one rear wheel spins compared with the other, from free to almost solid. It gives far better pull on snow or in a tight bend than the old 25 percent unit.",
+ "years": "2000 to 2013",
+ "how": [
+  "A small sealed pump full of silicone oil sits in the cage, next to a pack of plates.",
+  "As long as both wheels turn at the same speed, nothing in the pump moves and the differential is open.",
+  "When one wheel runs away, the pump disc drags oil round and builds pressure, up to 38 bar in the E46 M3.",
+  "The pressure pushes a ring-shaped piston, and the piston presses the plates. When the speeds match again, the pressure falls."
+ ],
+ "specs": [
+  [
+   "Lock",
+   "0 to 100%, rising with slip"
+  ],
+  [
+   "Pressure",
+   "Up to 38 bar (E46 M3)"
+  ],
+  [
+   "Silicone oil in the pump",
+   "About 46 g"
+  ],
+  [
+   "Crown wheel",
+   "210 mm (E46 M3), 215 mm (E60 M5, E90 M3)"
+  ],
+  [
+   "Oil",
+   "BMW final drive oil MSP/A"
+  ],
+  [
+   "Made with",
+   "GKN Viscodrive"
+  ],
+  [
+   "Shown here",
+   "3.62 to 1, as in the E46 M3 and E60 M5"
+  ]
+ ],
+ "parts": [
+  {
+   "focus": "pinion",
+   "name": "Pinion",
+   "text": "The small gear at the end of the propshaft. Two taper roller bearings hold it, and a crushed sleeve between them sets how tight they run."
+  },
+  {
+   "focus": "crown",
+   "name": "Crown wheel",
+   "text": "The large ring gear. It turns the drive by a right angle and slows it down. Its teeth divided by the pinion's teeth give the final drive ratio."
+  },
+  {
+   "focus": "cage",
+   "name": "Cage",
+   "text": "Bolted to the crown wheel and turns with it. It carries the small gears."
+  },
+  {
+   "focus": "bevels",
+   "name": "Bevel gears",
+   "text": "Two large bevel gears, one for each wheel, with small ones between them. In a straight line they stand still in the cage; in a bend the small ones roll."
+  },
+  {
+   "focus": "plates",
+   "name": "Plates",
+   "text": "Half turn with the cage, half with one wheel. The piston presses them together."
+  },
+  {
+   "focus": "pump",
+   "name": "Pump and piston",
+   "text": "A sealed unit. A disc turns in silicone oil; the pressure it builds moves the ring-shaped piston."
+  },
+  {
+   "focus": "shafts",
+   "name": "Drive flanges",
+   "text": "One on each side. The half shafts to the rear wheels bolt on here."
+  },
+  {
+   "focus": "case",
+   "name": "Case, bearings and oil",
+   "text": "Holds the four bearings and the oil. The crown wheel dips into the oil and throws it over the gears."
+  }
+ ],
+ "known_for": [
+  "Built with GKN Viscodrive",
+  "The pump unit is sealed and cannot be taken apart"
+ ],
+ "model": {
+  "kind": "diff",
+  "type": "variable-m",
+  "final": 3.62,
+  "teeth": [
+   47,
+   13
+  ]
+ },
+ "cars": [
+  {
+   "car": "E46",
+   "models": "M3, M3 CSL",
+   "years": "2000 to 2006"
+  },
+  {
+   "car": "E60",
+   "models": "M5",
+   "years": "2005 to 2010"
+  },
+  {
+   "car": "E63",
+   "models": "M6",
+   "years": "2005 to 2010"
+  },
+  {
+   "car": "E90",
+   "models": "M3",
+   "years": "2007 to 2013"
+  },
+  {
+   "car": "Z4-E85",
+   "models": "M",
+   "years": "2006 to 2008"
+  }
+ ],
+ "sources": [
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/4%20RunningGear.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST505%20E60%20M5%20Complete%20Vehicle/02_M%20Complete%20Vehicles.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/05_4th%2520Generation%2520M3%2520Drivetrain.pdf",
+  "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST1201%20F10%20M5%20Complete%20Vehicle/F10%20M5%20Complete%20Vehicle.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST601%20E85%20LCI%20and%20M%20Roadster/E85%20M%20Roadster.pdf"
+ ],
+ "doubts": [
+  "The picture is a drawing to scale of the working parts, not a copy of one BMW unit: the case, the sizes and the number of small gears are simplified.",
+  "In the real unit the pinion sits a little below the middle of the crown wheel. The picture puts it on the middle.",
+  "The tooth counts 47 and 13 are those found for the E60 M5; we use them for the E46 M3 too.",
+  "The oil amount for the E46 M3 is not found.",
+  "The pump is drawn simpler than it is."
+ ]
+}

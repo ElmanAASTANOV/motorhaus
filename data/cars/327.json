@@ -1,0 +1,184 @@
+{
+ "slug": "327",
+ "position": 89,
+ "name": "327",
+ "series": "Classic",
+ "from": 1937,
+ "to": 1941,
+ "bodies": [
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "The 327 was a low, streamlined two-door touring car on a shortened 326 frame, sold as a cabriolet and a coupé. The stronger 327/28 used the engine of the 328 sports car.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/327",
+  "caption": "BMW 327 or 327/28 from 1937, in two colours",
+  "author": "Stahlkocher",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_327-328_1937_bicolor_vr_TCE.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Peter Szymanowski"
+  },
+  {
+   "k": "Built",
+   "v": "About 1,875 before and during the war"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach, bodies from Ambi-Budd in Berlin"
+  },
+  {
+   "k": "Chassis oiling",
+   "v": "Foot pedal in the car, pressed every 30 to 50 km"
+  }
+ ],
+ "size": {
+  "length_mm": "4500",
+  "width_mm": "1600",
+  "height_mm": "1420",
+  "wheelbase_mm": "2750",
+  "weight_kg": "1100"
+ },
+ "body_list": [
+  {
+   "name": "Cabriolet",
+   "from": 1937,
+   "to": 1941,
+   "made": 1606
+  },
+  {
+   "name": "Coupé",
+   "from": 1938,
+   "to": 1941,
+   "made": 265
+  }
+ ],
+ "special": [
+  {
+   "name": "327/28",
+   "years": "1938 to 1940",
+   "what": "327 with the three-carburettor 328 engine, 80 PS. Told apart by its centre-lock wheels.",
+   "made": 569
+  }
+ ],
+ "models": [
+  {
+   "name": "327",
+   "engine": "M78",
+   "family": "M78",
+   "kw": 40,
+   "from": 1937,
+   "to": 1941,
+   "fuel": "Petrol",
+   "nm": 104,
+   "vmax": 125
+  },
+  {
+   "name": "327/28",
+   "engine": "M328",
+   "family": "M328",
+   "kw": 59,
+   "from": 1938,
+   "to": 1940,
+   "fuel": "Petrol",
+   "vmax": 140
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, Hurth, synchromesh on 3rd and 4th, freewheel on 1st and 2nd",
+   "gears": 4,
+   "models": "327",
+   "years": "from 1937"
+  },
+  {
+   "name": "4-speed manual, ZF, synchromesh on all gears",
+   "gears": 4,
+   "models": "327",
+   "years": "later cars"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones above, a leaf spring across the car below"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on two lengthwise leaf springs"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, hydraulic"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, hydraulic"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1937",
+   "what": "Cabriolet goes on sale."
+  },
+  {
+   "when": "1938",
+   "what": "Coupé joins it, and the 80 PS 327/28."
+  },
+  {
+   "when": "1940",
+   "what": "Last 327/28."
+  },
+  {
+   "when": "1941",
+   "what": "Production stops."
+  },
+  {
+   "when": "1952",
+   "what": "Eisenach restarts it under the EMW badge; it is not a BMW."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/327-rear",
+   "kind": "rear",
+   "caption": "327 coupé from the rear",
+   "author": "Travelarz",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_327_%282%29_Travelarz.JPG"
+  },
+  {
+   "image": "photo/327-inside",
+   "kind": "inside",
+   "caption": "327 cabriolet dashboard",
+   "author": "Andrzej Otrębski",
+   "source": "https://commons.wikimedia.org/wiki/File:Berlin_Classic_Remise_BMW_327_Cabriolet_3.jpg"
+  },
+  {
+   "image": "photo/327-body",
+   "kind": "body",
+   "caption": "327 coupé, 1940",
+   "author": "User:Spurzem",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_327%2C_Bj._1940_Seite_u._Front_%282009-10-13_Sp_Freisteller%29.JPG"
+  }
+ ],
+ "doubts": [
+  "Counts differ: 1,306 + 569 by year; 1,303 + 568 by body; 1,606 cabriolets and 265 coupés.",
+  "The central lubrication was not BMW's first use; listed as a feature of the car.",
+  "Post-war cars from Eisenach left out of the count."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_327",
+  "https://en.wikipedia.org/wiki/BMW_327",
+  "https://en.wikipedia.org/wiki/BMW_M78"
+ ]
+}

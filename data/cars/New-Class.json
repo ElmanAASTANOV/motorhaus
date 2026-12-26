@@ -1,0 +1,293 @@
+{
+ "slug": "New-Class",
+ "position": 75,
+ "name": "New Class sedan",
+ "codes": [
+  "115",
+  "116",
+  "118",
+  "121"
+ ],
+ "series": "New Class and 02",
+ "from": 1962,
+ "to": 1972,
+ "bodies": [
+  "Sedan"
+ ],
+ "story": "The mid-size saloon that saved BMW, filling the gap between the small 700 and the big old V8 cars. It brought the M10 four-cylinder engine and independent suspension. The 5 Series replaced it.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/New-Class",
+  "caption": "BMW 2000 Automatic",
+  "author": "Alexander-93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_2000_Automatic_1X7A6555.jpg"
+ },
+ "facts": [
+  {
+   "k": "Body design",
+   "v": "BMW under Wilhelm Hofmeister; Giovanni Michelotti advised"
+  },
+  {
+   "k": "Engine",
+   "v": "M10, designed under Alexander von Falkenhausen"
+  },
+  {
+   "k": "Built",
+   "v": "Over 350,000 saloons"
+  },
+  {
+   "k": "Price of the 1500 at launch",
+   "v": "9,485 DM"
+  },
+  {
+   "k": "Replaced by",
+   "v": "5 Series (E12)"
+  }
+ ],
+ "size": {
+  "length_mm": "4500",
+  "width_mm": "1710",
+  "height_mm": "1450",
+  "wheelbase_mm": "2550",
+  "weight_kg": "1040 to 1150",
+  "tank_l": "53"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "code": "115, 116, 118, 121",
+   "from": 1962,
+   "to": 1972
+  }
+ ],
+ "special": [
+  {
+   "name": "1800 TI/SA",
+   "years": "1965",
+   "made": 200,
+   "what": "Homologation car for licensed racing drivers: 130 PS, 5-speed gearbox, bucket seats."
+  }
+ ],
+ "models": [
+  {
+   "name": "1500",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 59,
+   "from": 1962,
+   "to": 1964,
+   "fuel": "Petrol",
+   "nm": 118,
+   "t100": 16,
+   "vmax": 150
+  },
+  {
+   "name": "1600",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 61,
+   "from": 1964,
+   "to": 1966,
+   "fuel": "Petrol",
+   "nm": 124,
+   "vmax": 150
+  },
+  {
+   "name": "1800",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 66,
+   "from": 1963,
+   "to": 1971,
+   "fuel": "Petrol",
+   "nm": 143,
+   "vmax": 160
+  },
+  {
+   "name": "1800 TI",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 81,
+   "from": 1963,
+   "to": 1966,
+   "fuel": "Petrol",
+   "nm": 148,
+   "vmax": 170
+  },
+  {
+   "name": "1800 TI/SA",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 96,
+   "from": 1965,
+   "to": 1965,
+   "fuel": "Petrol",
+   "nm": 157,
+   "vmax": 180
+  },
+  {
+   "name": "2000",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 74,
+   "from": 1966,
+   "to": 1972,
+   "fuel": "Petrol",
+   "nm": 157,
+   "vmax": 168
+  },
+  {
+   "name": "2000 TI",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 88,
+   "from": 1966,
+   "to": 1970,
+   "fuel": "Petrol",
+   "nm": 167,
+   "vmax": 180
+  },
+  {
+   "name": "2000 tilux",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 88,
+   "from": 1966,
+   "to": 1970,
+   "fuel": "Petrol",
+   "nm": 167,
+   "vmax": 180
+  },
+  {
+   "name": "2000 tii",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 96,
+   "from": 1969,
+   "to": 1972,
+   "fuel": "Petrol",
+   "nm": 177,
+   "vmax": 185
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, fully synchronised",
+   "gears": 4,
+   "models": "All saloons",
+   "years": "1962 to 1972"
+  },
+  {
+   "name": "3-speed automatic",
+   "gears": 3,
+   "models": "1800, 2000"
+  },
+  {
+   "name": "5-speed manual",
+   "gears": 5,
+   "models": "1800 TI/SA",
+   "years": "1965"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with lower arms; anti-roll bar optional"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms with coil springs"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1962,
+   "model": "1500",
+   "what": "First BMW with the M10 engine, which stayed in use until 1988."
+  },
+  {
+   "year": 1969,
+   "model": "2000 tii",
+   "what": "First BMW engine with intake-manifold fuel injection (Kugelfischer)."
+  },
+  {
+   "year": 1962,
+   "model": "1500",
+   "what": "Brought the Hofmeister kink, first shown on the 3200 CS, into large-scale production."
+  },
+  {
+   "year": 1966,
+   "model": "2000 TI",
+   "what": "Hubert Hahne lapped the Nürburgring in under ten minutes, the first touring car to do so."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1961",
+   "what": "BMW 1500 shown at the Frankfurt show."
+  },
+  {
+   "when": "1962-08",
+   "what": "First 1500 leaves the line."
+  },
+  {
+   "when": "1963",
+   "what": "1800 and 1800 TI added."
+  },
+  {
+   "when": "1964-03",
+   "what": "1600 added."
+  },
+  {
+   "when": "1966",
+   "what": "2000 saloon with wide headlights."
+  },
+  {
+   "when": "1968",
+   "what": "Better rear suspension and brakes; new short-stroke 1.8 engine."
+  },
+  {
+   "when": "1972",
+   "what": "Replaced by the first 5 Series."
+  }
+ ],
+ "facelift": {
+  "when": "1968-08",
+  "changes": [
+   "Lightly changed nose",
+   "Larger 14-inch wheels",
+   "New instrument panel and three-spoke wheel",
+   "Brake servo and twin-circuit brakes"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/New-Class-rear",
+   "kind": "rear",
+   "caption": "BMW 2000 saloon, rear three-quarter",
+   "author": "Luc106",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW-2000-Heck.JPG"
+  }
+ ],
+ "doubts": [
+  "Totals differ between German tables (354,000 to 401,000 with kits); 'over 350,000' used.",
+  "Length 4500 mm; infobox gives up to 4530 for the coupé."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_New_Class",
+  "https://de.wikipedia.org/wiki/BMW_Neue_Klasse"
+ ]
+}

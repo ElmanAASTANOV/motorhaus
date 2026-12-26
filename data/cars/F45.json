@@ -1,0 +1,340 @@
+{
+ "slug": "F45",
+ "position": 29,
+ "name": "2 Series Active Tourer and Gran Tourer",
+ "codes": [
+  "F45",
+  "F46"
+ ],
+ "series": "2 Series",
+ "from": 2014,
+ "to": 2021,
+ "bodies": [
+  "MPV 5-seat",
+  "MPV 7-seat"
+ ],
+ "story": "BMW's first front wheel drive car under its own badge, a small van with a high roof. The longer Gran Tourer added up to seven seats.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/F45",
+  "caption": "2016 BMW 218i Active Tourer (F45)",
+  "author": "EurovisionNim",
+  "source": "https://commons.wikimedia.org/wiki/File:2016_BMW_218i_%28F45%29_Active_Tourer_hatchback_%282017-11-28%29_01.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Michael de Bono"
+  },
+  {
+   "k": "Built at",
+   "v": "Leipzig; Gran Tourer in Regensburg; Active Tourer also in Shenyang"
+  },
+  {
+   "k": "Shown",
+   "v": "Geneva, March 2014"
+  }
+ ],
+ "size": {
+  "length_mm": "4354",
+  "width_mm": "1800",
+  "height_mm": "1555",
+  "wheelbase_mm": "2670",
+  "weight_kg": "1395 to 1760"
+ },
+ "body_list": [
+  {
+   "name": "Active Tourer",
+   "code": "F45",
+   "from": 2014,
+   "to": 2021
+  },
+  {
+   "name": "Gran Tourer",
+   "code": "F46",
+   "from": 2015,
+   "to": 2021
+  }
+ ],
+ "special": [
+  {
+   "name": "225xe",
+   "years": "2016 to 2021",
+   "what": "Plug-in hybrid with all wheel drive and up to 41 km on electricity (NEDC)."
+  }
+ ],
+ "models": [
+  {
+   "name": "216i",
+   "engine": "B38A15U0",
+   "family": "B38",
+   "kw": 75,
+   "from": 2016,
+   "to": 2018,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "216i",
+   "engine": "B38A15U1",
+   "family": "B38",
+   "kw": 80,
+   "from": 2018,
+   "to": 2021,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 11.3,
+   "vmax": 190
+  },
+  {
+   "name": "218i",
+   "engine": "B38A15M0",
+   "family": "B38",
+   "kw": 100,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 220,
+   "t100": 9.2,
+   "vmax": 205
+  },
+  {
+   "name": "218i",
+   "engine": "B38A15M1",
+   "family": "B38",
+   "kw": 103,
+   "from": 2018,
+   "to": 2020,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "218i",
+   "engine": "B38A15M1",
+   "family": "B38",
+   "kw": 100,
+   "from": 2020,
+   "to": 2021,
+   "fuel": "Petrol",
+   "nm": 220,
+   "t100": 9.2,
+   "vmax": 205
+  },
+  {
+   "name": "220i",
+   "engine": "B48A20M0",
+   "family": "B48",
+   "kw": 141,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.5,
+   "vmax": 230
+  },
+  {
+   "name": "220i",
+   "engine": "B48A20M1",
+   "family": "B48",
+   "kw": 141,
+   "from": 2018,
+   "to": 2020,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.5,
+   "vmax": 230
+  },
+  {
+   "name": "220i",
+   "engine": "B48A20M1",
+   "family": "B48",
+   "kw": 131,
+   "from": 2020,
+   "to": 2021,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "225i",
+   "engine": "B48A20O0",
+   "family": "B48",
+   "kw": 170,
+   "from": 2014,
+   "to": 2021,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 6.6,
+   "vmax": 240
+  },
+  {
+   "name": "225xe",
+   "engine": "B38A15M0",
+   "family": "B38",
+   "kw": 165,
+   "from": 2016,
+   "to": 2020,
+   "fuel": "Hybrid",
+   "nm": 385,
+   "t100": 6.7,
+   "vmax": 202
+  },
+  {
+   "name": "225xe",
+   "engine": "B38A15M0",
+   "family": "B38",
+   "kw": 162,
+   "from": 2020,
+   "to": 2021,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "214d",
+   "engine": "B37C15",
+   "family": "B37",
+   "kw": 70,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Diesel",
+   "nm": 220,
+   "t100": 12.9,
+   "vmax": 185
+  },
+  {
+   "name": "216d",
+   "engine": "B37C15",
+   "family": "B37",
+   "kw": 85,
+   "from": 2014,
+   "to": 2021,
+   "fuel": "Diesel",
+   "nm": 270,
+   "t100": 10.6,
+   "vmax": 195
+  },
+  {
+   "name": "218d",
+   "engine": "B47C20",
+   "family": "B47",
+   "kw": 110,
+   "from": 2014,
+   "to": 2021,
+   "fuel": "Diesel",
+   "nm": 330,
+   "t100": 8.9,
+   "vmax": 208
+  },
+  {
+   "name": "220d",
+   "engine": "B47C20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2014,
+   "to": 2021,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.6,
+   "vmax": 227
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Lower models",
+   "years": "2014 to 2021"
+  },
+  {
+   "name": "6-speed automatic",
+   "gears": 6,
+   "models": "225xe, and optional before 2018"
+  },
+  {
+   "name": "7-speed dual clutch",
+   "code": "Getrag 7DCT300",
+   "gears": 7,
+   "models": "From the facelift",
+   "years": "2018 to 2021",
+   "gearbox": "Getrag-7DCT300"
+  },
+  {
+   "name": "8-speed automatic",
+   "code": "Aisin",
+   "gears": 8,
+   "models": "225i, 220d xDrive and others",
+   "gearbox": "Aisin-8"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link axle on a subframe"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Front, or all wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2014,
+   "model": "all",
+   "what": "First BMW with front wheel drive."
+  },
+  {
+   "year": 2015,
+   "model": "Gran Tourer",
+   "what": "First and only three-row MPV BMW has built."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2012-09",
+   "what": "Concept Active Tourer shown in Paris."
+  },
+  {
+   "when": "2014-03",
+   "what": "Shown in Geneva."
+  },
+  {
+   "when": "2014-09",
+   "what": "On sale."
+  },
+  {
+   "when": "2015-06",
+   "what": "Seven seat Gran Tourer arrives."
+  },
+  {
+   "when": "2016-08",
+   "what": "225xe plug-in hybrid on sale."
+  },
+  {
+   "when": "2018-01",
+   "what": "Facelift shown."
+  },
+  {
+   "when": "2021-10",
+   "what": "Production ends; successor U06 shown."
+  }
+ ],
+ "facelift": {
+  "when": "2018-03",
+  "changes": [
+   "7-speed dual clutch gearbox replaced most automatics",
+   "Updated four cylinder petrol engines",
+   "Petrol particle filters"
+  ],
+  "known": true
+ },
+ "doubts": [
+  "Size is for the Active Tourer."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_2_Series_Active_Tourer",
+  "https://de.wikipedia.org/wiki/BMW_F45"
+ ]
+}

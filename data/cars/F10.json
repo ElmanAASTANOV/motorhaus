@@ -1,0 +1,6535 @@
+{
+ "slug": "F10",
+ "position": 13,
+ "name": "5 Series",
+ "codes": [
+  "F10",
+  "F11",
+  "F18"
+ ],
+ "series": "5 Series",
+ "from": 2010,
+ "to": 2017,
+ "bodies": [
+  "Sedan",
+  "Touring",
+  "Long sedan"
+ ],
+ "story": "The sixth 5 Series, built on the same base as the 7 Series of its day. It brought turbo engines, an eight-speed automatic and a hybrid into the range, and more than two million were made.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/F10",
+  "caption": "BMW 550i (F10)",
+  "author": "M 93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_550i_%28F10%29_%E2%80%93_Frontansicht_%282%29%2C_17._Juli_2011%2C_Mettmann.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built",
+   "v": "Over 2 million sold by April 2016"
+  },
+  {
+   "k": "Best year",
+   "v": "2014, with 373,053 5 Series sold, all bodies"
+  },
+  {
+   "k": "F11 Touring built",
+   "v": "334,642 by April 2016"
+  },
+  {
+   "k": "M5 built",
+   "v": "19,533"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing; long F18 in Shenyang"
+  },
+  {
+   "k": "Production",
+   "v": "January 2010 to February 2017"
+  },
+  {
+   "k": "Designers",
+   "v": "Jacek Fröhlich (sedan), Jean-François Huet (Touring)"
+  },
+  {
+   "k": "Drag coefficient",
+   "v": "From 0.25 (520d sedan, 2013)"
+  },
+  {
+   "k": "Crash test",
+   "v": "Euro NCAP 5 stars, 2010: adults 95%, pedestrians 78%, safety assist 100%"
+  },
+  {
+   "k": "Awards",
+   "v": "iF product design award 2011; Germany's favourite car 2011"
+  },
+  {
+   "k": "Replaced",
+   "v": "E60 and E61"
+  },
+  {
+   "k": "Followed by",
+   "v": "G30 and G31"
+  }
+ ],
+ "size": {
+  "length_mm": "4899 (4907 from 2013)",
+  "width_mm": "1860",
+  "height_mm": "1462 to 1464",
+  "wheelbase_mm": "2968",
+  "weight_kg": "1595 to 1990",
+  "cd": "0.25 to 0.30",
+  "boot_l": "520 (Touring 560 to 1670)",
+  "tank_l": "70 (M5 80)"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "code": "F10",
+   "from": 2010,
+   "to": 2016
+  },
+  {
+   "name": "Touring",
+   "code": "F11",
+   "from": 2010,
+   "to": 2017,
+   "made": 334642
+  },
+  {
+   "name": "Long sedan (China)",
+   "code": "F18",
+   "from": 2010,
+   "to": 2017
+  }
+ ],
+ "special": [
+  {
+   "name": "M5",
+   "years": "2011 to 2016",
+   "what": "Sedan with a twin-turbo 4.4 litre V8, 412 kW, 7-speed dual clutch gearbox and Active M Differential.",
+   "made": 19533
+  },
+  {
+   "name": "M5 Competition Package",
+   "years": "2013 to 2016",
+   "what": "423 kW at first, later 441 kW, with firmer and 10 mm lower suspension, sport exhaust and 20 inch wheels."
+  },
+  {
+   "name": "M5 30 Jahre",
+   "years": "2014",
+   "what": "30 years of the M5: 441 kW, 700 Nm, 0 to 100 km/h in 3.9 s, Frozen Dark Silver paint.",
+   "made": 300
+  },
+  {
+   "name": "M5 Competition Edition",
+   "years": "2016",
+   "what": "Farewell model with 441 kW, in Mineral White or Carbon Black with carbon parts and black 20 inch wheels.",
+   "made": 200
+  },
+  {
+   "name": "M5 Pure Metal Silver",
+   "years": "2016",
+   "what": "600 hp edition in a special silver paint: 50 for the United States and 20 for South Africa.",
+   "made": 70
+  },
+  {
+   "name": "M5 Nighthawk",
+   "years": "2013",
+   "what": "Edition with Frozen Black paint and extra trim. Japan had 10 cars."
+  },
+  {
+   "name": "M550d xDrive",
+   "years": "2012 to 2016",
+   "what": "M Performance sedan and Touring with a three-turbo diesel, 280 kW and 740 Nm."
+  },
+  {
+   "name": "ActiveHybrid 5",
+   "years": "2011 to 2016",
+   "what": "Sedan with the 3.0 litre turbo six, a 40 kW electric motor in the gearbox and a 1.35 kWh battery."
+  },
+  {
+   "name": "520d EfficientDynamics Edition",
+   "years": "2011 to 2013",
+   "what": "Economy version with a longer final drive, low-resistance tyres and less drag."
+  },
+  {
+   "name": "528i 30th Anniversary (Japan)",
+   "years": "2011",
+   "what": "Marked 30 years of BMW in Japan.",
+   "made": 200
+  },
+  {
+   "name": "Exclusive Sport (Japan)",
+   "years": "2013",
+   "what": "Sedan and Touring with sporty equipment.",
+   "made": 300
+  },
+  {
+   "name": "Maestro (Japan)",
+   "years": "2015",
+   "what": "Limited edition of the updated car.",
+   "made": 99
+  },
+  {
+   "name": "528i M Performance Edition (Malaysia)",
+   "years": "2016",
+   "what": "Run-out edition with M Performance parts.",
+   "made": 100
+  },
+  {
+   "name": "Alpina B5 and D5",
+   "years": "2010 to 2016",
+   "what": "Alpina's sedans and Tourings: B5 with a tuned V8 (373 to 441 kW), D5 with a tuned diesel six (257 kW)."
+  },
+  {
+   "name": "530Le (China)",
+   "years": "from 2015",
+   "what": "Plug-in hybrid version of the long F18 with about 58 km of electric range."
+  }
+ ],
+ "models": [
+  {
+   "name": "520i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2011,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 8,
+   "vmax": 226
+  },
+  {
+   "name": "523i",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 150,
+   "from": 2010,
+   "to": 2011,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "523i",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 150,
+   "from": 2010,
+   "to": 2011,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "528i",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 190,
+   "from": 2010,
+   "to": 2011,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 6.7,
+   "vmax": 250
+  },
+  {
+   "name": "528i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 180,
+   "from": 2010,
+   "to": 2011,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "528i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 180,
+   "from": 2012,
+   "to": 2016,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "530i",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 200,
+   "from": 2011,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 6.6,
+   "vmax": 250
+  },
+  {
+   "name": "535i",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 225,
+   "from": 2010,
+   "to": 2017,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.9,
+   "vmax": 250
+  },
+  {
+   "name": "535i xDrive",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 225,
+   "from": 2010,
+   "to": 2016,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "550i",
+   "engine": "N63B44",
+   "family": "N63",
+   "kw": 300,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 4.8,
+   "vmax": 250
+  },
+  {
+   "name": "550i",
+   "engine": "N63B44",
+   "family": "N63",
+   "kw": 331,
+   "from": 2014,
+   "to": 2017,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M5",
+   "engine": "S63B44TU",
+   "family": "S63",
+   "kw": 412,
+   "from": 2012,
+   "to": 2016,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M5 Competition Package",
+   "engine": "S63B44TU",
+   "family": "S63",
+   "kw": 423,
+   "from": 2014,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M5 Competition Package",
+   "engine": "S63B44TU",
+   "family": "S63",
+   "kw": 441,
+   "from": 2015,
+   "to": 2016,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "518d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 105,
+   "from": 2013,
+   "to": 2014,
+   "fuel": "Diesel",
+   "nm": 360,
+   "t100": 9.6,
+   "vmax": 212
+  },
+  {
+   "name": "518d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 110,
+   "from": 2014,
+   "to": 2016,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "520d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 135,
+   "from": 2010,
+   "to": 2014,
+   "fuel": "Diesel",
+   "nm": 380,
+   "t100": 8.1,
+   "vmax": 225
+  },
+  {
+   "name": "520d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2014,
+   "to": 2017,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "525d",
+   "engine": "N57D30",
+   "family": "N57",
+   "kw": 150,
+   "from": 2010,
+   "to": 2011,
+   "fuel": "Diesel",
+   "nm": 450,
+   "t100": 7.2,
+   "vmax": 236
+  },
+  {
+   "name": "525d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 160,
+   "from": 2011,
+   "to": 2016,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "530d",
+   "engine": "N57D30O0",
+   "family": "N57",
+   "kw": 180,
+   "from": 2010,
+   "to": 2011,
+   "fuel": "Diesel",
+   "nm": 540,
+   "t100": 6.3,
+   "vmax": 250
+  },
+  {
+   "name": "530d",
+   "engine": "N57D30O1",
+   "family": "N57",
+   "kw": 190,
+   "from": 2011,
+   "to": 2017,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "535d",
+   "engine": "N57D30T0",
+   "family": "N57",
+   "kw": 220,
+   "from": 2010,
+   "to": 2011,
+   "fuel": "Diesel",
+   "nm": 600,
+   "t100": 5.7,
+   "vmax": 250
+  },
+  {
+   "name": "535d",
+   "engine": "N57D30T1",
+   "family": "N57",
+   "kw": 230,
+   "from": 2011,
+   "to": 2017,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "M550d xDrive",
+   "engine": "N57S",
+   "family": "N57",
+   "kw": 280,
+   "from": 2012,
+   "to": 2016,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "ActiveHybrid 5",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 250,
+   "from": 2011,
+   "to": 2016,
+   "fuel": "Hybrid"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "520i, 528i, 518d, 520d, 525d",
+   "years": "2010 to 2016"
+  },
+  {
+   "name": "6-speed manual (ZF)",
+   "gears": 6,
+   "models": "535i",
+   "years": "2010 to 2016",
+   "code": "GS6-45BZ",
+   "gearbox": "ZF-S6-45",
+   "image": "gearbox/F10-GS6-45BZ",
+   "cutout": true
+  },
+  {
+   "name": "6-speed manual, V8",
+   "gears": 6,
+   "models": "550i",
+   "years": "2010 to 2013",
+   "code": "GS6-53BZ",
+   "gearbox": "ZF-S6-53"
+  },
+  {
+   "name": "8-speed automatic (ZF 8HP45)",
+   "gears": 8,
+   "models": "528i, 535i",
+   "years": "2010 to 2017",
+   "code": "GA8HP45Z",
+   "gearbox": "ZF-8HP45",
+   "image": "gearbox/F10-8HP",
+   "cutout": true
+  },
+  {
+   "name": "8-speed automatic (ZF 8HP70)",
+   "gears": 8,
+   "models": "550i",
+   "years": "2010 to 2017",
+   "code": "GA8HP70Z",
+   "gearbox": "ZF-8HP70"
+  },
+  {
+   "name": "7-speed dual clutch (M DCT)",
+   "gears": 7,
+   "models": "M5",
+   "years": "2011 to 2016",
+   "code": "GS7D36BG",
+   "gearbox": "M-DCT",
+   "image": "gearbox/F10-M-DCT",
+   "cutout": true
+  },
+  {
+   "name": "6-speed manual (M5)",
+   "gears": 6,
+   "models": "M5, United States and Canada only",
+   "years": "2012 to 2016"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones, mostly aluminium"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Integral V multi-link with five links; air springs on the Touring"
+  },
+  {
+   "k": "Steering",
+   "v": "Electric power steering with Servotronic, 17.1:1; rear wheel steering optional"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Vented discs, 330 to 374 mm; M5 400 mm"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Vented discs, 330 to 345 mm; M5 396 mm; electric parking brake"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels, or all wheels (xDrive)"
+  },
+  {
+   "k": "Stability control",
+   "v": "DSC with Dynamic Traction Control, standard"
+  },
+  {
+   "k": "Differential",
+   "v": "Open on standard cars; Active M Differential on the M5"
+  },
+  {
+   "k": "Tyres",
+   "v": "225/55 R17 to 245/35 R20 front and 275/30 R20 rear"
+  },
+  {
+   "k": "Body",
+   "v": "Steel shell with aluminium doors, bonnet and front wings"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2010,
+   "model": "all",
+   "what": "First mid-size BMW with electric power steering."
+  },
+  {
+   "year": 2010,
+   "model": "all",
+   "what": "First 5 Series with a double-wishbone front axle in place of struts."
+  },
+  {
+   "year": 2010,
+   "model": "all",
+   "what": "First 5 Series with an eight-speed automatic."
+  },
+  {
+   "year": 2010,
+   "model": "all",
+   "what": "Parking Assistant, which steers the car into a space, appeared in a BMW for the first time."
+  },
+  {
+   "year": 2010,
+   "model": "all",
+   "what": "Electric power steering and active steering worked together in one unit for the first time."
+  },
+  {
+   "year": 2010,
+   "model": "535i",
+   "what": "Its six-speed manual was BMW's first with dry sump lubrication."
+  },
+  {
+   "year": 2010,
+   "model": "all",
+   "what": "First car to score 100% for safety assist in the Euro NCAP test."
+  },
+  {
+   "year": 2011,
+   "model": "520i",
+   "what": "First 5 Series with a turbocharged four-cylinder petrol engine."
+  },
+  {
+   "year": 2011,
+   "model": "ActiveHybrid 5",
+   "what": "First hybrid 5 Series."
+  },
+  {
+   "year": 2011,
+   "model": "M5",
+   "what": "First M5 with a turbocharged engine."
+  },
+  {
+   "year": 2011,
+   "model": "M5",
+   "what": "First M5 with a dual clutch gearbox."
+  },
+  {
+   "year": 2011,
+   "model": "M5",
+   "what": "BMW used a volume-controlled vane pump for power steering for the first time."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2009-11-23",
+   "what": "BMW shows the F10 sedan."
+  },
+  {
+   "when": "2010-01",
+   "what": "Series production starts at Dingolfing."
+  },
+  {
+   "when": "2010-03",
+   "what": "Sales start in Europe with the sedan."
+  },
+  {
+   "when": "2010-04",
+   "what": "Touring F11 shown at the Leipzig show."
+  },
+  {
+   "when": "2010-06",
+   "what": "Five stars in the Euro NCAP crash test."
+  },
+  {
+   "when": "2011-07",
+   "what": "The new M5 appears at the Nürburgring."
+  },
+  {
+   "when": "2011-09",
+   "what": "M5 show premiere in Frankfurt; model year changes bring four-cylinder petrol engines."
+  },
+  {
+   "when": "2012",
+   "what": "M550d xDrive arrives."
+  },
+  {
+   "when": "2013-07-20",
+   "what": "Updated sedan and Touring go on sale."
+  },
+  {
+   "when": "2013-09",
+   "what": "M5 Competition Package offered."
+  },
+  {
+   "when": "2014-05",
+   "what": "BMW shows the M5 30 Jahre."
+  },
+  {
+   "when": "2016-04",
+   "what": "More than two million cars of this generation sold."
+  },
+  {
+   "when": "2016-07",
+   "what": "M5 Competition Edition announced."
+  },
+  {
+   "when": "2016-10",
+   "what": "Last F10 M5 built."
+  },
+  {
+   "when": "2017-02",
+   "what": "The G30 takes over and the last car of the F10 family is built."
+  }
+ ],
+ "facelift": {
+  "when": "2013-07",
+  "changes": [
+   "Kidney grille: Extra contour lines on the surround",
+   "Front bumper: Lower air intake redrawn",
+   "Headlights: Xenon now standard; adaptive LED headlights offered for the first time",
+   "Fog lights: LED fog lamps offered",
+   "Mirrors: Side indicators moved into the mirror housings",
+   "Tail lights: Slimmer, with thin LED light strips",
+   "Rear bumper: Extra crease to stress the width",
+   "Interior: Chrome frame round the iDrive screen; larger storage and cup holders",
+   "iDrive: Touch surface on the controller offered",
+   "Instruments: 10.25 inch multifunction display offered",
+   "Trim lines: Luxury Line and Modern Line added",
+   "Colours: Calisto Grey, Jatoba, Mineral White and Glacier Silver added",
+   "Engines: All meet Euro 6; 518d and 520d xDrive added; V8 raised to 330 kW and 650 Nm",
+   "Gearbox: Coasting function for the eight-speed automatic",
+   "Assistance: Traffic Jam Assistant and fully automatic Parking Assistant from November 2013",
+   "Tailgate: Foot movement now closes it as well as opens it"
+  ],
+  "known": true,
+  "note": "Changes to the sedan and Touring. BMW called the update the LCI.",
+  "pairs": [
+   {
+    "title": "Sedan, front",
+    "before": "Before, 2010 to 2013",
+    "after": "After, 2013 to 2016",
+    "image_before": "facelift/F10-sedan-front-pre",
+    "image_after": "facelift/F10-sedan-front-post"
+   },
+   {
+    "title": "Sedan, rear",
+    "before": "Before, 2010 to 2013",
+    "after": "After, 2013 to 2016",
+    "image_before": "facelift/F10-sedan-rear-pre",
+    "image_after": "facelift/F10-sedan-rear-post"
+   },
+   {
+    "title": "Touring, front",
+    "before": "Before, 2010 to 2013",
+    "after": "After, 2013 to 2016",
+    "image_before": "facelift/F10-touring-front-pre",
+    "image_after": "facelift/F10-touring-front-post"
+   },
+   {
+    "title": "Touring, rear",
+    "before": "Before, 2010 to 2013",
+    "after": "After, 2013 to 2016",
+    "image_before": "facelift/F10-touring-rear-pre",
+    "image_after": "facelift/F10-touring-rear-post"
+   },
+   {
+    "title": "M5, front",
+    "before": "Before, 2010 to 2013",
+    "after": "After, 2013 to 2016",
+    "image_before": "facelift/F10-m5-front-pre",
+    "image_after": "facelift/F10-m5-front-post"
+   },
+   {
+    "title": "M5, rear",
+    "before": "Before, 2010 to 2013",
+    "after": "After, 2013 to 2016",
+    "image_before": "facelift/F10-m5-rear-pre",
+    "image_after": "facelift/F10-m5-rear-post"
+   }
+  ]
+ },
+ "photos": [
+  {
+   "image": "photo/F10-body",
+   "kind": "body",
+   "caption": "BMW 520d Touring M Sport (F11)",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_520d_Touring_M-Sportpaket_%28F11%29_%E2%80%93_Frontansicht%2C_31._M%C3%A4rz_2011%2C_Mettmann.jpg"
+  },
+  {
+   "image": "photo/F10-rear",
+   "kind": "rear",
+   "caption": "BMW 520d sedan (F10), rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_520d_%28F10%29_%E2%80%93_Heckansicht%2C_12._Juni_2011%2C_D%C3%BCsseldorf.jpg"
+  }
+ ],
+ "doubts": [
+  "Sedan end year: the sedan made way for the G30 in late 2016; the range ran to 2017.",
+  "German Wikipedia gives M5 Competition as 423 kW from 2013; English gives 441 kW from 2014.",
+  "Height: 1464 mm (German) against 1460 mm (English).",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one).",
+  "Paint and leather colours are sampled from US brochure samples, which the maker calls approximate.",
+  "Dark Graphite is A90 in the 2015 brochure; the 2013 brochure text appears to print B90.",
+  "Interior photos come mostly from US brochures; German cars may differ in equipment names.",
+  "Upholstery and trim lists mix US and German markets.",
+  "The chassis, brake and gearbox codes come from BMW's United States training papers (528i, 535i, 550i). Codes for diesel and four-cylinder gearboxes are not covered.",
+  "Turning circle: 11.95 m (training paper) against 12.0 m (press kit).",
+  "Hot-formed steel share: the training paper gives 14% in the text and 12% in the diagram.",
+  "M5 size and weight differ between sources; track is from BMW's training paper.",
+  "M5 Competition power: 423 kW from 2013 and 441 kW later; German and English Wikipedia differ on the dates.",
+  "Facelift sales start: 20 July 2013.",
+  "Weight range is DIN weight from the 2013 press kit and leaves out the M5 (1870 kg).",
+  "Option fitment is read by script from the price list tables; package contents are shortened.",
+  "The M5 lists cover 2011 to 2016 and the M5 is listed here only as a sedan.",
+  "Wheel 601 M: the price list gives 9 x 20 and 10 x 20, the US M5 brochure gives 9.5 x 20 and 10.5 x 20.",
+  "Wheel 236: the price lists call it V spoke, the app calls it double spoke.",
+  "The sedan pre-facelift pictures show an ActiveHybrid 5, which has its own badges and wheels.",
+  "The M5 pictures after the facelift include a 30 Jahre M5 and Competition Package cars with their own wheels or trim.",
+  "We treat the M5 Competition Package press photos from 2013 as facelift cars because of their headlamps. We found no dated source that confirms it.",
+  "Missing views: Touring after the facelift from the side, rear three-quarter, rear and front; M5 before the facelift from the rear; M5 after the facelift from the side.",
+  "No close pairs of head or tail lamps: a crop would be too small to stay sharp.",
+  "Sedan pictures before the facelift: the front three-quarter and side show a 530d; the rear three-quarter, front, rear and the two facelift pairs show an ActiveHybrid 5 with its own badges and wheels.",
+  "The M5 rear picture before the facelift is a UK car with a black body, so other colours look flatter in it.",
+  "The levelled M5 rear picture after the facelift is turned by 8.9 degrees from the press photo.",
+  "Missing view: M5 after the facelift from the side."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_F10",
+  "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)",
+  "https://www.auto-data.net/en/bmw-5-series-sedan-f10-520i-184hp-steptronic-28317",
+  "https://www.auto-data.net/en/bmw-5-series-sedan-f10-523i-204hp-steptronic-28205",
+  "https://www.auto-data.net/en/bmw-5-series-sedan-f10-528i-258hp-steptronic-28163",
+  "https://www.auto-data.net/en/bmw-5-series-sedan-f10-528i-245hp-xdrive-steptronic-17262",
+  "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_v1_2011.pdf",
+  "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf",
+  "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf",
+  "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2013.pdf",
+  "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20302-2014-07-preisliste-bmw-5er-limousine",
+  "https://www.carswp.com/bmw-activehybrid-5-f10-2012-13-photos-169924",
+  "https://www.carswp.com/pictures-bmw-m5-f10-2011-127557",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/01_F10%2520Introduction.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/02_F10%2520Powertrain.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/03_F10%2520Chassis%2520Dynamics.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/05_F10%2520Driver%2520Assistance%2520Systems.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/08_F10%2520Passive%2520Safety%2520Systems.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1201%20F10%20M5%20Complete%20Vehicle/F10%20M5%20Complete%20Vehicle.pdf",
+  "https://australiancar.reviews/_pdfs/BMW_5Series_F10II-F11II_PressKit_201305.pdf",
+  "https://en.wikipedia.org/wiki/BMW_M5",
+  "https://de.wikipedia.org/wiki/BMW_M5",
+  "https://press.bmwgroup.com/global/article/detail/T0199942EN/bmw-group-sells-more-than-2-million-vehicles-in-2014",
+  "https://www.carscoops.com/2016/04/bmw-celebrates-2-million-f10-5-series/",
+  "https://newsroom.bmwgroup.com/global/30-years-of-the-bmw-m5",
+  "https://gtspirit.com/2016/07/26/official-bmw-f10-m5-competition-edition-limited-200-units/",
+  "https://www.press.bmwgroup.com/global/article/detail/T0081020EN/euro-ncap-crash-test:-5-stars-for-the-new-bmw-5-series",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20268-2010-03-preisliste-bmw-5er-limousine",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20274-2010-09-preisliste-bmw-5er-touring",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20281-2011-09-preisliste-bmw-5er-limousine",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20282-2011-09-preisliste-bmw-5er-touring",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20283-2011-09-preisliste-bmw-m5",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20296-2013-07-preisliste-bmw-5er-limousine",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20297-2013-07-preisliste-bmw-5er-touring",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20298-2013-07-preisliste-bmw-m5",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20303-2014-07-preisliste-bmw-5er-touring",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20304-2014-07-preisliste-bmw-m5",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20319-2016-07-preisliste-bmw-5er-limousine",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20320-2016-07-preisliste-bmw-5er-touring",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20321-2016-07-preisliste-bmw-m5",
+  "https://cart.bilsteinus.com/complete-kit-46-195111.html",
+  "https://www.carswp.com/bmw-535i-sedan-luxury-line-f10-2013-wallpapers-173357",
+  "https://www.carswp.com/bmw-520d-touring-f11-2010-13-wallpapers-173246",
+  "https://www.carswp.com/bmw-m5-30-jahre-f10-2014-photos-420698",
+  "https://bmwoemwheels.com/rim-models/bmw-wheel-style-237/",
+  "https://bmwoemwheels.com/rim-models/bmw-wheel-style-330/",
+  "https://bmwoemwheels.com/rim-models/bmw-wheel-style-365/",
+  "https://www.carswp.com/photos-bmw-530d-xdrive-touring-modern-line-f11-2013-173352",
+  "https://www.carswp.com/photos-bmw-m5-competition-package-f10-2013-420697",
+  "https://www.carswp.com/images-bmw-530d-sedan-luxury-line-f10-2013-421991",
+  "https://www.carswp.com/images-bmw-535i-touring-m-sport-package-au-spec-f11-2014-421975",
+  "https://www.carswp.com/photos-bmw-550i-touring-luxury-line-f11-2013-173359",
+  "https://www.carswp.com/wallpapers-bmw-m5-uk-spec-f10-2011-102682",
+  "https://www.carswp.com/images-bmw-530d-sedan-f10-2010-13-173323"
+ ],
+ "paints": [
+  {
+   "code": "B05",
+   "name": "Monte Carlo Blue Metallic",
+   "hex": "#005290"
+  },
+  {
+   "code": "300",
+   "name": "Alpine White III",
+   "hex": "#eceeec"
+  },
+  {
+   "code": "475",
+   "name": "Black Sapphire Metallic",
+   "hex": "#16191f"
+  },
+  {
+   "code": "354",
+   "name": "Titanium Silver Metallic",
+   "hex": "#b9bdbd"
+  },
+  {
+   "code": "A52",
+   "name": "Space Grey Metallic",
+   "hex": "#545d5f"
+  },
+  {
+   "code": "668",
+   "name": "Jet Black",
+   "hex": "#0b0b0c"
+  },
+  {
+   "code": "416",
+   "name": "Carbon Black Metallic",
+   "hex": "#1b2233"
+  },
+  {
+   "code": "A89",
+   "name": "Imperial Blue Metallic",
+   "hex": "#001338"
+  },
+  {
+   "code": "A17",
+   "name": "Mojave Metallic",
+   "hex": "#332a28"
+  },
+  {
+   "code": "A72",
+   "name": "Cashmere Silver Metallic",
+   "hex": "#9a9490"
+  },
+  {
+   "code": "A83",
+   "name": "Glacier Silver Metallic",
+   "hex": "#c7cecf"
+  },
+  {
+   "code": "A96",
+   "name": "Mineral White Metallic",
+   "hex": "#d3d3ce"
+  },
+  {
+   "code": "A90",
+   "name": "Dark Graphite Metallic",
+   "hex": "#121818"
+  },
+  {
+   "code": "B40",
+   "name": "Liquid Blue Metallic",
+   "hex": "#7c98aa"
+  },
+  {
+   "code": "A76",
+   "name": "Deep Sea Blue Metallic",
+   "hex": "#001f42"
+  },
+  {
+   "code": "A84",
+   "name": "Milano Beige Metallic",
+   "hex": "#bc9c83"
+  },
+  {
+   "code": "A81",
+   "name": "Tasman Green Metallic",
+   "hex": "#404c4d"
+  },
+  {
+   "code": "B64",
+   "name": "Callisto Grey Metallic",
+   "hex": "#49504e"
+  },
+  {
+   "code": "B65",
+   "name": "Jatoba Brown Metallic",
+   "hex": "#261d1c"
+  },
+  {
+   "code": "B41",
+   "name": "Singapore Grey Metallic",
+   "hex": "#0f1d26"
+  },
+  {
+   "code": "B50",
+   "name": "Sakhir Orange Metallic",
+   "hex": "#be382b"
+  },
+  {
+   "code": "A29",
+   "name": "Silverstone Metallic",
+   "hex": "#bbc9d1"
+  },
+  {
+   "code": "X02",
+   "name": "Citrin Black Metallic (Individual)",
+   "hex": "#19120b"
+  },
+  {
+   "code": "S34",
+   "name": "Azurite Black Metallic (Individual)",
+   "hex": "#000629"
+  },
+  {
+   "code": "X04",
+   "name": "Moonstone Metallic (Individual)",
+   "hex": "#e2dcd2"
+  },
+  {
+   "code": "X08",
+   "name": "Champagne Quartz Metallic (Individual)",
+   "hex": "#655549"
+  },
+  {
+   "code": "X07",
+   "name": "Amazonite Silver Metallic (Individual)",
+   "hex": "#c7c8b9"
+  },
+  {
+   "code": "X11",
+   "name": "Frozen Bronze Metallic (Individual)",
+   "hex": "#5f4c3c"
+  },
+  {
+   "code": "X13",
+   "name": "Pyrite Brown Metallic (Individual)",
+   "hex": "#2c1b09"
+  },
+  {
+   "code": "490",
+   "name": "Pure Metal Silver Metallic (Individual)",
+   "hex": "#bcc6c8"
+  }
+ ],
+ "interior": [
+  {
+   "kind": "dash",
+   "name": "Venetian Beige, dark wood",
+   "years": "2010 to 2013",
+   "image": "inside/F10-dash-beige",
+   "caption": "Dashboard before the facelift, Venetian Beige leather and dark wood, sedan",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Black, wood trim, manual",
+   "years": "2010 to 2013",
+   "image": "inside/F10-dash-black-wood",
+   "caption": "Black interior with wood trim and manual gearbox, sedan",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "M Sport, black",
+   "years": "2010 to 2013",
+   "image": "inside/F10-dash-msport",
+   "caption": "M Sport package interior in black, sedan",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Cinnamon Brown with ambient light",
+   "years": "2010 to 2013",
+   "image": "inside/F10-dash-ambient",
+   "caption": "Brown leather with the ambient light on, sedan",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "BMW Individual",
+   "years": "2010 to 2013",
+   "image": "inside/F10-dash-individual",
+   "caption": "Individual interior with wood trim and wood-rimmed wheel, sedan",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Facelift, black and ivory, piano black",
+   "years": "2013 to 2016",
+   "image": "inside/F10-dash-lci-ivory",
+   "caption": "Dashboard after the facelift with ivory leather and black gloss trim",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Facelift, black and beige",
+   "years": "2013 to 2016",
+   "image": "inside/F10-dash-lci-beige",
+   "caption": "Dashboard after the facelift, black over beige",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Modern Line",
+   "years": "2013 to 2016",
+   "image": "inside/F10-dash-lci-modern",
+   "caption": "Modern Line interior after the facelift",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Luxury Line, Mocha",
+   "years": "2013 to 2016",
+   "image": "inside/F10-dash-lci-luxury",
+   "caption": "Luxury Line interior with Mocha Nappa leather, sedan",
+   "author": "BMW Germany price list, July 2014",
+   "source": "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20302-2014-07-preisliste-bmw-5er-limousine"
+  },
+  {
+   "kind": "dash",
+   "name": "M5, black",
+   "models": "M5",
+   "image": "inside/F10-dash-m5-black",
+   "caption": "M5 interior in black",
+   "author": "BMW of North America brochure, M5 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "M5, brown Individual leather",
+   "models": "M5",
+   "image": "inside/F10-dash-m5-brown",
+   "caption": "M5 front seats and console in brown leather",
+   "author": "BMW of North America brochure, M5 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf"
+  },
+  {
+   "kind": "seats",
+   "name": "Multi-contour front seats (18-way)",
+   "code": "456",
+   "what": "Upper backrest, width, thigh support, headrest and four-way lumbar are all powered; memory for both.",
+   "years": "2010 to 2013",
+   "image": "inside/F10-seat-multi",
+   "caption": "Power multi-contour front seats in Venetian Beige, sedan",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "seats",
+   "name": "Power front seats (10-way)",
+   "what": "Front seats of the US car with memory for driver, mirrors and steering wheel.",
+   "years": "2010 to 2013",
+   "image": "inside/F10-seat-front",
+   "caption": "Black front seats with power adjustment, sedan",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "seats",
+   "name": "Front seats after the facelift",
+   "years": "2013 to 2016",
+   "image": "inside/F10-seat-front-lci",
+   "caption": "Beige front seats, sedan after the facelift",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "seats",
+   "name": "Front seats in Mocha Nappa",
+   "years": "2013 to 2016",
+   "image": "inside/F10-seat-lci-mocha",
+   "caption": "Front seats in Mocha Nappa leather, sedan after the facelift",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "seats",
+   "name": "M Sport package seats",
+   "code": "481",
+   "what": "Deeper side support; part of the M Sport package.",
+   "image": "inside/F10-seat-sport",
+   "caption": "Black sport seats of the M Sport package",
+   "author": "BMW Germany price list, July 2014",
+   "source": "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20302-2014-07-preisliste-bmw-5er-limousine"
+  },
+  {
+   "kind": "seats",
+   "name": "M5 sport seats",
+   "models": "M5",
+   "image": "inside/F10-seat-m5-front",
+   "caption": "Black Merino M seats of the M5",
+   "author": "BMW of North America brochure, M5 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf"
+  },
+  {
+   "kind": "seats",
+   "name": "M multi-contour seats",
+   "code": "4MA",
+   "what": "M seats with powered backrest width, upper backrest, thigh support and lumbar.",
+   "models": "M5",
+   "image": "inside/F10-seat-m5",
+   "caption": "M multi-contour seats of the M5",
+   "author": "BMW of North America brochure, M5 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf"
+  },
+  {
+   "kind": "seats",
+   "name": "Rear seat",
+   "years": "2010 to 2013",
+   "image": "inside/F10-seat-rear",
+   "caption": "Rear seat in beige leather, sedan",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "seats",
+   "name": "Folding rear backrest",
+   "code": "465",
+   "what": "Backrest splits and folds to carry long things.",
+   "image": "inside/F10-seat-rear-fold",
+   "caption": "Split rear backrest folded, sedan",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "wheels",
+   "name": "Three-spoke sport steering wheel",
+   "code": "255",
+   "image": "inside/F10-wheel-sport",
+   "caption": "Leather sport wheel with shift paddles and buttons",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "wheels",
+   "name": "Three-spoke multi-function wheel",
+   "image": "inside/F10-wheel-three",
+   "caption": "Standard leather wheel with buttons",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "wheels",
+   "name": "M leather steering wheel",
+   "code": "710",
+   "image": "inside/F10-wheel-msport",
+   "caption": "M leather wheel of the M Sport package",
+   "author": "BMW Germany price list, July 2014",
+   "source": "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20302-2014-07-preisliste-bmw-5er-limousine"
+  },
+  {
+   "kind": "wheels",
+   "name": "M5 steering wheel",
+   "models": "M5",
+   "image": "inside/F10-wheel-m5",
+   "caption": "M leather wheel of the M5 with two M Drive buttons and paddles",
+   "author": "BMW of North America brochure, M5 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf"
+  },
+  {
+   "kind": "wheels",
+   "name": "Individual wheel with wood inlay",
+   "code": "XL1",
+   "image": "inside/F10-wheel-wood",
+   "caption": "BMW Individual leather wheel with wood on the rim",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Grey Shadow cloth and Alcantara, anthracite and black",
+   "code": "AZAT",
+   "what": "Cloth and Alcantara of the M Sport package",
+   "image": "inside/F10-cloth-azat",
+   "caption": "Grey Shadow cloth and Alcantara, anthracite and black, sample from the maker",
+   "author": "BMW Germany price list, July 2014",
+   "source": "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20302-2014-07-preisliste-bmw-5er-limousine"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Dakota leather Black",
+   "code": "LCSW",
+   "what": "Dakota leather",
+   "image": "inside/F10-cloth-lcsw",
+   "caption": "Dakota leather Black, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Dakota leather Everest Grey",
+   "code": "LCDE",
+   "what": "Dakota leather",
+   "image": "inside/F10-cloth-lcde",
+   "caption": "Dakota leather Everest Grey, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Dakota leather Venetian Beige",
+   "code": "LCDF",
+   "what": "Dakota leather",
+   "image": "inside/F10-cloth-lcdf",
+   "caption": "Dakota leather Venetian Beige, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Dakota leather Oyster and Black",
+   "code": "LCCX",
+   "what": "Dakota leather",
+   "years": "2010 to 2013",
+   "image": "inside/F10-cloth-lccx",
+   "caption": "Dakota leather Oyster and Black, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Dakota leather Cinnamon Brown",
+   "code": "LCEZ",
+   "what": "Dakota leather",
+   "image": "inside/F10-cloth-lcez",
+   "caption": "Dakota leather Cinnamon Brown, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Dakota leather Black, exclusive stitching",
+   "code": "LCLZ",
+   "what": "Dakota leather with contrast seams",
+   "image": "inside/F10-cloth-lclz",
+   "caption": "Dakota leather Black, exclusive stitching, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Dakota leather Venetian Beige, exclusive stitching",
+   "code": "LCLY",
+   "what": "Dakota leather with contrast seams",
+   "image": "inside/F10-cloth-lcly",
+   "caption": "Dakota leather Venetian Beige, exclusive stitching, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Dakota leather Oyster, exclusive stitching",
+   "code": "LCOX",
+   "what": "Dakota leather with contrast seams",
+   "image": "inside/F10-cloth-lcox",
+   "caption": "Dakota leather Oyster, exclusive stitching, sample from the maker",
+   "author": "BMW Germany price list, July 2014",
+   "source": "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20302-2014-07-preisliste-bmw-5er-limousine"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa leather Black",
+   "code": "NASW",
+   "what": "Soft Nappa leather",
+   "years": "2010 to 2013",
+   "image": "inside/F10-cloth-nasw",
+   "caption": "Nappa leather Black, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa leather Oyster and Black",
+   "code": "NACX",
+   "what": "Soft Nappa leather",
+   "years": "2010 to 2013",
+   "image": "inside/F10-cloth-nacx",
+   "caption": "Nappa leather Oyster and Black, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Exclusive Nappa leather Black",
+   "code": "LZLZ",
+   "what": "Nappa leather with contrast seams",
+   "years": "2013 to 2016",
+   "image": "inside/F10-cloth-lzlz",
+   "caption": "Exclusive Nappa leather Black, sample from the maker",
+   "author": "BMW Germany price list, July 2014",
+   "source": "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20302-2014-07-preisliste-bmw-5er-limousine"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Exclusive Nappa leather Mocha",
+   "code": "LZMW",
+   "what": "Nappa leather with contrast seams",
+   "years": "2013 to 2016",
+   "image": "inside/F10-cloth-lzmw",
+   "caption": "Exclusive Nappa leather Mocha, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Exclusive Nappa leather Ivory White, black dashboard",
+   "code": "LZET",
+   "what": "Nappa leather with contrast seams",
+   "years": "2013 to 2016",
+   "image": "inside/F10-cloth-lzet",
+   "caption": "Exclusive Nappa leather Ivory White, black dashboard, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Exclusive Nappa leather Ivory White, Oyster dashboard",
+   "code": "LZEO",
+   "what": "Nappa leather with contrast seams",
+   "years": "2013 to 2016",
+   "image": "inside/F10-cloth-lzeo",
+   "caption": "Exclusive Nappa leather Ivory White, Oyster dashboard, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Exclusive Nappa leather Ivory White, Modern Line",
+   "code": "LZEU",
+   "what": "Nappa leather with contrast seams",
+   "years": "2013 to 2016",
+   "image": "inside/F10-cloth-lzeu",
+   "caption": "Exclusive Nappa leather Ivory White, Modern Line, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "SensaTec leatherette Venetian Beige",
+   "code": "KDF",
+   "what": "Leatherette of US cars",
+   "image": "inside/F10-cloth-kdf",
+   "caption": "SensaTec leatherette Venetian Beige, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "SensaTec leatherette Black",
+   "code": "KSW",
+   "what": "Leatherette of US cars",
+   "image": "inside/F10-cloth-ksw",
+   "caption": "SensaTec leatherette Black, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Merino Graphite",
+   "code": "ZAP8",
+   "what": "BMW Individual Merino leather",
+   "image": "inside/F10-cloth-zap8",
+   "caption": "Individual Merino Graphite, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Merino Silk Grey",
+   "code": "ZAP7",
+   "what": "BMW Individual Merino leather",
+   "image": "inside/F10-cloth-zap7",
+   "caption": "Individual Merino Silk Grey, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Merino Platinum",
+   "code": "ZAC8",
+   "what": "BMW Individual Merino leather",
+   "image": "inside/F10-cloth-zac8",
+   "caption": "Individual Merino Platinum, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Merino Champagne",
+   "code": "ZAP6",
+   "what": "BMW Individual Merino leather",
+   "image": "inside/F10-cloth-zap6",
+   "caption": "Individual Merino Champagne, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Merino Cohiba Brown",
+   "code": "ZAWT",
+   "what": "BMW Individual Merino leather",
+   "image": "inside/F10-cloth-zawt",
+   "caption": "Individual Merino Cohiba Brown, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Merino Amaro Brown",
+   "code": "ZAP5",
+   "what": "BMW Individual Merino leather",
+   "years": "2013 to 2016",
+   "image": "inside/F10-cloth-zap5",
+   "caption": "Individual Merino Amaro Brown, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Merino Cashmere Beige and Oyster",
+   "code": "ZAKO",
+   "what": "BMW Individual Merino leather",
+   "years": "2013 to 2016",
+   "image": "inside/F10-cloth-zako",
+   "caption": "Individual Merino Cashmere Beige and Oyster, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Merino Cashmere Beige and Black",
+   "code": "ZAKS",
+   "what": "BMW Individual Merino leather",
+   "years": "2013 to 2016",
+   "image": "inside/F10-cloth-zaks",
+   "caption": "Individual Merino Cashmere Beige and Black, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Merino Nutmeg",
+   "code": "ZAML",
+   "what": "BMW Individual Merino leather",
+   "years": "2013 to 2016",
+   "image": "inside/F10-cloth-zaml",
+   "caption": "Individual Merino Nutmeg, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "M5 Merino Black",
+   "code": "LKSW",
+   "what": "Extended Merino leather of the M5",
+   "models": "M5",
+   "image": "inside/F10-cloth-lksw",
+   "caption": "M5 Merino Black, sample from the maker",
+   "author": "BMW of North America brochure, M5 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "M5 Merino Silverstone II",
+   "code": "LKA9",
+   "what": "Extended Merino leather of the M5",
+   "models": "M5",
+   "image": "inside/F10-cloth-lka9",
+   "caption": "M5 Merino Silverstone II, sample from the maker",
+   "author": "BMW of North America brochure, M5 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "M5 Merino Sakhir Orange",
+   "code": "LKDA",
+   "what": "Extended Merino leather of the M5",
+   "models": "M5",
+   "image": "inside/F10-cloth-lkda",
+   "caption": "M5 Merino Sakhir Orange, sample from the maker",
+   "author": "BMW of North America brochure, M5 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "M5 full Merino Black",
+   "code": "X3SW",
+   "what": "Full leather of the M5",
+   "models": "M5",
+   "image": "inside/F10-cloth-x3sw",
+   "caption": "M5 full Merino Black, sample from the maker",
+   "author": "BMW of North America brochure, M5 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "M5 full Merino Silverstone II",
+   "code": "X3A9",
+   "what": "Full leather of the M5",
+   "models": "M5",
+   "image": "inside/F10-cloth-x3a9",
+   "caption": "M5 full Merino Silverstone II, sample from the maker",
+   "author": "BMW of North America brochure, M5 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2013.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "M5 full Merino Sakhir Orange",
+   "code": "X3DA",
+   "what": "Full leather of the M5",
+   "models": "M5",
+   "image": "inside/F10-cloth-x3da",
+   "caption": "M5 full Merino Sakhir Orange, sample from the maker",
+   "author": "BMW of North America brochure, M5 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2013.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Black high gloss",
+   "code": "4EH",
+   "image": "inside/F10-trim-4eh",
+   "caption": "Black high gloss, sample from the maker",
+   "author": "BMW Germany price list, July 2014",
+   "source": "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20302-2014-07-preisliste-bmw-5er-limousine"
+  },
+  {
+   "kind": "trims",
+   "name": "Brushed aluminium",
+   "code": "4B9",
+   "image": "inside/F10-trim-4b9",
+   "caption": "Brushed aluminium, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Aluminium Hexagon",
+   "code": "4MR",
+   "what": "Comes with the M Sport package",
+   "image": "inside/F10-trim-4mr",
+   "caption": "Aluminium Hexagon, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Pearl dark",
+   "code": "4DZ",
+   "what": "Modern Line",
+   "image": "inside/F10-trim-4dz",
+   "caption": "Pearl dark, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Light wood",
+   "code": "4B5",
+   "image": "inside/F10-trim-4b5",
+   "caption": "Light wood, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Dark ash grain wood, high gloss",
+   "code": "4BN",
+   "image": "inside/F10-trim-4bn",
+   "caption": "Dark ash grain wood, high gloss, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Ash grain wood with inlay and chrome strip",
+   "code": "4CT",
+   "image": "inside/F10-trim-4ct",
+   "caption": "Ash grain wood with inlay and chrome strip, sample from the maker",
+   "author": "BMW Germany price list, July 2014",
+   "source": "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1271-bmw-5er-f10-f11-2010-2017/20302-2014-07-preisliste-bmw-5er-limousine"
+  },
+  {
+   "kind": "trims",
+   "name": "Fineline anthracite wood",
+   "code": "4CE",
+   "image": "inside/F10-trim-4ce",
+   "caption": "Fineline anthracite wood, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Fineline light wood",
+   "code": "4CK",
+   "image": "inside/F10-trim-4ck",
+   "caption": "Fineline light wood, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Aluminium Trace",
+   "code": "4L9",
+   "what": "Standard in the M5",
+   "models": "M5",
+   "image": "inside/F10-trim-4l9",
+   "caption": "Aluminium Trace, sample from the maker",
+   "author": "BMW of North America brochure, M5 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Individual dark red sycamore",
+   "code": "XE5",
+   "image": "inside/F10-trim-xe5",
+   "caption": "Individual dark red sycamore, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Individual honey brown walnut",
+   "code": "XE6",
+   "image": "inside/F10-trim-xe6",
+   "caption": "Individual honey brown walnut, sample from the maker",
+   "author": "BMW of North America brochure, 2013",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Individual piano black",
+   "code": "XE7",
+   "image": "inside/F10-trim-xe7",
+   "caption": "Individual piano black, sample from the maker",
+   "author": "BMW of North America brochure, 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "M Performance carbon fibre",
+   "what": "Accessory trim for the M5",
+   "models": "M5",
+   "image": "inside/F10-trim-carbon",
+   "caption": "M Performance carbon fibre trim on the dashboard",
+   "author": "BMW of North America brochure, M5 2015",
+   "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf"
+  }
+ ],
+ "views": [
+  {
+   "body": "sedan",
+   "version": "pre",
+   "side": "fq",
+   "image": "view/F10-sedan-pre-fq",
+   "caption": "530d sedan, 2010",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/images-bmw-530d-sedan-f10-2010-13-173323"
+  },
+  {
+   "body": "sedan",
+   "version": "pre",
+   "side": "rq",
+   "image": "view/F10-sedan-pre-rq",
+   "caption": "ActiveHybrid 5 sedan, 2012",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-activehybrid-5-f10-2012-13-photos-169924"
+  },
+  {
+   "body": "sedan",
+   "version": "pre",
+   "side": "s",
+   "image": "view/F10-sedan-pre-s",
+   "caption": "530d sedan, 2010",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/images-bmw-530d-sedan-f10-2010-13-173323"
+  },
+  {
+   "body": "sedan",
+   "version": "pre",
+   "side": "f",
+   "image": "view/F10-sedan-pre-f",
+   "caption": "ActiveHybrid 5 sedan, 2012",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-activehybrid-5-f10-2012-13-photos-169924"
+  },
+  {
+   "body": "sedan",
+   "version": "pre",
+   "side": "r",
+   "image": "view/F10-sedan-pre-r",
+   "caption": "ActiveHybrid 5 sedan, 2012",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-activehybrid-5-f10-2012-13-photos-169924"
+  },
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "fq",
+   "image": "view/F10-sedan-lci-fq",
+   "caption": "535i sedan Luxury Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-535i-sedan-luxury-line-f10-2013-wallpapers-173357"
+  },
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "rq",
+   "image": "view/F10-sedan-lci-rq",
+   "caption": "535i sedan Luxury Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-535i-sedan-luxury-line-f10-2013-wallpapers-173357"
+  },
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "s",
+   "image": "view/F10-sedan-lci-s",
+   "caption": "530d sedan Luxury Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/images-bmw-530d-sedan-luxury-line-f10-2013-421991"
+  },
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "f",
+   "image": "view/F10-sedan-lci-f",
+   "caption": "535i sedan Luxury Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-535i-sedan-luxury-line-f10-2013-wallpapers-173357"
+  },
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "r",
+   "image": "view/F10-sedan-lci-r",
+   "caption": "535i sedan Luxury Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-535i-sedan-luxury-line-f10-2013-wallpapers-173357"
+  },
+  {
+   "body": "touring",
+   "version": "pre",
+   "side": "fq",
+   "image": "view/F10-touring-pre-fq",
+   "caption": "520d Touring, 2010",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-520d-touring-f11-2010-13-wallpapers-173246"
+  },
+  {
+   "body": "touring",
+   "version": "pre",
+   "side": "rq",
+   "image": "view/F10-touring-pre-rq",
+   "caption": "520d Touring, 2010",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-520d-touring-f11-2010-13-wallpapers-173246"
+  },
+  {
+   "body": "touring",
+   "version": "pre",
+   "side": "s",
+   "image": "view/F10-touring-pre-s",
+   "caption": "520d Touring, 2010",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-520d-touring-f11-2010-13-wallpapers-173246"
+  },
+  {
+   "body": "touring",
+   "version": "pre",
+   "side": "f",
+   "image": "view/F10-touring-pre-f",
+   "caption": "520d Touring, 2010",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-520d-touring-f11-2010-13-wallpapers-173246"
+  },
+  {
+   "body": "touring",
+   "version": "pre",
+   "side": "r",
+   "image": "view/F10-touring-pre-r",
+   "caption": "520d Touring, 2010",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-520d-touring-f11-2010-13-wallpapers-173246"
+  },
+  {
+   "body": "touring",
+   "version": "lci",
+   "side": "fq",
+   "image": "view/F10-touring-lci-fq",
+   "caption": "550i Touring Luxury Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/photos-bmw-550i-touring-luxury-line-f11-2013-173359"
+  },
+  {
+   "body": "touring",
+   "version": "lci",
+   "side": "rq",
+   "image": "view/F10-touring-lci-rq",
+   "caption": "550i Touring Luxury Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/photos-bmw-550i-touring-luxury-line-f11-2013-173359"
+  },
+  {
+   "body": "touring",
+   "version": "lci",
+   "side": "s",
+   "image": "view/F10-touring-lci-s",
+   "caption": "530d xDrive Touring Modern Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/photos-bmw-530d-xdrive-touring-modern-line-f11-2013-173352"
+  },
+  {
+   "body": "touring",
+   "version": "lci",
+   "side": "f",
+   "image": "view/F10-touring-lci-f",
+   "caption": "530d xDrive Touring Modern Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/photos-bmw-530d-xdrive-touring-modern-line-f11-2013-173352"
+  },
+  {
+   "body": "touring",
+   "version": "lci",
+   "side": "r",
+   "image": "view/F10-touring-lci-r",
+   "caption": "530d xDrive Touring Modern Line, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/photos-bmw-530d-xdrive-touring-modern-line-f11-2013-173352"
+  },
+  {
+   "body": "m5",
+   "version": "pre",
+   "side": "fq",
+   "image": "view/F10-m5-pre-fq",
+   "caption": "M5 sedan, 2011",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/pictures-bmw-m5-f10-2011-127557"
+  },
+  {
+   "body": "m5",
+   "version": "pre",
+   "side": "rq",
+   "image": "view/F10-m5-pre-rq",
+   "caption": "M5 sedan, 2011",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/pictures-bmw-m5-f10-2011-127557"
+  },
+  {
+   "body": "m5",
+   "version": "pre",
+   "side": "s",
+   "image": "view/F10-m5-pre-s",
+   "caption": "M5 sedan, 2011",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/pictures-bmw-m5-f10-2011-127557"
+  },
+  {
+   "body": "m5",
+   "version": "pre",
+   "side": "f",
+   "image": "view/F10-m5-pre-f",
+   "caption": "M5 sedan, 2011",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/pictures-bmw-m5-f10-2011-127557"
+  },
+  {
+   "body": "m5",
+   "version": "pre",
+   "side": "r",
+   "image": "view/F10-m5-pre-r",
+   "caption": "M5 sedan, UK model, 2011",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/wallpapers-bmw-m5-uk-spec-f10-2011-102682"
+  },
+  {
+   "body": "m5",
+   "version": "lci",
+   "side": "fq",
+   "image": "view/F10-m5-lci-fq",
+   "caption": "M5 30 Jahre sedan, 2014",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-m5-30-jahre-f10-2014-photos-420698"
+  },
+  {
+   "body": "m5",
+   "version": "lci",
+   "side": "rq",
+   "image": "view/F10-m5-lci-rq",
+   "caption": "M5 30 Jahre sedan, 2014",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-m5-30-jahre-f10-2014-photos-420698"
+  },
+  {
+   "body": "m5",
+   "version": "lci",
+   "side": "f",
+   "image": "view/F10-m5-lci-f",
+   "caption": "M5 sedan Competition Package, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/photos-bmw-m5-competition-package-f10-2013-420697"
+  },
+  {
+   "body": "m5",
+   "version": "lci",
+   "side": "r",
+   "image": "view/F10-m5-lci-r",
+   "caption": "M5 sedan Competition Package, 2013",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/photos-bmw-m5-competition-package-f10-2013-420697"
+  }
+ ],
+ "chassis_parts": [
+  {
+   "id": "front-suspension",
+   "name": "Front suspension",
+   "intro": "Two wishbones guide each front wheel, one above and one below, with a separate strut for spring and damper. The wishbones keep cornering forces off the damper, so it can work more freely. Most of the axle is aluminium.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Double wishbone with a split lower arm level"
+    },
+    {
+     "k": "Front track",
+     "v": "1600 mm on 17 and 18 inch wheels, 1594 mm on 19 inch"
+    },
+    {
+     "k": "Caster",
+     "v": "7 degrees"
+    },
+    {
+     "k": "Camber",
+     "v": "-0 degrees 12 minutes, plus or minus 30 minutes"
+    },
+    {
+     "k": "Total toe-in",
+     "v": "10 minutes, plus or minus 12"
+    },
+    {
+     "k": "Steering axis tilt",
+     "v": "9 degrees 57 minutes"
+    },
+    {
+     "k": "Wheel lock",
+     "v": "42 degrees 14 minutes inside, 33 degrees outside"
+    },
+    {
+     "k": "Kingpin offset",
+     "v": "2.77 mm (17 and 18 inch), 5.77 mm (19 inch)"
+    },
+    {
+     "k": "Materials",
+     "v": "Mostly aluminium"
+    },
+    {
+     "k": "All-wheel drive",
+     "v": "The same axle design takes the front drive shafts"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "2010 to 2017",
+     "what": "Steel coil springs with ordinary dampers and an anti-roll bar."
+    },
+    {
+     "name": "Electronic Damper Control",
+     "years": "2010 to 2017",
+     "what": "Optional dampers that adjust themselves to the road and the driving mode."
+    },
+    {
+     "name": "Adaptive Drive",
+     "years": "2010 to 2017",
+     "what": "Adjustable dampers plus anti-roll bars with hydraulic motors that cut body roll."
+    },
+    {
+     "name": "M5",
+     "years": "2011 to 2016",
+     "what": "Own arms and bushes, stiffening plate under the axle carrier, 24.5 mm anti-roll bar, 1627 mm track."
+    }
+   ],
+   "image": "chassis/F10-front-suspension",
+   "caption": "Front axle of the F10, BMW training picture.",
+   "author": "BMW",
+   "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/03_F10%2520Chassis%2520Dynamics.pdf",
+   "cutout": true
+  },
+  {
+   "id": "rear-suspension",
+   "name": "Rear suspension",
+   "intro": "BMW calls this multi-link axle the Integral V. Five links per side hold the wheel on a rubber-mounted subframe and keep drive and braking forces from twisting it. It is built mainly from aluminium.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Integral V multi-link with five links"
+    },
+    {
+     "k": "Rear track",
+     "v": "1627 mm, or 1599 mm with wider 9J rims"
+    },
+    {
+     "k": "Camber",
+     "v": "-1 degree 50 minutes, plus or minus 25 minutes"
+    },
+    {
+     "k": "Total toe-in",
+     "v": "14 minutes, plus or minus 12"
+    },
+    {
+     "k": "Rim offset",
+     "v": "30 mm on 8J rims, 44 mm on 9J rims"
+    },
+    {
+     "k": "Materials",
+     "v": "Aluminium"
+    },
+    {
+     "k": "Geometry",
+     "v": "Built to limit squat under power and dive under braking"
+    },
+    {
+     "k": "M5 anti-roll bar",
+     "v": "21.5 mm"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Sedan",
+     "years": "2010 to 2016",
+     "what": "Steel coil springs as standard."
+    },
+    {
+     "name": "Touring",
+     "years": "2010 to 2017",
+     "what": "Self-levelling air springs as standard."
+    },
+    {
+     "name": "M5",
+     "years": "2011 to 2016",
+     "what": "Integral IV axle based on the E60 M5, bolted to the body without rubber bushes, with a stiffening plate and 1582 mm track."
+    }
+   ],
+   "image": "chassis/F10-rear-suspension",
+   "caption": "Integral V rear axle of the F10, BMW training picture.",
+   "author": "BMW",
+   "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/03_F10%2520Chassis%2520Dynamics.pdf",
+   "cutout": true
+  },
+  {
+   "id": "steering",
+   "name": "Steering",
+   "intro": "The F10 steers with rack and pinion and an electric motor for assistance, a first for a mid-size BMW. With no hydraulic pump or oil, it takes power only when it helps. Assistance changes with speed.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Electric power steering with Servotronic"
+    },
+    {
+     "k": "Overall ratio",
+     "v": "17.1:1 (rear drive), 17.9:1 (xDrive)"
+    },
+    {
+     "k": "Turns lock to lock",
+     "v": "3.0"
+    },
+    {
+     "k": "Turning circle",
+     "v": "About 12 m"
+    },
+    {
+     "k": "Fuel saved against hydraulic steering",
+     "v": "About 0.3 l per 100 km"
+    },
+    {
+     "k": "Voltage",
+     "v": "12 V; 24 V on the V8 with Integral Active Steering"
+    },
+    {
+     "k": "Modes",
+     "v": "Normal and sport, chosen with the driving switch"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "2010 to 2017",
+     "what": "Electric assistance with speed-dependent weight."
+    },
+    {
+     "name": "M5",
+     "years": "2011 to 2016",
+     "what": "Keeps hydraulic assistance: ratio 13.05:1, 2.6 turns lock to lock, three Servotronic stages."
+    }
+   ],
+   "image": "chassis/F10-steering",
+   "caption": "Electric power steering of the F10.",
+   "author": "BMW",
+   "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/03_F10%2520Chassis%2520Dynamics.pdf",
+   "cutout": true
+  },
+  {
+   "id": "brakes",
+   "name": "Brakes",
+   "intro": "All four wheels have vented discs with aluminium centres riveted on to save weight. Single-piston sliding calipers do the work on the ordinary cars. An electric motor on each rear caliper acts as the parking brake.",
+   "facts": [
+    {
+     "k": "Front disc, 520i",
+     "v": "330 x 24 mm"
+    },
+    {
+     "k": "Front disc, 528i and 535i",
+     "v": "348 mm, 30 or 36 mm thick"
+    },
+    {
+     "k": "Front disc, 550i",
+     "v": "374 x 36 mm"
+    },
+    {
+     "k": "Rear disc, 520i to 535i",
+     "v": "330 x 20 mm"
+    },
+    {
+     "k": "Rear disc, 550i",
+     "v": "345 x 24 mm"
+    },
+    {
+     "k": "Front piston",
+     "v": "60 mm"
+    },
+    {
+     "k": "Rear piston",
+     "v": "44 mm"
+    },
+    {
+     "k": "Circuits",
+     "v": "Two, split front and rear"
+    },
+    {
+     "k": "Parking brake",
+     "v": "Electric, on the rear calipers"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "2010 to 2017",
+     "what": "Floating calipers, aluminium at the front and cast iron with the parking brake motor at the rear."
+    },
+    {
+     "name": "M5",
+     "years": "2011 to 2016",
+     "what": "Blue six-piston fixed calipers at the front with 400 x 36 mm discs; 396 x 24 mm at the rear."
+    }
+   ],
+   "image": "chassis/F10-brakes",
+   "caption": "M5 front wheel with drilled disc and gold caliper, press photo.",
+   "author": "BMW",
+   "source": "https://www.carswp.com/photos-bmw-m5-competition-package-f10-2013-420697",
+   "cutout": false
+  },
+  {
+   "id": "all-wheel-drive",
+   "name": "All-wheel drive (xDrive)",
+   "intro": "xDrive adds drive to the front wheels through a transfer case behind the gearbox. Electronics set how much goes to each axle, so the car can move torque before a wheel spins.",
+   "facts": [
+    {
+     "k": "Control",
+     "v": "Electronically controlled split between front and rear"
+    },
+    {
+     "k": "Sedan versions",
+     "v": "8 after the 2013 update"
+    },
+    {
+     "k": "Touring versions",
+     "v": "7 after the 2013 update"
+    },
+    {
+     "k": "Steering ratio",
+     "v": "17.9:1"
+    },
+    {
+     "k": "Turning circle",
+     "v": "12.1 m"
+    },
+    {
+     "k": "Offered with",
+     "v": "528i, 535i, 550i sedan, 520d, 525d, 530d, 535d; standard on M550d"
+    }
+   ],
+   "versions": [
+    {
+     "name": "xDrive option",
+     "years": "2010 to 2017",
+     "what": "On chosen petrol and diesel models."
+    },
+    {
+     "name": "520d xDrive",
+     "years": "2013 to 2017",
+     "what": "Added with the update."
+    },
+    {
+     "name": "M550d xDrive",
+     "years": "2012 to 2016",
+     "what": "All-wheel drive as standard."
+    }
+   ]
+  },
+  {
+   "id": "m-differential",
+   "name": "Rear differential and Active M Differential",
+   "intro": "The ordinary cars have a light aluminium final drive without a limited slip lock. The M5 has its own: an electric motor squeezes a clutch pack inside the differential and sets the lock as far as the moment needs.",
+   "facts": [
+    {
+     "k": "M5 unit",
+     "v": "HAG 220, 220 mm crown wheel"
+    },
+    {
+     "k": "M5 ratio",
+     "v": "3.154:1"
+    },
+    {
+     "k": "M5 unit weight",
+     "v": "49.7 kg"
+    },
+    {
+     "k": "M5 oil",
+     "v": "1.2 litres"
+    },
+    {
+     "k": "Smaller standard unit",
+     "v": "HAG 205AL, 23.6 kg with oil"
+    },
+    {
+     "k": "Larger standard unit",
+     "v": "HAG 225AL, 29.7 kg with oil"
+    },
+    {
+     "k": "Standard ratios",
+     "v": "2.813 to 3.385 on the 528i, 535i and 550i"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "2010 to 2017",
+     "what": "Open differential in an aluminium case."
+    },
+    {
+     "name": "M5",
+     "years": "2011 to 2016",
+     "what": "Controlled lock that works with the stability control."
+    }
+   ],
+   "image": "chassis/F10-m-differential",
+   "caption": "Active M differential of the M5, cut open.",
+   "author": "BMW",
+   "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1201%20F10%20M5%20Complete%20Vehicle/F10%20M5%20Complete%20Vehicle.pdf",
+   "cutout": true
+  },
+  {
+   "id": "active-steering",
+   "name": "Integral Active Steering",
+   "intro": "This option steers the front wheels with a variable ratio and also turns the rear wheels a little. At low speed the rear wheels turn against the front ones to tighten the turn; at higher speed they turn the same way to steady the car.",
+   "facts": [
+    {
+     "k": "Option code",
+     "v": "2VH"
+    },
+    {
+     "k": "Rear wheel angle",
+     "v": "Up to 2.5 degrees"
+    },
+    {
+     "k": "Change of direction",
+     "v": "Rear wheels steer the same way from about 50 km/h"
+    },
+    {
+     "k": "Front part",
+     "v": "Electric motor and planetary gear that vary the steering ratio"
+    },
+    {
+     "k": "Rear part",
+     "v": "Electric actuator on the rear subframe"
+    },
+    {
+     "k": "Voltage on V8 cars",
+     "v": "24 V with a second battery"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Option",
+     "years": "2010 to 2017",
+     "what": "Front active steering and rear wheel steering, sold only together."
+    }
+   ],
+   "image": "chassis/F10-active-steering",
+   "caption": "Electric steering with the active steering gear.",
+   "author": "BMW",
+   "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/03_F10%2520Chassis%2520Dynamics.pdf",
+   "cutout": true
+  },
+  {
+   "id": "adaptive-suspension",
+   "name": "Adaptive dampers and Adaptive Drive",
+   "intro": "Electronically controlled dampers read the road and the driver and change their firmness. Adaptive Drive adds active anti-roll bars: a hydraulic motor in each bar pushes against body roll in corners.",
+   "facts": [
+    {
+     "k": "Damper option",
+     "v": "Electronic Damper Control (223)"
+    },
+    {
+     "k": "Full package",
+     "v": "Adaptive Drive (2VA)"
+    },
+    {
+     "k": "Modes with Adaptive Drive",
+     "v": "Comfort, Normal, Sport, Sport+"
+    },
+    {
+     "k": "Modes without it",
+     "v": "Normal, Sport, Sport+"
+    },
+    {
+     "k": "Damper control",
+     "v": "Each wheel on its own, over the FlexRay network"
+    },
+    {
+     "k": "M5 dampers",
+     "v": "Continuously variable valves, developed with ZF Sachs"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Dynamic Damper Control",
+     "years": "2010 to 2017",
+     "what": "Dampers only."
+    },
+    {
+     "name": "Adaptive Drive",
+     "years": "2010 to 2017",
+     "what": "Dampers and active anti-roll bars."
+    },
+    {
+     "name": "M5",
+     "years": "2011 to 2016",
+     "what": "M damper control with Comfort, Sport and Sport+."
+    }
+   ],
+   "image": "chassis/F10-adaptive-suspension",
+   "caption": "Electronic dampers on both axles of the F10.",
+   "author": "BMW",
+   "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/03_F10%2520Chassis%2520Dynamics.pdf",
+   "cutout": true
+  },
+  {
+   "id": "rear-air-suspension",
+   "name": "Rear air suspension",
+   "intro": "The Touring rests its rear on air springs that keep the car level whatever it carries. A compressor adds or lets out air, so load does not lower the tail or upset the headlamp aim.",
+   "facts": [
+    {
+     "k": "Fitted to",
+     "v": "Rear axle of the F11 Touring, as standard"
+    },
+    {
+     "k": "Function",
+     "v": "Automatic self-levelling"
+    },
+    {
+     "k": "Maximum load",
+     "v": "Up to 650 kg"
+    },
+    {
+     "k": "Maximum rear axle load",
+     "v": "About 1400 kg or more"
+    },
+    {
+     "k": "Boot",
+     "v": "560 to 1670 litres"
+    },
+    {
+     "k": "Rear track",
+     "v": "1627 mm"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Touring",
+     "years": "2010 to 2017",
+     "what": "Self-levelling air springs on the rear axle only."
+    },
+    {
+     "name": "Sedan",
+     "years": "2010 to 2016",
+     "what": "Steel coil springs."
+    }
+   ]
+  },
+  {
+   "id": "dsc",
+   "name": "Stability control (DSC)",
+   "intro": "The stability control unit sits on a hydraulic valve block. It brakes single wheels and trims engine power to stop the car from spinning or running wide, and it shares data with the other chassis systems.",
+   "facts": [
+    {
+     "k": "Fitted",
+     "v": "Standard on all models"
+    },
+    {
+     "k": "Modes",
+     "v": "DSC on, Dynamic Traction Control, DSC off"
+    },
+    {
+     "k": "Braking functions",
+     "v": "ABS, brake force distribution, cornering and dynamic brake control"
+    },
+    {
+     "k": "Traction functions",
+     "v": "Wheel spin control and engine drag torque control"
+    },
+    {
+     "k": "Extras",
+     "v": "Dry braking, fade compensation and start-off assistant"
+    },
+    {
+     "k": "Emergency stop",
+     "v": "Pulling the parking brake switch on the move brakes all four wheels"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard cars",
+     "years": "2010 to 2017",
+     "what": "DSC with Dynamic Traction Control."
+    },
+    {
+     "name": "M5",
+     "years": "2011 to 2016",
+     "what": "Own settings with M Dynamic Mode."
+    }
+   ]
+  },
+  {
+   "id": "driver-assistance",
+   "name": "Driver assistance",
+   "intro": "Cameras, radar and ultrasonic sensors watch the road and the space around the car. They warn the driver, brake, hold the distance or steer into a parking space, depending on the options fitted.",
+   "facts": [
+    {
+     "k": "Parking Assistant gap",
+     "v": "1.2 m longer than the car"
+    },
+    {
+     "k": "Parking Assistant search speed",
+     "v": "Under 35 km/h"
+    },
+    {
+     "k": "Lane departure warning",
+     "v": "From 70 km/h"
+    },
+    {
+     "k": "Collision warning",
+     "v": "From 15 km/h"
+    },
+    {
+     "k": "Traffic Jam Assistant",
+     "v": "Up to 40 km/h, from November 2013"
+    },
+    {
+     "k": "High Beam Assistant range",
+     "v": "Sees cars 400 m ahead and 1000 m oncoming"
+    }
+   ],
+   "versions": [
+    {
+     "name": "At launch",
+     "years": "2010 to 2013",
+     "what": "Active cruise control with Stop and Go, blind spot and lane warnings, night vision, Surround View, Parking Assistant that steers."
+    },
+    {
+     "name": "After the update",
+     "years": "2013 to 2017",
+     "what": "Driving Assistant Plus, glare-free high beam and a Parking Assistant that also works accelerator and brake."
+    }
+   ],
+   "image": "chassis/F10-driver-assistance",
+   "caption": "Blind spot warning lamp in the door mirror.",
+   "author": "BMW",
+   "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/05_F10%2520Driver%2520Assistance%2520Systems.pdf",
+   "cutout": false
+  },
+  {
+   "id": "body",
+   "name": "Body and structure",
+   "intro": "The steel shell uses much high-strength and hot-formed steel around the cabin. Aluminium strut towers, doors, bonnet and front wings save weight, mostly at the front and high up.",
+   "facts": [
+    {
+     "k": "Average material strength against E60",
+     "v": "55% higher"
+    },
+    {
+     "k": "Multiphase steel",
+     "v": "20% of the body"
+    },
+    {
+     "k": "Hot-formed steel",
+     "v": "12 to 14% of the body"
+    },
+    {
+     "k": "Aluminium doors",
+     "v": "23 kg lighter per car than steel"
+    },
+    {
+     "k": "Strut towers",
+     "v": "Die-cast aluminium"
+    },
+    {
+     "k": "Wheelbase",
+     "v": "2968 mm (F18: 3108 mm)"
+    },
+    {
+     "k": "Drag coefficient",
+     "v": "0.25 (520d sedan, 2013)"
+    },
+    {
+     "k": "Corrosion target",
+     "v": "12 years without rust through the metal"
+    }
+   ],
+   "versions": [
+    {
+     "name": "F10 sedan",
+     "years": "2010 to 2016",
+     "what": "Four doors, 520 litre boot."
+    },
+    {
+     "name": "F11 Touring",
+     "years": "2010 to 2017",
+     "what": "Estate with a rear window that opens on its own."
+    },
+    {
+     "name": "F18",
+     "years": "2010 to 2017",
+     "what": "Wheelbase 140 mm longer, built in Shenyang for China."
+    },
+    {
+     "name": "M5",
+     "years": "2011 to 2016",
+     "what": "Front wings 20 mm wider each, extra stiffening plates."
+    }
+   ],
+   "image": "chassis/F10-body",
+   "caption": "Bare body shell of the F10.",
+   "author": "BMW",
+   "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1002%20F10%20Complete%20Vehicle/01_F10%2520Introduction.pdf",
+   "cutout": true
+  },
+  {
+   "id": "wheels",
+   "name": "Tyres and wheels",
+   "intro": "The standard wheels are light alloy, 17 or 18 inches depending on the engine. Larger wheel sets put wider tyres on the rear axle than on the front.",
+   "facts": [
+    {
+     "k": "Base size",
+     "v": "225/55 R17 on 8J x 17"
+    },
+    {
+     "k": "18 inch",
+     "v": "245/45 R18 on 8J x 18"
+    },
+    {
+     "k": "18 inch staggered",
+     "v": "245/45 front, 275/40 rear (8J and 9J)"
+    },
+    {
+     "k": "19 inch staggered",
+     "v": "245/40 front, 275/35 rear (8.5J and 9J)"
+    },
+    {
+     "k": "20 inch staggered",
+     "v": "245/35 front, 275/30 rear (8.5J and 9J)"
+    },
+    {
+     "k": "Tyre pressure",
+     "v": "Warning system for loss of pressure"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "2010 to 2017",
+     "what": "17 or 18 inch alloys."
+    },
+    {
+     "name": "M5",
+     "years": "2011 to 2016",
+     "what": "19 inch with 265/40 front and 295/35 rear; forged 20 inch option with 265/35 and 295/30."
+    }
+   ],
+   "image": "chassis/F10-wheels",
+   "caption": "Rear wheel of the M5 saloon, press photo.",
+   "author": "BMW",
+   "source": "https://www.carswp.com/pictures-bmw-m5-f10-2011-127557",
+   "cutout": false
+  }
+ ],
+ "options": {
+  "cars": [
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "520i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "523i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "528i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "530i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "535i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "550i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "M5"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "518d"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "520d"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "525d"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "530d"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "535d"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "M550d xDrive"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "ActiveHybrid 5"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "520i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "523i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "528i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "530i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "535i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "550i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "518d"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "520d"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "525d"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "530d"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "535d"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "M550d xDrive"
+   }
+  ],
+  "items": [
+   {
+    "code": "2K1",
+    "name": "17 inch V spoke 236",
+    "what": "8 x 17 with 225/55 tyres",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "standard": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/236",
+    "shape": "round"
+   },
+   {
+    "code": "2DB",
+    "name": "17 inch star spoke 327",
+    "what": "8 x 17 with 225/55 run-flat tyres",
+    "years": "2010 to 2013",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/327",
+    "shape": "round"
+   },
+   {
+    "code": "2AN",
+    "name": "17 inch Streamline 363",
+    "what": "8 x 17 with 225/55 tyres, shaped for low drag",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "2W3",
+    "name": "17 inch multi spoke 456",
+    "what": "8 x 17 with 225/55 run-flat tyres",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "2K2",
+    "name": "18 inch V spoke 328",
+    "what": "8 x 18 with 245/45 run-flat tyres",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "standard": [
+     5,
+     19
+    ],
+    "image": "rim/328",
+    "shape": "round"
+   },
+   {
+    "code": "2HM",
+    "name": "18 inch radial spoke 237",
+    "what": "8 x 18 with 245/45 run-flat tyres",
+    "years": "2010 to 2013",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/237",
+    "shape": "round"
+   },
+   {
+    "code": "2DC",
+    "name": "18 inch star spoke 330",
+    "what": "8 x 18; wider 9 x 18 at the rear with mixed tyres",
+    "years": "2010 to 2013",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/330",
+    "shape": "round"
+   },
+   {
+    "code": "2AH",
+    "name": "18 inch turbine 329",
+    "what": "8 x 18; wider 9 x 18 at the rear with mixed tyres",
+    "years": "2010 to 2013",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "2AU",
+    "name": "18 inch Streamline 364",
+    "what": "8 x 18 with 245/45 run-flat tyres",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/364",
+    "shape": "round"
+   },
+   {
+    "code": "2D3",
+    "name": "18 inch star spoke 365",
+    "what": "8 x 18 with 245/45 run-flat tyres",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/365",
+    "shape": "round"
+   },
+   {
+    "code": "24F",
+    "name": "18 inch double spoke 609",
+    "what": "8 x 18 front; mixed tyres on some cars",
+    "years": "2016 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "2AX",
+    "name": "18 inch turbine 452, two-tone",
+    "what": "8 x 18, silver and Ferric grey",
+    "needs": "Modern Line only",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/452",
+    "shape": "round"
+   },
+   {
+    "code": "2W1",
+    "name": "18 inch multi spoke 454",
+    "what": "8 x 18 with 245/45 tyres",
+    "needs": "Luxury Line only",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/454",
+    "shape": "round"
+   },
+   {
+    "code": "2WC",
+    "name": "19 inch W spoke 332",
+    "what": "8.5 x 19; wider 9 x 19 at the rear with mixed tyres",
+    "years": "2010 to 2013",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/332",
+    "shape": "round"
+   },
+   {
+    "code": "2FB",
+    "name": "19 inch V spoke 366",
+    "what": "8.5 x 19; wider 9 x 19 at the rear with mixed tyres",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/366",
+    "shape": "round"
+   },
+   {
+    "code": "2K3",
+    "name": "19 inch V spoke 331",
+    "what": "8.5 x 19; wider 9 x 19 at the rear with mixed tyres",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "2PY",
+    "name": "19 inch turbine 453, two-tone",
+    "what": "8.5 x 19, silver and Ferric grey",
+    "needs": "Modern Line only",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/453",
+    "shape": "round"
+   },
+   {
+    "code": "2W4",
+    "name": "19 inch multi spoke 455",
+    "what": "245/40 front, 275/35 rear",
+    "needs": "Luxury Line only",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13
+    ],
+    "image": "rim/455",
+    "shape": "round"
+   },
+   {
+    "code": "2MZ",
+    "name": "19 inch BMW Individual V spoke 349 I",
+    "what": "8.5 x 19; wider 9 x 19 at the rear with mixed tyres",
+    "needs": "Not with the M Sport package",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/349",
+    "shape": "round"
+   },
+   {
+    "code": "24H",
+    "name": "19 inch double spoke 610, two-tone",
+    "what": "8.5 x 19; wider 9 x 19 at the rear with mixed tyres",
+    "years": "2016 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "2V4",
+    "name": "18 inch M double spoke 613 M",
+    "what": "245/45 front, 275/40 rear",
+    "needs": "M Sport package",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13
+    ],
+    "image": "rim/613",
+    "shape": "round"
+   },
+   {
+    "code": "2NA",
+    "name": "18 inch M double spoke 350 M",
+    "what": "8 x 18; wider 9 x 18 at the rear with mixed tyres",
+    "needs": "M Sport package",
+    "years": "2010 to 2013",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/350",
+    "shape": "round"
+   },
+   {
+    "code": "2ND",
+    "name": "19 inch M double spoke 351 M",
+    "what": "8.5 x 19; 245/40 front, 275/35 rear with mixed tyres",
+    "needs": "M Sport package or M550d",
+    "years": "2010 to 2013",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "rim/351",
+    "shape": "round"
+   },
+   {
+    "code": "2N9",
+    "name": "20 inch M double spoke 434 M",
+    "what": "245/35 front, 275/30 rear",
+    "needs": "M550d",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     12,
+     25
+    ]
+   },
+   {
+    "name": "19 inch M double spoke 345 M",
+    "what": "9 x 19 with 265/40 front, 10 x 19 with 295/35 rear",
+    "group": "Wheels",
+    "fits": [
+     6
+    ],
+    "standard": [
+     6
+    ],
+    "image": "rim/345",
+    "shape": "round"
+   },
+   {
+    "code": "2NZ",
+    "name": "20 inch M double spoke 343 M, forged",
+    "what": "265/35 front, 295/30 rear",
+    "group": "Wheels",
+    "fits": [
+     6
+    ],
+    "image": "rim/343",
+    "shape": "round"
+   },
+   {
+    "code": "2TX",
+    "name": "20 inch M double spoke 601 M",
+    "what": "265/35 front, 295/30 rear",
+    "needs": "M5 Competition package",
+    "years": "2013 to 2017",
+    "group": "Wheels",
+    "fits": [
+     6
+    ],
+    "image": "rim/601",
+    "shape": "round"
+   },
+   {
+    "code": "258",
+    "name": "Run-flat tyres",
+    "what": "Tyres that can be driven on after a puncture",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     5,
+     12,
+     19,
+     25
+    ]
+   },
+   {
+    "code": "2VB",
+    "name": "Tyre pressure display",
+    "what": "Shows the pressure of each tyre",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "606",
+    "name": "Navigation system Business",
+    "what": "6.5 inch screen with navigation and CD radio",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-dash-lci-beige"
+   },
+   {
+    "code": "609",
+    "name": "Navigation system Professional",
+    "what": "10.2 inch screen, hard disc, 3D maps",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     13
+    ],
+    "image": "inside/F10-opt-navi"
+   },
+   {
+    "code": "676",
+    "name": "HiFi speaker system",
+    "what": "12 speakers, digital amplifier, 205 W",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-hifi"
+   },
+   {
+    "code": "688",
+    "name": "Harman Kardon surround sound",
+    "what": "16 speakers, 600 W",
+    "years": "2013 to 2017",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "6F2",
+    "name": "Bang & Olufsen surround sound",
+    "what": "16 speakers, two bass speakers, 1200 W",
+    "years": "2013 to 2017",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-bo"
+   },
+   {
+    "code": "654",
+    "name": "DAB digital radio",
+    "what": "Digital radio reception",
+    "needs": "Navigation system",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "601",
+    "name": "TV reception",
+    "what": "Digital television on the screen",
+    "needs": "Navigation system Professional",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "6FH",
+    "name": "Rear entertainment Professional",
+    "what": "Two 9.2 inch screens in the front seat backs",
+    "needs": "Navigation system Professional",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-rse"
+   },
+   {
+    "code": "6NS",
+    "name": "Comfort telephone with smartphone link",
+    "what": "Phones and music by Bluetooth",
+    "years": "2013 to 2017",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-phone"
+   },
+   {
+    "code": "534",
+    "name": "Two-zone automatic air conditioning, extended",
+    "what": "Separate air flow for both front seats, activated charcoal filter",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "standard": [
+     4,
+     11,
+     18,
+     24
+    ],
+    "image": "inside/F10-opt-climate2"
+   },
+   {
+    "code": "4NB",
+    "name": "Four-zone automatic air conditioning",
+    "what": "Own controls for the rear seats",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     5,
+     12,
+     13,
+     19,
+     25
+    ],
+    "image": "inside/F10-opt-climate4"
+   },
+   {
+    "code": "4UR",
+    "name": "Ambient light",
+    "what": "Soft light in the door trims, pockets and handles",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     5,
+     12,
+     13,
+     19,
+     25
+    ],
+    "image": "inside/F10-dash-ambient"
+   },
+   {
+    "code": "322",
+    "name": "Comfort access",
+    "what": "Unlock and start the car with the key in a pocket",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "323",
+    "name": "Soft-close doors",
+    "what": "Motors pull the doors shut",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "536",
+    "name": "Parking heater with remote control",
+    "what": "Heats or vents the parked car",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "403",
+    "name": "Electric glass sunroof",
+    "what": "Slides and tilts",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "image": "inside/F10-opt-roof"
+   },
+   {
+    "code": "402",
+    "name": "Panoramic glass roof",
+    "what": "Large glass roof of the Touring",
+    "group": "Comfort",
+    "fits": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "416",
+    "name": "Blinds for rear window and rear side windows",
+    "what": "Electric rear blind, hand pulled side blinds",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "image": "inside/F10-opt-blindside"
+   },
+   {
+    "code": "775",
+    "name": "Anthracite headliner",
+    "what": "Dark roof lining",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     12,
+     25
+    ]
+   },
+   {
+    "code": "776",
+    "name": "BMW Individual headliner, anthracite Alcantara",
+    "what": "Alcantara roof lining",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "4B9",
+    "name": "Trim strips, brushed aluminium",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-trim-4b9"
+   },
+   {
+    "code": "4BN",
+    "name": "Trim, dark ash grain wood",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     5,
+     13,
+     19
+    ],
+    "image": "inside/F10-trim-4bn"
+   },
+   {
+    "code": "4CE",
+    "name": "Trim, Fineline anthracite wood",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-trim-4ce"
+   },
+   {
+    "code": "4AT",
+    "name": "Trim strips, black high gloss",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "standard": [
+     0,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "inside/F10-trim-4eh"
+   },
+   {
+    "code": "4U1",
+    "name": "Ceramic controls",
+    "what": "Ceramic gear selector, controller and knobs",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "4M5",
+    "name": "Leather-covered dashboard",
+    "what": "Upper dashboard in black Walknappa leather",
+    "needs": "Leather upholstery",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "302",
+    "name": "Alarm system",
+    "what": "Watches doors, cabin and tilt",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "3AT",
+    "name": "Roof rails, satin aluminium",
+    "what": "Touring",
+    "group": "Outside",
+    "fits": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "3MC",
+    "name": "Roof rails, gloss Shadow Line",
+    "what": "Touring",
+    "group": "Outside",
+    "fits": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "760",
+    "name": "Gloss Shadow Line",
+    "what": "Black window surrounds instead of chrome",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     12,
+     25
+    ],
+    "image": "inside/F10-opt-shadow"
+   },
+   {
+    "code": "754",
+    "name": "M rear spoiler",
+    "what": "Small lip on the boot lid",
+    "years": "2010 to 2013",
+    "group": "Outside",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "code": "S34",
+    "name": "BMW Individual metallic paint",
+    "what": "Azurite Black, Citrine Black, Moonstone, Pyrite Brown, Champagne Quartz",
+    "years": "2013 to 2017",
+    "group": "Outside",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "X11",
+    "name": "Frozen Bronze matt paint",
+    "years": "2013 to 2017",
+    "group": "Outside",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "490",
+    "name": "BMW Individual special paint",
+    "what": "Special colours, up to Pure Metal Silver",
+    "years": "2013 to 2017",
+    "group": "Outside",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "name": "Metallic paint",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "what": "Metallic colour from the standard range"
+   },
+   {
+    "code": "481",
+    "name": "Sport seats, front",
+    "what": "Deeper side support",
+    "group": "Seats",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     12,
+     25
+    ],
+    "image": "inside/F10-seat-sport"
+   },
+   {
+    "code": "456",
+    "name": "Comfort seats, front, electric",
+    "what": "Multi-contour with memory, lumbar support and powered headrests",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "inside/F10-seat-multi"
+   },
+   {
+    "code": "459",
+    "name": "Electric seat adjustment",
+    "what": "Front seats and steering column powered, driver memory",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     5,
+     12,
+     19,
+     25
+    ],
+    "image": "inside/F10-seat-front"
+   },
+   {
+    "code": "455",
+    "name": "Active seats",
+    "what": "Seat base moves slowly to ease the back",
+    "needs": "Comfort seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "453",
+    "name": "Ventilated front seats",
+    "what": "Air through backrest and base",
+    "needs": "Leather and comfort seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-vent"
+   },
+   {
+    "code": "494",
+    "name": "Heated front seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     5,
+     12,
+     13,
+     19,
+     25
+    ]
+   },
+   {
+    "code": "496",
+    "name": "Heated rear seats",
+    "what": "Outer rear places",
+    "needs": "Heated front seats and leather",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "4MA",
+    "name": "M multi-contour seats",
+    "what": "Powered width, thigh support and lumbar",
+    "needs": "M5",
+    "group": "Seats",
+    "fits": [
+     6
+    ],
+    "image": "inside/F10-seat-m5"
+   },
+   {
+    "code": "LC",
+    "name": "Dakota leather",
+    "what": "Leather on seats and armrests",
+    "years": "2013 to 2017",
+    "group": "Seats",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-cloth-lcsw"
+   },
+   {
+    "code": "ZA",
+    "name": "BMW Individual extended Merino leather",
+    "what": "Leather on seats, door inserts and console",
+    "group": "Seats",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-cloth-zap8"
+   },
+   {
+    "code": "X3",
+    "name": "BMW Individual full Merino leather",
+    "what": "Leather on nearly every surface of the M5 cabin",
+    "group": "Seats",
+    "fits": [
+     6
+    ],
+    "image": "inside/F10-cloth-x3sw"
+   },
+   {
+    "code": "205",
+    "name": "Automatic gearbox, 8 speeds",
+    "what": "ZF eight-speed with torque converter",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "standard": [
+     5,
+     11,
+     13,
+     19,
+     24
+    ],
+    "image": "inside/F10-opt-auto"
+   },
+   {
+    "code": "2TE",
+    "name": "Automatic gearbox with shift paddles",
+    "what": "Eight speeds with paddles at the wheel",
+    "needs": "Sport or M leather wheel",
+    "years": "2013 to 2017",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     7,
+     8,
+     14,
+     20,
+     21
+    ]
+   },
+   {
+    "code": "2TB",
+    "name": "Sport automatic gearbox",
+    "what": "Faster shifting, paddles and sport selector",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     12,
+     25
+    ],
+    "image": "inside/F10-opt-auto"
+   },
+   {
+    "code": "255",
+    "name": "Sport leather steering wheel",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "inside/F10-wheel-sport"
+   },
+   {
+    "code": "710",
+    "name": "M leather steering wheel",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "standard": [
+     12,
+     25
+    ],
+    "image": "inside/F10-wheel-msport"
+   },
+   {
+    "code": "XL1",
+    "name": "BMW Individual wood inlay for the steering wheel",
+    "needs": "BMW Individual trim",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "inside/F10-wheel-wood"
+   },
+   {
+    "code": "6WB",
+    "name": "Multifunction instrument display",
+    "what": "Screen dials that change with the drive mode",
+    "years": "2013 to 2017",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-cluster"
+   },
+   {
+    "code": "358",
+    "name": "Climate comfort windscreen",
+    "what": "Reflects heat",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "761",
+    "name": "BMW Individual privacy glass",
+    "what": "Darker rear window and rear side windows",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "552",
+    "name": "Adaptive LED headlights",
+    "what": "Full LED with high-beam assistant and cornering light",
+    "years": "2013 to 2017",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-led"
+   },
+   {
+    "code": "522",
+    "name": "Xenon headlights",
+    "what": "Low and high beam",
+    "years": "2010 to 2013",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "524",
+    "name": "Adaptive headlights",
+    "what": "Lights follow the curve",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "610",
+    "name": "Head-up display",
+    "what": "Speed and arrows projected on the windscreen",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-hud"
+   },
+   {
+    "code": "430",
+    "name": "Self-dimming interior and door mirrors",
+    "what": "Door mirrors fold by motor",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-mirror"
+   },
+   {
+    "code": "6UK",
+    "name": "Night vision with person detection",
+    "what": "Heat camera shows people and animals; a version with a spot light was also sold",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-night"
+   },
+   {
+    "code": "5AL",
+    "name": "Active Protection",
+    "what": "Prepares belts and windows before a crash, brakes after it",
+    "group": "Safety",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "5AS",
+    "name": "Driving Assistant",
+    "what": "Lane departure and collision warning",
+    "years": "2013 to 2017",
+    "group": "Safety",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-lane"
+   },
+   {
+    "code": "5AT",
+    "name": "Driving Assistant Plus",
+    "what": "Adds active cruise control and a traffic jam assistant",
+    "needs": "Automatic gearbox and Navigation Professional",
+    "years": "2013 to 2017",
+    "group": "Safety",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "5AG",
+    "name": "Lane change warning",
+    "what": "Radar watches the blind spots",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-blind"
+   },
+   {
+    "code": "8TH",
+    "name": "Speed limit display",
+    "what": "Camera reads speed and overtaking signs",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "5DF",
+    "name": "Active cruise control with Stop and Go",
+    "what": "Holds speed and distance from 30 to 210 km/h",
+    "needs": "Automatic gearbox",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-acc"
+   },
+   {
+    "code": "2VA",
+    "name": "Adaptive Drive",
+    "what": "Active anti-roll bars with adjustable dampers",
+    "group": "Suspension and drive",
+    "fits": [
+     4,
+     5,
+     10,
+     11,
+     12,
+     18,
+     19,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "223",
+    "name": "Dynamic Damper Control",
+    "what": "Dampers with selectable settings",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "2VH",
+    "name": "Integral Active Steering",
+    "what": "Steers front and rear wheels",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "704",
+    "name": "M Sport suspension",
+    "what": "10 mm lower with firmer springs and dampers",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "code": "2NK",
+    "name": "M carbon ceramic brakes",
+    "what": "Ceramic discs for the M5",
+    "needs": "20 inch wheels 343 M",
+    "years": "2013 to 2017",
+    "group": "Suspension and drive",
+    "fits": [
+     6
+    ]
+   },
+   {
+    "code": "508",
+    "name": "Park Distance Control",
+    "what": "Warns front and rear when parking",
+    "group": "Practical things",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "3AG",
+    "name": "Reversing camera",
+    "what": "Picture behind the car on the screen",
+    "group": "Practical things",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-rearcam"
+   },
+   {
+    "code": "5DL",
+    "name": "Surround View",
+    "what": "Top view and side view from extra cameras",
+    "group": "Practical things",
+    "fits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "image": "inside/F10-opt-topview"
+   },
+   {
+    "code": "5DP",
+    "name": "Parking assistant",
+    "what": "Steers the car into a parallel space",
+    "needs": "PDC and reversing camera",
+    "group": "Practical things",
+    "fits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "inside/F10-opt-parkassist"
+   },
+   {
+    "code": "465",
+    "name": "Through-loading with split rear seat",
+    "what": "Backrest splits and folds",
+    "group": "Practical things",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "image": "inside/F10-seat-rear-fold"
+   },
+   {
+    "code": "316",
+    "name": "Automatic tailgate",
+    "what": "Boot lid opens and closes by motor",
+    "group": "Practical things",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "inside/F10-opt-boot"
+   },
+   {
+    "code": "3AC",
+    "name": "Towbar, electrically folding",
+    "what": "Ball swings out from under the car",
+    "group": "Practical things",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "418",
+    "name": "Luggage compartment package",
+    "what": "Extra fittings for the Touring boot",
+    "group": "Practical things",
+    "fits": [
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "code": "7XP",
+    "name": "Navigation package ConnectedDrive",
+    "years": "2013 to 2017",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "contains": [
+     "Navigation system Professional",
+     "Comfort telephone",
+     "Concierge services",
+     "Remote services",
+     "Real time traffic information"
+    ]
+   },
+   {
+    "code": "337",
+    "name": "M Sport package",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ],
+    "image": "inside/F10-dash-msport",
+    "contains": [
+     "M aerodynamic package",
+     "M Sport suspension",
+     "M alloy wheels",
+     "Sport seats",
+     "M leather steering wheel",
+     "Anthracite headliner",
+     "Gloss Shadow Line",
+     "M door sills"
+    ]
+   },
+   {
+    "code": "7S2",
+    "name": "Luxury Line",
+    "years": "2013 to 2017",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13
+    ],
+    "image": "inside/F10-dash-lci-luxury",
+    "contains": [
+     "Multi spoke wheels 454",
+     "Dakota leather with exclusive stitching",
+     "Fineline anthracite wood",
+     "Sport leather steering wheel",
+     "Chrome trim",
+     "Heated front seats",
+     "LED fog lights"
+    ]
+   },
+   {
+    "code": "7S1",
+    "name": "Modern Line",
+    "years": "2013 to 2017",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13
+    ],
+    "image": "inside/F10-dash-lci-modern",
+    "contains": [
+     "Turbine wheels 452",
+     "Satin aluminium exterior line",
+     "Sport leather steering wheel",
+     "Pearl dark trim strips",
+     "Heated front seats",
+     "LED fog lights"
+    ]
+   },
+   {
+    "code": "7RS",
+    "name": "Comfort package",
+    "years": "2013 to 2017",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "contains": [
+     "Two-zone air conditioning, extended",
+     "Park Distance Control",
+     "Heated front seats",
+     "Lumbar support",
+     "Self-dimming interior mirror",
+     "Ambient light",
+     "HiFi speaker system"
+    ]
+   },
+   {
+    "code": "7A2",
+    "name": "Innovation package",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "contains": [
+     "Head-up display",
+     "Driving Assistant",
+     "Speed limit display",
+     "Adaptive headlights",
+     "High-beam assistant",
+     "Extended instrument display"
+    ]
+   },
+   {
+    "code": "9BD",
+    "name": "Business package",
+    "years": "2016 to 2017",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "contains": [
+     "Navigation system Business",
+     "Through-loading",
+     "Two-zone air conditioning, extended",
+     "Park Distance Control",
+     "Heated front seats",
+     "Lumbar support",
+     "Self-dimming interior mirror",
+     "HiFi speaker system",
+     "Ambient light"
+    ]
+   },
+   {
+    "code": "9BM",
+    "name": "Business package with ConnectedDrive navigation",
+    "years": "2016 to 2017",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "contains": [
+     "Navigation package ConnectedDrive",
+     "Through-loading",
+     "Two-zone air conditioning, extended",
+     "Park Distance Control",
+     "Heated front seats",
+     "Lumbar support",
+     "Self-dimming interior mirror",
+     "HiFi speaker system",
+     "Ambient light"
+    ]
+   },
+   {
+    "code": "7MF",
+    "name": "Edition Sport",
+    "years": "2016 to 2017",
+    "fits": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "contains": [
+     "18 inch double spoke 609 wheels",
+     "LED fog lights",
+     "Gloss Shadow Line",
+     "Sport leather steering wheel"
+    ]
+   },
+   {
+    "code": "7VH",
+    "name": "Surround View package",
+    "years": "2010 to 2013",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     14,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ],
+    "contains": [
+     "Park Distance Control",
+     "Reversing camera",
+     "Surround View"
+    ]
+   },
+   {
+    "code": "7VG",
+    "name": "Warmth comfort package",
+    "years": "2010 to 2013",
+    "fits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     14,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24
+    ],
+    "contains": [
+     "Heated front seats",
+     "Heated rear seats",
+     "Heated steering wheel"
+    ]
+   },
+   {
+    "code": "XC4",
+    "name": "BMW Individual composition",
+    "years": "2013 to 2017",
+    "fits": [
+     0,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "contains": [
+     "Extended Merino leather",
+     "Individual trim strips and steering wheel inlay",
+     "Alcantara headliner",
+     "Individual door sills"
+    ]
+   },
+   {
+    "code": "7MA",
+    "name": "M5 Competition package",
+    "years": "2013 to 2017",
+    "fits": [
+     6
+    ],
+    "contains": [
+     "423 kW engine",
+     "Sport suspension lowered by 10 mm",
+     "Sharper steering",
+     "20 inch M wheels 601 M",
+     "Sport exhaust with black chrome tips"
+    ]
+   }
+  ],
+  "note": "Codes come from German BMW price lists of March and September 2010, September 2011, July 2013, July 2014 and July 2016. xDrive versions count with their model. The long sedan (F18) is not in these lists."
+ }
+}

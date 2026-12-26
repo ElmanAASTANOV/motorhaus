@@ -1,0 +1,532 @@
+{
+ "key": "S68",
+ "code": "S68",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2022 to now",
+ "year": 2022,
+ "size": "4.4 to 4.6 L",
+ "story": "BMW's newer twin-turbo 4.4 litre V8, first seen in the 2022 X7 M60i. It is treated as a new design and comes with a 48 volt mild hybrid motor. The cam timing is now moved by electric motors.",
+ "m": true,
+ "photo": {
+  "image": "engine/S68",
+  "caption": "S68 V8 in a BMW XM, engine bay",
+  "author": "Pixelatedfacealex",
+  "source": "https://commons.wikimedia.org/wiki/File:S68_XM.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, 90 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "VANOS, electric"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "Two turbos inside the V"
+  },
+  {
+   "k": "Compression",
+   "v": "10.5 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "7,200 rpm"
+  }
+ ],
+ "known_for": [
+  "48 volt mild hybrid motor of 9 kW and 200 Nm built into the gearbox",
+  "Meets Euro 6d and is meant to reach Euro 7"
+ ],
+ "before": "S63",
+ "doubts": [
+  "No rod length or firing order found for S68.",
+  "Family list says 4.4 to 4.6 L; sources give only 4,395 cc.",
+  "rpm figures are the lower end of the peak range.",
+  "Coolant amount not found.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Worked out from the N63 and S63 family; not read for the S68.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the N63 from 2016."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_S68",
+  "https://de.wikipedia.org/wiki/BMW_S68",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://www.bmwusa.com/content/dam/bmw/marketUS/common/warranty-books/2025/BMW_MY25_Maintenance_with_BEVs.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/07_N63%20Engine.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1511%20N63TU2%20Engine/N63TU2%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "place": "hotv",
+    "count": 2,
+    "scrolls": 2,
+    "cooler": "water",
+    "drive": "electric",
+    "water": true,
+    "lag": 0.6,
+    "size": 0.84,
+    "feed": [
+     [
+      [
+       1,
+       6
+      ],
+      [
+       4,
+       7
+      ]
+     ],
+     [
+      [
+       2,
+       8
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    ],
+    "top": 7200,
+    "about": {
+     "lead": "As on the S63, both turbos sit in the V and the exhaust pipes cross from bank to bank. An electric motor in the gearbox fills the gap until the pressure is there.",
+     "answer": "Short pipes in the V, pipes that cross so that the pushes come evenly, and the 48 volt motor that helps until the turbos are up to speed.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "Two"
+      },
+      {
+       "k": "Where",
+       "v": "In the V, between the two banks"
+      },
+      {
+       "k": "Exhaust pipes",
+       "v": "One set for both banks, crossing the V"
+      },
+      {
+       "k": "Help from",
+       "v": "A 48 volt electric motor in the gearbox"
+      }
+     ],
+     "built": "We found no drawing of the turbo of this engine. The number is right; its place, size and pipes follow other BMW engines of the same kind.",
+     "doubts": [
+      "We found no BMW paper on this engine. The two inlets, the pairs of cylinders and the electric motor on the flap follow the S63.",
+      "No figure for the boost pressure found."
+     ],
+     "sources": [
+      "https://de.wikipedia.org/wiki/BMW_S68",
+      "https://en.wikipedia.org/wiki/BMW_S68",
+      "https://autos.yahoo.com/two-bmw-twin-turbo-v-202100185.html"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "vee-each",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "jets": true,
+    "made": "cast",
+    "coat": "iron"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 5,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 7,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        74
+       ],
+       [
+        "tens",
+        122,
+        6,
+        38
+       ],
+       [
+        "water",
+        46,
+        142,
+        60
+       ],
+       [
+        "alt",
+        5,
+        335,
+        30
+       ],
+       [
+        "ac",
+        182,
+        -86,
+        58
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   4,
+   8,
+   6,
+   3,
+   7,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 7200,
+  "red_line": 7200,
+  "built": "Built from the measures of the S68B44: bore 89 mm, stroke 88.3 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium, 90 degree V",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Bore",
+     "v": "89 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "549 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium, two camshafts per bank, 4 valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "32, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "88.3 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,200 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "8"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 21 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "89 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "88.3 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "21.2 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "shaped for direct injection"
+    },
+    {
+     "k": "Cooling",
+     "v": "double oil jets"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts per bank",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "VANOS, electric"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Each bank has its own chain from the crankshaft to both cam sprockets, with guide rails and a hydraulic tensioner. Electric motors now set the cam timing.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "one per bank"
+    },
+    {
+     "k": "Cam timing",
+     "v": "electric"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the water pump, alternator and air conditioning. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Two turbos inside the V"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with water between them. The hot, pressed air from the turbo runs through the tubes, and the water takes the heat away. An electric pump sends the water to a cooler of its own in front.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "S68",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 390,
+   "rpm": 5500,
+   "nm": 750,
+   "cars": "X7 M60i, X5 M60i, X6 M60i",
+   "years": "2022 on"
+  },
+  {
+   "code": "S68",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 360,
+   "rpm": 5400,
+   "nm": 650,
+   "cars": "XM (V8 part only)",
+   "years": "2022 on"
+  },
+  {
+   "code": "S68",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 400,
+   "rpm": 5500,
+   "nm": 750,
+   "cars": "760i xDrive G70",
+   "years": "2022 on"
+  },
+  {
+   "code": "S68",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 430,
+   "rpm": 5600,
+   "nm": 750,
+   "cars": "M5 G90 and G99 (V8 part only)",
+   "years": "2024 on"
+  },
+  {
+   "code": "S68",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 457,
+   "rpm": 5500,
+   "nm": 800,
+   "cars": "Alpina XB7",
+   "years": "2023 on"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green), mixed 50:50 with water",
+   "every": "Lifetime fill (BMW US: change only for repairs)"
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "key": "Aisin-8",
+ "code": "Aisin 8-speed (GA8F)",
+ "aka": [
+  "GA8F22AW",
+  "GA8G45AW"
+ ],
+ "match": [
+  "AISIN",
+  "GA8F",
+  "GA8G"
+ ],
+ "maker": "Aisin",
+ "kind": "Automatic",
+ "gears": 8,
+ "story": "The eight-speed automatic for BMW cars with the engine set across. BMW sells it as Steptronic.",
+ "cars": [
+  {
+   "car": "F45",
+   "models": "225i, 220d xDrive and others"
+  },
+  {
+   "car": "F48",
+   "models": "xDrive versions, sDrive20d"
+  },
+  {
+   "car": "F39",
+   "models": "xDrive diesels, M35i"
+  },
+  {
+   "car": "F40",
+   "models": "128ti, M135i, 120d"
+  },
+  {
+   "car": "F44",
+   "models": "220i xDrive, M235i, 220d"
+  }
+ ],
+ "doubts": [
+  "Maker of the GA8 codes is taken from the car data naming Aisin.",
+  "Ratios and 280 Nm are Wikipedia's AW F8 F35 row, taken to be GA8F22AW. GA8G45AW is likely the F45 row: 5.519, 3.184, 2.050, 1.492, 1.235, 1.000, 0.801, 0.673, R 4.221, 380 Nm.",
+  "Wikipedia gives no shift table: the clutch layout is the known three-set one, solved so that all ratios come out.",
+  "Tooth counts were worked out from the ratios."
+ ],
+ "sources": [
+  "https://globalparts.co.uk/automatic-transmission/",
+  "https://en.wikipedia.org/wiki/Aisin%E2%80%93Toyota_8-speed_automatic_transmission"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 5.25
+  },
+  {
+   "gear": "2",
+   "ratio": 3.029
+  },
+  {
+   "gear": "3",
+   "ratio": 1.95
+  },
+  {
+   "gear": "4",
+   "ratio": 1.457
+  },
+  {
+   "gear": "5",
+   "ratio": 1.221
+  },
+  {
+   "gear": "6",
+   "ratio": 1.0
+  },
+  {
+   "gear": "7",
+   "ratio": 0.809
+  },
+  {
+   "gear": "8",
+   "ratio": 0.673
+  },
+  {
+   "gear": "R",
+   "ratio": 4.015
+  }
+ ],
+ "max_nm": 280,
+ "how": [
+  "A front set with two rows of planets and a held sun turns one shaft at about half engine speed.",
+  "A rear pair with a shared carrier and ring mixes that with engine speed to give eight gears.",
+  "The rear ring drives the output."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In most gears"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Clutch A",
+   "v": "Joins the front ring to the small rear sun"
+  },
+  {
+   "k": "Clutch B",
+   "v": "Joins the front ring to the large rear sun"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the large rear sun"
+  },
+  {
+   "k": "Brake D",
+   "v": "Holds the rear carrier"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the input shaft to the rear carrier"
+  },
+  {
+   "k": "Clutch F",
+   "v": "Joins the input shaft to the large rear sun"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "aisin8",
+  "ratios": {
+   "1": 5.25,
+   "2": 3.029,
+   "3": 1.95,
+   "4": 1.457,
+   "5": 1.221,
+   "6": 1.0,
+   "7": 0.809,
+   "8": 0.673,
+   "R": 4.015
+  },
+  "max_nm": 280,
+  "lockup": "most",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 38,
+     "ring": 78,
+     "pinions": 2
+    },
+    {
+     "id": "2",
+     "sun": 34,
+     "ring": 70
+    },
+    {
+     "id": "3",
+     "sun": 26,
+     "ring": 70,
+     "pinions": 2
+    }
+   ],
+   "joins": [
+    [
+     "in",
+     "C1"
+    ],
+    [
+     "S1",
+     "case"
+    ],
+    [
+     "C2",
+     "C3"
+    ],
+    [
+     "R2",
+     "R3"
+    ],
+    [
+     "R2",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "clutch",
+     "between": [
+      "R1",
+      "S3"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "clutch",
+     "between": [
+      "R1",
+      "S2"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "S2",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "brake",
+     "between": [
+      "C2",
+      "case"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "C2"
+     ]
+    },
+    {
+     "id": "F",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S2"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "A",
+     "D"
+    ],
+    "2": [
+     "A",
+     "C"
+    ],
+    "3": [
+     "A",
+     "B"
+    ],
+    "4": [
+     "A",
+     "F"
+    ],
+    "5": [
+     "A",
+     "E"
+    ],
+    "6": [
+     "E",
+     "F"
+    ],
+    "7": [
+     "B",
+     "E"
+    ],
+    "8": [
+     "C",
+     "E"
+    ],
+    "R": [
+     "B",
+     "D"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out. We worked out the tooth counts from the ratios."
+}

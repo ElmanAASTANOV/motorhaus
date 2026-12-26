@@ -1,0 +1,303 @@
+{
+ "slug": "F25",
+ "position": 54,
+ "name": "X3",
+ "codes": [
+  "F25"
+ ],
+ "series": "X3",
+ "from": 2010,
+ "to": 2017,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "The second X3, bigger than the first and close in size to the first X5. BMW moved production to its US plant.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/F25",
+  "caption": "2012 BMW X3 xDrive30d (F25)",
+  "author": "EurovisionNim",
+  "source": "https://commons.wikimedia.org/wiki/File:2012_BMW_X3_%28F25%29_xDrive30d_wagon_%282018-11-22%29_01.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Spartanburg (Greer), USA"
+  }
+ ],
+ "size": {
+  "length_mm": "4657",
+  "width_mm": "1881",
+  "height_mm": "1661",
+  "wheelbase_mm": "2810",
+  "weight_kg": "1680 to 1919",
+  "cd": "0.33",
+  "boot_l": "550",
+  "tank_l": "67"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "F25",
+   "from": 2010,
+   "to": 2017
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive20i",
+   "engine": "N20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2011,
+   "to": 2017,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 8.2,
+   "vmax": 210
+  },
+  {
+   "name": "xDrive20i",
+   "engine": "N20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2011,
+   "to": 2017,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 8.6,
+   "vmax": 210
+  },
+  {
+   "name": "xDrive28i",
+   "engine": "N52",
+   "family": "N52",
+   "kw": 190,
+   "from": 2011,
+   "to": 2012,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 6.9,
+   "vmax": 230
+  },
+  {
+   "name": "xDrive28i",
+   "engine": "N20",
+   "family": "N20",
+   "kw": 180,
+   "from": 2012,
+   "to": 2017,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive35i",
+   "engine": "N55",
+   "family": "N55",
+   "kw": 225,
+   "from": 2011,
+   "to": 2017,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.7,
+   "vmax": 245
+  },
+  {
+   "name": "sDrive18d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 105,
+   "from": 2012,
+   "to": 2014,
+   "fuel": "Diesel",
+   "nm": 360,
+   "t100": 10.3,
+   "vmax": 190
+  },
+  {
+   "name": "sDrive18d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2015,
+   "to": 2017,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 135,
+   "from": 2011,
+   "to": 2014,
+   "fuel": "Diesel",
+   "nm": 380,
+   "t100": 8.5,
+   "vmax": 210
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2015,
+   "to": 2017,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive28d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 134,
+   "from": 2015,
+   "to": 2017,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 190,
+   "from": 2011,
+   "to": 2017,
+   "fuel": "Diesel",
+   "nm": 560,
+   "t100": 6.2,
+   "vmax": 230
+  },
+  {
+   "name": "xDrive35d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 230,
+   "from": 2011,
+   "to": 2017,
+   "fuel": "Diesel",
+   "nm": 630,
+   "t100": 5.8,
+   "vmax": 244
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Some models",
+   "years": "2010 to 2017"
+  },
+  {
+   "name": "8-speed automatic (ZF 8HP)",
+   "gears": 8,
+   "models": "Option or standard, depending on model",
+   "years": "2010 to 2017",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Electric power steering; variable sport steering optional"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive), or rear (sDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "225/60 R17 99V"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2010,
+   "model": "all",
+   "what": "First BMW X model with the driving mode switch (Comfort, Sport, Sport+)."
+  },
+  {
+   "year": 2012,
+   "model": "sDrive18d",
+   "what": "Rear-wheel drive X3 added."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2010-10",
+   "what": "Public debut in Paris."
+  },
+  {
+   "when": "2010-11",
+   "what": "Sales start in Germany and the UK."
+  },
+  {
+   "when": "2011-09",
+   "what": "xDrive35d added."
+  },
+  {
+   "when": "2012",
+   "what": "Four-cylinder turbo xDrive28i; rear-drive sDrive18d."
+  },
+  {
+   "when": "2014-03",
+   "what": "Facelift shown in Geneva."
+  },
+  {
+   "when": "2014-06",
+   "what": "Facelift on sale."
+  },
+  {
+   "when": "2017-06",
+   "what": "Successor G01 shown."
+  }
+ ],
+ "facelift": {
+  "when": "2014-06",
+  "changes": [
+   "All diesels meet Euro 6",
+   "M Performance parts offered"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/F25-rear",
+   "kind": "rear",
+   "caption": "BMW X3 M Sport (F25), rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X3_M-Sportpaket_%28F25%29_%E2%80%93_Heckansicht%2C_1._Mai_2012%2C_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "image": "photo/F25-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a 2017 BMW X3 xDrive35d M Sport (F25)",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:2017_BMW_X3_xDrive35d_M_Sport_Automatic_Interior.jpg"
+  }
+ ],
+ "doubts": [
+  "The sources read give few details of the facelift looks.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_F25",
+  "https://en.wikipedia.org/wiki/BMW_X3",
+  "https://www.auto-data.net/en/bmw-x3-f25-lci-facelift-2014-20i-184hp-sdrive-steptronic-19944",
+  "https://www.auto-data.net/en/bmw-x3-f25-20i-184hp-xdrive-steptronic-33758",
+  "https://www.auto-data.net/en/bmw-x3-f25-28i-258hp-xdrive-steptronic-33757",
+  "https://www.auto-data.net/en/bmw-x3-f25-28i-245hp-xdrive-steptronic-17323"
+ ]
+}

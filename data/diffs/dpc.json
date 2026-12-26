@@ -1,0 +1,117 @@
+{
+ "key": "dpc",
+ "name": "Dynamic Performance Control",
+ "short": "Sends more force to the outer rear wheel to help turn the car.",
+ "story": "It can push more drive to the outer rear wheel in a bend, which helps turn the car. It works even when you lift off the throttle.",
+ "years": "2008 on",
+ "how": [
+  "In the middle sits an open differential. Each side has an extra set of gears, a pack of plates and an electric motor.",
+  "Straight on, the extra gears turn round with the cage as one block.",
+  "In a bend the motor on the outer side presses its plates and slows the frame that carries the planet gears. The gears then push the outer wheel to run faster than the cage.",
+  "So more force goes to the outer wheel, and the car turns in. It works with the foot off the throttle too."
+ ],
+ "specs": [
+  [
+   "Lock",
+   "It moves force from side to side, it does not lock"
+  ],
+  [
+   "Difference between the wheels",
+   "Up to about 1,800 Nm"
+  ],
+  [
+   "Motors",
+   "Two, one for each side"
+  ],
+  [
+   "Oil",
+   "Three separate fillings: the middle and the two sides"
+  ],
+  [
+   "First used",
+   "X6 (E71), 2008"
+  ]
+ ],
+ "parts": [
+  {
+   "focus": "pinion",
+   "name": "Pinion",
+   "text": "The small gear at the end of the propshaft. Two taper roller bearings hold it, and a crushed sleeve between them sets how tight they run."
+  },
+  {
+   "focus": "crown",
+   "name": "Crown wheel",
+   "text": "The large ring gear. It turns the drive by a right angle and slows it down. Its teeth divided by the pinion's teeth give the final drive ratio."
+  },
+  {
+   "focus": "cage",
+   "name": "Cage",
+   "text": "Bolted to the crown wheel and turns with it. It carries the small gears."
+  },
+  {
+   "focus": "bevels",
+   "name": "Bevel gears",
+   "text": "Two large bevel gears, one for each wheel, with small ones between them. In a straight line they stand still in the cage; in a bend the small ones roll."
+  },
+  {
+   "focus": "sets",
+   "name": "Planet gears",
+   "text": "One set on each side. Two gears of nearly the same size on one pin give the outer wheel a little more speed than the cage."
+  },
+  {
+   "focus": "plates",
+   "name": "Plates",
+   "text": "They hold back the frame of the planet gears on the side that should pull harder."
+  },
+  {
+   "focus": "motor",
+   "name": "Motors and ball ramps",
+   "text": "One for each side. A motor turns a ring, balls push the ring sideways, and the ring presses the plates."
+  },
+  {
+   "focus": "shafts",
+   "name": "Drive flanges",
+   "text": "One on each side. The half shafts to the rear wheels bolt on here."
+  },
+  {
+   "focus": "case",
+   "name": "Case, bearings and oil",
+   "text": "Holds the four bearings and the oil. The crown wheel dips into the oil and throws it over the gears."
+  }
+ ],
+ "known_for": [
+  "First used by BMW on the E71 X6"
+ ],
+ "model": {
+  "kind": "diff",
+  "type": "dpc",
+  "final": 3.15,
+  "teeth": [
+   41,
+   13
+  ]
+ },
+ "cars": [
+  {
+   "car": "E71",
+   "models": "X6 (standard)",
+   "years": "2008 to 2014"
+  },
+  {
+   "car": "E70",
+   "models": "X5 M and option on X5",
+   "years": "2007 to 2013"
+  }
+ ],
+ "sources": [
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST710%20E71%20Complete%20Vehicle%20Workbook/03_E71%2520Chassis%2520Dynamics_WB.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST902%20E70%20E71%20M%20Complete%20Vehicle/E70-E71%2520M%2520Complete%2520Vehicle.pdf"
+ ],
+ "doubts": [
+  "The picture is a drawing to scale of the working parts, not a copy of one BMW unit: the case, the sizes and the number of small gears are simplified.",
+  "In the real unit the pinion sits a little below the middle of the crown wheel. The picture puts it on the middle.",
+  "We have not found the ratio or the tooth counts; those in the picture are our choice.",
+  "The 1,800 Nm comes from one BMW workbook, and the X5 models and years need a check.",
+  "How the unit acts with one wheel on ice is shown as a principle; we found no BMW text on it."
+ ]
+}

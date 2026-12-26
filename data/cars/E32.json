@@ -1,0 +1,364 @@
+{
+ "slug": "E32",
+ "position": 17,
+ "name": "7 Series",
+ "codes": [
+  "E32"
+ ],
+ "series": "7 Series",
+ "from": 1986,
+ "to": 1994,
+ "bodies": [
+  "Sedan",
+  "Long saloon"
+ ],
+ "story": "The second 7 Series, built from 1986 to 1994 with short and long wheelbase. With the 750i it gave Germany its first V12 car since the 1930s and made BMW a real rival to Mercedes-Benz at the top.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/E32",
+  "caption": "1990 BMW 3.0 litre 7 Series (E32)",
+  "author": "Charles01",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_3.0i_%28E32%29_registered_August_1990_2986cc.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Ercole Spada and Hans Kerschbaum, under Claus Luthe"
+  },
+  {
+   "k": "Built",
+   "v": "311,068"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing; also Rosslyn (South Africa)"
+  },
+  {
+   "k": "Development",
+   "v": "Began in 1979, design frozen in October 1984"
+  },
+  {
+   "k": "Replaced",
+   "v": "E23"
+  },
+  {
+   "k": "Followed by",
+   "v": "E38"
+  }
+ ],
+ "size": {
+  "length_mm": "4910 to 5029",
+  "width_mm": "1845",
+  "height_mm": "1400 to 1435",
+  "wheelbase_mm": "2833 to 2947",
+  "weight_kg": "1600 to 1860",
+  "cd": "0.32 (0.34 for the 750i)",
+  "boot_l": "500",
+  "tank_l": "90 to 102"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "from": 1986,
+   "to": 1994
+  },
+  {
+   "name": "Long sedan (iL)",
+   "from": 1987,
+   "to": 1994
+  }
+ ],
+ "special": [
+  {
+   "name": "750iL Highline",
+   "years": "from 1989",
+   "what": "Rear-seat luxury pack with coolbox, heated electric seats and sun blinds."
+  },
+  {
+   "name": "Goldfisch (767)",
+   "years": "1987 to 1988",
+   "what": "One-off V16 study with 414 PS, never sold."
+  }
+ ],
+ "models": [
+  {
+   "name": "730i",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 138,
+   "from": 1986,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 260,
+   "t100": 9.4,
+   "vmax": 220
+  },
+  {
+   "name": "730iL",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 138,
+   "from": 1986,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 260,
+   "t100": 9.4,
+   "vmax": 220
+  },
+  {
+   "name": "730i",
+   "engine": "M60B30",
+   "family": "M60",
+   "kw": 160,
+   "from": 1992,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 290,
+   "t100": 8.5,
+   "vmax": 233
+  },
+  {
+   "name": "730iL",
+   "engine": "M60B30",
+   "family": "M60",
+   "kw": 160,
+   "from": 1992,
+   "to": 1994,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "735i",
+   "engine": "M30B35",
+   "family": "M30",
+   "kw": 155,
+   "from": 1986,
+   "to": 1992,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 8.3,
+   "vmax": 230
+  },
+  {
+   "name": "735iL",
+   "engine": "M30B35",
+   "family": "M30",
+   "kw": 155,
+   "from": 1986,
+   "to": 1992,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 8.3,
+   "vmax": 230
+  },
+  {
+   "name": "740i",
+   "engine": "M60B40",
+   "family": "M60",
+   "kw": 210,
+   "from": 1992,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 7.4,
+   "vmax": 240
+  },
+  {
+   "name": "740iL",
+   "engine": "M60B40",
+   "family": "M60",
+   "kw": 210,
+   "from": 1992,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 7.4,
+   "vmax": 240
+  },
+  {
+   "name": "750i",
+   "engine": "M70B50",
+   "family": "M70",
+   "kw": 220,
+   "from": 1987,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 7.4,
+   "vmax": 250
+  },
+  {
+   "name": "750iL",
+   "engine": "M70B50",
+   "family": "M70",
+   "kw": 220,
+   "from": 1987,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 7.4,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "gears": 5,
+   "models": "730i, 735i"
+  },
+  {
+   "name": "4-speed automatic",
+   "gears": 4,
+   "models": "730i, 735i, 750i",
+   "years": "1986 to 1992"
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP18",
+   "gears": 5,
+   "models": "730i V8",
+   "years": "1992 to 1994",
+   "gearbox": "ZF-5HP18"
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP30",
+   "gears": 5,
+   "models": "740i",
+   "years": "1992 to 1994",
+   "gearbox": "ZF-5HP30"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double-joint spring struts, coil springs, gas dampers"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms; self-levelling on the 750i"
+  },
+  {
+   "k": "Steering",
+   "v": "Power-assisted recirculating ball"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs with ABS"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs with ABS"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "205/65 R15 to 225/60 R15"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1986,
+   "model": "all",
+   "what": "First BMW with L-shaped tail lights."
+  },
+  {
+   "year": 1986,
+   "model": "all",
+   "what": "First BMW offered with traction control."
+  },
+  {
+   "year": 1987,
+   "model": "750i",
+   "what": "BMW's first V12, and the first V12 German car since the Maybach Zeppelin."
+  },
+  {
+   "year": 1987,
+   "model": "750i",
+   "what": "First car held to the German makers' 250 km/h limit."
+  },
+  {
+   "year": 1991,
+   "model": "750iL",
+   "what": "First series car in the world with xenon (gas discharge) low beams."
+  },
+  {
+   "year": 1992,
+   "model": "730i, 740i",
+   "what": "BMW's first new V8 since the 501/502 ended in 1962."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1986-06",
+   "what": "Production starts with the 735i."
+  },
+  {
+   "when": "1986-09",
+   "what": "Shown to the public."
+  },
+  {
+   "when": "1987",
+   "what": "750i V12 joins in summer."
+  },
+  {
+   "when": "1991",
+   "what": "Xenon headlights and double glazing."
+  },
+  {
+   "when": "1992-04",
+   "what": "Facelift with V8 engines."
+  },
+  {
+   "when": "1994-04",
+   "what": "Production ends after 311,068 cars."
+  }
+ ],
+ "facelift": {
+  "when": "1992-04",
+  "changes": [
+   "M60 V8 engines: 730i and 740i",
+   "Wide kidney grille on the V8 cars",
+   "5-speed ZF automatics",
+   "More wood inside",
+   "Chrome door handles as an option"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E32-rear",
+   "kind": "rear",
+   "caption": "E32 sedan, rear three-quarter",
+   "author": "Owyphy",
+   "source": "https://commons.wikimedia.org/wiki/File:E32_750i_kurz_PDC_Heck_%28resized%29.JPG"
+  },
+  {
+   "image": "photo/E32-inside",
+   "kind": "inside",
+   "caption": "E32 dashboard with manual gearbox",
+   "author": "Wouter82",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E32_dashboard_manual_gear.jpg"
+  },
+  {
+   "image": "photo/E32-body",
+   "kind": "body",
+   "caption": "1989 750iL long sedan in a museum",
+   "author": "Damian B Oh",
+   "source": "https://commons.wikimedia.org/wiki/File:1989_BMW_E32_750iL_Lumousine_Grey_%281%29.jpg"
+  }
+ ],
+ "doubts": [
+  "Start of sales: English says production from June 1986, German says shown September 1986.",
+  "V8 dated 1991 in English, April 1992 in German.",
+  "Traction control first: the source says first BMW available with it.",
+  "Height and length ranges cover short and long wheelbase."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E32",
+  "https://en.wikipedia.org/wiki/BMW_7_Series_(E32)",
+  "https://www.auto-data.net/en/bmw-7-series-model-945"
+ ]
+}

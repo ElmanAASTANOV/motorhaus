@@ -1,0 +1,434 @@
+{
+ "slug": "E65",
+ "position": 19,
+ "name": "7 Series",
+ "codes": [
+  "E65",
+  "E66",
+  "E67",
+  "E68"
+ ],
+ "series": "7 Series",
+ "from": 2001,
+ "to": 2008,
+ "bodies": [
+  "Sedan",
+  "Long saloon"
+ ],
+ "story": "The fourth 7 Series, which broke with BMW's styling and started iDrive. It was argued over at the time but brought a long list of technical firsts.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/E65",
+  "caption": "BMW 7 Series (E65)",
+  "author": "M 93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_7er_(E65)_front_20100918.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Adrian van Hooydonk, under Chris Bangle"
+  },
+  {
+   "k": "Built",
+   "v": "344,396"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing; kit assembly in Thailand, Russia and Egypt"
+  },
+  {
+   "k": "Price in Germany",
+   "v": "€58,500 to €127,500"
+  }
+ ],
+ "size": {
+  "length_mm": "5039",
+  "width_mm": "1902",
+  "height_mm": "1491",
+  "wheelbase_mm": "2990",
+  "weight_kg": "1805 to 2255"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "code": "E65",
+   "from": 2001,
+   "to": 2008
+  },
+  {
+   "name": "Long wheelbase",
+   "code": "E66",
+   "from": 2002,
+   "to": 2008
+  },
+  {
+   "name": "High security",
+   "code": "E67",
+   "from": 2003,
+   "to": 2008
+  },
+  {
+   "name": "Hydrogen 7",
+   "code": "E68",
+   "made": 100
+  }
+ ],
+ "special": [
+  {
+   "name": "760i / 760Li",
+   "years": "2003 to 2008",
+   "what": "6.0 V12 with 327 kW."
+  },
+  {
+   "name": "Hydrogen 7",
+   "years": "from 2006",
+   "made": 100,
+   "what": "V12 running on liquid hydrogen or petrol, leased to chosen users."
+  },
+  {
+   "name": "Alpina B7",
+   "years": "2004 to 2008",
+   "made": 1114,
+   "what": "Supercharged 4.4 V8 with 368 kW."
+  }
+ ],
+ "models": [
+  {
+   "name": "730Li",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "730Li",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "730i",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 8.1,
+   "vmax": 237
+  },
+  {
+   "name": "730i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 7.8,
+   "vmax": 244
+  },
+  {
+   "name": "735Li",
+   "engine": "N62B36",
+   "family": "N62",
+   "kw": 200,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "735i",
+   "engine": "N62B36",
+   "family": "N62",
+   "kw": 200,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 360,
+   "t100": 7.5,
+   "vmax": 250
+  },
+  {
+   "name": "740Li",
+   "engine": "N62B40",
+   "family": "N62",
+   "kw": 225,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "740i",
+   "engine": "N62B40",
+   "family": "N62",
+   "kw": 225,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Petrol",
+   "nm": 390,
+   "t100": 6.8,
+   "vmax": 250
+  },
+  {
+   "name": "745Li",
+   "engine": "N62B44",
+   "family": "N62",
+   "kw": 245,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "745i",
+   "engine": "N62B44",
+   "family": "N62",
+   "kw": 245,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 6.3,
+   "vmax": 250
+  },
+  {
+   "name": "750Li",
+   "engine": "N62B48TÜ",
+   "family": "N62",
+   "kw": 270,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "750i",
+   "engine": "N62B48TÜ",
+   "family": "N62",
+   "kw": 270,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Petrol",
+   "nm": 490,
+   "t100": 5.9,
+   "vmax": 250
+  },
+  {
+   "name": "760Li",
+   "engine": "N73B60",
+   "family": "N73",
+   "kw": 327,
+   "from": 2001,
+   "to": 2008,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "760i",
+   "engine": "N73B60",
+   "family": "N73",
+   "kw": 327,
+   "from": 2001,
+   "to": 2008,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 5.5,
+   "vmax": 250
+  },
+  {
+   "name": "730Ld",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 170,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "730d",
+   "engine": "M57D30TÜ",
+   "family": "M57",
+   "kw": 160,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Diesel",
+   "nm": 500,
+   "t100": 8.0,
+   "vmax": 235
+  },
+  {
+   "name": "730d",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 170,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "740d",
+   "engine": "M67D40TÜ",
+   "family": "M67",
+   "kw": 190,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "745d",
+   "engine": "M67D44",
+   "family": "M67",
+   "kw": 242,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Diesel",
+   "nm": 750,
+   "t100": 6.6,
+   "vmax": 250
+  },
+  {
+   "name": "Hydrogen 7",
+   "engine": "N73B60",
+   "family": "N73",
+   "kw": 191,
+   "from": 2006,
+   "to": 2007,
+   "fuel": "Hybrid"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed automatic",
+   "code": "ZF 6HP19, 6HP26, 6HP32",
+   "gears": 6,
+   "models": "All models, column selector",
+   "years": "2001 to 2008",
+   "gearbox": "ZF-6HP26"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Rear track widened by 14 mm at the facelift"
+  },
+  {
+   "k": "Front brakes",
+   "v": "760i: 374 x 36 mm discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "760i: 370 x 24 mm discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2001,
+   "model": "all",
+   "what": "First BMW with iDrive."
+  },
+  {
+   "year": 2001,
+   "model": "all",
+   "what": "First car in the world with a six-speed automatic."
+  },
+  {
+   "year": 2001,
+   "model": "all",
+   "what": "First car in the world with an electric parking brake."
+  },
+  {
+   "year": 2001,
+   "model": "all",
+   "what": "First BMW with active anti-roll bars."
+  },
+  {
+   "year": 2001,
+   "model": "V8",
+   "what": "First BMW V8 with Valvetronic."
+  },
+  {
+   "year": 2003,
+   "model": "760i",
+   "what": "First production V12 with direct fuel injection."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2001-09",
+   "what": "Shown at the Frankfurt show."
+  },
+  {
+   "when": "2001-11",
+   "what": "Sales start with 735i and 745i."
+  },
+  {
+   "when": "2002-04",
+   "what": "Long wheelbase (E66) arrives."
+  },
+  {
+   "when": "2003",
+   "what": "760i V12 and 730i join."
+  },
+  {
+   "when": "2005-04",
+   "what": "Big facelift and new engines."
+  },
+  {
+   "when": "2005-09",
+   "what": "First long-wheelbase diesel 7, the 730Ld."
+  },
+  {
+   "when": "2008-10",
+   "what": "F01 successor shown."
+  },
+  {
+   "when": "2008-11",
+   "what": "Replaced by the F01."
+  }
+ ],
+ "facelift": {
+  "when": "2005-04",
+  "changes": [
+   "Rounder front with larger kidneys and flatter headlights",
+   "Wider tail lights with LEDs and a chrome strip that hides the raised boot lid",
+   "Simpler iDrive",
+   "740i and 750i replace 735i and 745i",
+   "Wider rear track; night vision later in 2005"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E65-rear",
+   "kind": "rear",
+   "caption": "BMW 7 Series E65, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_7er_%28E65%29_rear_20100918.jpg"
+  },
+  {
+   "image": "photo/E65-engine",
+   "kind": "engine",
+   "caption": "BMW N62B48 V8, the engine of the 750i",
+   "author": "Hatsukari715",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_N62B48B_Engine.JPG"
+  }
+ ],
+ "doubts": [
+  "English annual figures total 343,073; German page gives 344,396.",
+  "740d 2002 to 2005 left out of the table for space.",
+  "Long-wheelbase launch is April 2002 (German) or June 2002 (English)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E65",
+  "https://en.wikipedia.org/wiki/BMW_7_Series_(E65)"
+ ]
+}

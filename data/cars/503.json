@@ -1,0 +1,196 @@
+{
+ "slug": "503",
+ "position": 94,
+ "name": "503",
+ "series": "Classic",
+ "from": 1956,
+ "to": 1959,
+ "bodies": [
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "A large 2+2 coupé and cabriolet with a V8 and an aluminium body by Albrecht von Goertz, shown together with the 507. It was elegant but very expensive, and only about 412 were built.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/503",
+  "caption": "BMW 503 Coupé",
+  "author": "nakhon100",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_503_Coup%C3%A9_%285746741521%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Albrecht von Goertz"
+  },
+  {
+   "k": "Built",
+   "v": "412: 273 coupés and 139 cabriolets"
+  },
+  {
+   "k": "Price, 1956",
+   "v": "29,500 DM"
+  },
+  {
+   "k": "Engine",
+   "v": "3,168 cc aluminium V8"
+  },
+  {
+   "k": "Body",
+   "v": "Aluminium and magnesium alloy"
+  }
+ ],
+ "size": {
+  "length_mm": "4750",
+  "width_mm": "1710",
+  "height_mm": "1440",
+  "wheelbase_mm": "2835",
+  "weight_kg": "1500",
+  "tank_l": "75"
+ },
+ "body_list": [
+  {
+   "name": "Coupé",
+   "from": 1956,
+   "to": 1960,
+   "made": 273
+  },
+  {
+   "name": "Cabriolet",
+   "from": 1956,
+   "to": 1960,
+   "made": 139
+  }
+ ],
+ "models": [
+  {
+   "name": "503",
+   "engine": "OHV V8",
+   "kw": 103,
+   "from": 1956,
+   "to": 1959,
+   "fuel": "Petrol",
+   "nm": 216,
+   "t100": 13,
+   "vmax": 190
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, column shift",
+   "gears": 4,
+   "models": "503 Series 1",
+   "years": "1956 to 1957"
+  },
+  {
+   "name": "4-speed manual, floor shift",
+   "gears": 4,
+   "models": "503 Series 2",
+   "years": "1957 to 1960"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Frame",
+   "v": "Steel ladder frame"
+  },
+  {
+   "k": "Front suspension",
+   "v": "From the 502: double wishbones with torsion bars"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "From the 502: live axle with torsion bars"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums with vacuum assistance; discs from 1957 according to one source"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1956,
+   "model": "503 Cabriolet",
+   "what": "The first European convertible with an electro-hydraulic hood and windows."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1954",
+   "what": "The project is approved and Goertz is asked to design."
+  },
+  {
+   "when": "1955-09",
+   "what": "Shown at the Frankfurt show with the 507."
+  },
+  {
+   "when": "1956-05",
+   "what": "Production starts."
+  },
+  {
+   "when": "1957-09",
+   "what": "Series 2: gearbox on the engine, lever on the floor."
+  },
+  {
+   "when": "1960",
+   "what": "Last cars built."
+  }
+ ],
+ "facelift": {
+  "when": "1957-12",
+  "changes": [
+   "Floor gear lever instead of column shift",
+   "Electric windows instead of hydraulic",
+   "Straight side trim",
+   "Ashtray moved up beside the speaker"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/503-rear",
+   "kind": "rear",
+   "caption": "BMW 503 Coupé, rear three-quarter",
+   "author": "Berthold Werner",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_503_2012-09-01_13-24-08.JPG"
+  },
+  {
+   "image": "photo/503-inside",
+   "kind": "inside",
+   "caption": "BMW 503 dashboard",
+   "author": "--Nightflyer (talk) 06:49, 30 May 2016 (UTC)",
+   "source": "https://commons.wikimedia.org/wiki/File:Schleswig-Holstein,_Hohenlockstedt,_Classic_Motor_Days_(2016)_NIK_1119.JPG"
+  },
+  {
+   "image": "photo/503-engine",
+   "kind": "engine",
+   "caption": "V8 of a BMW 503",
+   "author": "Berthold Werner",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_503_2012-09-01_13-54-42.JPG"
+  },
+  {
+   "image": "photo/503-body",
+   "kind": "body",
+   "caption": "BMW 503 Cabriolet",
+   "author": "Berthold Werner",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_503_2014-09-07_13-46-27.jpg"
+  }
+ ],
+ "doubts": [
+  "End of production: 1959 (English) against May 1960 (German).",
+  "Built: 412 (German) against 413 (English).",
+  "Series 2 starts September 1957 (English) or December 1957 (German).",
+  "Front discs from 1957 is in the English text only, without a firm source."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_503",
+  "https://de.wikipedia.org/wiki/BMW_503"
+ ]
+}

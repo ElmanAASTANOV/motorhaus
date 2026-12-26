@@ -1,0 +1,6030 @@
+[
+ {
+  "style": "M1 Campagnolo",
+  "number": 1,
+  "name": "M1 Campagnolo",
+  "spokes": "Slotted disc",
+  "sizes": [
+   "7.0J x 16",
+   "8.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E26"
+  ],
+  "models": "M1",
+  "maker": "Campagnolo",
+  "m": true,
+  "round": true,
+  "image": "rim/M1-Campagnolo",
+  "caption": "straight front view on the car, cut from the tyre",
+  "source": "https://bmwoemwheels.com/rim-models/m1-rad/"
+ },
+ {
+  "style": "4",
+  "number": 4,
+  "name": "Multi spoke 4",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E38"
+  ],
+  "models": "7 Series (E38)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/4",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_004.jpg"
+ },
+ {
+  "style": "5",
+  "number": 5,
+  "name": "Style 5",
+  "sizes": [
+   "6.5J x 14 ET30",
+   "6.5J x 14 ET45",
+   "7.0J x 14 ET18",
+   "7.0J x 15 ET20",
+   "7.0J x 15 ET24",
+   "7.0J x 15 ET30",
+   "7.0J x 15 ET41",
+   "7.5J x 16 ET20",
+   "7.5J x 16 ET27"
+  ],
+  "inches": [
+   14,
+   15,
+   16
+  ],
+  "cars": [
+   "E30",
+   "E36",
+   "E28",
+   "E34",
+   "E24",
+   "E23",
+   "E32",
+   "Z1",
+   "E31"
+  ],
+  "m": false,
+  "round": false,
+  "image": "rim/5",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_005.jpg"
+ },
+ {
+  "style": "16",
+  "number": 16,
+  "name": "Flat star 16",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16",
+   "8.0J x 17",
+   "9.0J x 17"
+  ],
+  "inches": [
+   16,
+   17
+  ],
+  "cars": [
+   "E36",
+   "Z3",
+   "E46",
+   "E39"
+  ],
+  "models": "3 Series (E36), Z3 Roadster and Z3 Coupé, 3 Series (E46), 5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/16",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_016.jpg"
+ },
+ {
+  "style": "17",
+  "number": 17,
+  "name": "Cross spoke 17",
+  "spokes": "Cross spoke",
+  "sizes": [
+   "7.0J x 15 ET47",
+   "7.0J x 16 ET45"
+  ],
+  "inches": [
+   15,
+   16
+  ],
+  "cars": [
+   "E36"
+  ],
+  "models": "3 Series (E36)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/17",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_017.jpg"
+ },
+ {
+  "style": "18",
+  "number": 18,
+  "name": "Style 18",
+  "sizes": [
+   "7.0J x 15 ET20",
+   "7.0J x 15 ET47",
+   "7.0J x 16 ET20",
+   "7.0J x 16 ET46",
+   "7.5J x 16 ET20",
+   "8.0J x 17 ET20",
+   "9.0J x 17 ET22"
+  ],
+  "inches": [
+   15,
+   16,
+   17
+  ],
+  "cars": [
+   "E36",
+   "E46",
+   "E34",
+   "E39",
+   "E38"
+  ],
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/18",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_018.jpg"
+ },
+ {
+  "style": "19",
+  "number": 19,
+  "name": "Style 19",
+  "sizes": [
+   "7.5J x 17 ET41",
+   "8.0J x 17 ET20",
+   "9.0J x 17 ET22"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E36",
+   "E34",
+   "E39"
+  ],
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/19",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_019.jpg"
+ },
+ {
+  "style": "20",
+  "number": 20,
+  "name": "Style 20",
+  "sizes": [
+   "8.0J x 17 ET20",
+   "9.0J x 17 ET26"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E34",
+   "E32"
+  ],
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/20",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_020.jpg"
+ },
+ {
+  "style": "22",
+  "number": 22,
+  "name": "Style 22",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E36"
+  ],
+  "models": "3 Series (E36)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/22",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_022.jpg"
+ },
+ {
+  "style": "24",
+  "number": 24,
+  "name": "M Double Spoke II 24",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 17",
+   "8.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E36"
+  ],
+  "models": "3 Series (E36)",
+  "bolt": "5x120",
+  "m": true,
+  "round": false,
+  "image": "rim/24",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_024.jpg"
+ },
+ {
+  "style": "25",
+  "number": 25,
+  "name": "Style 25",
+  "cars": [
+   "E36",
+   "E46",
+   "E39",
+   "E38"
+  ],
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/25",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_025.jpg"
+ },
+ {
+  "style": "27",
+  "number": 27,
+  "name": "Style 27",
+  "sizes": [
+   "7.0J x 15 ET47"
+  ],
+  "inches": [
+   15
+  ],
+  "cars": [
+   "E36",
+   "E46"
+  ],
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/27",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_027.jpg"
+ },
+ {
+  "style": "29",
+  "number": 29,
+  "name": "Cross spoke 29",
+  "spokes": "Cross spoke",
+  "sizes": [
+   "7.0J x 15 ET20",
+   "7.0J x 15 ET47",
+   "7.0J x 16 ET20"
+  ],
+  "inches": [
+   15,
+   16
+  ],
+  "cars": [
+   "E36",
+   "E46",
+   "E34",
+   "E39"
+  ],
+  "models": "3 Series (E36), 3 Series (E46), 5 Series (E34), 5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/29",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1203/images/1297/Download__31340.1794327400.500.750.png?c=2"
+ },
+ {
+  "style": "30",
+  "number": 30,
+  "name": "Double spoke 30",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.0J x 16 ET46"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/30",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_030.jpg"
+ },
+ {
+  "style": "E30 slotted alloy",
+  "number": 30,
+  "name": "E30 slotted alloy, 4 bolt",
+  "spokes": "Radial spoke",
+  "inches": [
+   14
+  ],
+  "cars": [
+   "E30"
+  ],
+  "bolt": "4x100",
+  "m": false,
+  "round": true,
+  "image": "rim/E30-slotted-alloy",
+  "caption": "straight front, single wheel; inch size is my reading, not stated by the source",
+  "source": "https://bmwoemwheels.com/rim-models/e30-wheel-style/"
+ },
+ {
+  "style": "31",
+  "number": 31,
+  "name": "BMW styling II 31",
+  "sizes": [
+   "7.0J x 15"
+  ],
+  "inches": [
+   15
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/31",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_031.jpg"
+ },
+ {
+  "style": "32",
+  "number": 32,
+  "name": "Radial spoke 32",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "7.0J x 15 ET20",
+   "7.0J x 15 ET47",
+   "6.0J x 16 ET37",
+   "7.0J x 16 ET20",
+   "7.0J x 16 ET34",
+   "7.0J x 16 ET46",
+   "7.5J x 17 ET41",
+   "8.0J x 17 ET20",
+   "8.0J x 17 ET34",
+   "8.0J x 17 ET47",
+   "8.5J x 17 ET41",
+   "9.0J x 17 ET26",
+   "8.0J x 18 ET20",
+   "8.0J x 18 ET41",
+   "8.5J x 18 ET41",
+   "9.0J x 18 ET22",
+   "9.0J x 18 ET24",
+   "9.0J x 18 ET32",
+   "10.0J x 20 ET24",
+   "9.0J x 20 ET24"
+  ],
+  "inches": [
+   15,
+   16,
+   17,
+   18,
+   20
+  ],
+  "cars": [
+   "E87",
+   "E36",
+   "Z3",
+   "E46",
+   "E90",
+   "E39",
+   "E60",
+   "E38",
+   "E65"
+  ],
+  "models": "1 Series (E87), 3 Series (E36), Z3 Roadster, Z3 Roadster and Z3 Coupé, 3 Series (E46), 3 Series (E90)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/32",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_032.jpg"
+ },
+ {
+  "style": "33",
+  "number": 33,
+  "name": "Spoke styling 33 33",
+  "spokes": "Spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/33",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/mm5/graphics/00000001/w59253.jpg"
+ },
+ {
+  "style": "34",
+  "number": 34,
+  "name": "BMW styling II 34",
+  "sizes": [
+   "7.0J x 15"
+  ],
+  "inches": [
+   15
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/34",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_034.jpg"
+ },
+ {
+  "style": "35",
+  "number": 35,
+  "name": "Style 35",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/35",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_035.jpg"
+ },
+ {
+  "style": "36",
+  "number": 36,
+  "name": "Style 36",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/36",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_036.jpg"
+ },
+ {
+  "style": "37",
+  "number": 37,
+  "name": "M Parallel Spoke 37",
+  "spokes": "Parallel spoke",
+  "sizes": [
+   "8.0J x 18 ET13",
+   "8.0J x 18 ET20",
+   "9.0J x 18 ET22",
+   "9.5J x 18 ET25"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E34",
+   "E38",
+   "E31",
+   "E39"
+  ],
+  "models": "5 Series (E34) M5, 7 Series (E38), Blasted 7 Series (E38)",
+  "bolt": "5x120",
+  "m": true,
+  "round": false,
+  "image": "rim/37",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_037.jpg"
+ },
+ {
+  "style": "38",
+  "number": 38,
+  "name": "3 spoke styling 38",
+  "spokes": "Spoke",
+  "sizes": [
+   "7.5J x 17",
+   "8.0J x 17",
+   "8.5J x 17",
+   "9.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E39"
+  ],
+  "models": "Z3 Roadster and Z3 Coupé, 3 Series (E36), 5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/38",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_038.jpg"
+ },
+ {
+  "style": "39",
+  "number": 39,
+  "name": "M Double Spoke 39",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 17",
+   "8.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "Z3",
+   "E36"
+  ],
+  "models": "Z3 Roadster, Z3 Roadster and Z3 Coupé, 3 Series (E36)",
+  "bolt": "5x120",
+  "m": true,
+  "round": false,
+  "image": "rim/39",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_039.jpg"
+ },
+ {
+  "style": "40",
+  "number": 40,
+  "name": "M Roadstar 40",
+  "spokes": "Star spoke",
+  "cars": [
+   "Z3"
+  ],
+  "bolt": "5x120",
+  "m": true,
+  "round": false,
+  "image": "rim/40",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_040.jpg"
+ },
+ {
+  "style": "41",
+  "number": 41,
+  "name": "Streamline 41",
+  "sizes": [
+   "7.0J x 15"
+  ],
+  "inches": [
+   15
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/41",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1210/images/1304/Download__59424.1794327402.500.750.png?c=2"
+ },
+ {
+  "style": "42",
+  "number": 42,
+  "name": "Style 42",
+  "cars": [
+   "E39"
+  ],
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/42",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_042.jpg"
+ },
+ {
+  "style": "43",
+  "number": 43,
+  "name": "Star spoke 43",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster and Z3 Coupé, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/43",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_043.jpg"
+ },
+ {
+  "style": "44",
+  "number": 44,
+  "name": "Star spoke 44",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E36",
+   "E46"
+  ],
+  "models": "3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/44",
+  "caption": "ALY59290 wheel photo, BMW style 44 (straight front, cut out)",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/c/630/bmw_330i_wheels_rims.html"
+ },
+ {
+  "style": "45",
+  "number": 45,
+  "name": "Star spoke 45",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster and Z3 Coupé, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/45",
+  "caption": "ALY59289 wheel photo, BMW style 45 (straight front, cut out)",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/c/630/bmw_330i_wheels_rims.html"
+ },
+ {
+  "style": "46",
+  "number": 46,
+  "name": "Ellipsoid spoke 46",
+  "spokes": "Ellipsoid",
+  "sizes": [
+   "6.5J x 15",
+   "7.0J x 16"
+  ],
+  "inches": [
+   15,
+   16
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/46",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_046.jpg"
+ },
+ {
+  "style": "47",
+  "number": 47,
+  "name": "Double spoke 47",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.0J x 16",
+   "8.0J x 17"
+  ],
+  "inches": [
+   16,
+   17
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster and Z3 Coupé, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/47",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_047.jpg"
+ },
+ {
+  "style": "48",
+  "number": 48,
+  "name": "Radial spoke 48",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/48",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_048.jpg"
+ },
+ {
+  "style": "49",
+  "number": 49,
+  "name": "Star spoke 49",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/49",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_049.jpg"
+ },
+ {
+  "style": "50",
+  "number": 50,
+  "name": "Radial spoke 50",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "7.0J x 16 ET20",
+   "8.0J x 17 ET47"
+  ],
+  "inches": [
+   16,
+   17
+  ],
+  "cars": [
+   "E36",
+   "E46",
+   "E39",
+   "E60"
+  ],
+  "models": "3 Series (E36), 3 Series (E46), 5 Series (E39), 5 Series (E60, E61)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/50",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/4103/images/6172/Download__71573.1794328428.500.750.png?c=2"
+ },
+ {
+  "style": "51",
+  "number": 51,
+  "name": "Double spoke 51",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E36",
+   "E46"
+  ],
+  "models": "3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/51",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_051.jpg"
+ },
+ {
+  "style": "53",
+  "number": 53,
+  "name": "Double spoke 53",
+  "spokes": "Double spoke",
+  "sizes": [
+   "6.5J x 15"
+  ],
+  "inches": [
+   15
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/53",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_053.jpg"
+ },
+ {
+  "style": "54",
+  "number": 54,
+  "name": "V spoke 54",
+  "spokes": "V spoke",
+  "sizes": [
+   "6.5J x 15",
+   "7.0J x 16"
+  ],
+  "inches": [
+   15,
+   16
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/54",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1224/images/1318/Download__87962.1794327409.500.750.png?c=2"
+ },
+ {
+  "style": "55",
+  "number": 55,
+  "name": "Star spoke 55",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster and Z3 Coupé, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/55",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/mm5/graphics/00000001/w59324.jpg"
+ },
+ {
+  "style": "56",
+  "number": 56,
+  "name": "Ellipsoid styling 56",
+  "spokes": "Ellipsoid",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/56",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_056.jpg"
+ },
+ {
+  "style": "57",
+  "number": 57,
+  "name": "Star spoke 57",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/57",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1221/images/1315/Download__45205.1794327407.500.750.jpg?c=2"
+ },
+ {
+  "style": "58",
+  "number": 58,
+  "name": "Star spoke 58",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/58",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_058.jpg"
+ },
+ {
+  "style": "59",
+  "number": 59,
+  "name": "Double spoke 59",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18 ET20",
+   "9.0J x 18 ET22"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E52"
+  ],
+  "models": "Z8 Series (E52)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/59",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_059.jpg"
+ },
+ {
+  "style": "60",
+  "number": 60,
+  "name": "Ellipsoid styling 60",
+  "spokes": "Ellipsoid",
+  "sizes": [
+   "7.5J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E38"
+  ],
+  "models": "7 Series (E38)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/60",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_060.jpg"
+ },
+ {
+  "style": "61",
+  "number": 61,
+  "name": "Radial spoke 61",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "7.5J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E38"
+  ],
+  "models": "7 Series (E38)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/61",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_061.jpg"
+ },
+ {
+  "style": "63",
+  "number": 63,
+  "name": "V spoke 63",
+  "spokes": "V spoke",
+  "sizes": [
+   "10.0J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/63",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1223/images/1317/Download__99051.1794327409.500.750.jpg?c=2"
+ },
+ {
+  "style": "64",
+  "number": 64,
+  "name": "Star spoke 64",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster and Z3 Coupé, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/64",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_064.jpg"
+ },
+ {
+  "style": "67",
+  "number": 67,
+  "name": "M Double Spoke 67",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 17 ET25",
+   "7.5J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "M3 (E46)",
+  "bolt": "5x120",
+  "m": true,
+  "round": false,
+  "image": "rim/67",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_067.jpg"
+ },
+ {
+  "style": "68",
+  "number": 68,
+  "name": "M Double Spoke 68",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 17 ET25",
+   "7.5J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "M3 (E46)",
+  "bolt": "5x120",
+  "m": true,
+  "round": true,
+  "image": "rim/68",
+  "caption": "ALY59344 wheel photo, BMW style 68M (straight front, cut out)",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/c/630/bmw_330i_wheels_rims.html"
+ },
+ {
+  "style": "69",
+  "number": 69,
+  "name": "Star spoke 69",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18",
+   "8.5J x 18",
+   "9.0J x 18",
+   "9.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E39",
+   "E38",
+   "E53"
+  ],
+  "models": "5 Series (E39), 7 Series (E38), X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/69",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/4102/images/6176/Download__15718.1794328427.500.750.jpg?c=2"
+ },
+ {
+  "style": "72",
+  "number": 72,
+  "name": "Style 72",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/72",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_072.jpg"
+ },
+ {
+  "style": "73",
+  "number": 73,
+  "name": "Radial spoke 73",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "7.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/73",
+  "caption": "ALY59343 wheel photo, BMW style 73 (straight front, cut out)",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/c/630/bmw_330i_wheels_rims.html"
+ },
+ {
+  "style": "74",
+  "number": 74,
+  "name": "Star spoke 74",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/74",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_074.jpg"
+ },
+ {
+  "style": "75",
+  "number": 75,
+  "name": "Double spoke composite wheel 75",
+  "spokes": "Double spoke",
+  "sizes": [
+   "10.0J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/75",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_075.jpg"
+ },
+ {
+  "style": "76",
+  "number": 76,
+  "name": "Star spoke composite wheel 76",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18",
+   "9.5J x 19"
+  ],
+  "inches": [
+   18,
+   19
+  ],
+  "cars": [
+   "E38"
+  ],
+  "models": "7 Series (E38)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/76",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_076.jpg"
+ },
+ {
+  "style": "77",
+  "number": 77,
+  "name": "Star spoke composite wheel 77",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18",
+   "9.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/77",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_077.jpg"
+ },
+ {
+  "style": "78",
+  "number": 78,
+  "name": "Cross spoke composite wheel 78",
+  "spokes": "Cross spoke",
+  "sizes": [
+   "8.0J x 18",
+   "8.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E85",
+   "E46"
+  ],
+  "models": "Z4 (E85), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/78",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_078.jpg"
+ },
+ {
+  "style": "79",
+  "number": 79,
+  "name": "Double spoke 79",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/79",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_079.jpg"
+ },
+ {
+  "style": "80",
+  "number": 80,
+  "name": "Y spoke 80",
+  "spokes": "Y spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E39",
+   "E38"
+  ],
+  "models": "5 Series (E39), 7 Series (E38)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/80",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_080.jpg"
+ },
+ {
+  "style": "81",
+  "number": 81,
+  "name": "Star spoke 81",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/81",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/mm5/graphics/00000001/w59409.jpg"
+ },
+ {
+  "style": "82",
+  "number": 82,
+  "name": "Parallel spoke 82",
+  "spokes": "Parallel spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/82",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_082.jpg"
+ },
+ {
+  "style": "83",
+  "number": 83,
+  "name": "Star spoke 83",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 15"
+  ],
+  "inches": [
+   15
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/83",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_083.jpg"
+ },
+ {
+  "style": "85",
+  "number": 85,
+  "name": "Style 85",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/85",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_085.jpg"
+ },
+ {
+  "style": "86",
+  "number": 86,
+  "name": "Radial spoke composite wheel 86",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "7.5J x 17",
+   "8.0J x 17",
+   "8.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46",
+   "E39"
+  ],
+  "models": "Z3 Roadster, Z3 Roadster and Z3 Coupé, 3 Series (E36), 3 Series (E46), 5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/86",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_086.jpg"
+ },
+ {
+  "style": "87",
+  "number": 87,
+  "name": "Star spoke 87",
+  "spokes": "Star spoke",
+  "sizes": [
+   "10.5J x 20",
+   "9.5J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/87",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_087.jpg"
+ },
+ {
+  "style": "88",
+  "number": 88,
+  "name": "Double spoke 88",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E36",
+   "Z3",
+   "E46"
+  ],
+  "models": "3 Series (E36), Z3 Roadster and Z3 Coupé, 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/88",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_088.jpg"
+ },
+ {
+  "style": "89",
+  "number": 89,
+  "name": "Star spoke 89",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET20",
+   "8.0J x 17 ET47",
+   "8.0J x 18 ET20",
+   "9.0J x 18 ET32",
+   "10.0J x 19 ET24",
+   "9.0J x 19 ET24"
+  ],
+  "inches": [
+   17,
+   18,
+   19
+  ],
+  "cars": [
+   "E36",
+   "E46",
+   "E39",
+   "E60",
+   "E65"
+  ],
+  "models": "3 Series (E36), 3 Series (E46), 5 Series (E39), 5 Series (E60), 7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/89",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_089.jpg"
+ },
+ {
+  "style": "90",
+  "number": 90,
+  "name": "Star spoke 90",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET24"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E65"
+  ],
+  "models": "7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/90",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_090.jpg"
+ },
+ {
+  "style": "91",
+  "number": 91,
+  "name": "Star spoke 91",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18 ET24"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E65"
+  ],
+  "models": "7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/91",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_091.jpg"
+ },
+ {
+  "style": "92",
+  "number": 92,
+  "name": "Star spoke 92",
+  "spokes": "Star spoke",
+  "sizes": [
+   "10.0J x 19 ET24",
+   "8.5J x 19 ET14",
+   "9.0J x 19 ET18",
+   "9.0J x 19 ET24"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E65",
+   "E63"
+  ],
+  "models": "7 Series (E65, E66), 6 Series (E63, E64)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/92",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_092.jpg"
+ },
+ {
+  "style": "93",
+  "number": 93,
+  "name": "Double spoke 93",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18 ET24"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E65"
+  ],
+  "models": "7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/93",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1243/images/1337/Download__44210.1794327419.500.750.jpg?c=2"
+ },
+ {
+  "style": "94",
+  "number": 94,
+  "name": "Multi spoke 94",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.0J x 18 ET24"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E65"
+  ],
+  "models": "7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/94",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1241/images/1335/Download__74550.1794327419.500.750.jpg?c=2"
+ },
+ {
+  "style": "95",
+  "number": 95,
+  "name": "Star spoke 95",
+  "spokes": "Star spoke",
+  "sizes": [
+   "10.0J x 19 ET24",
+   "9.0J x 19 ET24"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E65"
+  ],
+  "models": "7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/95",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1244/images/1338/Download__36621.1794327420.500.750.jpg?c=2"
+ },
+ {
+  "style": "97",
+  "number": 97,
+  "name": "Style 97",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/97",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_097.jpg"
+ },
+ {
+  "style": "98",
+  "number": 98,
+  "name": "Double spoke 98",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.0J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/98",
+  "caption": "ALY59385 wheel photo, BMW style 98 (straight front, cut out)",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/c/630/bmw_330i_wheels_rims.html"
+ },
+ {
+  "style": "99",
+  "number": 99,
+  "name": "Star spoke 99",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18 ET40"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/99",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_099.jpg"
+ },
+ {
+  "style": "101",
+  "number": 101,
+  "name": "M Cross Spoke composite 101",
+  "spokes": "Cross spoke",
+  "sizes": [
+   "8.0J x 18 ET47",
+   "8.5J x 18 ET50",
+   "10.0J x 20 ET20",
+   "10.0J x 20 ET24",
+   "9.0J x 20 ET14",
+   "9.0J x 20 ET24"
+  ],
+  "inches": [
+   18,
+   20
+  ],
+  "cars": [
+   "E65",
+   "E85",
+   "E63"
+  ],
+  "models": "7 Series (E65, E66), Z4 (E85), 6 Series (E63/E64)",
+  "bolt": "5x120",
+  "m": true,
+  "round": false,
+  "image": "rim/101",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_101.jpg"
+ },
+ {
+  "style": "102",
+  "number": 102,
+  "name": "Star spoke 102",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16 ET47"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E85"
+  ],
+  "models": "Z4 (E85)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/102",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_102.jpg"
+ },
+ {
+  "style": "103",
+  "number": 103,
+  "name": "Double spoke 103",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E85"
+  ],
+  "models": "Z4 (E85)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/103",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_103.jpg"
+ },
+ {
+  "style": "104",
+  "number": 104,
+  "name": "Star spoke 104",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16 ET47"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E85"
+  ],
+  "models": "Z4 (E85)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/104",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_104.jpg"
+ },
+ {
+  "style": "105",
+  "number": 105,
+  "name": "Star spoke 105",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E85"
+  ],
+  "models": "Z4 (E85)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/105",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_105.jpg"
+ },
+ {
+  "style": "106",
+  "number": 106,
+  "name": "Turbine styling 106",
+  "spokes": "Turbine",
+  "sizes": [
+   "8.0J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E85"
+  ],
+  "models": "Z4 (E85)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/106",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_106.jpg"
+ },
+ {
+  "style": "107",
+  "number": 107,
+  "name": "Ellipsoid styling 107",
+  "spokes": "Ellipsoid",
+  "sizes": [
+   "8.0J x 18 ET47",
+   "8.5J x 18 ET50"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E85"
+  ],
+  "models": "Z4 (E85)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/107",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_107.jpg"
+ },
+ {
+  "style": "108",
+  "number": 108,
+  "name": "Star spoke composite wheel 108",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18 ET47",
+   "8.5J x 18 ET50"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E85"
+  ],
+  "models": "Z4 (E85)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/108",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_108.jpg"
+ },
+ {
+  "style": "109",
+  "number": 109,
+  "name": "Ellipsoid styling 109",
+  "spokes": "Ellipsoid",
+  "sizes": [
+   "7.0J x 17 ET39",
+   "8.0J x 17 ET46"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/109",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_109.jpg"
+ },
+ {
+  "style": "110",
+  "number": 110,
+  "name": "V-spoke 110",
+  "spokes": "V spoke",
+  "sizes": [
+   "7.0J x 17 ET39"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/110",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_110.jpg"
+ },
+ {
+  "style": "111",
+  "number": 111,
+  "name": "Double spoke 111",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 17 ET46"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/111",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_111.jpg"
+ },
+ {
+  "style": "113",
+  "number": 113,
+  "name": "Star spoke 113",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18 ET46"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/113",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_113.jpg"
+ },
+ {
+  "style": "114",
+  "number": 114,
+  "name": "Y spoke 114",
+  "spokes": "Y spoke",
+  "sizes": [
+   "8.0J x 18 ET46",
+   "9.0J x 18 ET51"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/114",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_114.jpg"
+ },
+ {
+  "style": "115",
+  "number": 115,
+  "name": "Star spoke 115",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16 ET20"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E60"
+  ],
+  "models": "5 Series (E60, E61)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/115",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_115.jpg"
+ },
+ {
+  "style": "116",
+  "number": 116,
+  "name": "Double spoke 116",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 17 ET20"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E60"
+  ],
+  "models": "5 Series (E60, E61)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/116",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/mm5/graphics/00000001/w59472.jpg"
+ },
+ {
+  "style": "118",
+  "number": 118,
+  "name": "Radial spoke 118",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "8.0J x 18 ET14"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E63"
+  ],
+  "models": "6 Series (E63/E64)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/118",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_118.jpg"
+ },
+ {
+  "style": "119",
+  "number": 119,
+  "name": "Star spoke 119",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster and Z3 Coupé, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/119",
+  "caption": "ALY59430 wheel photo, BMW style 119 (straight front, cut out)",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/c/630/bmw_330i_wheels_rims.html"
+ },
+ {
+  "style": "120",
+  "number": 120,
+  "name": "Double spoke 120",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18 ET14",
+   "9.0J x 18 ET18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E63"
+  ],
+  "models": "6 Series (E63/E64)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/120",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_120.jpg"
+ },
+ {
+  "style": "121",
+  "number": 121,
+  "name": "Ellipsoid spoke 121",
+  "spokes": "Ellipsoid",
+  "sizes": [
+   "8.5J x 19 ET14",
+   "9.0J x 19 ET18"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E63"
+  ],
+  "models": "6 Series (E63/E64)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/121",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_121.jpg"
+ },
+ {
+  "style": "122",
+  "number": 122,
+  "name": "Star spoke 122",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET20"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E60"
+  ],
+  "models": "5 Series (E60, E61)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/122",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_122.jpg"
+ },
+ {
+  "style": "123",
+  "number": 123,
+  "name": "Star spoke 123",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18 ET20"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E60"
+  ],
+  "models": "5 Series (E60, E61)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/123",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/mm5/graphics/00000001/w59476.jpg"
+ },
+ {
+  "style": "124",
+  "number": 124,
+  "name": "Star spoke 124",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18 ET20",
+   "9.0J x 18 ET32"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E60"
+  ],
+  "models": "5 Series (E60, E61)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/124",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_124.jpg"
+ },
+ {
+  "style": "125",
+  "number": 125,
+  "name": "Style 125",
+  "sizes": [
+   "8.0J x 18 ET47",
+   "8.5J x 18 ET50",
+   "8.0J x 19 ET20",
+   "9.5J x 19 ET32"
+  ],
+  "inches": [
+   18,
+   19
+  ],
+  "cars": [
+   "E46",
+   "E60"
+  ],
+  "models": "3 Series (E46), 5 Series (E60, E61)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/125",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_125.jpg"
+ },
+ {
+  "style": "126",
+  "number": 126,
+  "name": "V-spoke 126",
+  "spokes": "V spoke",
+  "sizes": [
+   "10.0J x 19 ET24",
+   "9.0J x 19 ET24"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E65"
+  ],
+  "models": "7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/126",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1255/images/1348/Download__45688.1794327422.500.750.jpg?c=2"
+ },
+ {
+  "style": "127",
+  "number": 127,
+  "name": "Style 127",
+  "sizes": [
+   "8.0J x 19 ET47",
+   "9.5J x 19 ET27"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "M3 (E46) with Competition pack",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/127",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_127.jpg"
+ },
+ {
+  "style": "128",
+  "number": 128,
+  "name": "Star spoke 128",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 19 ET20",
+   "8.5J x 19 ET46",
+   "9.0J x 19 ET51",
+   "9.5J x 19 ET32",
+   "10.0J x 21 ET25",
+   "9.0J x 21 ET22"
+  ],
+  "inches": [
+   19,
+   21
+  ],
+  "cars": [
+   "E60",
+   "E65",
+   "E83"
+  ],
+  "models": "5 Series (E60), 7 Series (E65, E66), X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/128",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_128.jpg"
+ },
+ {
+  "style": "129",
+  "number": 129,
+  "name": "Double spoke 129",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18 ET20"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E60"
+  ],
+  "models": "5 Series (E60, E61)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/129",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_129.jpg"
+ },
+ {
+  "style": "130",
+  "number": 130,
+  "name": "V spoke 130",
+  "spokes": "V spoke",
+  "sizes": [
+   "7.5J x 17 ET48"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/130",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1260/images/1353/Download__04812.1794327424.500.750.jpg?c=2"
+ },
+ {
+  "style": "131",
+  "number": 131,
+  "name": "Y spoke 131",
+  "spokes": "Y spoke",
+  "sizes": [
+   "8.5J x 18 ET48"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/131",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_131.jpg"
+ },
+ {
+  "style": "132",
+  "number": 132,
+  "name": "Star spoke 132",
+  "spokes": "Star spoke",
+  "sizes": [
+   "10.0J x 19 ET45",
+   "9.0J x 19 ET48"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/132",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_132.jpg"
+ },
+ {
+  "style": "133",
+  "number": 133,
+  "name": "Cross spoke 133",
+  "spokes": "Cross spoke",
+  "sizes": [
+   "8.0J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E36",
+   "E46",
+   "E85"
+  ],
+  "models": "3 Series (E36), 3 Series (E46), Z4 (E85)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/133",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_133.jpg"
+ },
+ {
+  "style": "135",
+  "number": 135,
+  "name": "M Double Spoke 135",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18 ET20",
+   "8.0J x 18 ET47",
+   "8.5J x 18 ET50"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E60",
+   "E85"
+  ],
+  "models": "5 Series (E60, E61), Z4 (E85)",
+  "bolt": "5x120",
+  "m": true,
+  "round": true,
+  "image": "rim/135",
+  "caption": "ALY59503 wheel photo, BMW style 135M (straight front, cut out)",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/c/3301/bmw_535i_wheels_rims.html"
+ },
+ {
+  "style": "136",
+  "number": 136,
+  "name": "Star spoke 136",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16 ET47"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster and Z3 Coupé, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/136",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_136.jpg"
+ },
+ {
+  "style": "137",
+  "number": 137,
+  "name": "Star spoke 137",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "Z3",
+   "E36",
+   "E46"
+  ],
+  "models": "Z3 Roadster, 3 Series (E36), 3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/137",
+  "caption": "ALY59464 wheel photo, BMW style 137 (straight front, cut out)",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/c/630/bmw_330i_wheels_rims.html"
+ },
+ {
+  "style": "138",
+  "number": 138,
+  "name": "Star spoke 138",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.5J x 17 ET20"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E60"
+  ],
+  "models": "5 Series (E60)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/138",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_138.jpg"
+ },
+ {
+  "style": "143",
+  "number": 143,
+  "name": "Star spoke 143",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18 ET46"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/143",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_143.jpg"
+ },
+ {
+  "style": "144",
+  "number": 144,
+  "name": "Cross spoke 144",
+  "spokes": "Cross spoke",
+  "sizes": [
+   "8.0J x 17 ET20"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E60"
+  ],
+  "models": "5 Series (E60/E61)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/144",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_144.jpg"
+ },
+ {
+  "style": "145",
+  "number": 145,
+  "name": "Cross spoke 145",
+  "spokes": "Cross spoke",
+  "sizes": [
+   "8.5J x 19 ET46",
+   "9.0J x 19 ET51"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/145",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_145.jpg"
+ },
+ {
+  "style": "146",
+  "number": 146,
+  "name": "Star spoke 146",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.5J x 19 ET46",
+   "9.0J x 19 ET51"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/146",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_146.jpg"
+ },
+ {
+  "style": "147",
+  "number": 147,
+  "name": "Star spoke 147",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.5J x 19 ET46",
+   "9.0J x 19 ET51"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/147",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_147.jpg"
+ },
+ {
+  "style": "148",
+  "number": 148,
+  "name": "Double spoke 148",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 17 ET46"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/148",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_148.jpg"
+ },
+ {
+  "style": "149",
+  "number": 149,
+  "name": "Y-spoke 149",
+  "spokes": "Y spoke",
+  "sizes": [
+   "10.0J x 20 ET24",
+   "9.0J x 20 ET24"
+  ],
+  "inches": [
+   20
+  ],
+  "cars": [
+   "E65"
+  ],
+  "models": "7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/149",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_149.jpg"
+ },
+ {
+  "style": "150",
+  "number": 150,
+  "name": "Double spoke 150",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.5J x 19 ET46",
+   "9.0J x 19 ET51"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "E83"
+  ],
+  "models": "X3 (E83)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/150",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_150.jpg"
+ },
+ {
+  "style": "152",
+  "number": 152,
+  "name": "Individual V spoke 152",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.0J x 18 ET20",
+   "8.0J x 18 ET34",
+   "8.0J x 18 ET47",
+   "8.5J x 18 ET37",
+   "8.5J x 18 ET50",
+   "10.0J x 19 ET45",
+   "8.5J x 19 ET14",
+   "9.0J x 19 ET18",
+   "9.0J x 19 ET48",
+   "10.0J x 20 ET24",
+   "9.0J x 20 ET24"
+  ],
+  "inches": [
+   18,
+   19,
+   20
+  ],
+  "cars": [
+   "E46",
+   "E90",
+   "E60",
+   "E63",
+   "E65",
+   "E53",
+   "E85"
+  ],
+  "models": "3 Series (E46), 3 Series (E90), 5 Series (E60, E61), 6 Series (E63/E64), 7 Series (E65, E66), X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/152",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_152.jpg"
+ },
+ {
+  "style": "153",
+  "number": 153,
+  "name": "Star spoke 153",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.5J x 18 ET48"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/153",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_153.jpg"
+ },
+ {
+  "style": "154",
+  "number": 154,
+  "name": "Double spoke 154",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.0J x 16 ET34"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E90"
+  ],
+  "models": "3 Series (E90)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/154",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_154.jpg"
+ },
+ {
+  "style": "155",
+  "number": 155,
+  "name": "Star spoke 155",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 16 ET34"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E90"
+  ],
+  "models": "3 Series (E90)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/155",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_155.jpg"
+ },
+ {
+  "style": "159",
+  "number": 159,
+  "name": "Star spoke 159",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET34"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E90"
+  ],
+  "models": "3 Series (E90)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/159",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1298/images/1391/Download__89629.1794327437.500.750.png?c=2"
+ },
+ {
+  "style": "160",
+  "number": 160,
+  "name": "Radial spoke 160",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "8.0J x 17 ET34"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E90"
+  ],
+  "models": "3 Series (E90)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/160",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_160.jpg"
+ },
+ {
+  "style": "163",
+  "number": 163,
+  "name": "M Cross Spoke (CSL) 163",
+  "spokes": "Cross spoke",
+  "cars": [
+   "E46"
+  ],
+  "bolt": "5x120",
+  "m": true,
+  "round": false,
+  "image": "rim/163",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_163.jpg"
+ },
+ {
+  "style": "164",
+  "number": 164,
+  "name": "Style 164",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/164",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_164.jpg"
+ },
+ {
+  "style": "165",
+  "number": 165,
+  "name": "Star spoke 165",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET24"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E65"
+  ],
+  "models": "7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/165",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_165.jpg"
+ },
+ {
+  "style": "166",
+  "number": 166,
+  "name": "M Double Spoke 166",
+  "spokes": "Double spoke",
+  "cars": [
+   "E60"
+  ],
+  "bolt": "5x120",
+  "m": true,
+  "round": true,
+  "image": "rim/166",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_166.jpg"
+ },
+ {
+  "style": "168",
+  "number": 168,
+  "name": "V-spoke 168",
+  "spokes": "V spoke",
+  "sizes": [
+   "10.5J x 20 ET30",
+   "9.5J x 20 ET45"
+  ],
+  "inches": [
+   20
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/168",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "Hubcap Haven",
+  "source": "https://www.hubcaphaven.com/mm5/graphics/00000001/w59486.jpg"
+ },
+ {
+  "style": "170",
+  "number": 170,
+  "name": "Star spoke 170",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17 ET47"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E46"
+  ],
+  "models": "3 Series (E46)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/170",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_170.jpg"
+ },
+ {
+  "style": "175",
+  "number": 175,
+  "name": "Star spoke 175",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18 ET24"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E65"
+  ],
+  "models": "7 Series (E65, E66)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/175",
+  "caption": "straight front, single OEM rim, cut out",
+  "author": "RTW Wheels",
+  "source": "https://cdn11.bigcommerce.com/s-g41fvcdoz7/products/1286/images/1379/Download__72086.1794327433.500.750.jpg?c=2"
+ },
+ {
+  "style": "177",
+  "number": 177,
+  "name": "Cross spoke 177",
+  "spokes": "Cross spoke",
+  "sizes": [
+   "10.5J x 20 ET30",
+   "9.5J x 20 ET45"
+  ],
+  "inches": [
+   20
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/177",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_177.jpg"
+ },
+ {
+  "style": "179",
+  "number": 179,
+  "name": "Star spoke composite wheel 179",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.5J x 18 ET47",
+   "8.0J x 18 ET49",
+   "8.0J x 19 ET37",
+   "9.0J x 19 ET39"
+  ],
+  "inches": [
+   18,
+   19
+  ],
+  "cars": [
+   "E87",
+   "E90"
+  ],
+  "models": "1 Series (E87), 3 Series (E90)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/179",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_179.jpg"
+ },
+ {
+  "style": "181",
+  "number": 181,
+  "name": "Star spoke 181",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.5J x 18 ET47",
+   "8.0J x 18 ET49"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E87"
+  ],
+  "models": "1 Series (E87)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/181",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_181.jpg"
+ },
+ {
+  "style": "182",
+  "number": 182,
+  "name": "Double spoke 182",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 18 ET47",
+   "8.0J x 18 ET49"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E87"
+  ],
+  "models": "1 Series (E87)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/182",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_182.jpg"
+ },
+ {
+  "style": "183",
+  "number": 183,
+  "name": "Y spoke 183",
+  "spokes": "Y spoke",
+  "sizes": [
+   "8.5J x 18 ET48"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E53"
+  ],
+  "models": "X5 (E53)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/183",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_183.jpg"
+ },
+ {
+  "style": "184",
+  "number": 184,
+  "name": "Style 184",
+  "sizes": [
+   "8.0J x 18 ET14",
+   "8.0J x 18 ET20"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E63",
+   "E60"
+  ],
+  "models": "M6 (E63), 5 Series (E60, E61), 6 Series (E63/E64)",
+  "bolt": "5x120",
+  "m": true,
+  "round": true,
+  "image": "rim/184",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_184.jpg"
+ },
+ {
+  "style": "193",
+  "number": 193,
+  "name": "Style 193",
+  "bolt": "5x120",
+  "m": true,
+  "round": true,
+  "image": "rim/193",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_193.jpg"
+ },
+ {
+  "style": "194",
+  "number": 194,
+  "name": "Style 194",
+  "bolt": "5x120",
+  "m": true,
+  "round": true,
+  "image": "rim/194",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_194.jpg"
+ },
+ {
+  "style": "196",
+  "number": 196,
+  "name": "Radial spoke 196",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "8.0J x 18 ET34",
+   "8.5J x 18 ET37"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E90"
+  ],
+  "models": "3 Series (E90)",
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/196",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_196.jpg"
+ },
+ {
+  "style": "197",
+  "number": 197,
+  "name": "Style 197",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/197",
+  "caption": "catalog photo of one rim, rim cut from tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_197.jpg"
+ },
+ {
+  "style": "200",
+  "number": 200,
+  "name": "Star spoke 200",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2003 to 2008",
+  "cars": [
+   "E85"
+  ],
+  "models": "Z4",
+  "m": false,
+  "round": true,
+  "image": "rim/200",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/171299_01.jpg?v=1790735054"
+ },
+ {
+  "style": "204",
+  "number": 204,
+  "name": "Star spoke 204",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2004 to 2010",
+  "cars": [
+   "E83"
+  ],
+  "models": "X3",
+  "m": false,
+  "round": true,
+  "image": "rim/204",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/150360_01.jpg?v=1760073919"
+ },
+ {
+  "style": "210",
+  "number": 210,
+  "name": "Star spoke 210",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2007 to 2013",
+  "cars": [
+   "E70"
+  ],
+  "models": "X5",
+  "m": false,
+  "round": true,
+  "image": "rim/210",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/143269_01.jpg?v=1748415994"
+ },
+ {
+  "style": "211",
+  "number": 211,
+  "name": "Y spoke 211",
+  "spokes": "Y spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2007 to 2013",
+  "cars": [
+   "E70"
+  ],
+  "models": "X5",
+  "m": false,
+  "round": true,
+  "image": "rim/211",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/products/93537_01.jpg?v=1677018678"
+ },
+ {
+  "style": "212",
+  "number": 212,
+  "name": "Star spoke 212",
+  "spokes": "Star spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2007 to 2014",
+  "cars": [
+   "E70",
+   "E71"
+  ],
+  "models": "X5, X6",
+  "m": false,
+  "round": true,
+  "image": "rim/212",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/157874_01.jpg?v=1788852654"
+ },
+ {
+  "style": "214",
+  "number": 214,
+  "name": "Y spoke 214",
+  "spokes": "Y spoke",
+  "sizes": [
+   "10.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2007 to 2014",
+  "cars": [
+   "E70",
+   "E71"
+  ],
+  "models": "X5, X5M, X6, X6M",
+  "m": false,
+  "round": true,
+  "image": "rim/214",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167944_01.jpg?v=1788667834"
+ },
+ {
+  "style": "223",
+  "number": 223,
+  "name": "V spoke 223",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "10.0J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2007 to 2013",
+  "cars": [
+   "E70"
+  ],
+  "models": "X5",
+  "finish": "chrome (aftermarket plating)",
+  "m": false,
+  "round": true,
+  "image": "rim/223",
+  "caption": "factory wheel from a used-wheel shop, front view, chrome plated",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/168535_01.jpg?v=1788657047"
+ },
+ {
+  "style": "225",
+  "number": 225,
+  "name": "M Double spoke 225",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2007 to 2013",
+  "cars": [
+   "E90"
+  ],
+  "models": "323i, 328i, 335i",
+  "m": true,
+  "round": true,
+  "image": "rim/225",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/133841_01.jpg?v=1733730158"
+ },
+ {
+  "style": "231",
+  "number": 231,
+  "name": "Star spoke 231",
+  "spokes": "V spoke",
+  "sizes": [
+   "10.0J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2006 to 2008",
+  "cars": [
+   "E65"
+  ],
+  "models": "750i, 760i",
+  "m": false,
+  "round": true,
+  "image": "rim/231",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/173356_01.jpg?v=1793887454"
+ },
+ {
+  "style": "232",
+  "number": 232,
+  "name": "Star spoke 232",
+  "spokes": "Star spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2008 to 2014",
+  "cars": [
+   "E71"
+  ],
+  "models": "X6",
+  "m": false,
+  "round": true,
+  "image": "rim/232",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/products/74318_white.jpg?v=1676167114"
+ },
+ {
+  "style": "235",
+  "number": 235,
+  "name": "Multi spoke 235",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2010 to 2017",
+  "cars": [
+   "F07",
+   "F10",
+   "F01"
+  ],
+  "models": "535i, 550i, 740i, 750i, 760i",
+  "m": false,
+  "round": true,
+  "image": "rim/235",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/145991_01.jpg?v=1760176358"
+ },
+ {
+  "style": "236",
+  "number": 236,
+  "name": "double spoke 236",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2011 to 2016",
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "models": "528i, 535i, 550i, 640i, ACTIVEHYBRID 5",
+  "m": false,
+  "round": true,
+  "image": "rim/236",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167390_01.jpg?v=1788679012"
+ },
+ {
+  "style": "245",
+  "number": 245,
+  "name": "double spoke 245",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2006 to 2010",
+  "cars": [
+   "E60"
+  ],
+  "models": "525i, 528i, 530i, 535i, 550i",
+  "finish": "chrome (aftermarket plating)",
+  "m": false,
+  "round": true,
+  "image": "rim/245",
+  "caption": "factory wheel from a used-wheel shop, front view, chrome plated",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/128289_01.jpg?v=1726892735"
+ },
+ {
+  "style": "246",
+  "number": 246,
+  "name": "Star spoke 246",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2006 to 2010",
+  "cars": [
+   "E60"
+  ],
+  "models": "525i, 528i, 535i, 550i",
+  "m": false,
+  "round": true,
+  "image": "rim/246",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/174111_01.jpg?v=1795157990"
+ },
+ {
+  "style": "249",
+  "number": 249,
+  "name": "star spoke 249",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.5J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2006 to 2010",
+  "cars": [
+   "E63"
+  ],
+  "models": "650i",
+  "m": false,
+  "round": true,
+  "image": "rim/249",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/170033_01.jpg?v=1788942866"
+ },
+ {
+  "style": "252",
+  "number": 252,
+  "name": "Radial spoke 252",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.5J x 19",
+   "9.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2010 to 2017",
+  "cars": [
+   "F07",
+   "F10",
+   "F01"
+  ],
+  "models": "535i, 550i, 740i, 750i, 760i",
+  "m": false,
+  "round": true,
+  "image": "rim/252",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/145772_01.jpg?v=1760181729"
+ },
+ {
+  "style": "253",
+  "number": 253,
+  "name": "multi spoke 253",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "10.0J x 20",
+   "8.5J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2010 to 2017",
+  "cars": [
+   "F07",
+   "F10",
+   "F01"
+  ],
+  "models": "535i, 550i, 740i, 750i, 760i",
+  "m": false,
+  "round": true,
+  "image": "rim/253",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/151362_01.jpg?v=1760153415"
+ },
+ {
+  "style": "257",
+  "number": 257,
+  "name": "V spoke 257",
+  "spokes": "Double spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2008 to 2014",
+  "cars": [
+   "E71"
+  ],
+  "models": "X6",
+  "finish": "chrome (aftermarket plating)",
+  "m": false,
+  "round": true,
+  "image": "rim/257",
+  "caption": "factory wheel from a used-wheel shop, front view, chrome plated",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167000_01.jpg?v=1788686389"
+ },
+ {
+  "style": "261",
+  "number": 261,
+  "name": "M Double spoke 261",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2008 to 2013",
+  "cars": [
+   "E82"
+  ],
+  "models": "128i, 135i",
+  "finish": "chrome (aftermarket plating)",
+  "m": true,
+  "round": true,
+  "image": "rim/261",
+  "caption": "factory wheel from a used-wheel shop, front view, chrome plated",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/171466_01.jpg?v=1791519315"
+ },
+ {
+  "style": "262",
+  "number": 262,
+  "name": "star spoke 262",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2008 to 2013",
+  "cars": [
+   "E82"
+  ],
+  "models": "128i, 135i",
+  "m": false,
+  "round": true,
+  "image": "rim/262",
+  "caption": "factory wheel from a used-wheel shop, front view, painted black",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/products/51114_01.jpg?v=1693971126"
+ },
+ {
+  "style": "268",
+  "number": 268,
+  "name": "double spoke 268",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "years": "2007 to 2012",
+  "cars": [
+   "E90"
+  ],
+  "models": "323i, 328i, 335i",
+  "m": false,
+  "round": true,
+  "image": "rim/268",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/143220_01.jpg?v=1748243468"
+ },
+ {
+  "style": "277",
+  "number": 277,
+  "name": "V spoke 277",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2008 to 2010",
+  "cars": [
+   "E60"
+  ],
+  "models": "528i, 535i",
+  "m": false,
+  "round": true,
+  "image": "rim/277",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/171682_01.jpg?v=1791538468"
+ },
+ {
+  "style": "282",
+  "number": 282,
+  "name": "multi spoke 282",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "years": "2008 to 2012",
+  "cars": [
+   "E90"
+  ],
+  "models": "323i, 328i",
+  "m": false,
+  "round": true,
+  "image": "rim/282",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/143221_01.jpg?v=1748243481"
+ },
+ {
+  "style": "286",
+  "number": 286,
+  "name": "V spoke 286",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2008 to 2013",
+  "cars": [
+   "E90"
+  ],
+  "models": "323i, 328i, 335i",
+  "m": false,
+  "round": true,
+  "image": "rim/286",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/145889_01.jpg?v=1760178526"
+ },
+ {
+  "style": "287",
+  "number": 287,
+  "name": "star spoke 287",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2008 to 2013",
+  "cars": [
+   "E90"
+  ],
+  "models": "323i, 328i, 335i",
+  "m": false,
+  "round": true,
+  "image": "rim/287",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/173887_01.jpg?v=1794799232"
+ },
+ {
+  "style": "293",
+  "number": 293,
+  "name": "multi spoke 293",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2009 to 2016",
+  "cars": [
+   "E89"
+  ],
+  "models": "Z4",
+  "m": false,
+  "round": true,
+  "image": "rim/293",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/products/89166_01.jpg?v=1676970718"
+ },
+ {
+  "style": "296",
+  "number": 296,
+  "name": "V spoke 296",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2009 to 2016",
+  "cars": [
+   "E89"
+  ],
+  "models": "Z4",
+  "m": false,
+  "round": true,
+  "image": "rim/296",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/151392_01.jpg?v=1760160931"
+ },
+ {
+  "style": "302",
+  "number": 302,
+  "name": "M V spoke 302",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2010 to 2017",
+  "cars": [
+   "F07",
+   "F10",
+   "F01"
+  ],
+  "models": "535i, 550i, 740i, 750i, 760i",
+  "m": true,
+  "round": true,
+  "image": "rim/302",
+  "caption": "factory wheel from a used-wheel shop, front view, painted black",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/154476_01.jpg?v=1765532428"
+ },
+ {
+  "style": "306",
+  "number": 306,
+  "name": "Streamline 306",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2010 to 2017",
+  "cars": [
+   "F25"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/306",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/158379_01.jpg?v=1788845645"
+ },
+ {
+  "style": "307",
+  "number": 307,
+  "name": "V spoke 307",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2011 to 2018",
+  "cars": [
+   "F25",
+   "F26"
+  ],
+  "models": "X3, X4",
+  "m": false,
+  "round": true,
+  "image": "rim/307",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/119320_01.jpg?v=1711094395"
+ },
+ {
+  "style": "308",
+  "number": 308,
+  "name": "Y spoke 308",
+  "spokes": "Y spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2011 to 2018",
+  "cars": [
+   "F25",
+   "F26"
+  ],
+  "models": "X3, X4",
+  "m": false,
+  "round": true,
+  "image": "rim/308",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/156793_01.jpg?v=1788869425"
+ },
+ {
+  "style": "310",
+  "number": 310,
+  "name": "M Double spoke 310",
+  "spokes": "Double spoke",
+  "sizes": [
+   "10.0J x 20",
+   "10.0J x 21"
+  ],
+  "inches": [
+   20,
+   21
+  ],
+  "years": "2011 to 2019",
+  "cars": [
+   "F25",
+   "F26",
+   "E70",
+   "E71"
+  ],
+  "models": "X3, X4, X5, X5M, X6, X6M",
+  "m": true,
+  "round": true,
+  "image": "rim/310",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/136431_01.jpg?v=1738392741"
+ },
+ {
+  "style": "312",
+  "number": 312,
+  "name": "multi spoke 312",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.5J x 21"
+  ],
+  "inches": [
+   21
+  ],
+  "years": "2010 to 2017",
+  "cars": [
+   "F07",
+   "F10",
+   "F01"
+  ],
+  "models": "535i, 550i, 740i, 750i, 760i",
+  "m": false,
+  "round": true,
+  "image": "rim/312",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/138044_01.jpg?v=1741742346"
+ },
+ {
+  "style": "317",
+  "number": 317,
+  "name": "star spoke 317",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2012 to 2015",
+  "cars": [
+   "E84"
+  ],
+  "models": "X1",
+  "m": false,
+  "round": true,
+  "image": "rim/317",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/145942_01.jpg?v=1760177297"
+ },
+ {
+  "style": "318",
+  "number": 318,
+  "name": "V spoke 318",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2012 to 2015",
+  "cars": [
+   "E84"
+  ],
+  "models": "X1",
+  "m": false,
+  "round": true,
+  "image": "rim/318",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/143427_01.jpg?v=1748588842"
+ },
+ {
+  "style": "322",
+  "number": 322,
+  "name": "Y spoke 322",
+  "spokes": "Y spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2012 to 2015",
+  "cars": [
+   "E84"
+  ],
+  "models": "X1",
+  "m": false,
+  "round": true,
+  "image": "rim/322",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/144599_01.jpg?v=1760207719"
+ },
+ {
+  "style": "327",
+  "number": 327,
+  "name": "Star spoke 327",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2011 to 2019",
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "models": "528i, 535i, 550i, 640i, 650i, ACTIVEHYBRID 5",
+  "m": false,
+  "round": true,
+  "image": "rim/327",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/154769_01.jpg?v=1765959637"
+ },
+ {
+  "style": "328",
+  "number": 328,
+  "name": "V spoke 328",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2011 to 2019",
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "models": "528i, 535i, 550i, 640i, 650i, ACTIVEHYBRID 5",
+  "m": false,
+  "round": true,
+  "image": "rim/328",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/173635_01.jpg?v=1794364902"
+ },
+ {
+  "style": "332",
+  "number": 332,
+  "name": "W spoke 332",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2011 to 2019",
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "models": "528i, 535i, 550i, 640i, 650i",
+  "m": false,
+  "round": true,
+  "image": "rim/332",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/148023_01.jpg?v=1760130592"
+ },
+ {
+  "style": "336",
+  "number": 336,
+  "name": "Y spoke 336",
+  "spokes": "Double spoke",
+  "sizes": [
+   "11.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2011 to 2013",
+  "cars": [
+   "E70",
+   "E71"
+  ],
+  "models": "X5, X5M, X6, X6M",
+  "m": false,
+  "round": true,
+  "image": "rim/336",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/156920_01.jpg?v=1788867896"
+ },
+ {
+  "style": "342",
+  "number": 342,
+  "name": "multi spoke 342",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2008 to 2013",
+  "cars": [
+   "E90"
+  ],
+  "models": "323i, 328i, 335i",
+  "m": false,
+  "round": true,
+  "image": "rim/342",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/134680_01.jpg?v=1735287423"
+ },
+ {
+  "style": "343",
+  "number": 343,
+  "name": "M double spoke 343",
+  "spokes": "Double spoke",
+  "sizes": [
+   "10.5J x 20",
+   "9.0J x 20",
+   "9.5J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2012 to 2019",
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "models": "M5, M6",
+  "m": true,
+  "round": true,
+  "image": "rim/343",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/166444_01.jpg?v=1788698992"
+ },
+ {
+  "style": "351",
+  "number": 351,
+  "name": "M Double spoke 351",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2011 to 2019",
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "models": "528i, 535i, 550i, 640i, 650i",
+  "m": true,
+  "round": true,
+  "image": "rim/351",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/173821_01.jpg?v=1794550080"
+ },
+ {
+  "style": "356",
+  "number": 356,
+  "name": "V spoke 356",
+  "spokes": "Double spoke",
+  "sizes": [
+   "9.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2011 to 2019",
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "models": "528i, 535i, 550i, 640i, 650i",
+  "m": false,
+  "round": true,
+  "image": "rim/356",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/155343_01.jpg?v=1766643616"
+ },
+ {
+  "style": "360",
+  "number": 360,
+  "name": "V spoke 360",
+  "sizes": [
+   "7.0J x 16"
+  ],
+  "inches": [
+   16
+  ],
+  "years": "2008 to 2012",
+  "cars": [
+   "E90"
+  ],
+  "models": "323i, 328i",
+  "m": false,
+  "round": true,
+  "image": "rim/360",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/141451_01.jpg?v=1745910208"
+ },
+ {
+  "style": "361",
+  "number": 361,
+  "name": "double spoke 361",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2012 to 2019",
+  "cars": [
+   "F30"
+  ],
+  "models": "320i, 328i, 330e, 330i, 335i",
+  "m": false,
+  "round": true,
+  "image": "rim/361",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/123813_01.jpg?v=1717057904"
+ },
+ {
+  "style": "371",
+  "number": 371,
+  "name": "star spoke 371",
+  "spokes": "Star spoke",
+  "sizes": [
+   "7.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2008 to 2013",
+  "cars": [
+   "E82"
+  ],
+  "models": "128i, 135i",
+  "m": false,
+  "round": true,
+  "image": "rim/371",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/151086_01.jpg?v=1759849571"
+ },
+ {
+  "style": "392",
+  "number": 392,
+  "name": "double spoke 392",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2012 to 2019",
+  "cars": [
+   "F30",
+   "F32"
+  ],
+  "models": "320i, 328i, 330e, 330i, 335i, 340i, 428i",
+  "m": false,
+  "round": true,
+  "image": "rim/392",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/172315_01.jpg?v=1792381766"
+ },
+ {
+  "style": "393",
+  "number": 393,
+  "name": "double spoke 393",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2012 to 2019",
+  "cars": [
+   "F30",
+   "F32"
+  ],
+  "models": "320i, 328i, 330e, 330i, 335i, 340i, 428i",
+  "m": false,
+  "round": true,
+  "image": "rim/393",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/166713_01.jpg?v=1788692727"
+ },
+ {
+  "style": "395",
+  "number": 395,
+  "name": "multi spoke 395",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2012 to 2019",
+  "cars": [
+   "F30"
+  ],
+  "models": "320i, 328i, 330e, 330i, 335i, 340i",
+  "m": false,
+  "round": true,
+  "image": "rim/395",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/148825_01.jpg?v=1760111857"
+ },
+ {
+  "style": "396",
+  "number": 396,
+  "name": "star spoke 396",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2012 to 2019",
+  "cars": [
+   "F30"
+  ],
+  "models": "320i, 328i, 330i, 335i",
+  "m": false,
+  "round": true,
+  "image": "rim/396",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/161485_01.jpg?v=1788796501"
+ },
+ {
+  "style": "398",
+  "number": 398,
+  "name": "V spoke 398",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2012 to 2019",
+  "cars": [
+   "F30",
+   "F32"
+  ],
+  "models": "320i, 328i, 330i, 335i, 340i, 428i",
+  "m": false,
+  "round": true,
+  "image": "rim/398",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/172289_01.jpg?v=1792140863"
+ },
+ {
+  "style": "400",
+  "number": 400,
+  "name": "M double spoke 400",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18",
+   "8.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2012 to 2020",
+  "cars": [
+   "F30"
+  ],
+  "models": "320i, 328i, 330e, 330i, 335i, 340i",
+  "m": true,
+  "round": true,
+  "image": "rim/400",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167600_01.jpg?v=1788675416"
+ },
+ {
+  "style": "403",
+  "number": 403,
+  "name": "M Star spoke 403",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2012 to 2019",
+  "cars": [
+   "F30"
+  ],
+  "models": "320i, 328i, 330e, 330i, 335i",
+  "m": true,
+  "round": true,
+  "image": "rim/403",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/168416_01.jpg?v=1788659151"
+ },
+ {
+  "style": "405",
+  "number": 405,
+  "name": "multi spoke 405",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "7.5J x 19",
+   "8.0J x 19",
+   "8.0J x 20",
+   "8.5J x 20"
+  ],
+  "inches": [
+   19,
+   20
+  ],
+  "years": "2012 to 2020",
+  "cars": [
+   "F30",
+   "F22"
+  ],
+  "models": "320i, 328i, 330e, 330i, 228i, 230i",
+  "m": false,
+  "round": true,
+  "image": "rim/405",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167058_01.jpg?v=1788685487"
+ },
+ {
+  "style": "409",
+  "number": 409,
+  "name": "V spoke 409",
+  "spokes": "V spoke",
+  "sizes": [
+   "9.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2012 to 2019",
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "models": "M5, M6",
+  "m": false,
+  "round": true,
+  "image": "rim/409",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167093_01.jpg?v=1788684580"
+ },
+ {
+  "style": "413",
+  "number": 413,
+  "name": "multi spoke 413",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2014 to 2019",
+  "cars": [
+   "F30"
+  ],
+  "models": "320i, 328i, 330e, 330i, 335i, 340i",
+  "m": false,
+  "round": true,
+  "image": "rim/413",
+  "caption": "factory wheel from a used-wheel shop, front view, painted black",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167024_01.jpg?v=1788686192"
+ },
+ {
+  "style": "421",
+  "number": 421,
+  "name": "double spoke 421",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2012 to 2015",
+  "cars": [
+   "E84"
+  ],
+  "models": "X1",
+  "m": false,
+  "round": true,
+  "image": "rim/421",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/122060_01.jpg?v=1715053638"
+ },
+ {
+  "style": "425",
+  "number": 425,
+  "name": "double spoke 425",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2010 to 2019",
+  "cars": [
+   "F07",
+   "F10",
+   "E63",
+   "F01"
+  ],
+  "models": "535i, 550i, 640i, 650i, 740i",
+  "m": false,
+  "round": true,
+  "image": "rim/425",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/144104_01.jpg?v=1749309108"
+ },
+ {
+  "style": "427",
+  "number": 427,
+  "name": "turbine 427",
+  "spokes": "Turbine",
+  "sizes": [
+   "5.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2014 to 2019",
+  "cars": [
+   "I01"
+  ],
+  "models": "i3",
+  "m": false,
+  "round": true,
+  "image": "rim/427",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/95333_01.jpg?v=1758171696"
+ },
+ {
+  "style": "437",
+  "number": 437,
+  "name": "M double spoke 437M",
+  "spokes": "Double spoke",
+  "sizes": [
+   "9.0J x 19 ET29",
+   "10.0J x 19 ET40"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "F30",
+   "F32",
+   "F22"
+  ],
+  "models": "M2, M3, M4",
+  "m": true,
+  "round": true,
+  "image": "rim/437",
+  "caption": "new genuine wheel, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0280/7568/8011/files/Genuine-BMW-437M-Alloy-Wheels-Diamond-Cut.jpg?v=1733830006"
+ },
+ {
+  "style": "442",
+  "number": 442,
+  "name": "M double spoke 442",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 19",
+   "8.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2014 to 2019",
+  "cars": [
+   "F30"
+  ],
+  "models": "320i, 328i, 330e, 330i, 335i",
+  "m": true,
+  "round": true,
+  "image": "rim/442",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/156400_01.jpg?v=1788875186"
+ },
+ {
+  "style": "446",
+  "number": 446,
+  "name": "double spoke 446",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2014 to 2018",
+  "cars": [
+   "F15"
+  ],
+  "models": "X5",
+  "m": false,
+  "round": true,
+  "image": "rim/446",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/156625_01.jpg?v=1788871876"
+ },
+ {
+  "style": "449",
+  "number": 449,
+  "name": "Y spoke 449",
+  "spokes": "Y spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2014 to 2018",
+  "cars": [
+   "F15"
+  ],
+  "models": "X5",
+  "m": false,
+  "round": true,
+  "image": "rim/449",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/119274_01.jpg?v=1711086488"
+ },
+ {
+  "style": "450",
+  "number": 450,
+  "name": "V spoke 450",
+  "spokes": "V spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2014 to 2018",
+  "cars": [
+   "F15"
+  ],
+  "models": "X5",
+  "m": false,
+  "round": true,
+  "image": "rim/450",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/148873_01.jpg?v=1760110643"
+ },
+ {
+  "style": "451",
+  "number": 451,
+  "name": "Y spoke 451",
+  "spokes": "Y spoke",
+  "sizes": [
+   "10.0J x 20",
+   "11.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2014 to 2019",
+  "cars": [
+   "F15",
+   "E71"
+  ],
+  "models": "X5, X6",
+  "m": false,
+  "round": true,
+  "image": "rim/451",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/150645_01.jpg?v=1759859141"
+ },
+ {
+  "style": "464",
+  "number": 464,
+  "name": "V spoke 464",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.5J x 20",
+   "9.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2011 to 2019",
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "models": "528i, 535i, 550i, 640i, 650i",
+  "m": false,
+  "round": true,
+  "image": "rim/464",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/products/112385_01.jpg?v=1700117085"
+ },
+ {
+  "style": "467",
+  "number": 467,
+  "name": "M double spoke 467",
+  "spokes": "Double spoke",
+  "sizes": [
+   "10.0J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2014 to 2018",
+  "cars": [
+   "F15"
+  ],
+  "models": "X5",
+  "m": true,
+  "round": true,
+  "image": "rim/467",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/137065_01.jpg?v=1739342503"
+ },
+ {
+  "style": "469",
+  "number": 469,
+  "name": "M double spoke 469",
+  "spokes": "Double spoke",
+  "sizes": [
+   "11.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2014 to 2019",
+  "cars": [
+   "F15",
+   "E71"
+  ],
+  "models": "X5, X6",
+  "m": true,
+  "round": true,
+  "image": "rim/469",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/138408_01.jpg?v=1741745602"
+ },
+ {
+  "style": "491",
+  "number": 491,
+  "name": "multi spoke 491",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "11.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2014 to 2019",
+  "cars": [
+   "F15",
+   "E71"
+  ],
+  "models": "X5, X6",
+  "m": false,
+  "round": true,
+  "image": "rim/491",
+  "caption": "factory wheel from a used-wheel shop, front view, painted black",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/151503_01.jpg?v=1760497213"
+ },
+ {
+  "style": "511",
+  "number": 511,
+  "name": "Y spoke 511",
+  "spokes": "Y spoke",
+  "sizes": [
+   "8.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2016 to 2023",
+  "cars": [
+   "F48",
+   "F39"
+  ],
+  "models": "X1, X2",
+  "m": false,
+  "round": true,
+  "image": "rim/511",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/174549_01.jpg?v=1796699951"
+ },
+ {
+  "style": "566",
+  "number": 566,
+  "name": "Y spoke 566",
+  "spokes": "Y spoke",
+  "sizes": [
+   "7.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2016 to 2023",
+  "cars": [
+   "F48",
+   "F39"
+  ],
+  "models": "X1, X2",
+  "m": false,
+  "round": true,
+  "image": "rim/566",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/175178_01.jpg?v=1798172823"
+ },
+ {
+  "style": "569",
+  "number": 569,
+  "name": "Y spoke 569",
+  "spokes": "Y spoke",
+  "sizes": [
+   "7.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2016 to 2020",
+  "cars": [
+   "F48",
+   "F39"
+  ],
+  "models": "X1, X2",
+  "m": false,
+  "round": true,
+  "image": "rim/569",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167081_01.jpg?v=1788684882"
+ },
+ {
+  "style": "594",
+  "number": 594,
+  "name": "V spoke 594",
+  "spokes": "V spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2015 to 2019",
+  "cars": [
+   "F16"
+  ],
+  "models": "X6",
+  "m": false,
+  "round": true,
+  "image": "rim/594",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/133906_01.jpg?v=1733731466"
+ },
+ {
+  "style": "595",
+  "number": 595,
+  "name": "V spoke 595",
+  "spokes": "V spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2015 to 2019",
+  "cars": [
+   "F16"
+  ],
+  "models": "X6",
+  "m": false,
+  "round": true,
+  "image": "rim/595",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/products/113982_01.jpg?v=1702537859"
+ },
+ {
+  "style": "605",
+  "number": 605,
+  "name": "double spoke 605",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2015 to 2018",
+  "cars": [
+   "F25",
+   "F26"
+  ],
+  "models": "X3, X4",
+  "m": false,
+  "round": true,
+  "image": "rim/605",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/132656_01.jpg?v=1730968131"
+ },
+ {
+  "style": "608",
+  "number": 608,
+  "name": "Y spoke 608",
+  "spokes": "Y spoke",
+  "sizes": [
+   "8.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2015 to 2018",
+  "cars": [
+   "F25",
+   "F26"
+  ],
+  "models": "X3, X4",
+  "m": false,
+  "round": true,
+  "image": "rim/608",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/164262_01.jpg?v=1788740654"
+ },
+ {
+  "style": "620",
+  "number": 620,
+  "name": "multi spoke 620",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2018 to 2022",
+  "cars": [
+   "G32",
+   "G11"
+  ],
+  "models": "640i, 740e, 740i, 745e, 750i",
+  "m": false,
+  "round": true,
+  "image": "rim/620",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/150664_01.jpg?v=1759858245"
+ },
+ {
+  "style": "623",
+  "number": 623,
+  "name": "M double spoke 623",
+  "spokes": "Double spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2015 to 2019",
+  "cars": [
+   "F16"
+  ],
+  "models": "X6",
+  "m": true,
+  "round": true,
+  "image": "rim/623",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/140968_01.jpg?v=1745301733"
+ },
+ {
+  "style": "624",
+  "number": 624,
+  "name": "M multi spoke 624",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.0J x 20",
+   "8.5J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2015 to 2019",
+  "cars": [
+   "F30",
+   "F32"
+  ],
+  "models": "320i, 328i, 330e, 330i, 340i, 428i",
+  "m": true,
+  "round": true,
+  "image": "rim/624",
+  "caption": "factory wheel from a used-wheel shop, front view, painted black",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/148047_01.jpg?v=1760130032"
+ },
+ {
+  "style": "630",
+  "number": 630,
+  "name": "double spoke 630",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "G11"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/630",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167050_01.jpg?v=1788762608"
+ },
+ {
+  "style": "634",
+  "number": 634,
+  "name": "multi spoke 634",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2018 to 2020",
+  "cars": [
+   "G30"
+  ],
+  "models": "530e, 530i, 540i",
+  "m": false,
+  "round": true,
+  "image": "rim/634",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167054_01.jpg?v=1788685544"
+ },
+ {
+  "style": "635",
+  "number": 635,
+  "name": "multi spoke 635",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2018 to 2020",
+  "cars": [
+   "G30"
+  ],
+  "models": "530e, 530i, 540i",
+  "m": false,
+  "round": true,
+  "image": "rim/635",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/172343_01.jpg?v=1792416867"
+ },
+ {
+  "style": "636",
+  "number": 636,
+  "name": "multi spoke 636",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.0J x 20",
+   "9.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "years": "2018 to 2020",
+  "cars": [
+   "G30"
+  ],
+  "models": "530e, 530i, 540i",
+  "m": false,
+  "round": true,
+  "image": "rim/636",
+  "caption": "factory wheel from a used-wheel shop, front view, painted black",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/130140_01.jpg?v=1727247402"
+ },
+ {
+  "style": "642",
+  "number": 642,
+  "name": "V spoke 642",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2018 to 2022",
+  "cars": [
+   "G32",
+   "G11",
+   "G15"
+  ],
+  "models": "640i, 740e, 740i, 745e, 750i, 840i",
+  "m": false,
+  "round": true,
+  "image": "rim/642",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/154488_01.jpg?v=1765546249"
+ },
+ {
+  "style": "660",
+  "number": 660,
+  "name": "double spoke 660",
+  "spokes": "Double spoke",
+  "years": "2016 to 2019",
+  "cars": [
+   "F30"
+  ],
+  "models": "320i, 328i, 330e, 330i, 340i",
+  "m": false,
+  "round": true,
+  "image": "rim/660",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/167811_01.jpg?v=1788670868"
+ },
+ {
+  "style": "666",
+  "number": 666,
+  "name": "M double spoke 666M",
+  "spokes": "Multi spoke",
+  "inches": [
+   20
+  ],
+  "cars": [
+   "F30",
+   "F32",
+   "F22"
+  ],
+  "models": "M2, M3, M4",
+  "m": true,
+  "round": true,
+  "image": "rim/666",
+  "caption": "new genuine wheel, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0280/7568/8011/files/Genuine-BMW-666M-Alloy-Wheels-Ferric-Grey.jpg?v=1733830004"
+ },
+ {
+  "style": "688",
+  "number": 688,
+  "name": "double spoke 688",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2018 to 2021",
+  "cars": [
+   "G01",
+   "F26"
+  ],
+  "models": "X3, X4",
+  "m": false,
+  "round": true,
+  "image": "rim/688",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/122647_01.jpg?v=1715658268"
+ },
+ {
+  "style": "692",
+  "number": 692,
+  "name": "double spoke 692",
+  "spokes": "Double spoke",
+  "sizes": [
+   "7.5J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2018 to 2020",
+  "cars": [
+   "G01",
+   "F26"
+  ],
+  "models": "X3, X4",
+  "m": false,
+  "round": true,
+  "image": "rim/692",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/products/116753_01.jpg?v=1707038839"
+ },
+ {
+  "style": "734",
+  "number": 734,
+  "name": "V spoke 734",
+  "spokes": "V spoke",
+  "sizes": [
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "years": "2019 to 2023",
+  "cars": [
+   "G05",
+   "F16"
+  ],
+  "models": "X5, X6",
+  "m": false,
+  "round": true,
+  "image": "rim/734",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/158115_01.jpg?v=1788849328"
+ },
+ {
+  "style": "752",
+  "number": 752,
+  "name": "Y spoke 752",
+  "spokes": "Y spoke",
+  "sizes": [
+   "9.5J x 21"
+  ],
+  "inches": [
+   21
+  ],
+  "years": "2019 to 2026",
+  "cars": [
+   "G07"
+  ],
+  "models": "X7",
+  "m": false,
+  "round": true,
+  "image": "rim/752",
+  "caption": "factory wheel from a used-wheel shop, front view, painted black",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/161844_01.jpg?v=1788791480"
+ },
+ {
+  "style": "763",
+  "number": 763,
+  "name": "M Y spoke 763M",
+  "sizes": [
+   "10.0J x 20",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19,
+   20
+  ],
+  "cars": [
+   "F30",
+   "F32",
+   "F22"
+  ],
+  "models": "M2, M3, M4",
+  "m": true,
+  "round": true,
+  "image": "rim/763",
+  "caption": "new genuine wheel, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0280/7568/8011/files/Genuine-BMW-763M-Alloy-Wheels-Matt-Black.jpg?v=1733830002"
+ },
+ {
+  "style": "776",
+  "number": 776,
+  "name": "Y spoke 776",
+  "spokes": "Y spoke",
+  "sizes": [
+   "7.5J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "years": "2019 to 2020",
+  "cars": [
+   "G20"
+  ],
+  "models": "330i",
+  "m": false,
+  "round": true,
+  "image": "rim/776",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/140163_01.jpg?v=1745295062"
+ },
+ {
+  "style": "788",
+  "number": 788,
+  "name": "M double spoke 788M",
+  "spokes": "Multi spoke",
+  "inches": [
+   19
+  ],
+  "cars": [
+   "F30",
+   "F32",
+   "F22"
+  ],
+  "models": "M2, M3, M4",
+  "m": true,
+  "round": true,
+  "image": "rim/788",
+  "caption": "new genuine wheel, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0280/7568/8011/files/Genuine-BMW-788M-Alloy-Wheels-Diamond-Cut.jpg?v=1733829970"
+ },
+ {
+  "style": "825",
+  "number": 825,
+  "name": "M double spoke 825M",
+  "spokes": "Double spoke",
+  "cars": [
+   "G20",
+   "G22"
+  ],
+  "models": "M3, M4",
+  "m": true,
+  "round": true,
+  "image": "rim/825",
+  "caption": "new genuine wheel, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0280/7568/8011/files/Genuine-BMW-MPerformance-825M-Silver-Alloy-Wheels.jpg?v=1733830069"
+ },
+ {
+  "style": "826",
+  "number": 826,
+  "name": "M double spoke 826M",
+  "spokes": "Double spoke",
+  "inches": [
+   19,
+   20
+  ],
+  "cars": [
+   "G20",
+   "G22",
+   "G42"
+  ],
+  "models": "M2, M3, M4",
+  "m": true,
+  "round": true,
+  "image": "rim/826",
+  "caption": "new genuine wheel, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0280/7568/8011/files/Genuine-BMW-826M-Alloy-Wheels-Diamond-Cut.jpg?v=1733830013"
+ },
+ {
+  "style": "829",
+  "number": 829,
+  "name": "M double spoke 829M",
+  "spokes": "Double spoke",
+  "cars": [
+   "G20",
+   "G22",
+   "G42"
+  ],
+  "models": "M2, M3, M4",
+  "m": true,
+  "round": true,
+  "image": "rim/829",
+  "caption": "new genuine wheel, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0280/7568/8011/files/Genuine-BMW-829M-Alloy-Wheels-Matt-Black.jpg?v=1733830010"
+ },
+ {
+  "style": "853",
+  "number": 853,
+  "name": "double spoke 853",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "years": "2022 to 2026",
+  "cars": [
+   "G22"
+  ],
+  "models": "430i",
+  "m": false,
+  "round": true,
+  "image": "rim/853",
+  "caption": "factory wheel from a used-wheel shop, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0557/2096/8324/files/171746_01.jpg?v=1791552855"
+ },
+ {
+  "style": "930",
+  "number": 930,
+  "name": "M double spoke 930M",
+  "spokes": "Double spoke",
+  "cars": [
+   "G20",
+   "G22",
+   "G42"
+  ],
+  "models": "M2, M3, M4",
+  "m": true,
+  "round": true,
+  "image": "rim/930",
+  "caption": "new genuine wheel, front view",
+  "source": "https://cdn.shopify.com/s/files/1/0280/7568/8011/files/Genuine-BMW-930M-Alloy-Wheels-Diamond-Cut.jpg?v=1733830011"
+ },
+ {
+  "style": "237",
+  "number": 237,
+  "name": "radial spoke 237",
+  "spokes": "Radial spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/237",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf",
+  "years": "2010 to 2013",
+  "bolt": "5x120"
+ },
+ {
+  "style": "330",
+  "number": 330,
+  "name": "star spoke 330",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18",
+   "9.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/330",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf",
+  "years": "2010 to 2013"
+ },
+ {
+  "style": "349",
+  "number": 349,
+  "name": "BMW Individual V spoke 349 I",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.5J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/349",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf",
+  "years": "2010 to 2017"
+ },
+ {
+  "style": "350",
+  "number": 350,
+  "name": "M double spoke 350 M",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18",
+   "9.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": true,
+  "round": true,
+  "image": "rim/350",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2013.pdf",
+  "years": "2010 to 2017"
+ },
+ {
+  "style": "364",
+  "number": 364,
+  "name": "Streamline 364",
+  "spokes": "Streamline",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/364",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf",
+  "years": "2013 to 2017"
+ },
+ {
+  "style": "365",
+  "number": 365,
+  "name": "star spoke 365",
+  "spokes": "Star spoke",
+  "sizes": [
+   "8.0J x 18",
+   "9.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "F10",
+   "F12"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/365",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf",
+  "years": "2013 to 2017"
+ },
+ {
+  "style": "366",
+  "number": 366,
+  "name": "V spoke 366",
+  "spokes": "V spoke",
+  "sizes": [
+   "8.5J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/366",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf",
+  "years": "2013 to 2017"
+ },
+ {
+  "style": "452",
+  "number": 452,
+  "name": "turbine 452",
+  "spokes": "Turbine",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/452",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf",
+  "years": "2013 to 2017"
+ },
+ {
+  "style": "453",
+  "number": 453,
+  "name": "turbine 453",
+  "spokes": "Turbine",
+  "sizes": [
+   "8.5J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/453",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf",
+  "years": "2013 to 2017"
+ },
+ {
+  "style": "454",
+  "number": 454,
+  "name": "multi spoke 454",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/454",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf",
+  "years": "2013 to 2017"
+ },
+ {
+  "style": "455",
+  "number": 455,
+  "name": "multi spoke 455",
+  "spokes": "Multi spoke",
+  "sizes": [
+   "8.5J x 19",
+   "9.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": false,
+  "round": true,
+  "image": "rim/455",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf",
+  "years": "2013 to 2017"
+ },
+ {
+  "style": "613",
+  "number": 613,
+  "name": "M double spoke 613 M",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18",
+   "9.0J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": true,
+  "round": true,
+  "image": "rim/613",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%205Series_2015.pdf"
+ },
+ {
+  "style": "345",
+  "number": 345,
+  "name": "M double spoke 345 M",
+  "spokes": "Double spoke",
+  "sizes": [
+   "9.0J x 19",
+   "10.0J x 19"
+  ],
+  "inches": [
+   19
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": true,
+  "round": true,
+  "image": "rim/345",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf"
+ },
+ {
+  "style": "601",
+  "number": 601,
+  "name": "M double spoke 601 M",
+  "spokes": "Double spoke",
+  "sizes": [
+   "9.0J x 20",
+   "10.0J x 20"
+  ],
+  "inches": [
+   20
+  ],
+  "cars": [
+   "F10"
+  ],
+  "m": true,
+  "round": true,
+  "image": "rim/601",
+  "caption": "wheel from a BMW US brochure, front view",
+  "source": "http://www.auto-brochures.com/makes/BMW/5%20Series/BMW_US%20M5_2015.pdf"
+ },
+ {
+  "style": "8",
+  "number": 8,
+  "name": "Cross spoke 8",
+  "spokes": "Cross spoke",
+  "sizes": [
+   "7.5J x 16 ET15"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E31"
+  ],
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/8",
+  "caption": "catalogue photo of one rim",
+  "author": "BMW OEM Wheel Styles",
+  "source": "https://bmwoemwheelstyles.com/bmw-oem-wheel-style-8/"
+ },
+ {
+  "style": "9",
+  "number": 9,
+  "name": "Turbine 9",
+  "spokes": "Turbine",
+  "sizes": [
+   "7.5J x 16 ET15"
+  ],
+  "inches": [
+   16
+  ],
+  "cars": [
+   "E31"
+  ],
+  "bolt": "5x120",
+  "m": false,
+  "round": false,
+  "image": "rim/9",
+  "caption": "catalogue photo of one rim",
+  "author": "BMW OEM Wheel Styles",
+  "source": "https://bmwoemwheelstyles.com/bmw-oem-wheel-style-9/"
+ },
+ {
+  "style": "21",
+  "number": 21,
+  "name": "M System II",
+  "spokes": "Spoke",
+  "sizes": [
+   "8.0J x 17 ET10",
+   "9.0J x 17 ET19",
+   "8.0J x 17 ET20",
+   "9.0J x 17 ET22",
+   "9.0J x 17 ET26"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E31",
+   "E32",
+   "E34"
+  ],
+  "bolt": "5x120",
+  "m": true,
+  "round": false,
+  "image": "rim/21",
+  "caption": "front-on photo of one M System II wheel on an 850CSi, rim cut from tyre",
+  "author": "RM Sotheby's",
+  "source": "https://rmsothebys.com/auctions/am19/lots/r0022-1994-bmw-850csi/"
+ },
+ {
+  "style": "65",
+  "number": 65,
+  "name": "M Parallel spoke II 65",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 18",
+   "9.5J x 18"
+  ],
+  "inches": [
+   18
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "M5 (E39)",
+  "bolt": "5x120",
+  "maker": "BMW M",
+  "m": true,
+  "round": true,
+  "image": "rim/65",
+  "caption": "straight front view on an M5, cut from the tyre",
+  "author": "RM Sotheby's",
+  "source": "https://rmsothebys.com/auctions/0620/lots/r0071-2000-bmw-m5/"
+ },
+ {
+  "style": "66",
+  "number": 66,
+  "name": "M Parallel spoke 66",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 17",
+   "9.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E39"
+  ],
+  "models": "5 Series (E39)",
+  "bolt": "5x120",
+  "maker": "BMW M",
+  "m": true,
+  "round": true,
+  "image": "rim/66",
+  "caption": "catalog photo of one rim, turned to face front and cut from the tyre",
+  "author": "xoutpost wheel gallery (X5world)",
+  "source": "https://www.xoutpost.com/wheels/style/style_066.htm"
+ },
+ {
+  "style": "71",
+  "number": 71,
+  "name": "Double spoke composite wheel 71",
+  "spokes": "Double spoke",
+  "sizes": [
+   "8.0J x 17"
+  ],
+  "inches": [
+   17
+  ],
+  "cars": [
+   "E36",
+   "E39",
+   "Z3"
+  ],
+  "models": "3 Series (E36), Z3, 5 Series (E39)",
+  "bolt": "5x120",
+  "m": false,
+  "round": true,
+  "image": "rim/71",
+  "caption": "straight front view on the car, cut from the tyre",
+  "author": "BMW brochure, 2003",
+  "source": "https://archive.org/details/bmw-5-series-e39-car-brochure-2003"
+ }
+]

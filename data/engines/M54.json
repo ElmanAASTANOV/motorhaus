@@ -1,0 +1,647 @@
+{
+ "key": "M54",
+ "code": "M54",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2000 to 2006",
+ "year": 2000,
+ "size": "2.2 to 3.0 L",
+ "story": "The update of the M52, with up to three litres, a fully electronic throttle and freer breathing. It powered most six-cylinder BMWs of the early 2000s.",
+ "m": false,
+ "photo": {
+  "image": "engine/M54",
+  "caption": "M54B25 in an engine bay",
+  "author": "Aconcagua (talk) (CC BY-SA 3.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M54B25_002.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium with iron liners"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Port injection, Siemens MS43, two-stage intake"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "10.2 to 10.8 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "6500 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "About 121 to 125 kg without ancillaries"
+  }
+ ],
+ "known_for": [
+  "The 3.0 litre M54 borrowed its crankshaft from the US M3 engine.",
+  "The M54 had no technical update during its whole run.",
+  "Ward's 10 Best Engines 2001 to 2003"
+ ],
+ "before": "M52",
+ "after": "N52",
+ "doubts": [
+  "Rod length for the 2.2 and 2.5: sources give 140 or 145 mm, so it is not used for them.",
+  "M54B22 compression 10.8 (English) or 10.7 (German).",
+  "Oil amount and faults come from parts sellers and capacity lists, not from BMW.",
+  "M54B22 compression: 10.8 (English) or 10.7 (German).",
+  "Coolant change interval: no BMW figure found.",
+  "Tensioner side and guide count worked out from the engine family.",
+  "Flat crown worked out from photos.",
+  "M54 uses the same piston family with a shorter skirt (BMW paper).",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_M54",
+  "https://en.wikipedia.org/wiki/BMW_M54",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/03_M54%20Engine.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://5150autosport.com/products/manley-connecting-rod-set-bmw-m54",
+  "https://www.eatsleepboost.lt/tech-info/bmw-tech-info/bmw-engine-bore-stroke-and-rod-lengths/",
+  "https://workshop-manuals.com/bmw/3_series_e46/325i_m54_tour/3_technical_data/11__engine_(m54)/0__engine_general/1_td__engine_in_general_m54_b_30/",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e46/320ci_m54_conver/3_technical_data/17__cooling_system_(m54)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e46_m52tu_m54/",
+  "https://workshop-manuals.com/bmw/x_series_e53/x5_3.0i_m54_offrd/3_technical_data/17__cooling_system_(m54)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e53___m54/",
+  "https://workshop-manuals.com/bmw/z_series_e85/z4_2.5i_m54_roadst/3_technical_data/17__cooling_system_(m54)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e65___n62___b36/",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://workshop-manuals.com/bmw/3_series_e36/z3_m54_roadst/3_technical_data/11__engine_(m54)/53__thermostat_and_connections/1_td__thermostat_and_connections_m54/",
+  "https://workshop-manuals.com/bmw/3_series_e46/320ci_m54_conver/3_technical_data/17__cooling_system_(m54)/0__coolant_checking_cooling_system/2_td__radiator_and_mounting_parts_m52tu_m54/",
+  "https://catatwo.github.io/e46vault/problems/expansion-tank/",
+  "https://catatwo.github.io/e46vault/problems/water-pump/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST046%20E60%20Complete%20Vehicle/02_E60%20Engines.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST045%20Z4%20Complete%20Vehicle/03_E85%20M54%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 89.6,
+   "rod": 135.0,
+   "bore_spacing": 91.0,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_lift": 9.7,
+   "timing_drive": "single chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "exhaust-then-intake",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 1
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "cat": {
+     "at": "near",
+     "bricks": 2,
+     "stuff": "metal"
+    },
+    "probes": "both",
+    "flange_t": 12,
+    "axis": [
+     1.02,
+     -0.58,
+     0.26
+    ],
+    "start": [
+     20,
+     -80,
+     49
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the M54B30: bore 84 mm, stroke 89.6 mm, rod 135 mm. Not known, so worked out: valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Aluminium with iron liners",
+   "text": "Aluminium crankcase with cast iron liners. Block and head match the M52TU and many parts swap between them.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinder spacing",
+     "v": "91 mm"
+    },
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "497 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium",
+   "text": "Aluminium head with two camshafts and four valves per cylinder.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.2 to 1"
+    }
+   ]
+  },
+  {
+   "id": "headgasket",
+   "name": "Head gasket",
+   "text": "Seals gas, oil and coolant between block and head.",
+   "shows": "block",
+   "image": "engine-part/M54-headgasket",
+   "caption": "New replacement head gasket (Athena, not BMW stock). Shop title: Head gasket Athena (Fire Ring) for BMW (M54) 1,5mm",
+   "author": "xtune.eu product photo",
+   "source": "https://xtune.eu/en/3788-head-gasket-athena-fire-ring-for-bmw-m54-15mm-ath-330022r.html"
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "The 3.0 takes its crankshaft from the S52B32 of the US M3. The 2.5 keeps the M52TU crank.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "89.6 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Thin shell bearings carry the crankshaft and rods on an oil film.",
+   "shows": "crank"
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "The 3.0 uses a 135 mm rod.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length 3 litre",
+     "v": "135 mm"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Shorter skirt than the M52TU, with a graphite coating against friction.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "Compression",
+     "v": "10.2 to 1"
+    },
+    {
+     "k": "Travel",
+     "v": "89.6 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "19.4 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Skirt",
+     "v": "short, graphite coated"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Changed from the M52TU to lower friction.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "The 3.0 got a new intake cam with more lift and new valve springs to match.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Lift 3 litre",
+     "v": "9.7 mm"
+    },
+    {
+     "k": "Valve control",
+     "v": "Double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "springs",
+   "name": "Valve springs",
+   "text": "New springs on the 3.0 to cope with the higher cam lift.",
+   "shows": "valves"
+  },
+  {
+   "id": "timing",
+   "name": "Timing chains",
+   "text": "A single chain runs from the crankshaft to the exhaust cam. A short second chain goes on to the intake cam. A hydraulic tensioner on the exhaust side keeps the long chain tight, with a plain guide rail on the intake side.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two single row chains"
+    },
+    {
+     "k": "Long chain",
+     "v": "crank to exhaust cam"
+    },
+    {
+     "k": "Short chain",
+     "v": "exhaust cam to intake cam"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt",
+   "facts": [
+    {
+     "k": "Ribs",
+     "v": "6 on the long belt; 5 on the belt for the air conditioning, 4 in the E60"
+    }
+   ]
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "vanos",
+   "name": "Double VANOS",
+   "text": "Oil pressure turns both camshafts without steps within their limits. Two solenoid valves and two cam sensors control it.",
+   "shows": "chain"
+  },
+  {
+   "id": "intake",
+   "name": "Intake manifold",
+   "text": "Plastic manifold with two lengths (DISA). Its tubes are 20 mm shorter than on the M52TU for the 3.0, 10 mm for the 2.5, and a little wider.",
+   "shows": "valves"
+  },
+  {
+   "id": "throttles",
+   "name": "Throttle",
+   "text": "One electric throttle with no cable backup, driven by the engine computer.",
+   "shows": "valves"
+  },
+  {
+   "id": "injectors",
+   "name": "Injectors",
+   "text": "Port injectors. The 3.0 has a slightly wider pintle; the 2.5 keeps the M52TU injectors. The fuel rail has no return line.",
+   "shows": "ignition"
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds with catalysts",
+   "material": "Steel, metal honeycomb",
+   "text": "Two manifolds join three cylinders each. Each forms one part with its catalyst housing, right below the head, so the catalyst is hot soon after the start. Inside sit a first and a main catalyst, one behind the other.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "3 into 1, twice"
+    },
+    {
+     "k": "Catalysts",
+     "v": "2 in each housing, wound from thin metal"
+    },
+    {
+     "k": "Probes",
+     "v": "2 before and 2 after"
+    }
+   ],
+   "shows": "exhaust"
+  },
+  {
+   "id": "oilpump",
+   "name": "Oil pump",
+   "text": "Duocentric pump with its pressure regulator built into the oil deflector in the sump.",
+   "shows": "oil"
+  },
+  {
+   "id": "thermostat",
+   "name": "Thermostat",
+   "text": "Heated thermostat steered by the engine computer, so the engine can run hotter at light load.",
+   "shows": "water"
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computer",
+   "text": "Siemens MS43."
+  }
+ ],
+ "versions": [
+  {
+   "code": "M54B22",
+   "kw": 125,
+   "nm": 210,
+   "compression": "10.7 to 1",
+   "redline": 6500,
+   "cars": "320i E46, 520i, Z3 2.2i, Z4 2.2i",
+   "years": "2000 to 2006",
+   "differs": "Smaller bore and stroke: 80 by 72 mm."
+  },
+  {
+   "code": "M54B25",
+   "kw": 141,
+   "nm": 245,
+   "compression": "10.5 to 1",
+   "redline": 6500,
+   "cars": "325i E46, 525i, X3 2.5i, Z4 2.5i",
+   "years": "2000 to 2006",
+   "differs": "Shorter stroke of 75 mm with the M52TU crank, camshafts and injectors."
+  },
+  {
+   "code": "M54B30",
+   "kw": 170,
+   "nm": 300,
+   "compression": "10.2 to 1",
+   "redline": 6500,
+   "cars": "330i E46, 530i, X3, X5, Z4 3.0i, 730i",
+   "years": "2000 to 2006"
+  },
+  {
+   "code": "M54B30",
+   "kw": 175,
+   "nm": 301,
+   "compression": "10.2 to 1",
+   "redline": 6500,
+   "cars": "330i ZHP (North America)",
+   "differs": "Other camshafts and software; red line 6800 rpm."
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "6.5 litres",
+   "note": "Figure from third-party capacity lists; check the dipstick."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "8.4 litres in the E46",
+   "note": "10.5 litres in the 520i to 530i E39 (CarAraC, a third-party list), 9.5 in the X5 E53, 7.6 (manual) to 8.4 (automatic) in the Z4 E85. Electrically heated map thermostat, stamped 97 degrees C. Cap opens at 2 bar. In the E46 the plastic expansion tank cracks with age and the plastic impeller of the water pump can crack."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Petrol"
+  }
+ ],
+ "faults": [
+  {
+   "what": "VANOS seals harden",
+   "sign": "Weak pull at low revs",
+   "fix": "Rebuild the VANOS unit with new seals"
+  },
+  {
+   "what": "Crankcase vent valve cracks",
+   "sign": "Oil vapour in the intake, more oil leaks",
+   "fix": "Replace the valve and hoses"
+  },
+  {
+   "what": "Plastic cooling parts turn brittle",
+   "sign": "Coolant loss or overheating",
+   "fix": "Replace water pump, thermostat housing and expansion tank together"
+  }
+ ]
+}

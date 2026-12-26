@@ -1,0 +1,583 @@
+{
+ "slug": "E60",
+ "position": 11,
+ "name": "5 Series",
+ "codes": [
+  "E60",
+  "E61"
+ ],
+ "series": "5 Series",
+ "from": 2003,
+ "to": 2010,
+ "bodies": [
+  "Sedan",
+  "Touring"
+ ],
+ "story": "The fifth 5 Series, a sharp break from the E39 with Chris Bangle's styling, iDrive and a front end made of aluminium. It brought much new electronics to the class, and its M5 had a V10.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/E60",
+  "caption": "2003 BMW 520i SE (E60)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2003_BMW_520i_SE_2.2_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Davide Arcangeli, under Chris Bangle"
+  },
+  {
+   "k": "Built",
+   "v": "About 1.4 million"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing; also Shenyang and kit assembly abroad"
+  },
+  {
+   "k": "Weight balance",
+   "v": "50:50 (saloon)"
+  },
+  {
+   "k": "Best seller",
+   "v": "530d"
+  }
+ ],
+ "size": {
+  "length_mm": "4841",
+  "width_mm": "1846",
+  "height_mm": "1468",
+  "wheelbase_mm": "2888",
+  "weight_kg": "1545 to 1850"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "code": "E60",
+   "from": 2003,
+   "to": 2010,
+   "made": 1096444
+  },
+  {
+   "name": "Touring",
+   "code": "E61",
+   "from": 2004,
+   "to": 2010,
+   "made": 263426
+  }
+ ],
+ "special": [
+  {
+   "name": "M5",
+   "years": "2005 to 2010",
+   "what": "5.0 V10, 373 kW, saloon and from 2007 Touring."
+  },
+  {
+   "name": "Alpina B5 S",
+   "years": "2007 to 2010",
+   "what": "Supercharged 4.4 V8 with 390 kW."
+  },
+  {
+   "name": "Long wheelbase",
+   "years": "for China",
+   "what": "523Li, 525Li and 530Li, 140 mm longer between the axles."
+  }
+ ],
+ "models": [
+  {
+   "name": "520i",
+   "engine": "M54B22",
+   "family": "M54",
+   "kw": 125,
+   "from": 2003,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 8.7,
+   "vmax": 224
+  },
+  {
+   "name": "520i",
+   "engine": "N43B20",
+   "family": "N43",
+   "kw": 125,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 8.7,
+   "vmax": 224
+  },
+  {
+   "name": "523i",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 130,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "523i",
+   "engine": "N53B25",
+   "family": "N53",
+   "kw": 140,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 240,
+   "t100": 8.2,
+   "vmax": 237
+  },
+  {
+   "name": "525i",
+   "engine": "M54B25",
+   "family": "M54",
+   "kw": 141,
+   "from": 2003,
+   "to": 2005,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "525i",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 160,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 7.1,
+   "vmax": 248
+  },
+  {
+   "name": "525i",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 160,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 7.1,
+   "vmax": 248
+  },
+  {
+   "name": "525xi",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 160,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "525xi",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 160,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "528i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 172,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "528xi",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 172,
+   "from": 2008,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "530i",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 2003,
+   "to": 2005,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "530i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "530i",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 200,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 6.3,
+   "vmax": 250
+  },
+  {
+   "name": "530xi",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "530xi",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 200,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "535i",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 225,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "535xi",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 225,
+   "from": 2008,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "540i",
+   "engine": "N62B40",
+   "family": "N62",
+   "kw": 225,
+   "from": 2005,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 390,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "545i",
+   "engine": "N62B44",
+   "family": "N62",
+   "kw": 245,
+   "from": 2003,
+   "to": 2005,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "550i",
+   "engine": "N62B48",
+   "family": "N62",
+   "kw": 270,
+   "from": 2005,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 490,
+   "t100": 5.2,
+   "vmax": 250
+  },
+  {
+   "name": "M5",
+   "engine": "S85B50",
+   "family": "S85",
+   "kw": 373,
+   "from": 2005,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 520,
+   "t100": 4.7,
+   "vmax": 250
+  },
+  {
+   "name": "520d",
+   "engine": "M47D20TÜ2",
+   "family": "M47",
+   "kw": 120,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "520d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 130,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 8.3,
+   "vmax": 231
+  },
+  {
+   "name": "525d",
+   "engine": "M57D25TÜ",
+   "family": "M57",
+   "kw": 130,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "525d",
+   "engine": "M57D30UL",
+   "family": "M57",
+   "kw": 145,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.6,
+   "vmax": 237
+  },
+  {
+   "name": "525xd",
+   "engine": "M57D30UL",
+   "family": "M57",
+   "kw": 145,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "530d",
+   "engine": "M57D30TÜ",
+   "family": "M57",
+   "kw": 160,
+   "from": 2003,
+   "to": 2005,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "530d",
+   "engine": "M57D30OL",
+   "family": "M57",
+   "kw": 170,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "530d",
+   "engine": "M57D30OLTÜ",
+   "family": "M57",
+   "kw": 173,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 500,
+   "t100": 6.7,
+   "vmax": 250
+  },
+  {
+   "name": "530xd",
+   "engine": "M57D30OLTÜ",
+   "family": "M57",
+   "kw": 173,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "535d",
+   "engine": "M57D30TOP",
+   "family": "M57",
+   "kw": 200,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "535d",
+   "engine": "M57D30TOPTÜ",
+   "family": "M57",
+   "kw": 210,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 580,
+   "t100": 6.4,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "code": "ZF S6-37, ZF S6-53, Getrag 217",
+   "gears": 6,
+   "models": "Most models",
+   "years": "2004 to 2010",
+   "gearbox": "Getrag-217"
+  },
+  {
+   "name": "6-speed automatic",
+   "code": "ZF 6HP",
+   "gears": 6,
+   "models": "Optional; standard on 535d",
+   "years": "2003 to 2010"
+  },
+  {
+   "name": "6-speed SMG",
+   "code": "SMG II",
+   "gears": 6,
+   "models": "525i, 530i, 545i, 550i in some markets",
+   "years": "from 2003",
+   "gearbox": "SMG-II"
+  },
+  {
+   "name": "7-speed SMG III",
+   "code": "GS7S47BG",
+   "gears": 7,
+   "models": "M5",
+   "years": "2005 to 2010",
+   "gearbox": "SMG-III"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double-joint strut axle in aluminium"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link axle in aluminium"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion; Active Steering as an option"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xi, xd, later xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "Run-flat"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2003,
+   "model": "all",
+   "what": "Brings iDrive to the 5 Series."
+  },
+  {
+   "year": 2003,
+   "model": "all",
+   "what": "First 5 Series with a front end of aluminium and the rest of the body in steel."
+  },
+  {
+   "year": 2003,
+   "model": "all",
+   "what": "Head-up display, active steering and night vision offered on a 5 Series."
+  },
+  {
+   "year": 2007,
+   "model": "facelift",
+   "what": "First BMW with brake energy recovery."
+  },
+  {
+   "year": 2005,
+   "model": "M5",
+   "what": "The first and only M5 with a V10."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2003-07",
+   "what": "Saloon goes on sale in Europe."
+  },
+  {
+   "when": "2004-05",
+   "what": "Touring (E61) goes on sale."
+  },
+  {
+   "when": "2005",
+   "what": "M5 with V10 and the 520d arrive."
+  },
+  {
+   "when": "2007-03",
+   "what": "Facelift shown, with direct-injection petrol engines."
+  },
+  {
+   "when": "2007-05",
+   "what": "M5 Touring joins the range."
+  },
+  {
+   "when": "2010-03",
+   "what": "The F10 saloon takes over."
+  },
+  {
+   "when": "2010-09",
+   "what": "Last Tourings built."
+  }
+ ],
+ "facelift": {
+  "when": "2007-03",
+  "changes": [
+   "New bumpers, clear-glass headlights and LED tail lights",
+   "Daytime running lights in the light rings",
+   "New door trims; window switches moved to the armrest",
+   "6-speed sport automatic with shift paddles",
+   "Direct injection for petrol engines except the V8s",
+   "Brake energy recovery and the new 520d"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E60-rear",
+   "kind": "rear",
+   "caption": "2004 BMW 520i E60 saloon, rear three-quarter",
+   "author": "Ethan Llamas",
+   "source": "https://commons.wikimedia.org/wiki/File:2004_BMW_520i_E60%2C_rear_left%2C_06-16-2024.jpg"
+  },
+  {
+   "image": "photo/E60-inside",
+   "kind": "inside",
+   "caption": "Dashboard of an E60 BMW M5",
+   "author": "Hatsukari715",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E60_M5_Interior.JPG"
+  },
+  {
+   "image": "photo/E60-body",
+   "kind": "body",
+   "caption": "BMW 525d xDrive Touring E61 after the facelift",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_525d_xDrive_Touring_%28E61%2C_Facelift%29_%E2%80%93_Heckansicht%2C_26._Juni_2011%2C_Mettmann.jpg"
+  }
+ ],
+ "doubts": [
+  "Production figures are the English table's annual figures to 2009; the German page gives 277,588 Tourings.",
+  "Performance figures are for the saloon with manual gearbox, except 535d, M5 (automatic or SMG).",
+  "Night vision, head-up display: firsts are for the 5 Series, not for BMW."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E60",
+  "https://en.wikipedia.org/wiki/BMW_5_Series_(E60)"
+ ]
+}

@@ -1,0 +1,505 @@
+{
+ "slug": "F20",
+ "position": 24,
+ "name": "1 Series",
+ "codes": [
+  "F20",
+  "F21"
+ ],
+ "series": "1 Series",
+ "from": 2011,
+ "to": 2019,
+ "bodies": [
+  "Hatchback 5-door",
+  "Hatchback 3-door"
+ ],
+ "story": "The second 1 Series hatchback, still driving its rear wheels when rivals did not. It was the first 1 Series with optional all-wheel drive.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/F20",
+  "caption": "BMW 118i Urban Line (F20)",
+  "author": "M 93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_118i_Urban_Line_%28F20%29_%E2%80%93_Frontansicht%2C_10._M%C3%A4rz_2012%2C_D%C3%BCsseldorf.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Leipzig and Regensburg"
+  }
+ ],
+ "size": {
+  "length_mm": "4324",
+  "width_mm": "1765",
+  "height_mm": "1421",
+  "wheelbase_mm": "2690",
+  "weight_kg": "1290 to 1540",
+  "cd": "0.31",
+  "boot_l": "360",
+  "tank_l": "52"
+ },
+ "body_list": [
+  {
+   "name": "Hatchback 5-door",
+   "code": "F20",
+   "from": 2011,
+   "to": 2019
+  },
+  {
+   "name": "Hatchback 3-door",
+   "code": "F21",
+   "from": 2012,
+   "to": 2019
+  }
+ ],
+ "special": [
+  {
+   "name": "M135i / M140i",
+   "years": "2012 to 2019",
+   "what": "Straight six in a small hatchback, rear or all-wheel drive."
+  }
+ ],
+ "models": [
+  {
+   "name": "114i",
+   "engine": "N13",
+   "family": "N13",
+   "kw": 75,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 180,
+   "t100": 11.2,
+   "vmax": 195
+  },
+  {
+   "name": "116i",
+   "engine": "N13",
+   "family": "N13",
+   "kw": 100,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 220,
+   "t100": 9.1,
+   "vmax": 210
+  },
+  {
+   "name": "116i",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 80,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "118i",
+   "engine": "N13",
+   "family": "N13",
+   "kw": 125,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 7.5,
+   "vmax": 222
+  },
+  {
+   "name": "118i",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 100,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "120i",
+   "engine": "N13",
+   "family": "N13",
+   "kw": 130,
+   "from": 2015,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 7.2,
+   "vmax": 222
+  },
+  {
+   "name": "120i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 135,
+   "from": 2016,
+   "to": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "125i",
+   "engine": "N20",
+   "family": "N20",
+   "kw": 160,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 6.5,
+   "vmax": 243
+  },
+  {
+   "name": "125i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 165,
+   "from": 2016,
+   "to": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M135i",
+   "engine": "N55",
+   "family": "N55",
+   "kw": 235,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 4.7,
+   "vmax": 250
+  },
+  {
+   "name": "M135i",
+   "engine": "N55",
+   "family": "N55",
+   "kw": 240,
+   "from": 2015,
+   "to": 2016,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M140i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 250,
+   "from": 2016,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 4.4,
+   "vmax": 250
+  },
+  {
+   "name": "114d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 70,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 235,
+   "t100": 12.2,
+   "vmax": 185
+  },
+  {
+   "name": "114d",
+   "engine": "B37",
+   "family": "B37",
+   "kw": 71,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 235,
+   "t100": 12.2,
+   "vmax": 185
+  },
+  {
+   "name": "116d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 85,
+   "from": 2011,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 260,
+   "t100": 10.7,
+   "vmax": 200
+  },
+  {
+   "name": "116d",
+   "engine": "B37",
+   "family": "B37",
+   "kw": 85,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 260,
+   "t100": 10.7,
+   "vmax": 200
+  },
+  {
+   "name": "116d EfficientDynamics",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 85,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 260,
+   "t100": 10.7,
+   "vmax": 200
+  },
+  {
+   "name": "116d EfficientDynamics",
+   "engine": "B37",
+   "family": "B37",
+   "kw": 85,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 260,
+   "t100": 10.7,
+   "vmax": 200
+  },
+  {
+   "name": "118d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 105,
+   "from": 2011,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 320,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "118d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "118d xDrive",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 105,
+   "from": 2013,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 320,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "118d xDrive",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "120d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 135,
+   "from": 2011,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 380,
+   "t100": 7.2,
+   "vmax": 225
+  },
+  {
+   "name": "120d xDrive",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 135,
+   "from": 2011,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 380,
+   "t100": 7.2,
+   "vmax": 225
+  },
+  {
+   "name": "120d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "120d xDrive",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "125d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 160,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 450,
+   "t100": 6.5,
+   "vmax": 240
+  },
+  {
+   "name": "125d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 165,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Most models",
+   "years": "2011 to 2019"
+  },
+  {
+   "name": "8-speed automatic (Steptronic)",
+   "gears": 8,
+   "models": "Option on most models",
+   "years": "2011 to 2019"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "205/55 R16, 205/50 R17, 225/45 R17, 245/40 R17, 225/40 R18, 245/35 R18"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2011,
+   "model": "all",
+   "what": "First BMW with Real Time Traffic Information."
+  },
+  {
+   "year": 2012,
+   "model": "xDrive models",
+   "what": "First 1 Series with all-wheel drive."
+  },
+  {
+   "year": 2012,
+   "model": "116d EfficientDynamics",
+   "what": "First BMW under 100 g/km of CO2."
+  },
+  {
+   "year": 2015,
+   "model": "116i, 118i",
+   "what": "First three-cylinder engines in the 1 Series."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2011-09",
+   "what": "Five-door shown in Frankfurt."
+  },
+  {
+   "when": "2012-03",
+   "what": "M135i shown in Geneva."
+  },
+  {
+   "when": "2012-09",
+   "what": "Three-door F21 goes on sale."
+  },
+  {
+   "when": "2015-03",
+   "what": "Facelift shown in Geneva."
+  },
+  {
+   "when": "2016",
+   "what": "M140i replaces the M135i."
+  },
+  {
+   "when": "2017-07",
+   "what": "Second update, mostly inside."
+  },
+  {
+   "when": "2019",
+   "what": "Replaced by the F40."
+  }
+ ],
+ "facelift": {
+  "when": "2015-03",
+  "changes": [
+   "New, flatter headlights and tail lights",
+   "New bumpers",
+   "Three-cylinder petrol and diesel engines",
+   "LED daytime lights standard, full LED optional",
+   "Radio Professional with iDrive standard"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/F20-rear",
+   "kind": "rear",
+   "caption": "BMW M135i 3-door (F21), rear three-quarter",
+   "author": "NaBUru38",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_M135i_%28F21%29_in_Uruguay_-_rear.jpg"
+  },
+  {
+   "image": "photo/F20-body",
+   "kind": "body",
+   "caption": "BMW M135i 3-door (F21)",
+   "author": "NaBUru38",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_M135i_%28F21%29_in_Uruguay_-_front.jpg"
+  }
+ ],
+ "doubts": [
+  "Real Time Traffic was also added to the F10 in autumn 2011; the first claim is German Wikipedia.",
+  "M140i year differs: 2015 facelift text against 2016 sales.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_F20",
+  "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)",
+  "https://www.auto-data.net/en/bmw-1-series-hatchback-5dr-f20-114i-102hp-17711",
+  "https://www.auto-data.net/en/bmw-1-series-hatchback-5dr-f20-116i-136hp-steptronic-17248",
+  "https://www.auto-data.net/en/bmw-1-series-hatchback-5dr-f20-lci-facelift-2015-116i-109hp-22863",
+  "https://www.auto-data.net/en/bmw-1-series-hatchback-5dr-f20-118i-170hp-steptronic-17249"
+ ]
+}

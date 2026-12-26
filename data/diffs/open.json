@@ -1,0 +1,105 @@
+{
+ "key": "open",
+ "name": "Open differential",
+ "short": "Lets the rear wheels turn at different speeds. No lock.",
+ "story": "It lets the two rear wheels turn at different speeds in a bend, so the tyres do not scrub. If one wheel is on ice, that wheel spins and the car hardly moves.",
+ "years": "All years",
+ "how": [
+  "The propshaft turns the pinion, the pinion turns the crown wheel, and the cage turns with it.",
+  "The small gears in the cage push both large gears with the same force.",
+  "In a bend the outer wheel has further to go. The small gears roll on their pin and give it the extra turns, and take them from the inner wheel.",
+  "Both wheels always get the same force. If one stands on ice and can hold almost nothing, the other gets almost nothing too."
+ ],
+ "specs": [
+  [
+   "Lock",
+   "None"
+  ],
+  [
+   "Share of force",
+   "Half to each wheel, always"
+  ],
+  [
+   "Crown wheel sizes",
+   "168, 188 and 210 mm, among others"
+  ],
+  [
+   "Oil",
+   "About 1.0 litre in the E39 with the 188 unit"
+  ],
+  [
+   "Shown here",
+   "2.93 to 1, as in the E39 530i"
+  ]
+ ],
+ "parts": [
+  {
+   "focus": "pinion",
+   "name": "Pinion",
+   "text": "The small gear at the end of the propshaft. Two taper roller bearings hold it, and a crushed sleeve between them sets how tight they run."
+  },
+  {
+   "focus": "crown",
+   "name": "Crown wheel",
+   "text": "The large ring gear. It turns the drive by a right angle and slows it down. Its teeth divided by the pinion's teeth give the final drive ratio."
+  },
+  {
+   "focus": "cage",
+   "name": "Cage",
+   "text": "Bolted to the crown wheel and turns with it. It carries the small gears."
+  },
+  {
+   "focus": "bevels",
+   "name": "Bevel gears",
+   "text": "Two large bevel gears, one for each wheel, with small ones between them. In a straight line they stand still in the cage; in a bend the small ones roll."
+  },
+  {
+   "focus": "shafts",
+   "name": "Drive flanges",
+   "text": "One on each side. The half shafts to the rear wheels bolt on here."
+  },
+  {
+   "focus": "case",
+   "name": "Case, bearings and oil",
+   "text": "Holds the four bearings and the oil. The crown wheel dips into the oil and throws it over the gears."
+  }
+ ],
+ "known_for": [
+  "Simple and quiet",
+  "Later cars brake a spinning wheel instead of locking the differential"
+ ],
+ "model": {
+  "kind": "diff",
+  "type": "open",
+  "final": 2.93,
+  "teeth": [
+   41,
+   14
+  ]
+ },
+ "cars": [
+  {
+   "car": "E39",
+   "models": "all but M5",
+   "years": "1995 to 2003"
+  },
+  {
+   "car": "E38",
+   "models": "all models",
+   "years": "1994 to 2001"
+  },
+  {
+   "car": "F10",
+   "models": "all but M5",
+   "years": "2010 to 2017"
+  }
+ ],
+ "sources": [
+  "https://workshop-manuals.com/bmw/5_series_e39/520i_m52_tour/3_technical_data/33__rear_axle/10__final_drive/4_td__final_drive_e39/"
+ ],
+ "doubts": [
+  "The picture is a drawing to scale of the working parts, not a copy of one BMW unit: the case, the sizes and the number of small gears are simplified.",
+  "In the real unit the pinion sits a little below the middle of the crown wheel. The picture puts it on the middle.",
+  "The ratio 2.93 for the 530i has weak sources, and we worked out the tooth counts from it."
+ ]
+}

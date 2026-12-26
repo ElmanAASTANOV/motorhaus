@@ -1,0 +1,528 @@
+{
+ "key": "M51",
+ "code": "M51",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Diesel",
+ "years": "1991 to 2000",
+ "year": 1991,
+ "size": "2.5 L",
+ "story": "The straight-six diesel that followed the M21, built at Steyr. It burns its fuel in swirl chambers; versions with an intercooler carry the badge tds.",
+ "m": false,
+ "photo": {
+  "image": "engine/M51",
+  "caption": "M51 diesel in an E36, 1993",
+  "author": "Christian Gerbig",
+  "source": "https://commons.wikimedia.org/wiki/File:M51_Motor.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, one chain-driven overhead camshaft, two valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Hydraulic tappets"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Swirl chamber injection with an electronically controlled Bosch distributor pump"
+  },
+  {
+   "k": "Turbo",
+   "v": "One turbo; intercooler on tds versions"
+  },
+  {
+   "k": "Compression",
+   "v": "22:1"
+  },
+  {
+   "k": "Weight",
+   "v": "132 kg"
+  },
+  {
+   "k": "Built at",
+   "v": "Steyr, Austria"
+  }
+ ],
+ "known_for": [
+  "Also supplied to Opel for the Omega and to Range Rover"
+ ],
+ "before": "M21",
+ "after": "M57",
+ "doubts": [
+  "Rod length and firing order not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Two chains and single rows from parts lists; rails, tensioner and piston worked out.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M51",
+  "https://de.wikipedia.org/wiki/BMW_M51",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e36/325td_m51_sal/3_technical_data/17__cooling_system_(m51)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e36_m51/",
+  "https://workshop-manuals.com/bmw/5_series_e39/525td_m51_sal/3_technical_data/17__cooling_system_(m51)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e39_m51/",
+  "https://workshop-manuals.com/bmw/5_series_e34/525td_m51_sal/3_technical_data/17__cooling_system_(m51)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e34_m51/",
+  "https://workshop-manuals.com/bmw/7_series_e38/725tds_m51_sal/3_technical_data/17__cooling_system_(m51)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e38___m51/",
+  "https://workshop-manuals.com/bmw/3_series_e36/325td_m51_sal/3_technical_data/11__engine_(m51)/53__thermostat_and_connections/1_td__thermostat_and_connections_m51/",
+  "https://workshop-manuals.com/bmw/3_series_e36/325td_m51_sal/3_technical_data/17__cooling_system_(m51)/0__coolant_checking_cooling_system/4_td__radiator_and_mounting_parts_e36_m51/",
+  "https://workshop-manuals.com/bmw/3_series_e36/325td_m51_sal/3_technical_data/11__engine_(m51)/40__oil_supply/2_td__oil_supply_e36_m51/",
+  "https://www.autodoc.de/autoteile/steuerkette-10511/bmw/5er-reihe/5-e39/5053-525-tds"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 80.0,
+   "stroke": 82.8,
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "timing_side": "front",
+   "injection": "indirect (swirl chamber)",
+   "fuel": "Diesel",
+   "turbo": {
+    "after": "cat",
+    "count": 1,
+    "scrolls": 1,
+    "drive": "pressure",
+    "bar": 1.0,
+    "lag": 1.3,
+    "size": 0.88,
+    "sets": [
+     {
+      "name": "tds, with cooler",
+      "cooler": "air"
+     },
+     {
+      "name": "td, without",
+      "cooler": "none"
+     }
+    ],
+    "top": 4800,
+    "about": {
+     "lead": "One turbo. The tds has a cooler for the air, the td does without. Engines with the cooler have about 25 hp more.",
+     "answer": "A small turbo. A diesel has no flap in its air pipe, so the wheels keep turning when you lift the pedal.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with one inlet"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Boost",
+       "v": "1 bar at most"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air on the tds, none on the td"
+      }
+     ],
+     "built": "We found no drawing of the turbo of this engine. The number is right; its place, size and pipes follow other BMW engines of the same kind.",
+     "doubts": [
+      "We found no source on what opens the flap; we draw a pressure box, usual at the time."
+     ],
+     "sources": [
+      "https://de.wikipedia.org/wiki/BMW_M51",
+      "https://en.wikipedia.org/wiki/BMW_M51",
+      "https://unixnerd.co.uk/m51.html"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "shaft-then-cams",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "swirl",
+    "pockets": 0,
+    "skirt": "full",
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "iron",
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 4800,
+  "red_line": null,
+  "built": "Built from the measures of the M51D25: bore 80 mm, stroke 82.8 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Injectors"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "80 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "416 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, one chain-driven overhead camshaft, two valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "22 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "82.8 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Diesel pistons with a small recess under the swirl chamber.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "80 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "82.8 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "swirl chamber recess"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One overhead camshaft",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Hydraulic tappets"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A lower chain runs from the crankshaft to the injection pump, and an upper chain runs from there to the single camshaft. Rails guide both chains and tensioners keep them tight.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two single row chains"
+    },
+    {
+     "k": "Middle sprocket",
+     "v": "injection pump"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel injection",
+   "text": "Fuel goes into hot, tightly pressed air and lights by itself.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Swirl chamber injection with an electronically controlled Bosch distributor pump"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One turbo; intercooler on tds versions"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M51D25",
+   "cc": 2497,
+   "bore": 80.0,
+   "stroke": 82.8,
+   "kw": 85,
+   "rpm": 4800,
+   "nm": 222,
+   "cars": "325td E36, 525td E34",
+   "years": "1991 to 1996"
+  },
+  {
+   "code": "M51D25",
+   "cc": 2497,
+   "bore": 80.0,
+   "stroke": 82.8,
+   "kw": 85,
+   "rpm": 4800,
+   "nm": 230,
+   "cars": "325td E36, 525td E39",
+   "years": "1996 to 2000"
+  },
+  {
+   "code": "M51D25",
+   "cc": 2497,
+   "bore": 80.0,
+   "stroke": 82.8,
+   "kw": 105,
+   "rpm": 4800,
+   "nm": 260,
+   "cars": "325tds E36, 525tds E34",
+   "years": "1991 to 1996"
+  },
+  {
+   "code": "M51D25",
+   "cc": 2497,
+   "bore": 80.0,
+   "stroke": 82.8,
+   "kw": 105,
+   "rpm": 4800,
+   "nm": 280,
+   "cars": "325tds E36, 525tds E39, 725tds E38",
+   "years": "1996 to 2000"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "6.5 litres with filter, 7.0 litres from model year 1996",
+   "note": "E36 workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "8.8 litres in the E36, 10.0 litres in the E39",
+   "note": "9.8 litres in the 525td and tds E34 and the 725tds E38. Thermostat starts to open at 80 degrees C. Cap opens at 1.4 bar."
+  }
+ ]
+}

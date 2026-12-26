@@ -1,0 +1,273 @@
+{
+ "key": "ZF-5HP19",
+ "code": "ZF 5HP19",
+ "aka": [
+  "A5S 325Z"
+ ],
+ "match": [
+  "5HP19",
+  "A5S 325Z"
+ ],
+ "maker": "ZF",
+ "kind": "Automatic",
+ "gears": 5,
+ "years": "from 1997",
+ "story": "A five-speed automatic for six-cylinder cars. In the E46 BMW calls it A5S 325Z.",
+ "max_nm": 325,
+ "weight_kg": 79,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 3.665
+  },
+  {
+   "gear": "2",
+   "ratio": 1.995
+  },
+  {
+   "gear": "3",
+   "ratio": 1.407
+  },
+  {
+   "gear": "4",
+   "ratio": 1.0
+  },
+  {
+   "gear": "5",
+   "ratio": 0.742
+  },
+  {
+   "gear": "R",
+   "ratio": 4.096
+  }
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In most gears"
+  }
+ ],
+ "photo": {
+  "image": "gearbox/ZF-5HP19",
+  "caption": "ZF A5S 325Z, a BMW factory render",
+  "author": "BMW",
+  "source": "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/12%20Automatic%20Transmission%20Internet.pdf",
+  "cutout": true
+ },
+ "cars": [
+  {
+   "car": "E39",
+   "models": "six-cylinder models"
+  },
+  {
+   "car": "E46"
+  },
+  {
+   "car": "Z4-E85",
+   "models": "2.2i, 2.5i, 3.0i",
+   "years": "2003 to 2005"
+  },
+  {
+   "car": "E38",
+   "models": "728i",
+   "years": "from 2000"
+  }
+ ],
+ "doubts": [
+  "BMW training gives 300 Nm for the E46 unit.",
+  "Which gears the converter locks in is not confirmed.",
+  "Wikipedia rates it 300 Nm; another source gives 325 Nm."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_5HP_transmission",
+  "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/12%20Automatic%20Transmission%20Internet.pdf",
+  "https://catatwo.github.io/e46vault/transmission/automatic/zf-5hp19",
+  "https://www.bimmerworld.com/Driveline-Shifter/Transmissions-Accessories/BMW-Automatic-Trans-Rmfd-Automatic-Trans-24001423931.html",
+  "https://vs-protech-portal.mmm.azure.zf.com/lubricants/de/te-ml_11-de.pdf"
+ ],
+ "how": [
+  "A front pair of sets with a shared carrier and ring (Ravigneaux) gives four speeds and reverse.",
+  "A simple rear set adds one more step, so there are five gears.",
+  "The carrier of the rear set drives the output."
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "spec": "ZF LifeguardFluid 5",
+   "amount": "9.2 litres, about"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Brake A",
+   "v": "Holds the outer sun of the front pair"
+  },
+  {
+   "k": "Brake B",
+   "v": "Holds the shared carrier"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the sun of the rear set"
+  },
+  {
+   "k": "Clutch D",
+   "v": "Joins the input shaft to the inner sun"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the input shaft to the outer sun"
+  },
+  {
+   "k": "Clutch F",
+   "v": "Joins the input shaft to the shared carrier"
+  },
+  {
+   "k": "Clutch G",
+   "v": "Locks the rear set so it turns as one"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "5hp19",
+  "ratios": {
+   "1": 3.665,
+   "2": 1.995,
+   "3": 1.407,
+   "4": 1.0,
+   "5": 0.742,
+   "R": 4.096
+  },
+  "max_nm": 325,
+  "lockup": "most",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 38,
+     "ring": 98,
+     "pinions": 2
+    },
+    {
+     "id": "2",
+     "sun": 34,
+     "ring": 98
+    },
+    {
+     "id": "3",
+     "sun": 32,
+     "ring": 76
+    }
+   ],
+   "joins": [
+    [
+     "C1",
+     "C2"
+    ],
+    [
+     "R1",
+     "R2"
+    ],
+    [
+     "R2",
+     "R3"
+    ],
+    [
+     "C3",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "brake",
+     "between": [
+      "S2",
+      "case"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "brake",
+     "between": [
+      "C2",
+      "case"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "S3",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S1"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S2"
+     ]
+    },
+    {
+     "id": "F",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "C2"
+     ]
+    },
+    {
+     "id": "G",
+     "kind": "clutch",
+     "between": [
+      "S3",
+      "R3"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "B",
+     "C",
+     "D"
+    ],
+    "2": [
+     "A",
+     "C",
+     "D"
+    ],
+    "3": [
+     "A",
+     "D",
+     "G"
+    ],
+    "4": [
+     "D",
+     "F",
+     "G"
+    ],
+    "5": [
+     "A",
+     "F",
+     "G"
+    ],
+    "R": [
+     "B",
+     "C",
+     "E"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out."
+}

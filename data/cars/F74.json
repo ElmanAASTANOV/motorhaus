@@ -1,0 +1,185 @@
+{
+ "slug": "F74",
+ "position": 33,
+ "name": "2 Series Gran Coupe",
+ "codes": [
+  "F74",
+  "F78"
+ ],
+ "series": "2 Series",
+ "from": 2025,
+ "bodies": [
+  "Gran Coupe"
+ ],
+ "story": "The second 2 Series Gran Coupe, built on the F70 1 Series. Some call it a heavy facelift of the F44, but so much changed that it had to be type approved again.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/F74",
+  "caption": "BMW 220d Gran Coupé (F74)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_220d_%28F74%29_DSC_7359.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "José Casas"
+  },
+  {
+   "k": "Built at",
+   "v": "Leipzig; long version F78 in Shenyang"
+  },
+  {
+   "k": "Followed",
+   "v": "F44, and the F52 in China"
+  }
+ ],
+ "size": {
+  "length_mm": "4546",
+  "width_mm": "1800",
+  "height_mm": "1445",
+  "wheelbase_mm": "2670",
+  "weight_kg": "1495 to 1650"
+ },
+ "body_list": [
+  {
+   "name": "Gran Coupe",
+   "code": "F74",
+   "from": 2024
+  },
+  {
+   "name": "Long wheelbase (China)",
+   "code": "F78",
+   "from": 2025
+  }
+ ],
+ "models": [
+  {
+   "name": "216",
+   "engine": "B38A15P",
+   "family": "B38",
+   "kw": 90,
+   "from": 2025,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 9.9,
+   "vmax": 214
+  },
+  {
+   "name": "220",
+   "engine": "B38A15P",
+   "family": "B38",
+   "kw": 125,
+   "from": 2025,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.9,
+   "vmax": 230
+  },
+  {
+   "name": "223 xDrive",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 160,
+   "from": 2025,
+   "fuel": "Petrol",
+   "nm": 360,
+   "t100": 6.4,
+   "vmax": 250
+  },
+  {
+   "name": "228 xDrive",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 180,
+   "from": 2025,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M235 xDrive",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 221,
+   "from": 2025,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 4.9,
+   "vmax": 250
+  },
+  {
+   "name": "M235 xDrive",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 233,
+   "from": 2025,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 4.9,
+   "vmax": 250
+  },
+  {
+   "name": "218d",
+   "engine": "B47C20B",
+   "family": "B47",
+   "kw": 110,
+   "from": 2025,
+   "fuel": "Diesel",
+   "nm": 360,
+   "t100": 8.4,
+   "vmax": 226
+  },
+  {
+   "name": "220d",
+   "engine": "B47C20B",
+   "family": "B47",
+   "kw": 120,
+   "from": 2025,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 8.0,
+   "vmax": 226
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "7-speed dual clutch",
+   "gears": 7,
+   "models": "All models",
+   "years": "2025 on"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Dampers",
+   "v": "Frequency selective dampers"
+  },
+  {
+   "k": "Drive",
+   "v": "Front, or all wheels (xDrive)"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2024-08",
+   "what": "First pictures appear through Chinese approval filings."
+  },
+  {
+   "when": "2024-11",
+   "what": "Production starts."
+  },
+  {
+   "when": "2025-03",
+   "what": "European engine range on sale."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "doubts": [
+  "We have no 0 to 100 km/h time for the 228 xDrive.",
+  "Sales start taken from the German engine table."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_2_Series_Gran_Coup%C3%A9",
+  "https://de.wikipedia.org/wiki/BMW_F74"
+ ]
+}

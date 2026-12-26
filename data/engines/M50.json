@@ -1,0 +1,671 @@
+{
+ "key": "M50",
+ "code": "M50",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1989 to 1996",
+ "year": 1989,
+ "size": "2.0 to 2.5 L",
+ "story": "BMW's first volume six with four valves per cylinder, the successor to the M20. A 1992 update added VANOS variable intake timing.",
+ "m": false,
+ "photo": {
+  "image": "engine/M50",
+  "caption": "M50 engine on display in the BMW Museum, Munich",
+  "author": "Jiří Sedláček (CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M50_engine_in_BMW-Museum_in_Munich,_Bayern.JPG",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Grey cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium cross-flow, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Two single chains, hydraulic tappets; VANOS from 1992"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Sequential port injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "10.0 to 11.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "6500 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "194 kg"
+  },
+  {
+   "k": "Built at",
+   "v": "Steyr, Austria"
+  }
+ ],
+ "known_for": [
+  "The cylinder spacing of 91 mm was kept from the M20, so the engine fitted every BMW model of the time.",
+  "The valve cover is cast magnesium and hangs on rubber to keep noise down.",
+  "943,795 engines made",
+  "Hydraulic tappets, so no valve adjustment"
+ ],
+ "firsts": [
+  {
+   "year": 1990,
+   "what": "First four-valve six in BMW's volume production"
+  }
+ ],
+ "before": "M20",
+ "after": "M52",
+ "doubts": [
+  "Valve angle 39.5 is the sum of 20 degrees 15 and 19 degrees 15 minutes.",
+  "Coolant change interval: no BMW figure found.",
+  "Drive worked out from the M50 family; check for this engine.",
+  "Flat crown worked out from photos.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The kind of honeycomb and the place of the probe are drawn the usual way.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_M50",
+  "https://en.wikipedia.org/wiki/BMW_M50",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e36/320i_m50_conver/3_technical_data/17__cooling_system_(m50)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e36_m50/",
+  "https://workshop-manuals.com/bmw/5_series_e34/520i_m20_sal/3_technical_data/17__cooling_system_(m20)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e34_m20_m50/",
+  "https://workshop-manuals.com/bmw/3_series_e36/320i_m50_conver/3_technical_data/11__engine_(m50)/53__thermostat_and_connections/1_td__thermostat_and_connections_m50_b_20/",
+  "https://workshop-manuals.com/bmw/3_series_e36/320i_m50_conver/3_technical_data/11__engine_(m50)/53__thermostat_and_connections/2_td__thermostat_and_connections_m50_b_20_vanos/",
+  "https://workshop-manuals.com/bmw/3_series_e36/320i_m50_conver/3_technical_data/17__cooling_system_(m50)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e36_m50_m52_m54/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 75.0,
+   "rod": 140.0,
+   "bore_spacing": 91.0,
+   "main_journal": 60.0,
+   "rod_journal": 45.0,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "valve_angle": 39.5,
+   "intake_valve": 33.0,
+   "exhaust_valve": 30.5,
+   "intake_lift": 9.0,
+   "exhaust_lift": 9.0,
+   "intake_duration": 228,
+   "exhaust_duration": 228,
+   "timing_drive": "single chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "exhaust-then-intake",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 1
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "before",
+    "axis": [
+     0.25,
+     -0.996,
+     0.045
+    ],
+    "start": [
+     -38,
+     -83,
+     39.5
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the M50B25: bore 84 mm, stroke 75 mm, rod 140 mm. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Pearlitic grey cast iron",
+   "text": "Grey iron with the oil pan joint 60 mm below the crank centre for stiffness. The 2.5 has its bores cast together.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinder spacing",
+     "v": "91 mm"
+    },
+    {
+     "k": "Weight",
+     "v": "48 kg"
+    },
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "416 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium",
+   "text": "New crossflow four-valve head with a flat chamber and a central spark plug.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Intake valve angle",
+     "v": "20.25 degrees"
+    },
+    {
+     "k": "Exhaust valve angle",
+     "v": "19.25 degrees"
+    },
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "headgasket",
+   "name": "Head gasket",
+   "text": "Seals gas, oil and coolant between block and head.",
+   "shows": "block",
+   "image": "engine-part/M50-headgasket",
+   "caption": "New replacement head gasket (Athena, not BMW stock). Shop title: Head gasket Athena (Fire Ring) for BMW E36 / E34 (M50) 92-96 2,0mm",
+   "author": "xtune.eu product photo",
+   "source": "https://xtune.eu/en/3732-head-gasket-athena-fire-ring-for-bmw-e36-e34-m50-92-96-th-20mm-ath-330012r.html"
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "material": "Nodular cast iron",
+   "text": "The large overlap of its journals makes it very stiff.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Main journal",
+     "v": "60 mm"
+    },
+    {
+     "k": "Rod journal",
+     "v": "45 mm"
+    },
+    {
+     "k": "Stroke",
+     "v": "75 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Thin shell bearings carry the crankshaft and rods on an oil film.",
+   "shows": "crank"
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "material": "Forged steel, C40 microalloy on the TU",
+   "text": "The first engines shared a 135 mm rod. The VANOS update lengthened it to cut friction.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "140 mm (2.0 TU: 145 mm; before the TU: 135 mm)"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Light pistons cooled by oil jets in the block, with pockets for four valves.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Pin",
+     "v": "22 mm"
+    },
+    {
+     "k": "Fire land",
+     "v": "9 mm"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "75 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "16.2 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "The update cut the oil ring height from 3 mm to 2 mm.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Chilled cast iron",
+   "text": "Hollow cast, each held in seven bearings.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Lift",
+     "v": "9.0 mm"
+    },
+    {
+     "k": "Opening",
+     "v": "228 degrees on the TU, 240 and 228 before"
+    },
+    {
+     "k": "Valve control",
+     "v": "Two single chains, hydraulic tappets; VANOS from 1992"
+    }
+   ]
+  },
+  {
+   "id": "followers",
+   "name": "Hydraulic tappets",
+   "text": "Bucket tappets take up valve play by themselves, so there is nothing to adjust.",
+   "shows": "cams"
+  },
+  {
+   "id": "valves",
+   "name": "Valves",
+   "text": "The update thinned the stems from 7 mm to 6 mm and made the valves about 20 percent lighter.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Intake",
+     "v": "33 mm"
+    },
+    {
+     "k": "Exhaust",
+     "v": "30.5 mm"
+    }
+   ]
+  },
+  {
+   "id": "springs",
+   "name": "Valve springs",
+   "text": "Single springs on the TU replaced the earlier double ones and cut spring force by 30 percent.",
+   "shows": "valves"
+  },
+  {
+   "id": "timing",
+   "name": "Timing chains",
+   "text": "A single roller chain runs from the crankshaft to the exhaust cam. A short second chain goes on to the intake cam. A hydraulic tensioner on the exhaust side presses a rail on the long chain, and a guide rail sits opposite.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two single row chains"
+    },
+    {
+     "k": "Long chain",
+     "v": "crank to exhaust cam"
+    },
+    {
+     "k": "Short chain",
+     "v": "exhaust cam to intake cam"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "vanos",
+   "name": "VANOS",
+   "text": "Turns the intake cam by up to 25 crank degrees.",
+   "shows": "chain"
+  },
+  {
+   "id": "intake",
+   "name": "Intake manifold",
+   "text": "One-piece plastic manifold with short equal pipes, tuned for 4000 to 6000 rpm.",
+   "shows": "valves"
+  },
+  {
+   "id": "ignition",
+   "name": "Ignition",
+   "text": "One coil on each plug in the head, with no distributor.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Sequential port injection"
+    }
+   ]
+  },
+  {
+   "id": "oilpump",
+   "name": "Oil pump",
+   "text": "Regulated duocentric gear pump driven by its own chain from the crank.",
+   "shows": "oil",
+   "facts": [
+    {
+     "k": "Oil pressure",
+     "v": "4 bar"
+    }
+   ]
+  },
+  {
+   "id": "sump",
+   "name": "Oil sump",
+   "material": "Die cast aluminium",
+   "text": "One cast aluminium piece that is also bolted to the gearbox housing for stiffness.",
+   "shows": "oil"
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computer",
+   "text": "Bosch DME M3.3.1 on the 2.5 TU, with fully sequential injection."
+  }
+ ],
+ "versions": [
+  {
+   "code": "M50B20",
+   "kw": 110,
+   "nm": 190,
+   "compression": "10.5 to 1",
+   "redline": 6500,
+   "cars": "520i E34, 320i E36",
+   "years": "1990 to 1992",
+   "differs": "No VANOS, 135 mm rods."
+  },
+  {
+   "code": "M50B20TU",
+   "kw": 110,
+   "nm": 190,
+   "compression": "11.0 to 1",
+   "redline": 6500,
+   "cars": "520i E34, 320i E36",
+   "years": "1992 to 1996",
+   "differs": "VANOS, 145 mm rods."
+  },
+  {
+   "code": "M50B25",
+   "kw": 141,
+   "nm": 245,
+   "compression": "10.0 to 1",
+   "redline": 6500,
+   "cars": "525i E34, 325i E36",
+   "years": "1990 to 1992",
+   "differs": "No VANOS, 135 mm rods."
+  },
+  {
+   "code": "M50B25TU",
+   "kw": 141,
+   "nm": 250,
+   "compression": "10.5 to 1",
+   "redline": 6500,
+   "cars": "525i E34, 325i E36",
+   "years": "1992 to 1996",
+   "differs": "VANOS, 140 mm rods, single valve springs."
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "5.8 litres in the lubrication system"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "10.5 to 11.0 litres in the E36 and E34",
+   "note": "11.0 litres with air conditioning. Thermostat opens at 80 degrees C, 88 with MS40 control on the 2.0, and 92 with VANOS. Cap opens at 2 bar."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Petrol"
+  }
+ ]
+}

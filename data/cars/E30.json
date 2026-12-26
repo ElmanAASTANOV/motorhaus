@@ -1,0 +1,555 @@
+{
+ "slug": "E30",
+ "position": 1,
+ "name": "3 Series",
+ "codes": [
+  "E30"
+ ],
+ "series": "3 Series",
+ "from": 1982,
+ "to": 1994,
+ "bodies": [
+  "Sedan",
+  "Convertible",
+  "Touring"
+ ],
+ "story": "The second 3 Series, built from 1982 to 1994. It grew from a two-door into a full family with four doors, a factory convertible and the Touring, and gave BMW the first M3.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/E30",
+  "caption": "BMW E30 after the facelift",
+  "author": "File:BMW E30 2024-08-18 5D413732.jpg: Johannes Maximilian\nde",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_E30_in_silver_%28facelift%29%2C_front_left_2024-08-18.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Boyke Boyer, under chief designer Claus Luthe"
+  },
+  {
+   "k": "Built",
+   "v": "2,433,000"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich, Regensburg, Rosslyn (South Africa)"
+  },
+  {
+   "k": "Development",
+   "v": "Began in July 1976"
+  },
+  {
+   "k": "Replaced",
+   "v": "E21"
+  },
+  {
+   "k": "Followed by",
+   "v": "E36"
+  }
+ ],
+ "size": {
+  "length_mm": "4325 to 4360",
+  "width_mm": "1645 to 1680",
+  "height_mm": "1365 to 1400",
+  "wheelbase_mm": "2565 to 2570",
+  "weight_kg": "990 to 1330",
+  "cd": "0.35",
+  "boot_l": "404 to 425",
+  "tank_l": "55"
+ },
+ "body_list": [
+  {
+   "name": "Two-door sedan",
+   "code": "E30/2",
+   "from": 1982,
+   "to": 1991
+  },
+  {
+   "name": "Four-door sedan",
+   "code": "E30/4",
+   "from": 1983,
+   "to": 1992
+  },
+  {
+   "name": "Baur Top Cabriolet",
+   "from": 1983,
+   "to": 1991
+  },
+  {
+   "name": "Convertible",
+   "code": "E30/2C",
+   "from": 1985,
+   "to": 1993
+  },
+  {
+   "name": "Touring",
+   "code": "E30/5",
+   "from": 1987,
+   "to": 1994
+  }
+ ],
+ "special": [
+  {
+   "name": "M3",
+   "years": "1986 to 1990",
+   "made": 17970,
+   "what": "Widened body and high-revving four-cylinder, built to race in Group A."
+  },
+  {
+   "name": "M3 Sport Evolution",
+   "years": "1990",
+   "made": 600,
+   "what": "2.5 litre, 175 kW."
+  },
+  {
+   "name": "320is",
+   "years": "1987 to 1991",
+   "made": 3600,
+   "what": "2.0 litre version of the M3 engine for Italy and Portugal."
+  },
+  {
+   "name": "333i",
+   "years": "1985 to 1987",
+   "made": 210,
+   "what": "South African model with the 3.2 litre big six."
+  },
+  {
+   "name": "323i JPS",
+   "made": 70,
+   "what": "Black and gold Australian edition."
+  }
+ ],
+ "models": [
+  {
+   "name": "316s",
+   "engine": "M10B16",
+   "family": "M10",
+   "kw": 55,
+   "from": 1982,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "316",
+   "engine": "M10B18",
+   "family": "M10",
+   "kw": 66,
+   "from": 1982,
+   "to": 1988,
+   "fuel": "Petrol",
+   "nm": 140,
+   "t100": 11.2,
+   "vmax": 175
+  },
+  {
+   "name": "316i",
+   "engine": "M40B16",
+   "family": "M40",
+   "kw": 73,
+   "from": 1987,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 141,
+   "t100": 12.1,
+   "vmax": 182
+  },
+  {
+   "name": "318i",
+   "engine": "M10B18",
+   "family": "M10",
+   "kw": 77,
+   "from": 1983,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 145,
+   "t100": 11.2,
+   "vmax": 184
+  },
+  {
+   "name": "318i",
+   "engine": "M40B18",
+   "family": "M40",
+   "kw": 83,
+   "from": 1987,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 162,
+   "t100": 10.8,
+   "vmax": 187
+  },
+  {
+   "name": "318is",
+   "engine": "M42B18",
+   "family": "M42",
+   "kw": 100,
+   "from": 1989,
+   "to": 1991,
+   "fuel": "Petrol",
+   "nm": 172,
+   "t100": 9.9,
+   "vmax": 202
+  },
+  {
+   "name": "320i",
+   "engine": "M20B20",
+   "family": "M20",
+   "kw": 92,
+   "from": 1982,
+   "to": 1985,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "320i",
+   "engine": "M20B20",
+   "family": "M20",
+   "kw": 95,
+   "from": 1985,
+   "to": 1992,
+   "fuel": "Petrol",
+   "nm": 164,
+   "t100": 10.6,
+   "vmax": 197
+  },
+  {
+   "name": "320is",
+   "engine": "S14B20",
+   "family": "S14",
+   "kw": 143,
+   "from": 1987,
+   "to": 1990,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "323i",
+   "engine": "M20B23",
+   "family": "M20",
+   "kw": 102,
+   "from": 1982,
+   "to": 1984,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "323i",
+   "engine": "M20B23",
+   "family": "M20",
+   "kw": 110,
+   "from": 1984,
+   "to": 1985,
+   "fuel": "Petrol",
+   "nm": 205,
+   "t100": 9.0,
+   "vmax": 204
+  },
+  {
+   "name": "325e",
+   "engine": "M20B27",
+   "family": "M20",
+   "kw": 90,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "325es",
+   "engine": "M20B27",
+   "family": "M20",
+   "kw": 90,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "325",
+   "engine": "M20B27",
+   "family": "M20",
+   "kw": 95,
+   "from": 1988,
+   "to": 1988,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 10.1,
+   "vmax": 193
+  },
+  {
+   "name": "325i",
+   "engine": "M20B25",
+   "family": "M20",
+   "kw": 125,
+   "from": 1985,
+   "to": 1993,
+   "fuel": "Petrol",
+   "nm": 222,
+   "t100": 8.3,
+   "vmax": 218
+  },
+  {
+   "name": "325ix",
+   "engine": "M20B25",
+   "family": "M20",
+   "kw": 125,
+   "from": 1985,
+   "to": 1993,
+   "fuel": "Petrol",
+   "nm": 222,
+   "t100": 9.2,
+   "vmax": 212
+  },
+  {
+   "name": "325is",
+   "engine": "M20B25",
+   "family": "M20",
+   "kw": 125,
+   "from": 1987,
+   "to": 1991,
+   "fuel": "Petrol",
+   "nm": 222,
+   "t100": 8.3,
+   "vmax": 218
+  },
+  {
+   "name": "333i (South Africa)",
+   "engine": "M30B32",
+   "family": "M30",
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M3",
+   "engine": "S14B23",
+   "family": "S14",
+   "kw": 143,
+   "from": 1986,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 6.8,
+   "vmax": 230
+  },
+  {
+   "name": "M3 Evolution II",
+   "engine": "S14B23",
+   "family": "S14",
+   "kw": 162,
+   "from": 1988,
+   "to": 1988,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M3 Sport Evolution",
+   "engine": "S14B25",
+   "family": "S14",
+   "kw": 175,
+   "from": 1989,
+   "to": 1990,
+   "fuel": "Petrol",
+   "nm": 240
+  },
+  {
+   "name": "324d",
+   "engine": "M21D24",
+   "family": "M21",
+   "kw": 63,
+   "from": 1985,
+   "to": 1991,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "324td",
+   "engine": "M21D24",
+   "family": "M21",
+   "kw": 85,
+   "from": 1987,
+   "to": 1991,
+   "fuel": "Diesel"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "code": "Getrag 242",
+   "gears": 4,
+   "models": "316, 318i",
+   "gearbox": "Getrag-242"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 240",
+   "gears": 5,
+   "models": "316, 318i, 320i",
+   "gearbox": "Getrag-240"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 260",
+   "gears": 5,
+   "models": "323i, 325e, 325i",
+   "gearbox": "Getrag-260"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 265 (first gear down left)",
+   "gears": 5,
+   "models": "M3, 320is",
+   "gearbox": "Getrag-265"
+  },
+  {
+   "name": "3-speed automatic",
+   "code": "ZF 3HP22",
+   "gears": 3,
+   "years": "to 1985",
+   "gearbox": "ZF-3HP22"
+  },
+  {
+   "name": "4-speed automatic",
+   "code": "ZF 4HP22",
+   "gears": 4,
+   "models": "320i and 323i, all models from 1985",
+   "gearbox": "ZF-4HP22"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs, vented on all but early 316 and 318"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs; drums on some four-cylinder cars"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear; all wheels on the 325iX"
+  },
+  {
+   "k": "Tyres",
+   "v": "175/70 R14 to 195/65 R14"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1983,
+   "model": "all",
+   "what": "First 3 Series with four doors."
+  },
+  {
+   "year": 1985,
+   "model": "325iX",
+   "what": "The first BMW with all-wheel drive."
+  },
+  {
+   "year": 1985,
+   "model": "324d",
+   "what": "First 3 Series with a six-cylinder diesel."
+  },
+  {
+   "year": 1986,
+   "model": "M3",
+   "what": "The first BMW M3."
+  },
+  {
+   "year": 1987,
+   "model": "Touring",
+   "what": "First 3 Series estate of the regular line; it began as an engineer's own prototype built in a friend's garage in 1984."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1982-11",
+   "what": "The E30 is launched as a two-door."
+  },
+  {
+   "when": "1983-09",
+   "what": "Four-door sedan."
+  },
+  {
+   "when": "1985-09",
+   "what": "Update: 325i, 324d, factory convertible and 325iX."
+  },
+  {
+   "when": "1986",
+   "what": "M3 production starts; ABS offered."
+  },
+  {
+   "when": "1987-09",
+   "what": "Big facelift and the Touring."
+  },
+  {
+   "when": "1989",
+   "what": "318is with the 16-valve M42."
+  },
+  {
+   "when": "1991-04",
+   "what": "Last regular two-door sedan."
+  },
+  {
+   "when": "1993-04",
+   "what": "Convertible ends."
+  },
+  {
+   "when": "1994",
+   "what": "Last Touring."
+  }
+ ],
+ "facelift": {
+  "when": "1987-09",
+  "changes": [
+   "New tail lights and redesigned rear",
+   "New front bumper",
+   "Less chrome",
+   "New four-cylinder M40 engines",
+   "Better rust protection",
+   "Touring added, 325e dropped"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E30-rear",
+   "kind": "rear",
+   "caption": "1990 325i two-door, rear three-quarter",
+   "author": "Elise240SX",
+   "source": "https://commons.wikimedia.org/wiki/File:1990_BMW_325i_Coupe_in_Sterling_Silver_Metallic%2C_Rear_Right%2C_07-12-2023.jpg"
+  },
+  {
+   "image": "photo/E30-inside",
+   "kind": "inside",
+   "caption": "Cockpit of an E30 M3 with check cloth seats",
+   "author": "Ethan Llamas",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_M3_E30_black_interior.jpg"
+  },
+  {
+   "image": "photo/E30-engine",
+   "kind": "engine",
+   "caption": "M20 six-cylinder in an E30 325iC",
+   "author": "Beemwej",
+   "source": "https://commons.wikimedia.org/wiki/File:325iC_engine_PL.JPG"
+  },
+  {
+   "image": "photo/E30-body",
+   "kind": "body",
+   "caption": "1990 325i Touring",
+   "author": "Rutger van der Maar",
+   "source": "https://commons.wikimedia.org/wiki/File:1990_BMW_325i_Touring_%28E30%29_%2840562138833%29.jpg"
+  }
+ ],
+ "doubts": [
+  "Power in kW partly converted from the metric hp of auto-data.",
+  "320is count: English Wikipedia lists 3,748, German about 3,600.",
+  "M3 count 17,970 comes from a book title cited in German Wikipedia."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E30",
+  "https://en.wikipedia.org/wiki/BMW_3_Series_(E30)",
+  "https://de.wikipedia.org/wiki/BMW_E30_(M3)",
+  "https://www.auto-data.net/en/bmw-3-series-model-953"
+ ]
+}

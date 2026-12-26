@@ -1,0 +1,123 @@
+{
+ "key": "active-m",
+ "name": "Active M Differential",
+ "short": "A computer and an electric motor set the lock, before a wheel spins.",
+ "story": "A computer decides how hard to lock, before a wheel even starts to spin. The car feels steadier on the power and when braking into a bend.",
+ "years": "2011 on",
+ "how": [
+  "A pack of plates ties the cage to one of the two wheels.",
+  "An electric motor outside the case turns a ring through two gears. The ring rides up on balls in sloping grooves and presses the plates.",
+  "The computer looks at steering, throttle and wheel speeds and sets the lock as far as needed, often before a wheel slips.",
+  "Without current a spring lets go, and the differential is open."
+ ],
+ "specs": [
+  [
+   "Lock",
+   "0 to 100%, set by computer"
+  ],
+  [
+   "Locking force",
+   "Up to about 1,500 Nm"
+  ],
+  [
+   "Crown wheel",
+   "220 mm (F10 M5)"
+  ],
+  [
+   "Weight",
+   "49.7 kg (F10 M5)"
+  ],
+  [
+   "Oil",
+   "1.2 litres of MSP/A (F10 M5)"
+  ],
+  [
+   "Shown here",
+   "3.154 to 1, as in the F10 M5"
+  ]
+ ],
+ "parts": [
+  {
+   "focus": "pinion",
+   "name": "Pinion",
+   "text": "The small gear at the end of the propshaft. Two taper roller bearings hold it, and a crushed sleeve between them sets how tight they run."
+  },
+  {
+   "focus": "crown",
+   "name": "Crown wheel",
+   "text": "The large ring gear. It turns the drive by a right angle and slows it down. Its teeth divided by the pinion's teeth give the final drive ratio."
+  },
+  {
+   "focus": "cage",
+   "name": "Cage",
+   "text": "Bolted to the crown wheel and turns with it. It carries the small gears."
+  },
+  {
+   "focus": "bevels",
+   "name": "Bevel gears",
+   "text": "Two large bevel gears, one for each wheel, with small ones between them. In a straight line they stand still in the cage; in a bend the small ones roll."
+  },
+  {
+   "focus": "plates",
+   "name": "Plates",
+   "text": "The outer discs turn with the cage, the inner ones with one wheel. The inner discs carry a molybdenum layer."
+  },
+  {
+   "focus": "motor",
+   "name": "Motor and ball ramp",
+   "text": "The motor turns a ring by part of a turn. Balls in sloping grooves push the ring sideways against the plates."
+  },
+  {
+   "focus": "shafts",
+   "name": "Drive flanges",
+   "text": "One on each side. The half shafts to the rear wheels bolt on here."
+  },
+  {
+   "focus": "case",
+   "name": "Case, bearings and oil",
+   "text": "Holds the four bearings and the oil. The crown wheel dips into the oil and throws it over the gears."
+  }
+ ],
+ "known_for": [
+  "Finned aluminium sump under the unit",
+  "F10 M5 unit weighs 49.7 kg"
+ ],
+ "model": {
+  "kind": "diff",
+  "type": "active-m",
+  "final": 3.154,
+  "teeth": [
+   41,
+   13
+  ]
+ },
+ "cars": [
+  {
+   "car": "F10",
+   "models": "M5",
+   "years": "2011 to 2016"
+  },
+  {
+   "car": "F30",
+   "models": "M3 (F80)",
+   "years": "2014 to 2018"
+  },
+  {
+   "car": "G20",
+   "models": "M3 (G80)",
+   "years": "2021 on"
+  }
+ ],
+ "sources": [
+  "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST1201%20F10%20M5%20Complete%20Vehicle/F10%20M5%20Complete%20Vehicle.pdf",
+  "https://press.bmwgroup.com/usa/article/attachment/T0262689EN_US/364737",
+  "https://press.bmwgroup.com/global/article/attachment/T0316649EN/476823"
+ ],
+ "doubts": [
+  "The picture is a drawing to scale of the working parts, not a copy of one BMW unit: the case, the sizes and the number of small gears are simplified.",
+  "In the real unit the pinion sits a little below the middle of the crown wheel. The picture puts it on the middle.",
+  "BMW's F10 M5 training book calls the unit 220; another BMW text says 225.",
+  "The F80 and G80 ratios come from search summaries of BMW press sheets.",
+  "We worked out the tooth counts from the ratio."
+ ]
+}

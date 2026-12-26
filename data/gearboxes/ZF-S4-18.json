@@ -1,0 +1,48 @@
+{
+ "key": "ZF-S4-18",
+ "code": "ZF S4-18",
+ "match": [
+  "S4-18"
+ ],
+ "maker": "ZF",
+ "kind": "Manual",
+ "gears": 4,
+ "story": "A ZF four-speed. BMW lists it among the E12 gearboxes.",
+ "cars": [
+  {
+   "car": "E12"
+  }
+ ],
+ "doubts": [
+  "No ratios, torque limit or weight found.",
+  "We found it in the E12 only."
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 3.764,
+   "2": 2.043,
+   "3": 1.32,
+   "4": 1.0,
+   "R": 4.096
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ]
+  ]
+ },
+ "built": "We have not found the ratios of this gearbox, so the picture uses the usual ones. The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios.",
+ "sources": [
+  "https://e9coupe.com/forum/goto/post?id=336234"
+ ]
+}

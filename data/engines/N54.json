@@ -1,0 +1,580 @@
+{
+ "key": "N54",
+ "code": "N54",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2006 to 2016",
+ "year": 2006,
+ "size": "3.0 L",
+ "story": "BMW's first mass-produced turbocharged petrol engine of this kind: a three-litre six with two small turbos and direct injection. It gave strong pull from low revs.",
+ "m": false,
+ "photo": {
+  "image": "engine/N54",
+  "caption": "N54 under the bonnet of a 1 Series M Coupe",
+  "author": "Autoviva (CC BY 2.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_1er_M_Coup%C3%A9_(5546194811).jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium with cast iron liners"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS, no Valvetronic"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection with piezo injectors"
+  },
+  {
+   "k": "Turbo",
+   "v": "Two small turbochargers"
+  },
+  {
+   "k": "Compression",
+   "v": "10.2 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "7000 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "187 kg"
+  }
+ ],
+ "known_for": [
+  "Many high pressure fuel pump failures, leading to a US recall",
+  "Tests found more power than the official figure"
+ ],
+ "firsts": [
+  {
+   "year": 2006,
+   "what": "First mass-produced turbocharged BMW petrol engine"
+  }
+ ],
+ "before": "M54",
+ "after": "N55",
+ "doubts": [
+  "Rod 145 mm from aftermarket makers.",
+  "Intake valve 31.44 mm is copied from the training table and looks odd; check before showing.",
+  "240 kW version is 243 kW in the English table.",
+  "End years of the higher outputs and the Z4 sDrive35is are not given clearly by the sources.",
+  "1300 rpm (German) or 1400 rpm (English) for the 400 Nm start.",
+  "BMW data pages give 1.4 bar (E87 to E93 sheet) and 2 bar (E71 N54 sheet) for the cap. Check the number on the cap.",
+  "Thermostat opening temperature not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Worked out from the N52 and N55 family.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the N55."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_N54",
+  "https://en.wikipedia.org/wiki/BMW_N54",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/03_BMW%20Engines%20Introduction.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://fcp-engineering.com/en/n54b30/933-bmw-135i-335i-535i-n54b30-fcp-h-beam-steel-connecting-rods-145mm.html",
+  "https://b2b.jepistons.com/bm5708-866",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e90/335i_n54_sal/3_technical_data/17__cooling_system_(n54)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e90_e91_e92_e93___n54/",
+  "https://workshop-manuals.com/bmw/5_series_e60/535i_n54_sal/3_technical_data/17__cooling_system_(n54)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e60_e61___n54/",
+  "https://workshop-manuals.com/bmw/3_series_e90/335i_n54_sal/3_technical_data/17__cooling_system_(n54)/11__engine_radiator_with_attachment/2_td__radiator_and_mounting_parts_e87_e90_e91_e92_e93___n52_n52k_n51_n54_n53/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics/09_Cooling%20Systems.pdf",
+  "https://kfz-dietrich.com/en/bmw-electric-water-pump-p0128-2e85-replacement-guide/",
+  "https://workshop-manuals.com/bmw/1_series_e82/135is_n54_coupe/3_technical_data/11__engine_(n54)/40__oil_supply/1_td__oil_supply_n54___b30/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST613%202007%20NG6%20Engines/03_2007%2520Engine%20Mechanical.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 89.6,
+   "rod": 145.0,
+   "bore_spacing": 91,
+   "main_journal": 65,
+   "rod_journal": 50,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_valve": 31.44,
+   "exhaust_valve": 28,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "count": 2,
+    "scrolls": 1,
+    "cooler": "air",
+    "drive": "vacuum",
+    "water": true,
+    "size": 0.82,
+    "lag": 0.8,
+    "bar": 0.8,
+    "rpm": 200000,
+    "heat": 1050,
+    "top": 7000,
+    "about": {
+     "lead": "Two small turbos work side by side. The front one takes the gas of cylinders 1 to 3, the rear one that of cylinders 4 to 6. Both press their air into one pipe.",
+     "answer": "Two small wheels weigh less than one large wheel, so they speed up sooner. The flaps stay shut at idle, so the wheels already turn when you press the pedal.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "Two small ones, side by side in the air flow"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Exhaust gas",
+       "v": "Up to 1,050 degrees C at the turbine"
+      },
+      {
+       "k": "Flap moved by",
+       "v": "Vacuum box and rod, one for each turbo"
+      },
+      {
+       "k": "Extra valve",
+       "v": "Two valves let pressed air back to the inlet when you lift the pedal"
+      },
+      {
+       "k": "Cooling",
+       "v": "Oil and coolant; an electric pump runs on after you switch off"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air, in front; takes out up to 80 degrees"
+      },
+      {
+       "k": "Maker",
+       "v": "Mitsubishi, TD03 type"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "Boost: the BMW paper says up to 0.8 bar, the English Wikipedia 0.6 bar and the German one 0.4 bar. We use the BMW figure.",
+      "The maker of the turbo comes from Wikipedia, not from BMW."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/05_NG%20Engine%20Technology.pdf",
+      "https://de.wikipedia.org/wiki/BMW_N54",
+      "https://en.wikipedia.org/wiki/BMW_N54",
+      "https://static.nhtsa.gov/odi/tsbs/2013/SB-10052615-8081.pdf"
+     ],
+     "wear": [
+      {
+       "k": "Flap (wastegate)",
+       "v": "It rattles. A light rattle is normal, says BMW; a defect sets a fault code and costs power. In the USA BMW paid for flap defects for 8 years or 82,000 miles."
+      }
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 8,
+    "runs": [
+     {
+      "ribs": 6,
+      "double": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        102,
+        58,
+        32
+       ],
+       [
+        "alt",
+        231,
+        52,
+        28
+       ],
+       [
+        "roller",
+        178,
+        -10,
+        26
+       ],
+       [
+        "ac",
+        281,
+        -94,
+        54
+       ],
+       [
+        "steer",
+        175,
+        -158,
+        45
+       ],
+       [
+        "roller",
+        80,
+        -108,
+        25
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 7000,
+  "red_line": 7000,
+  "built": "Built from the measures of the N54B30: bore 84 mm, stroke 89.6 mm, rod 145 mm. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium with cast iron liners",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "497 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.2 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "89.6 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,000 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "145 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 21 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "89.6 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "20.9 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "shaped for direct injection"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Double VANOS, no Valvetronic"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "One single row chain runs from the crankshaft to both cam sprockets. Plastic rails guide it and a hydraulic tensioner keeps it tight. A second chain drives the oil pump.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    },
+    {
+     "k": "Oil pump",
+     "v": "own chain"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the alternator, air conditioning and steering pump. The belt has ribs on both sides, so its back can turn a wheel too. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection with piezo injectors"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Two small turbochargers"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N54B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 225,
+   "rpm": 5800,
+   "nm": 400,
+   "cars": "335i E90 to E93, 135i, 535i E60, X6 35i, Z4 35i",
+   "years": "2006 to 2010"
+  },
+  {
+   "code": "N54B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 240,
+   "rpm": 5800,
+   "nm": 450,
+   "cars": "740i F01, 335is",
+   "years": "2008 to 2013"
+  },
+  {
+   "code": "N54B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 250,
+   "rpm": 5900,
+   "nm": 450,
+   "cars": "1 Series M Coupe, Z4 sDrive35is",
+   "years": "2010 to 2012"
+  },
+  {
+   "code": "N54B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 190,
+   "rpm": 6600,
+   "nm": 310,
+   "cars": "730i F01 (some Asian markets, no turbos)"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "6.5 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "8.2 to 8.4 litres in the 335i E90",
+   "note": "Manual to automatic. E60 535i: 10.0 to 10.4. Electric coolant pump and map thermostat; the engine computer aims for 108, 104, 95 or 90 degrees C by load. Cap opens at 1.4 or 2 bar: two BMW data pages differ. The electric water pump is a known weak point."
+  }
+ ]
+}

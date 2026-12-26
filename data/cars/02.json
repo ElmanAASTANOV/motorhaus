@@ -1,0 +1,347 @@
+{
+ "slug": "02",
+ "position": 77,
+ "name": "02 Series",
+ "codes": [
+  "114",
+  "E10",
+  "E20"
+ ],
+ "series": "New Class and 02",
+ "from": 1966,
+ "to": 1977,
+ "bodies": [
+  "Sedan",
+  "Convertible",
+  "Touring"
+ ],
+ "story": "A shorter, lighter two-door version of the New Class saloon. It was quick, handled well and cost less, and the 2002 made BMW's name for sporty small cars. The 3 Series replaced it.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/02",
+  "caption": "1966 BMW 1600-2",
+  "author": "Biso",
+  "source": "https://commons.wikimedia.org/wiki/File:1966_BMW_1600-2_in_BMW_Museum.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designers",
+   "v": "Georg Bertram and Manfred Rennen, under Wilhelm Hofmeister"
+  },
+  {
+   "k": "Built",
+   "v": "837,038"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich; kits assembled in Montevideo"
+  },
+  {
+   "k": "Cabriolet by",
+   "v": "Baur"
+  },
+  {
+   "k": "Replaced by",
+   "v": "3 Series (E21)"
+  }
+ ],
+ "size": {
+  "length_mm": "4230",
+  "width_mm": "1590",
+  "height_mm": "1410",
+  "wheelbase_mm": "2500",
+  "weight_kg": "940 to 1080"
+ },
+ "body_list": [
+  {
+   "name": "Two-door saloon",
+   "from": 1966,
+   "to": 1977
+  },
+  {
+   "name": "Cabriolet and Top Cabriolet (Baur)",
+   "from": 1967,
+   "to": 1975,
+   "made": 4199
+  },
+  {
+   "name": "Touring (hatchback)",
+   "from": 1971,
+   "to": 1974
+  }
+ ],
+ "special": [
+  {
+   "name": "2002 turbo",
+   "years": "1973 to 1975",
+   "made": 1672,
+   "what": "170 PS, front air dam, rear spoiler, bolt-on wheel arches; white or silver."
+  },
+  {
+   "name": "2002 ti Diana",
+   "made": 12,
+   "what": "Built for racer Hubert Hahne's wedding to Diana Körner."
+  },
+  {
+   "name": "1602 Elektro",
+   "years": "1972",
+   "made": 2,
+   "what": "Electric test car with a 32 kW motor and about 30 km range."
+  }
+ ],
+ "models": [
+  {
+   "name": "1600-2",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 63,
+   "from": 1966,
+   "to": 1971,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "1602",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 63,
+   "from": 1971,
+   "to": 1975,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "1600 ti",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 77,
+   "from": 1967,
+   "to": 1968,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "1600 Cabriolet",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 63,
+   "from": 1967,
+   "to": 1971,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "1502",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 55,
+   "from": 1975,
+   "to": 1977,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "1802",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 66,
+   "from": 1971,
+   "to": 1975,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "2002",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 74,
+   "from": 1968,
+   "to": 1975,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "2002 ti",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 88,
+   "from": 1968,
+   "to": 1972,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "2002 tii",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 96,
+   "from": 1971,
+   "to": 1975,
+   "fuel": "Petrol",
+   "vmax": 185
+  },
+  {
+   "name": "2002 Cabriolet",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 74,
+   "from": 1971,
+   "to": 1975,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "2002 turbo",
+   "engine": "M10 turbo",
+   "family": "M10",
+   "kw": 125,
+   "from": 1973,
+   "to": 1974,
+   "fuel": "Petrol",
+   "nm": 240,
+   "vmax": 211
+  },
+  {
+   "name": "1600 Touring",
+   "engine": "M10",
+   "family": "M10",
+   "from": 1971,
+   "to": 1974,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "1800 Touring",
+   "engine": "M10",
+   "family": "M10",
+   "from": 1971,
+   "to": 1974,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "2000 Touring",
+   "engine": "M10",
+   "family": "M10",
+   "from": 1971,
+   "to": 1974,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "2000 tii Touring",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 96,
+   "from": 1971,
+   "to": 1974,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "1602 Elektro",
+   "kw": 32,
+   "from": 1972,
+   "to": 1972,
+   "fuel": "Electric"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "gears": 4,
+   "models": "Most models",
+   "years": "1966 to 1977"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 235/5",
+   "gears": 5,
+   "models": "Option on 2002 tii and turbo",
+   "gearbox": "Getrag-235"
+  },
+  {
+   "name": "3-speed automatic",
+   "code": "ZF 3HP12",
+   "gears": 3,
+   "models": "2002 Automatic",
+   "years": "from 1969",
+   "gearbox": "ZF-3HP12"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Drive",
+   "v": "Rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1973,
+   "model": "2002 turbo",
+   "what": "BMW's first turbocharged production car, and the first in Europe."
+  },
+  {
+   "year": 1972,
+   "model": "1602 Elektro",
+   "what": "BMW's first electric car: two were built for the Munich Olympics."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1966-03",
+   "what": "1600-2 shown in Geneva."
+  },
+  {
+   "when": "1967-09",
+   "what": "1600 ti and the Baur cabriolet arrive."
+  },
+  {
+   "when": "1968",
+   "what": "The 2002 goes on sale."
+  },
+  {
+   "when": "1971",
+   "what": "Facelift; 2002 tii, 1802 and the Touring arrive."
+  },
+  {
+   "when": "1973",
+   "what": "2002 turbo shown in Frankfurt; new tail lights for most models."
+  },
+  {
+   "when": "1975",
+   "what": "Economy 1502 introduced; the other models make way for the 3 Series."
+  },
+  {
+   "when": "1977",
+   "what": "Last 1502."
+  }
+ ],
+ "facelift": {
+  "when": "1971",
+  "changes": [
+   "Bumpers that wrap round the sides",
+   "Two-part instrument cluster",
+   "New seats",
+   "2002 ti replaced by the fuel-injected 2002 tii"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/02-rear",
+   "kind": "rear",
+   "caption": "BMW 02 two-door saloon, rear three-quarter",
+   "author": "nakhon100",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_2002_(8754918428)_(cropped).jpg"
+  },
+  {
+   "image": "photo/02-inside",
+   "kind": "inside",
+   "caption": "BMW 2002 tii dashboard",
+   "author": "Marty B",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_2002_tii_Interior.jpg"
+  },
+  {
+   "image": "photo/02-body",
+   "kind": "body",
+   "caption": "BMW 2000 Touring",
+   "author": "nakhon100",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_2000_Touring_(3536274563)_(cropped).jpg"
+  }
+ ],
+ "doubts": [
+  "Size is for the saloon; width and height ranged 1590 to 1620 mm and 1360 to 1410 mm.",
+  "2002 tii power taken as 96 kW (130 PS)."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_02_Series"
+ ]
+}

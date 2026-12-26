@@ -1,0 +1,734 @@
+{
+ "slug": "E90",
+ "position": 4,
+ "name": "3 Series",
+ "codes": [
+  "E90",
+  "E91",
+  "E92",
+  "E93"
+ ],
+ "series": "3 Series",
+ "from": 2004,
+ "to": 2013,
+ "bodies": [
+  "Sedan",
+  "Touring",
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "The fifth 3 Series, sold as saloon, Touring, coupé and folding-hardtop convertible. It was BMW's best seller and the last 3 Series with naturally aspirated petrol engines across the range and coupés under the 3 Series name.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/E90",
+  "caption": "BMW 320i sedan (E90), 2005 to 2008",
+  "author": "OSX",
+  "source": "https://commons.wikimedia.org/wiki/File:2005-2008_BMW_320i_(E90)_sedan_(2011-07-17)_01.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Joji Nagashima (saloon, Touring); Marc Michael Markefka (coupé, convertible); under Chris Bangle"
+  },
+  {
+   "k": "Built",
+   "v": "About 3 million"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich, Regensburg, Leipzig, Rosslyn and others"
+  },
+  {
+   "k": "Award",
+   "v": "World Car of the Year 2006"
+  }
+ ],
+ "size": {
+  "length_mm": "4531",
+  "width_mm": "1817",
+  "height_mm": "1421",
+  "wheelbase_mm": "2760",
+  "weight_kg": "1425 to 1885",
+  "cd": "0.28 (335i Coupé)"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "code": "E90",
+   "from": 2004,
+   "to": 2011,
+   "made": 1825549
+  },
+  {
+   "name": "Touring",
+   "code": "E91",
+   "from": 2005,
+   "to": 2012,
+   "made": 617929
+  },
+  {
+   "name": "Coupé",
+   "code": "E92",
+   "from": 2006,
+   "to": 2013,
+   "made": 376232
+  },
+  {
+   "name": "Convertible",
+   "code": "E93",
+   "from": 2007,
+   "to": 2013,
+   "made": 256375
+  }
+ ],
+ "special": [
+  {
+   "name": "M3",
+   "years": "2007 to 2013",
+   "what": "4.0 litre V8, 309 kW, as saloon, coupé and convertible."
+  },
+  {
+   "name": "320si",
+   "years": "2006 to 2007",
+   "made": 2600,
+   "what": "127 kW homologation saloon for touring car racing."
+  },
+  {
+   "name": "335is",
+   "years": "2010 to 2013",
+   "made": 4500,
+   "what": "240 kW coupé and convertible for North America; number is approximate."
+  },
+  {
+   "name": "M3 CRT",
+   "years": "2011",
+   "made": 67,
+   "what": "Light saloon with a 4.4 V8 and 331 kW."
+  }
+ ],
+ "models": [
+  {
+   "name": "316i",
+   "engine": "N45B16",
+   "family": "N45",
+   "kw": 90,
+   "from": 2007,
+   "to": 2011,
+   "fuel": "Petrol",
+   "nm": 160,
+   "t100": 10.8,
+   "vmax": 210
+  },
+  {
+   "name": "318i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 95,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "318i",
+   "engine": "N43B20",
+   "family": "N43",
+   "kw": 105,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 9.1,
+   "vmax": 210
+  },
+  {
+   "name": "318i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 105,
+   "from": 2007,
+   "to": 2012,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 9.1,
+   "vmax": 210
+  },
+  {
+   "name": "320i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 110,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "320i",
+   "engine": "N43B20",
+   "family": "N43",
+   "kw": 125,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 8.2,
+   "vmax": 228
+  },
+  {
+   "name": "320i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 125,
+   "from": 2007,
+   "to": 2012,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 8.2,
+   "vmax": 228
+  },
+  {
+   "name": "320si",
+   "engine": "N45B20S",
+   "family": "N45",
+   "kw": 127,
+   "from": 2006,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "323i",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 130,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "323i",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 149,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "325i",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 160,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 6.7,
+   "vmax": 250
+  },
+  {
+   "name": "325i",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 160,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 6.7,
+   "vmax": 250
+  },
+  {
+   "name": "325i xDrive",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 160,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 6.7,
+   "vmax": 250
+  },
+  {
+   "name": "325xi",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 160,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "328i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 172,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "328i xDrive",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 172,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "328xi",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 172,
+   "from": 2007,
+   "to": 2008,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "330i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "330i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 200,
+   "from": 2006,
+   "to": 2007,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "330i",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 200,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "330i xDrive",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 200,
+   "from": 2006,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "330xi",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "335i",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 225,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.6,
+   "vmax": 250
+  },
+  {
+   "name": "335i",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 225,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.6,
+   "vmax": 250
+  },
+  {
+   "name": "335i xDrive",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 225,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.6,
+   "vmax": 250
+  },
+  {
+   "name": "335i xDrive",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 225,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.6,
+   "vmax": 250
+  },
+  {
+   "name": "335is",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 240,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M3",
+   "engine": "S65B40",
+   "family": "S65",
+   "kw": 309,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 4.9,
+   "vmax": 250
+  },
+  {
+   "name": "316d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 85,
+   "from": 2009,
+   "to": 2011,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "318d",
+   "engine": "M47D20TÜ2",
+   "family": "M47",
+   "kw": 90,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "318d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 105,
+   "from": 2007,
+   "to": 2012,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "320d",
+   "engine": "M47D20TÜ2",
+   "family": "M47",
+   "kw": 120,
+   "from": 2005,
+   "to": 2007,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "320d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 130,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "320d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 135,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 380,
+   "t100": 7.5,
+   "vmax": 235
+  },
+  {
+   "name": "320d xDrive",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 130,
+   "from": 2008,
+   "to": 2010,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "320d xDrive",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 135,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 380,
+   "t100": 7.5,
+   "vmax": 235
+  },
+  {
+   "name": "325d",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 145,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "325d",
+   "engine": "N57D30",
+   "family": "N57",
+   "kw": 150,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "330d",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 170,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "330d",
+   "engine": "N57D30OL",
+   "family": "N57",
+   "kw": 180,
+   "from": 2008,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 520,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "330d xDrive",
+   "engine": "N57D30OL",
+   "family": "N57",
+   "kw": 180,
+   "from": 2008,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 520,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "330xd",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 170,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "335d",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 210,
+   "from": 2006,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 580,
+   "t100": 6.0,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "code": "Getrag and ZF",
+   "gears": 6,
+   "models": "Most models"
+  },
+  {
+   "name": "6-speed automatic",
+   "code": "ZF 6HP and GM 6L45",
+   "gears": 6,
+   "models": "Optional; standard on 335d",
+   "gearbox": "GM-6L45"
+  },
+  {
+   "name": "7-speed M DCT",
+   "code": "Getrag",
+   "gears": 7,
+   "models": "335i Coupé and Convertible, 335is, M3",
+   "years": "2008 to 2013",
+   "gearbox": "M-DCT"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with two aluminium lower links (double-pivot)"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle, mostly steel"
+  },
+  {
+   "k": "Steering",
+   "v": "Power steering; Servotronic or Active Steering as options"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Vented discs, 292 to 348 mm"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs, 300 to 336 mm; vented on six-cylinder cars"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xi, xd, later xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "Run-flat"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2005,
+   "model": "all",
+   "what": "First 3 Series with iDrive."
+  },
+  {
+   "year": 2006,
+   "model": "335i",
+   "what": "First 3 Series with a turbocharged petrol engine."
+  },
+  {
+   "year": 2007,
+   "model": "E93 Convertible",
+   "what": "BMW's first convertible with a folding metal roof."
+  },
+  {
+   "year": 2005,
+   "model": "all",
+   "what": "Run-flat tyres come to the 3 Series."
+  },
+  {
+   "year": 2007,
+   "model": "M3",
+   "what": "The only M3 generation with a V8."
+  },
+  {
+   "year": 2008,
+   "model": "335i",
+   "what": "Seven-speed dual-clutch gearbox offered in the coupé and convertible."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2005-03",
+   "what": "Saloon goes on sale."
+  },
+  {
+   "when": "2005-09",
+   "what": "Touring (E91) follows."
+  },
+  {
+   "when": "2006-07",
+   "what": "Coupé (E92) arrives, with the turbocharged 335i from September."
+  },
+  {
+   "when": "2007-03",
+   "what": "Convertible (E93) goes on sale."
+  },
+  {
+   "when": "2007-09",
+   "what": "M3 Coupé arrives; petrol engines move to direct injection."
+  },
+  {
+   "when": "2008-09",
+   "what": "Saloon and Touring facelift."
+  },
+  {
+   "when": "2010-03",
+   "what": "Coupé and Convertible facelift."
+  },
+  {
+   "when": "2011-10",
+   "what": "Last saloons built."
+  },
+  {
+   "when": "2013-10",
+   "what": "Last convertible built."
+  }
+ ],
+ "facelift": {
+  "when": "2008-09",
+  "changes": [
+   "New front and rear bumpers, headlights and wider kidneys",
+   "L-shaped LED tail lights and new bonnet creases",
+   "Wider rear track on some models",
+   "New iDrive and hard-disk navigation",
+   "330d gets the N57 engine; 320d offered with xDrive",
+   "Coupé and Convertible followed in March 2010"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E90-rear",
+   "kind": "rear",
+   "caption": "BMW 3 Series E90 saloon after the facelift, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_3er_%28E90%2C_Facelift%29_%E2%80%93_Heckansicht%2C_26._Juni_2011%2C_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "image": "photo/E90-inside",
+   "kind": "inside",
+   "caption": "Dashboard of an E92 BMW 320d Coupé",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_320d_Coup%C3%A9_%28E92%29_Interieur_20100910.jpg"
+  },
+  {
+   "image": "photo/E90-engine",
+   "kind": "engine",
+   "caption": "Engine bay of an E90 BMW with a six-cylinder engine",
+   "author": "F ASTILY",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E90_Engine_1_2017-03-05.jpg"
+  },
+  {
+   "image": "photo/E90-body",
+   "kind": "body",
+   "caption": "BMW 3 Series E91 Touring after the facelift",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_3er_Touring_%28E91%2C_Facelift%29_%E2%80%93_Frontansicht%2C_11._Juni_2011%2C_W%C3%BClfrath.jpg"
+  }
+ ],
+ "doubts": [
+  "Body production figures are from the English table; the German table gives lower Touring (about 579,800) and coupé (360,992) numbers.",
+  "Performance figures are for the saloon with manual gearbox."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E90",
+  "https://en.wikipedia.org/wiki/BMW_3_Series_(E90)"
+ ]
+}

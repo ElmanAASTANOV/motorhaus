@@ -1,0 +1,463 @@
+{
+ "slug": "E87",
+ "position": 23,
+ "name": "1 Series",
+ "codes": [
+  "E81",
+  "E82",
+  "E87",
+  "E88"
+ ],
+ "series": "1 Series",
+ "from": 2004,
+ "to": 2013,
+ "bodies": [
+  "Hatchback",
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "BMW's first 1 Series: a compact with a front engine set back behind the front axle and rear-wheel drive, unusual in its class. It grew into three- and five-door hatchbacks, a coupé and a convertible.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/E87",
+  "caption": "BMW 1 Series (E87)",
+  "author": "Rudolf Stricker",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_E87_front_20080417.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Christopher Chapman led the hatchback exterior, under Chris Bangle"
+  },
+  {
+   "k": "Built at",
+   "v": "Regensburg (five-door), Leipzig (others)"
+  },
+  {
+   "k": "Milestone",
+   "v": "The millionth car, a 118d, in April 2010"
+  },
+  {
+   "k": "Weight balance",
+   "v": "50:50"
+  },
+  {
+   "k": "Shared parts",
+   "v": "About 60% with the E90 3 Series"
+  }
+ ],
+ "size": {
+  "length_mm": "4227",
+  "width_mm": "1751",
+  "height_mm": "1430",
+  "wheelbase_mm": "2660",
+  "weight_kg": "1280 to 1675",
+  "boot_l": "330 to 1150"
+ },
+ "body_list": [
+  {
+   "name": "Five-door",
+   "code": "E87",
+   "from": 2004,
+   "to": 2011
+  },
+  {
+   "name": "Three-door",
+   "code": "E81",
+   "from": 2007,
+   "to": 2012
+  },
+  {
+   "name": "Coupé",
+   "code": "E82",
+   "from": 2007,
+   "to": 2013
+  },
+  {
+   "name": "Convertible",
+   "code": "E88",
+   "from": 2008,
+   "to": 2013
+  }
+ ],
+ "special": [
+  {
+   "name": "1 Series M Coupé",
+   "years": "2011 to 2012",
+   "made": 6331,
+   "what": "250 kW straight six, limited-slip differential, wide wings."
+  },
+  {
+   "name": "Limited Sport Edition",
+   "years": "2007",
+   "made": 2000,
+   "what": "Three-door in Carbon Black with 18 inch wheels."
+  },
+  {
+   "name": "135is",
+   "years": "2013",
+   "what": "239 kW coupé and convertible for the United States and Canada."
+  }
+ ],
+ "models": [
+  {
+   "name": "1 Series M Coupé",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 250,
+   "from": 2011,
+   "to": 2012,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 4.9,
+   "vmax": 250
+  },
+  {
+   "name": "116i",
+   "engine": "N45B16",
+   "family": "N45",
+   "kw": 85,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Petrol",
+   "nm": 150,
+   "t100": 10.8,
+   "vmax": 200
+  },
+  {
+   "name": "116i",
+   "engine": "N43B16",
+   "family": "N43",
+   "kw": 90,
+   "from": 2007,
+   "to": 2009,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "116i",
+   "engine": "N43B20",
+   "family": "N43",
+   "kw": 90,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "118i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 95,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "118i",
+   "engine": "N43B20",
+   "family": "N43",
+   "kw": 105,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "120i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 110,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "120i",
+   "engine": "N43B20",
+   "family": "N43",
+   "kw": 125,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 7.7,
+   "vmax": 224
+  },
+  {
+   "name": "125i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 160,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 6.4,
+   "vmax": 245
+  },
+  {
+   "name": "128i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 170,
+   "from": 2008,
+   "to": 2013,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "130i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 195,
+   "from": 2005,
+   "to": 2009,
+   "fuel": "Petrol",
+   "nm": 315,
+   "t100": 6.0,
+   "vmax": 250
+  },
+  {
+   "name": "130i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "135i",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 225,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.2,
+   "vmax": 250
+  },
+  {
+   "name": "135i",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 225,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.2,
+   "vmax": 250
+  },
+  {
+   "name": "135is",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 239,
+   "from": 2013,
+   "to": 2013,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "116d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 85,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "118d",
+   "engine": "M47D20TÜ2",
+   "family": "M47",
+   "kw": 90,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "118d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 105,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 300,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "120d",
+   "engine": "M47D20TÜ2",
+   "family": "M47",
+   "kw": 120,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "120d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 130,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 7.5,
+   "vmax": 228
+  },
+  {
+   "name": "123d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 150,
+   "from": 2007,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 6.9,
+   "vmax": 238
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "gears": 5,
+   "models": "Early cars",
+   "years": "2004 to 2006"
+  },
+  {
+   "name": "6-speed manual",
+   "code": "Getrag GS6",
+   "gears": 6,
+   "models": "From early 2006 on all",
+   "years": "2006 to 2013"
+  },
+  {
+   "name": "6-speed automatic",
+   "code": "GM 6L45, 6L50, ZF 6HP",
+   "gears": 6,
+   "models": "Optional",
+   "gearbox": "GM-6L45"
+  },
+  {
+   "name": "7-speed DCT",
+   "code": "Getrag",
+   "gears": 7,
+   "models": "135i",
+   "years": "2010 to 2013"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Aluminium multi-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Hydraulic power steering; electric after the 2007 facelift; Servotronic optional later"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "Run-flat; optional from model year 2009"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2007,
+   "model": "123d",
+   "what": "First 2.0 four-cylinder diesel to reach 150 kW, with two-stage turbocharging."
+  },
+  {
+   "year": 2004,
+   "model": "all",
+   "what": "The only compact of its time that could take a straight six, thanks to rear-wheel drive."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2004-03",
+   "what": "Five-door presented."
+  },
+  {
+   "when": "2004-09",
+   "what": "Sales start."
+  },
+  {
+   "when": "2005",
+   "what": "130i six-cylinder added."
+  },
+  {
+   "when": "2007-03",
+   "what": "Facelift for the five-door."
+  },
+  {
+   "when": "2007-05",
+   "what": "Three-door goes on sale."
+  },
+  {
+   "when": "2007-11",
+   "what": "Coupé goes on sale."
+  },
+  {
+   "when": "2008-04",
+   "what": "Convertible goes on sale."
+  },
+  {
+   "when": "2011-05",
+   "what": "First 1 Series M Coupés delivered."
+  },
+  {
+   "when": "2013-10",
+   "what": "Last coupés and convertibles built."
+  }
+ ],
+ "facelift": {
+  "when": "2007-03",
+  "changes": [
+   "Wider lower air intake and new fog lights",
+   "Light rings as daytime lights with bi-xenon",
+   "LED tail lights and new rear bumper",
+   "New centre console",
+   "N43 direct-injection petrol engines, start-stop",
+   "Coupé and Convertible had their own facelift in March 2011"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E87-rear",
+   "kind": "rear",
+   "caption": "BMW 116i E87 with M Sport package, after the facelift",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_116i_M-Sportpaket_%28E87%2C_Facelift%29_%E2%80%93_Heckansicht%2C_16._April_2011%2C_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "image": "photo/E87-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a BMW 130i",
+   "author": "TTTNIS",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_130i_interior.jpg"
+  },
+  {
+   "image": "photo/E87-engine",
+   "kind": "engine",
+   "caption": "Engine bay of a 2007 BMW 130i with the N52 six",
+   "author": "メルビル",
+   "source": "https://commons.wikimedia.org/wiki/File:Bmw-e87-130i-2007y-N52engine.jpg"
+  }
+ ],
+ "doubts": [
+  "1M production: German 6,331, English 6,309.",
+  "Electric steering date is from English Wikipedia."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E87",
+  "https://en.wikipedia.org/wiki/BMW_1_Series_(E87)"
+ ]
+}

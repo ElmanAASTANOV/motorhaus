@@ -1,0 +1,206 @@
+{
+ "slug": "U06",
+ "position": 32,
+ "name": "2 Series Active Tourer",
+ "codes": [
+  "U06"
+ ],
+ "series": "2 Series",
+ "from": 2021,
+ "bodies": [
+  "MPV"
+ ],
+ "story": "The U06 is the second 2 Series Active Tourer, a front-drive compact van with more upright space than the sedans. It is built in Leipzig; the seven-seat Gran Tourer got no successor.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/U06",
+  "caption": "BMW 2 Series Active Tourer (U06)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_U06_IMG_6802.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Leipzig"
+  },
+  {
+   "k": "Platform",
+   "v": "UKL2"
+  },
+  {
+   "k": "Rear seat",
+   "v": "Adjustable backrest; optional sliding by 13 cm"
+  }
+ ],
+ "size": {
+  "length_mm": "4386",
+  "width_mm": "1824",
+  "height_mm": "1576",
+  "wheelbase_mm": "2670",
+  "weight_kg": "1545 to 1920",
+  "cd": "0.26"
+ },
+ "body_list": [
+  {
+   "name": "MPV",
+   "code": "U06",
+   "from": 2021
+  }
+ ],
+ "models": [
+  {
+   "name": "216i",
+   "engine": "B38A15",
+   "family": "B38",
+   "kw": 90,
+   "from": 2023,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 10.3,
+   "vmax": 206
+  },
+  {
+   "name": "218i",
+   "engine": "B38A15",
+   "family": "B38",
+   "kw": 100,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 9.0,
+   "vmax": 214
+  },
+  {
+   "name": "220i",
+   "engine": "B38A15M2",
+   "family": "B38",
+   "kw": 125,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 8.1,
+   "vmax": 221
+  },
+  {
+   "name": "223i",
+   "engine": "B48A20M2",
+   "family": "B48",
+   "kw": 160,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 360,
+   "t100": 7.0,
+   "vmax": 241
+  },
+  {
+   "name": "223i xDrive",
+   "engine": "B48A20M2",
+   "family": "B48",
+   "kw": 160,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 360,
+   "t100": 7.0,
+   "vmax": 241
+  },
+  {
+   "name": "225xe",
+   "engine": "B38A15",
+   "family": "B38",
+   "kw": 180,
+   "from": 2022,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "230xe",
+   "engine": "B38A15",
+   "family": "B38",
+   "kw": 240,
+   "from": 2022,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "220d",
+   "engine": "B47C20",
+   "family": "B47",
+   "kw": 110,
+   "from": 2021,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "223d xDrive",
+   "engine": "B47C20",
+   "family": "B47",
+   "kw": 145,
+   "from": 2022,
+   "fuel": "Diesel"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "7-speed dual clutch",
+   "gears": 7,
+   "models": "all",
+   "years": "from 2021"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Drive",
+   "v": "Front, or all wheels (xDrive)"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2021-10",
+   "what": "Shown."
+  },
+  {
+   "when": "2021-11",
+   "what": "Production starts in Leipzig."
+  },
+  {
+   "when": "2022-02",
+   "what": "Sales start."
+  },
+  {
+   "when": "2022-07",
+   "what": "Plug-in hybrids on sale."
+  },
+  {
+   "when": "2023-11",
+   "what": "New iDrive with QuickSelect and Operating System 9."
+  },
+  {
+   "when": "2024-07",
+   "what": "220d diesel added."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/U06-rear",
+   "kind": "rear",
+   "caption": "BMW 2 Series Active Tourer (U06), rear three-quarter",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:2022_BMW_220i_Active_Tourer_Luxury_MHEV_Automatic_1.5_Rear.jpg"
+  },
+  {
+   "image": "photo/U06-inside",
+   "kind": "inside",
+   "caption": "BMW 2 Series Active Tourer (U06) cockpit",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_U06_IMG_6420.jpg"
+  }
+ ],
+ "doubts": [
+  "Sources name the plug-in models 225e and 230e, or 225xe and 230xe.",
+  "220i engine is listed as B38 with mild hybrid from 2024."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_U06",
+  "https://en.wikipedia.org/wiki/BMW_2_Series_Active_Tourer"
+ ]
+}

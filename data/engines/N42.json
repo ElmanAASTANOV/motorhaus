@@ -1,0 +1,526 @@
+{
+ "key": "N42",
+ "code": "N42",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2001 to 2004",
+ "year": 2001,
+ "size": "1.8 to 2.0 L",
+ "story": "A new aluminium four that replaced the M43, and BMW's first engine with Valvetronic. It controls power with intake valve lift, which saves fuel. It came as 1.8 and 2.0 litres in the E46.",
+ "m": false,
+ "photo": {
+  "image": "engine/N42",
+  "caption": "N42B20 engine",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts, 4 valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection, Bosch ME9.2; 2.0 has a DISA intake"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Red line",
+   "v": "6,500 rpm"
+  }
+ ],
+ "known_for": [
+  "BMW's first engine with Valvetronic.",
+  "The 2.0 won its class at International Engine of the Year in 2001.",
+  "Twin balance shafts"
+ ],
+ "firsts": [
+  {
+   "year": 2001,
+   "what": "BMW's first engine with Valvetronic"
+  },
+  {
+   "year": 2001,
+   "what": "N42B18 won its class at International Engine of the Year"
+  }
+ ],
+ "before": "M43",
+ "after": "N46",
+ "doubts": [
+  "Rod length not found in any source.",
+  "Faults and oil amount come from parts seller guides.",
+  "We have no compression figure.",
+  "English says 6,600 rpm redline for the 2.0 in one place, 6,500 elsewhere.",
+  "Thermostat temperature not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Worked out from the N42 family; not read.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst right behind the manifold is drawn the usual way.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N42",
+  "https://de.wikipedia.org/wiki/BMW_N42",
+  "https://en.avtotachki.com/dvigatel-n42b20-ot-bmw-informaciya-i-rabota/",
+  "https://workshop-manuals.com/bmw/3_series_e46/318i_n42_sal/3_technical_data/11__engine_(n42)/24__connecting_rod_with_bearing/1_td__connecting_rods_and_bearings_n42/",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e46/316i_n42_sal/3_technical_data/17__cooling_system_(n42)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e46_n42/",
+  "https://workshop-manuals.com/bmw/3_series_e46/316i_n42_sal/3_technical_data/17__cooling_system_(n42)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_n42_n40_n46_n45_n43/",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "firing_order": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "near",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "both",
+    "axis": [
+     0.78,
+     -0.7,
+     0.26
+    ],
+    "start": [
+     62,
+     -114.6,
+     60
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the N42B20: bore 84 mm, stroke 90 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Aluminium",
+   "text": "Aluminium block.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium",
+   "text": "Aluminium head with two camshafts, four valves per cylinder and the Valvetronic gear.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "90 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Thin shell bearings carry the crankshaft and rods on an oil film.",
+   "shows": "crank"
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Big end bore 53.6 mm and pin bush 20 mm in the workshop data.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Big end bore",
+     "v": "53.6 mm"
+    },
+    {
+     "k": "Pin bush bore",
+     "v": "20 mm"
+    },
+    {
+     "k": "Weight spread",
+     "v": "within 5 g in one engine"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons with four valve pockets.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "90 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "19.5 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Two camshafts, both turned by VANOS.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and an upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "vanos",
+   "name": "Valvetronic and double VANOS",
+   "text": "Valvetronic varies how far the intake valves open and so controls power. VANOS shifts both cams.",
+   "shows": "chain",
+   "image": "engine-part/N42-vanos",
+   "caption": "New replacement VANOS cam sprocket unit, one of the two. Shop title: Camshaft Gear Sprocket Assy Vanos Intake MV for BMW N40 N42 N45 N46",
+   "author": "xtune.eu product photo",
+   "source": "https://xtune.eu/en/3528-camshaft-gear-sprocket-assy-vanos-intake-mv-for-bmw-n40-n42-n45-n46-f5497.html"
+  },
+  {
+   "id": "intake",
+   "name": "Intake manifold",
+   "text": "The 2.0 has a two-length intake (DISA).",
+   "shows": "valves"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection, Bosch ME9.2; 2.0 has a DISA intake"
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "name": "Balance shafts",
+   "text": "Two shafts that cancel the shake of a four cylinder.",
+   "shows": "crank"
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computer",
+   "text": "Bosch ME9.2."
+  }
+ ],
+ "versions": [
+  {
+   "code": "N42B18",
+   "kw": 85,
+   "nm": 175,
+   "redline": 6500,
+   "cars": "316i and 316ti E46",
+   "years": "2001 to 2004",
+   "differs": "Shorter stroke of 81 mm, 1796 cc."
+  },
+  {
+   "code": "N42B20",
+   "kw": 105,
+   "nm": 200,
+   "redline": 6500,
+   "cars": "318i, 318Ci and 318ti E46",
+   "years": "2001 to 2004"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "spec": "BMW Longlife-01 or Longlife-04",
+   "amount": "4.25 litres",
+   "note": "Capacity from a third-party list."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "7.5 litres in the 316i and 318i E46",
+   "note": "Cap opens at 2 bar."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Petrol"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Timing chain and guides wear",
+   "sign": "Rattle from the front",
+   "fix": "New chain, guides, tensioner and sprockets"
+  },
+  {
+   "what": "Eccentric shaft sensor soaked in oil",
+   "sign": "Rough idle, Valvetronic fault codes",
+   "fix": "Seal the valve cover and replace the sensor"
+  },
+  {
+   "what": "Oil leaks and oil use",
+   "sign": "Oil on the engine, level drops",
+   "fix": "New seals and gaskets"
+  }
+ ]
+}

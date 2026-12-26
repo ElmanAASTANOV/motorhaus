@@ -1,0 +1,558 @@
+{
+ "key": "S58",
+ "code": "S58",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2019 to now",
+ "year": 2019,
+ "size": "3.0 L",
+ "story": "The M version of the B58, sharing only about a tenth of its parts. It has two turbos, a forged crankshaft and higher revs, and powers the current M2, M3 and M4.",
+ "m": true,
+ "photo": {
+  "image": "engine/S58",
+  "caption": "S58 engine on a display stand",
+  "author": "Wikisympathisant (CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:2023-04-08_BMW_S58_straight-6-engine.jpg",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, closed deck, wire-arc sprayed bores"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "Two single-scroll turbochargers, air to water intercooler"
+  },
+  {
+   "k": "Compression",
+   "v": "9.3 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "7200 rpm"
+  }
+ ],
+ "known_for": [
+  "Ward's 10 Best Engines 2023",
+  "Also used in the GT3 racing M4"
+ ],
+ "firsts": [
+  {
+   "year": 2019,
+   "what": "Engine of the first stand-alone M versions of the X3 and X4"
+  }
+ ],
+ "before": "S55",
+ "doubts": [
+  "Rod 151.1 mm from one aftermarket maker.",
+  "Firing order not listed for S58 by name in the sources read.",
+  "Since 07/2026 compression 10.5 (de.wikipedia).",
+  "German page says compression rises to 10.5 to 1 from mid 2026.",
+  "Torque of the first X3 M and the Competition cars differs by table (600 or 650 Nm).",
+  "Coolant amount not found.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Read from the BMW S58 paper. Bowl crown worked out.",
+  "Slide rail counted with the upper guide; guides = 2 fixed rails.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_S58",
+  "https://en.wikipedia.org/wiki/BMW_B58",
+  "https://fcp-engineering.com/en/b48b20-b58b30/2195-bmw-m3-m4-s58b30-fcp-h-beam-steel-connecting-rods-1511mm.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://www.bmwusa.com/content/dam/bmw/marketUS/common/warranty-books/2025/BMW_MY25_Maintenance_with_BEVs.pdf",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "rod": 151.1,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "rear",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "count": 2,
+    "scrolls": 1,
+    "cooler": "water",
+    "coolerAt": "top",
+    "drive": "electric",
+    "water": true,
+    "size": 0.9,
+    "lag": 0.8,
+    "top": 7200,
+    "about": {
+     "lead": "Based on the B58, but with two turbos instead of one: one for cylinders 1 to 3, one for cylinders 4 to 6.",
+     "answer": "Two small wheels speed up sooner than one large wheel.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "Two, each with one inlet"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to coolant"
+      }
+     ],
+     "built": "We found no drawing of the turbo of this engine. The number is right; its place, size and pipes follow other BMW engines of the same kind.",
+     "doubts": [
+      "We found no BMW paper on this turbo. The electric motor on the flap and the cooler on top follow the S55.",
+      "One turbo for cylinders 1, 2 and 3 and one for 4, 5 and 6 also follows the S55.",
+      "Parts sellers name 18 to 20 psi (1.2 to 1.4 bar); we found no figure from BMW."
+     ],
+     "sources": [
+      "https://de.wikipedia.org/wiki/BMW_S58",
+      "https://en.wikipedia.org/wiki/BMW_B58",
+      "https://bavmods.com/blogs/news/bmw-s58-engine-engineering-upgrades-explained-cooling-system-twin-turbochargers-oil-supply-and-more"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true,
+    "made": "forged",
+    "pin": 23
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 4,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        74
+       ],
+       [
+        "water",
+        112,
+        92,
+        56,
+        "back"
+       ],
+       [
+        "tens",
+        150,
+        186,
+        32
+       ],
+       [
+        "alt",
+        185,
+        252,
+        32
+       ],
+       [
+        "ac",
+        250,
+        39,
+        58
+       ],
+       [
+        "tens",
+        155,
+        -55,
+        32
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 7200,
+  "red_line": 7200,
+  "built": "Built from the measures of the S58B30: bore 84 mm, stroke 90 mm, rod 151.1 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium, closed deck, wire-arc sprayed bores",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "9.3 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "90 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,200 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "151.1 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 22 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "90 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "21.6 m/s"
+    },
+    {
+     "k": "Made",
+     "v": "forged, Mahle"
+    },
+    {
+     "k": "Pin",
+     "v": "23 mm with a hard carbon coat"
+    },
+    {
+     "k": "Skirt",
+     "v": "Grafal coated"
+    },
+    {
+     "k": "Cooling",
+     "v": "switchable oil jets"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "At the gearbox end one bush roller chain of 154 links runs from the crankshaft to both cams. A slide rail, a guide rail and a tensioning rail with a hydraulic tensioner hold it. The oil pump has a chain of its own.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single bush roller, 154 links"
+    },
+    {
+     "k": "Position",
+     "v": "rear"
+    },
+    {
+     "k": "Rails",
+     "v": "slide, guide and tensioning"
+    },
+    {
+     "k": "Oil pump chain",
+     "v": "58 links"
+    },
+    {
+     "k": "Where",
+     "v": "Back of the engine"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the water pump, alternator and air conditioning. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Two single-scroll turbochargers, air to water intercooler"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with water between them. The hot, pressed air from the turbo runs through the tubes, and the water takes the heat away. An electric pump sends the water to a cooler of its own in front.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "S58B30",
+   "cc": 2993,
+   "bore": 84,
+   "stroke": 90,
+   "kw": 338,
+   "rpm": 6250,
+   "nm": 550,
+   "cars": "M2 G87",
+   "years": "2023 to present"
+  },
+  {
+   "code": "S58B30",
+   "cc": 2993,
+   "bore": 84,
+   "stroke": 90,
+   "kw": 353,
+   "rpm": 6250,
+   "nm": 600,
+   "cars": "X3 M, X4 M",
+   "years": "2019 to 2024"
+  },
+  {
+   "code": "S58B30",
+   "cc": 2993,
+   "bore": 84,
+   "stroke": 90,
+   "kw": 353,
+   "rpm": 6250,
+   "nm": 550,
+   "cars": "M3 G80, M4 G82",
+   "years": "2021 to present"
+  },
+  {
+   "code": "S58B30",
+   "cc": 2993,
+   "bore": 84,
+   "stroke": 90,
+   "kw": 375,
+   "rpm": 6250,
+   "nm": 650,
+   "cars": "M3 and M4 Competition",
+   "years": "2021 to present"
+  },
+  {
+   "code": "S58B30",
+   "cc": 2993,
+   "bore": 84,
+   "stroke": 90,
+   "kw": 390,
+   "rpm": 6250,
+   "nm": 650,
+   "cars": "M2 CS, M3 and M4 Competition xDrive",
+   "years": "2025 to present"
+  },
+  {
+   "code": "S58B30",
+   "cc": 2993,
+   "bore": 84,
+   "stroke": 90,
+   "kw": 405,
+   "rpm": 6250,
+   "nm": 650,
+   "cars": "M4 CSL, M3 CS, M4 CS",
+   "years": "2022 to present"
+  },
+  {
+   "code": "S58B30",
+   "cc": 2993,
+   "bore": 84,
+   "stroke": 90,
+   "kw": 412,
+   "cars": "3.0 CSL",
+   "years": "2023"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green), mixed 50:50 with water",
+   "every": "Lifetime fill (BMW US: change only for repairs)"
+  }
+ ]
+}

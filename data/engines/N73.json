@@ -1,0 +1,540 @@
+{
+ "key": "N73",
+ "code": "N73",
+ "layout": "V12",
+ "kind": "V12",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2003 to 2016",
+ "year": 2003,
+ "size": "6.0 to 6.75 L",
+ "story": "The V12 that replaced the M73, with four valves per cylinder, Valvetronic and direct injection. BMW used a 6.0 in the 760i. Rolls-Royce used a 6.75 in the Phantom.",
+ "m": false,
+ "photo": {
+  "image": "engine/N73",
+  "caption": "N73B60 V12 in a 760Li E66, engine bay",
+  "author": "KaiserV2",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_N73B60_e66.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium and silicon alloy (Alusil), open deck, 60 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder, chain driven"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct petrol injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "6.0: 11.3 to 1; 6.75: 11.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "6,500 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "280 kg (6.0)"
+  }
+ ],
+ "known_for": [
+  "100 hydrogen-fuelled versions made between 2005 and 2007"
+ ],
+ "firsts": [
+  {
+   "year": 2003,
+   "what": "First production V12 with direct petrol injection"
+  }
+ ],
+ "before": "M73",
+ "after": "N74",
+ "doubts": [
+  "No rod length found.",
+  "Compression 11.3 (BMW workbook) against 11.5 (later BMW text).",
+  "Bank sides come from a page on the earlier M70/M73 V12.",
+  "N73B67: 92 x 84.6.",
+  "German calls the 6.75 N73B67, English N73B68.",
+  "Thermostat temperature not found. It is a map thermostat.",
+  "Coolant change interval: no BMW figure found.",
+  "Guide count taken from the N62 design.",
+  "The paper calls the crown domed, with a recess that steers the fuel mixture; \"guide\" or \"dome\" both fit.",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them.",
+  "Exhaust: The picture in the BMW paper is small; the shape of the shell is drawn by eye."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N73",
+  "https://de.wikipedia.org/wiki/BMW_N73",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST042%20E65%20Complete%20Vehicle%20(Part%202)/04_N73%20Engine%20Workbook.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/03_BMW%20Engines%20Introduction.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.meeknet.co.uk/E32/V12_Distributor_Leads.htm",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/7_series_e65/760i_n73_sal/3_technical_data/17__cooling_system_(n73)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e65_e66___n73/",
+  "https://workshop-manuals.com/bmw/7_series_e65/735i_n62_sal/3_technical_data/17__cooling_system_(n62)/0__coolant_checking_cooling_system/4_td__radiator_and_mounting_parts_e65_e70___n62_n62tu_n52_n52k/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST047%202003%20System%20Diagnosis/1%20N73%20Engine.pdf",
+  "https://workshop-manuals.com/bmw/7_series_e65/760i_n73_sal/3_technical_data/11__engine_(n73)/40__oil_supply/1_td__oil_supply_n62/"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 12,
+   "bank_angle": 60,
+   "bore": 89.0,
+   "stroke": 80.0,
+   "bore_spacing": 98,
+   "main_journal": 70,
+   "rod_journal": 54,
+   "firing_order": [
+    1,
+    7,
+    5,
+    11,
+    3,
+    9,
+    6,
+    12,
+    2,
+    8,
+    4,
+    10
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_valve": 35,
+   "exhaust_valve": 29,
+   "intake_lift": 9.85,
+   "exhaust_lift": 9.7,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "vee-each",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "guide",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "coat": "iron",
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "log",
+    "cat": {
+     "at": "near",
+     "bricks": 2,
+     "stuff": "ceramic"
+    },
+    "probes": "both",
+    "axis": [
+     0.62,
+     -0.76,
+     -0.28
+    ],
+    "drop": 8
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        125,
+        34,
+        38
+       ],
+       [
+        "water",
+        46,
+        146,
+        62
+       ],
+       [
+        "alt",
+        262,
+        -14,
+        31
+       ],
+       [
+        "roller",
+        250,
+        -78,
+        24
+       ],
+       [
+        "steer",
+        190,
+        -146,
+        56
+       ]
+      ]
+     },
+     {
+      "ribs": 4,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        -131,
+        -71,
+        36
+       ],
+       [
+        "ac",
+        -208,
+        0,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   7,
+   5,
+   11,
+   3,
+   9,
+   6,
+   12,
+   2,
+   8,
+   4,
+   10
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the N73B60: bore 89 mm, stroke 80 mm. Not known, so worked out: rod length. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium and silicon alloy (Alusil), open deck, 60 degree V",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "12"
+    },
+    {
+     "k": "Bore",
+     "v": "89 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "60 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "498 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium, two camshafts per bank, 4 valves per cylinder, chain driven",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "48, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "11.3 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "80 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "12"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 17 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "89 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "80 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "17.3 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "domed, with a mixture hollow"
+    },
+    {
+     "k": "Coat",
+     "v": "iron"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts per bank",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Each bank has its own roller chain from the crankshaft to both VANOS sprockets. Each chain has an upper guide rail, a guide rail and a tensioning rail. The tensioners are the same as on the N62.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "roller, one per bank"
+    },
+    {
+     "k": "Guides",
+     "v": "per bank, plus upper guide"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic, as on N62"
+    },
+    {
+     "k": "Oil pump",
+     "v": "separate chain"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt",
+   "facts": [
+    {
+     "k": "Ribs",
+     "v": "6 on the long belt, 4 on the belt for the air conditioning"
+    }
+   ]
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct petrol injection"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds with catalysts",
+   "material": "Steel, ceramic honeycomb",
+   "text": "Six cylinders of each bank join into one pipe. Manifold and catalyst housing are one part. Two ceramic catalysts sit in it, one behind the other, so they get hot fast.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "6 into 1 on each bank"
+    },
+    {
+     "k": "Catalysts",
+     "v": "2 in each housing, ceramic"
+    },
+    {
+     "k": "Probes",
+     "v": "In front of and behind the housing"
+    }
+   ],
+   "shows": "exhaust"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N73B60",
+   "cc": 5972,
+   "bore": 89.0,
+   "stroke": 80.0,
+   "kw": 327,
+   "rpm": 6000,
+   "nm": 600,
+   "cars": "760i E65, 760Li E66, Hydrogen 7",
+   "years": "2003 to 2008"
+  },
+  {
+   "code": "N73B68",
+   "cc": 6749,
+   "bore": 92.0,
+   "stroke": 84.6,
+   "kw": 338,
+   "rpm": 5350,
+   "nm": 720,
+   "cars": "Rolls-Royce Phantom, Drophead Coupé and Coupé",
+   "years": "2003 to 2016"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "8.5 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "15.0 litres in the 760i E65",
+   "note": "BMW training gives 14.94 litres. Map thermostat. Cap opens at 2 bar."
+  }
+ ]
+}

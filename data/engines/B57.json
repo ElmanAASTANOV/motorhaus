@@ -1,0 +1,569 @@
+{
+ "key": "B57",
+ "code": "B57",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Diesel",
+ "years": "2015 to today",
+ "year": 2015,
+ "size": "3.0 L",
+ "story": "BMW's modular straight-six diesel, with the same 500 cc cylinders as its petrol relatives. It comes with up to four turbochargers.",
+ "m": false,
+ "photo": {
+  "image": "engine/B57",
+  "caption": "B57 straight-six diesel in a BMW engine bay",
+  "author": "Adder3824",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_B57_engine.png",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Common rail, 2500 bar; 2700 bar from 2020, back to 2500 bar in 2022"
+  },
+  {
+   "k": "Turbo",
+   "v": "One, two or four turbochargers with intercooler"
+  },
+  {
+   "k": "Compression",
+   "v": "About 16 to 16.5:1"
+  }
+ ],
+ "known_for": [
+  "The four-turbo version was dropped in Europe in 2020",
+  "48 volt mild hybrid added in 2020",
+  "Also sold to Ineos for the Grenadier off-roader"
+ ],
+ "firsts": [
+  {
+   "year": 2015,
+   "what": "Introduced in the 7 Series G11"
+  }
+ ],
+ "before": "N57",
+ "doubts": [
+  "Rod length and firing order not found.",
+  "Turbo count differs: one, two or four.",
+  "B57D30C compression 16.0.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Two part drive stated for Bx8 diesels; cam gears and piston worked out from the N47 and N57.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the N57 from 2011."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_B57",
+  "https://de.wikipedia.org/wiki/BMW_B57",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://cararac.com/coolant/bmw/7-series.html",
+  "https://cararac.com/coolant/bmw/x5.html",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "rear",
+   "injection": "direct",
+   "fuel": "Diesel",
+   "turbo": {
+    "after": "filter",
+    "count": 1,
+    "cooler": "air",
+    "lag": 0.75,
+    "sets": [
+     {
+      "name": "One turbo",
+      "car": "530d",
+      "kw": 195,
+      "vanes": true,
+      "drive": "electric"
+     },
+     {
+      "name": "Two in stages",
+      "car": "740d",
+      "kw": 235,
+      "lag": 0.95,
+      "kind": "stages",
+      "high": 1,
+      "low": 1,
+      "at": [
+       1500,
+       3250,
+       4200
+      ],
+      "drive": "vacuum",
+      "count": 2,
+      "vanesHigh": true
+     },
+     {
+      "name": "Four (M550d)",
+      "car": "M550d",
+      "kw": 294,
+      "kind": "stages",
+      "high": 2,
+      "low": 2,
+      "vanesHigh": true,
+      "lowAll": true,
+      "at": [
+       1200,
+       2600,
+       4000
+      ],
+      "drive": "electric",
+      "count": 4,
+      "lag": 0.9,
+      "sizeHigh": 0.56,
+      "sizeLow": 0.72
+     }
+    ],
+    "top": 4400,
+    "about": {
+     "lead": "The B57 comes with one, two or four turbos. The version with four, from 2016, has two small ones with movable vanes in one housing and two larger ones.",
+     "answer": "Several small wheels speed up sooner than one large one, and the vanes help at low revs.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "One, two or four"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "With four turbos",
+       "v": "Three always work; the second small one joins at about 2,600 rpm"
+      },
+      {
+       "k": "Small turbos",
+       "v": "Movable vanes, both in one housing"
+      },
+      {
+       "k": "One turbo",
+       "v": "Dropped in 2020"
+      }
+     ],
+     "built": "We found no drawing of the turbo of this engine. The number is right; its place, size and pipes follow other BMW engines of the same kind.",
+     "doubts": [
+      "Sources do not agree on the four: one says three always work, another that the two small ones join at about 2,600 rpm, a third turns the order round. We draw the first.",
+      "The place of the four turbos is simplified.",
+      "For the version with two turbos we use the engine speeds of the M57.",
+      "No figure for the boost pressure found."
+     ],
+     "sources": [
+      "https://de.wikipedia.org/wiki/BMW_B57",
+      "https://www.autoevolution.com/news/bmw-versus-audi-the-multi-turbo-diesel-engine-battle-107608.html",
+      "https://www.auto-motor-und-sport.de/tech-zukunft/wie-bmws-b57d30s0-mit-vier-turboladern-funktioniert/"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "shaft-then-cams",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2,
+    "cam_gears": true,
+    "to": "intake"
+   },
+   "piston": {
+    "crown": "omega",
+    "pockets": 0,
+    "skirt": "full",
+    "coated": true,
+    "jets": true,
+    "gallery": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        68
+       ],
+       [
+        "tens",
+        78,
+        92,
+        29
+       ],
+       [
+        "water",
+        -34,
+        128,
+        45
+       ],
+       [
+        "alt",
+        135,
+        242,
+        30
+       ],
+       [
+        "roller",
+        87,
+        166,
+        31
+       ],
+       [
+        "ac",
+        177,
+        104,
+        53
+       ],
+       [
+        "roller",
+        107,
+        25,
+        25
+       ],
+       [
+        "steer",
+        200,
+        -24,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 4400,
+  "red_line": null,
+  "built": "Built from the measures of the B57D30: bore 84 mm, stroke 90 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Injectors"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "16.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "90 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Aluminium diesel pistons with a deep bowl and a cooling channel in the crown.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "90 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "deep diesel bowl"
+    },
+    {
+     "k": "Cooling",
+     "v": "channel fed by oil jet"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "The drive sits at the rear. A lower chain runs from the crankshaft to the fuel pump shaft, and an upper chain goes on to the intake cam. Gears turn the exhaust cam. Each chain has a guide rail and a tensioner.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two, one above the other"
+    },
+    {
+     "k": "Position",
+     "v": "rear, gearbox end"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic with spring"
+    },
+    {
+     "k": "Rails",
+     "v": "plastic"
+    },
+    {
+     "k": "Where",
+     "v": "Back of the engine"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the water pump, alternator, air conditioning and steering pump. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel injection",
+   "text": "Fuel goes into hot, tightly pressed air and lights by itself.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Common rail, 2500 bar; 2700 bar from 2020, back to 2500 bar in 2022"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One, two or four turbochargers with intercooler"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "B57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 195,
+   "rpm": 4000,
+   "nm": 620,
+   "cars": "730d G11, 530d G30, X5 xDrive30d G05",
+   "years": "2015 to 2020"
+  },
+  {
+   "code": "B57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 210,
+   "rpm": 4000,
+   "nm": 650,
+   "cars": "330d G20, X5 xDrive30d, 740d G70",
+   "years": "from 2020"
+  },
+  {
+   "code": "B57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 235,
+   "rpm": 4000,
+   "nm": 680,
+   "cars": "740d G11, 540d G30, 840d G15",
+   "years": "from 2015"
+  },
+  {
+   "code": "B57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 250,
+   "rpm": 4400,
+   "nm": 700,
+   "cars": "M340d G20, X5 xDrive40d G05",
+   "years": "from 2020"
+  },
+  {
+   "code": "B57D30",
+   "cc": 2993,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 294,
+   "rpm": 4400,
+   "nm": 760,
+   "cars": "750d G11, M550d G30, X5 M50d G05",
+   "years": "2016 to 2020"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "11.7 to 11.9 litres in the 530d G30 and 730d G11",
+   "note": "10.0 to 10.4 in the X5 30d G05. From a third-party list (CarAraC)."
+  }
+ ]
+}

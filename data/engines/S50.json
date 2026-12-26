@@ -1,0 +1,524 @@
+{
+ "key": "S50",
+ "code": "S50",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1992 to 1999",
+ "year": 1992,
+ "size": "3.0 to 3.2 L",
+ "story": "The M division's six for the E36 M3, built from the M50. The European engine had six throttles and high revs; the United States got a simpler version.",
+ "m": true,
+ "photo": {
+  "image": "engine/S50",
+  "caption": "S50B32 engine on display, intake side, BMW Museum",
+  "author": "Buschtrommler (CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_S50B32_Ansaugseite.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Head and valves",
+   "v": "Four valves per cylinder, two overhead camshafts"
+  },
+  {
+   "k": "Valve control",
+   "v": "VANOS on the intake camshaft (3.0), on both camshafts (3.2)"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "One throttle per cylinder (European engines); single throttle (US)"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "10.8 to 1 (3.0), 11.3 to 1 (3.2)"
+  },
+  {
+   "k": "Red line",
+   "v": "7280 rpm (3.0), 7600 rpm (3.2)"
+  }
+ ],
+ "known_for": [
+  "Very high power per litre for a naturally aspirated road engine of 1992"
+ ],
+ "before": "S14",
+ "after": "S54",
+ "doubts": [
+  "Rod length left out: CP-Carrillo lists 135 mm for \"S50\" (bimmerworld) and another seller 140 mm for Euro S50B30. They likely split by US and Europe; not proven.",
+  "S50B32: 86.4 x 91.0, compression 11.3.",
+  "US S50B30: 86.0 x 85.8.",
+  "German page says the S50 followed the S14 in the M3 but is not a technical successor.",
+  "S50B32 use ends 1999 in the M3 and 2000 in the Z3 M.",
+  "Coolant change interval: no BMW figure found.",
+  "Drive worked out from the M50 family; check for this engine.",
+  "Flat crown worked out from photos.",
+  "The European S50 B30 and B32 may use one long chain to both cams or differ from the US S50; check.",
+  "Worked out from the S54, which grew from the European S50. Not read.",
+  "The US S50 is different: it uses the two single chains of the M50.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The place of the catalyst and the probe is drawn the usual way.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_M50",
+  "https://en.wikipedia.org/wiki/BMW_M50",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e36/m3_s50_conver/3_technical_data/17__cooling_system_(s50)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e36_s50/",
+  "https://workshop-manuals.com/bmw/3_series_e36/m3_s50_conver/3_technical_data/11__engine_(s50)/53__thermostat_and_connections/1_td__thermostat_and_connections_s50___b30/",
+  "https://workshop-manuals.com/bmw/3_series_e36/m3_s50us_coupe/3_technical_data/11__engine_(s50us)/53__thermostat_and_connections/1_td__thermostat_and_connections_s50_us_b_30/",
+  "https://workshop-manuals.com/bmw/3_series_e36/m3_s50_conver/3_technical_data/17__cooling_system_(s50)/0__coolant_checking_cooling_system/4_td__radiator_and_mounting_parts_e36_s50/",
+  "https://workshop-manuals.com/bmw/3_series_e36/m3_s50_conver/3_technical_data/11__engine_(s50)/40__oil_supply/3_td__oil_supply_s50_b_30/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 86.0,
+   "stroke": 85.8,
+   "bore_spacing": 91,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 1
+   },
+   "piston": {
+    "crown": "dome",
+    "pockets": 4,
+    "skirt": "slipper",
+    "jets": true
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "metal"
+    },
+    "probes": "before",
+    "axis": [
+     0.3,
+     -0.88,
+     0.2
+    ],
+    "start": [
+     -10,
+     -148,
+     60
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 7300,
+  "red_line": 7280,
+  "built": "Built from the measures of the S50B30 (Europe): bore 86 mm, stroke 85.8 mm. Not known, so worked out: rod length, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "86 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "498 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Four valves per cylinder, two overhead camshafts",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.8 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "85.8 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,280 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 21 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "86 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "85.8 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "20.8 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "VANOS on the intake camshaft (3.0), on both camshafts (3.2)"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "On the European S50 one double chain runs from the crankshaft round both cam sprockets. A guide rail sits on the intake side and a hydraulic tensioner presses a rail on the exhaust side.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cam sprockets"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    },
+    {
+     "k": "Chains",
+     "v": "two single row chains"
+    },
+    {
+     "k": "Long chain",
+     "v": "crank to exhaust cam"
+    },
+    {
+     "k": "Short chain",
+     "v": "exhaust cam to intake cam"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "One throttle per cylinder (European engines); single throttle (US)"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "S50B30",
+   "cc": 2990,
+   "bore": 86,
+   "stroke": 85.8,
+   "kw": 210,
+   "rpm": 7000,
+   "nm": 320,
+   "cars": "M3 E36",
+   "years": "1992 to 1995"
+  },
+  {
+   "code": "S50B30",
+   "cc": 2990,
+   "bore": 86,
+   "stroke": 85.8,
+   "kw": 217,
+   "rpm": 7100,
+   "nm": 323,
+   "cars": "M3 GT E36",
+   "years": "1994 to 1995"
+  },
+  {
+   "code": "S50B30US",
+   "cc": 2990,
+   "bore": 86,
+   "stroke": 85.8,
+   "kw": 179,
+   "rpm": 6000,
+   "nm": 305,
+   "cars": "M3 E36 (United States)",
+   "years": "1994 to 1995"
+  },
+  {
+   "code": "S50B32",
+   "cc": 3201,
+   "bore": 86.4,
+   "stroke": 91,
+   "kw": 236,
+   "rpm": 7400,
+   "nm": 350,
+   "cars": "M3 E36, Z3 M Roadster and Coupe",
+   "years": "1995 to 2000"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "7.0 litres (3.0), 5.5 litres (3.2), 6.5 litres (United States 3.0), with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "10.75 litres in the M3 E36",
+   "note": "Thermostat opens at 80 degrees C; 92 degrees C on the United States 3.0. Cap opens at 2 bar."
+  }
+ ]
+}

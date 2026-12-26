@@ -1,0 +1,127 @@
+[
+ {
+  "car": "E31",
+  "name": "850CSi",
+  "full": "BMW 850CSi (E31)",
+  "from": 1992,
+  "to": 1996,
+  "line": "The top 8 Series: a 5.6 L V12 tuned by BMW M, sold only with a six-speed manual. 1,510 made.",
+  "hp": 380,
+  "engine": "S70B56",
+  "family": "S70",
+  "engine_text": "5.6 L V12",
+  "room": "#2b4a7c",
+  "rise": 0,
+  "lights": [
+   {
+    "x": 0.287,
+    "y": 0.566
+   },
+   {
+    "x": 0.041,
+    "y": 0.578
+   }
+  ],
+  "image": "hall/E31-850CSi",
+  "edge": "hall/E31-850CSi-edge",
+  "caption": "1994 BMW 850CSi (E31) in Orient Blue Metallic",
+  "author": "not named",
+  "source": "https://www.pcarmarket.com/results/1994-bmw-850csi-2"
+ },
+ {
+  "car": "E38",
+  "name": "740i",
+  "full": "BMW 740i (E38)",
+  "from": 1994,
+  "to": 2001,
+  "line": "In Mora Metallic, a BMW Individual colour on just 198 cars.",
+  "hp": 286,
+  "engine": "M62TUB44",
+  "family": "M62",
+  "engine_text": "4.4 L V8",
+  "room": "#4a3350",
+  "lights": [
+   {
+    "x": 0.251,
+    "y": 0.551
+   },
+   {
+    "x": 0.292,
+    "y": 0.557
+   },
+   {
+    "x": 0.0575,
+    "y": 0.486
+   }
+  ],
+  "image": "hall/E38-7",
+  "edge": "hall/E38-7-edge",
+  "caption": "BMW 7 Series (E38) after the facelift, a 728i Sport repainted in Mora Metallic (359) on the computer",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2001_BMW_728i_Sport_Automatic_2.8.jpg"
+ },
+ {
+  "car": "E39",
+  "name": "M5",
+  "full": "BMW M5 (E39)",
+  "from": 1998,
+  "to": 2003,
+  "line": "The first M5 with a V8 engine. 20,482 made.",
+  "hp": 400,
+  "engine": "S62B50",
+  "family": "S62",
+  "engine_text": "4.9 L V8",
+  "room": "#24407e",
+  "lights": [
+   {
+    "x": 0.0429,
+    "y": 0.5344
+   },
+   {
+    "x": 0.0707,
+    "y": 0.5394
+   },
+   {
+    "x": 0.3122,
+    "y": 0.5531
+   },
+   {
+    "x": 0.3691,
+    "y": 0.5531
+   }
+  ],
+  "image": "hall/E39-M5",
+  "edge": "hall/E39-M5-edge",
+  "caption": "2002 BMW M5 (E39) in Le Mans Blue Metallic",
+  "author": "MrWalkr (Wikimedia Commons), CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2002_BMW_M5_1.jpg"
+ },
+ {
+  "car": "E46",
+  "name": "M3",
+  "full": "BMW M3 (E46)",
+  "from": 2000,
+  "to": 2006,
+  "line": "Its straight six revs to 8,000 rpm. 56,133 coupés made.",
+  "hp": 343,
+  "engine": "S54B32",
+  "family": "S54",
+  "engine_text": "3.2 L straight six",
+  "room": "#33506e",
+  "lights": [
+   {
+    "x": 0.14244521337946944,
+    "y": 0.5646481178396072
+   },
+   {
+    "x": 0.14013840830449828,
+    "y": 0.7839607201309329
+   }
+  ],
+  "image": "hall/E46-M3",
+  "edge": "hall/E46-M3-edge",
+  "caption": "2005 BMW M3 (E46)",
+  "author": "Klim Fedoff",
+  "source": "https://bringatrailer.com/listing/2005-bmw-m3-coupe-222/"
+ }
+]

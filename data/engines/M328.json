@@ -1,0 +1,374 @@
+{
+ "key": "M328",
+ "code": "M328",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1936 to 1940",
+ "year": 1936,
+ "size": "2.0 to 2.1 L",
+ "story": "The sports version of the M78 for the BMW 328. An aluminium head with hemispherical chambers and a clever cross-pushrod valve gear gave far more power from 2 litres.",
+ "m": false,
+ "photo": {
+  "image": "engine/M328",
+  "caption": "Six cylinder engine of a BMW 328, under the open bonnet",
+  "author": " (CC BY-SA 2.0 de)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_328_6-Zylinder-Motor.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Head and valves",
+   "v": "Aluminium cross-flow head, hemispherical chambers, two valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "One camshaft in the block with vertical and horizontal pushrods"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Three Solex downdraught carburettors"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "7.5 to 1"
+  }
+ ],
+ "known_for": [
+  "Licensed to Bristol after the war"
+ ],
+ "before": "M78",
+ "after": "M335",
+ "doubts": [
+  "Rod length and firing order not found.",
+  "Cross pushrods, one camshaft low in the block, valves set like a twin-cam.",
+  "The English infobox lists an aluminium block, unusual next to its M78 base, so the block is left out.",
+  "Coolant type not found.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Raised crown worked out from the dome shaped chambers. Tensioner not known.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: No catalyst is drawn; the engine is older than BMW's catalysts.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M328",
+  "https://de.wikipedia.org/wiki/BMW_328"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 66.0,
+   "stroke": 96.0,
+   "cams": "ohv",
+   "valves_per_cylinder": 2,
+   "timing_side": "front",
+   "injection": "carburettor",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller"
+   },
+   "piston": {
+    "crown": "dome",
+    "pockets": 0,
+    "skirt": "full",
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "axis": [
+     0.25,
+     -0.84,
+     0.1
+    ],
+    "start": [
+     4,
+     -74.4,
+     34
+    ]
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "dynamo": true,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "water",
+        0,
+        150,
+        56
+       ],
+       [
+        "alt",
+        150,
+        88,
+        40
+       ]
+      ]
+     }
+    ],
+    "damp": false
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 5000,
+  "red_line": null,
+  "built": "Built from the measures of the M328: bore 66 mm, stroke 96 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "66 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "328 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium cross-flow head, hemispherical chambers, two valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "7.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "96 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Plain cast pistons with full skirts.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "66 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "96 mm"
+    },
+    {
+     "k": "Skirt",
+     "v": "full"
+    },
+    {
+     "k": "Metal",
+     "v": "light alloy"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One camshaft low in the engine, with pushrods",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "One camshaft in the block with vertical and horizontal pushrods"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A double chain runs from the crankshaft to the camshaft in the block. Pushrods work the valves, some of them across the head.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Camshaft",
+     "v": "in the block"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One V-belt runs round the crank pulley and turns the water pump and dynamo. The dynamo sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft and turns with it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Three Solex downdraught carburettors"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "M328",
+   "cc": 1971,
+   "bore": 66,
+   "stroke": 96,
+   "kw": 59,
+   "rpm": 5000,
+   "nm": 126,
+   "cars": "328, 327/28",
+   "years": "1936 to 1940"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "amount": "7.5 litres in the 328",
+   "note": "Water with a pump."
+  }
+ ]
+}

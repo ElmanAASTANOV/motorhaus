@@ -1,0 +1,120 @@
+{
+ "key": "Getrag-245",
+ "code": "Getrag 245",
+ "match": [
+  "GETRAG 245",
+  " 245"
+ ],
+ "maker": "Getrag",
+ "kind": "Manual",
+ "gears": 5,
+ "years": "1980 to 1982",
+ "story": "A Getrag five-speed. The E21 had a close-ratio version.",
+ "cars": [
+  {
+   "car": "E12"
+  },
+  {
+   "car": "E21",
+   "years": "close ratio from 1976"
+  }
+ ],
+ "doubts": [
+  "Wikipedia years cover the E21 only.",
+  "One source, and it does not name the gearbox number.",
+  "Dog-leg for the sport set is inferred from its direct fifth.",
+  "Torque limit, weight, oil, synchronisers and case not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Getrag",
+  "https://www.bmwe21.net/?p=124"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 3.682
+  },
+  {
+   "gear": "2",
+   "ratio": 2.002
+  },
+  {
+   "gear": "3",
+   "ratio": 1.33
+  },
+  {
+   "gear": "4",
+   "ratio": 1.0
+  },
+  {
+   "gear": "5",
+   "ratio": 0.805
+  },
+  {
+   "gear": "R",
+   "ratio": 3.682
+  }
+ ],
+ "ratios_for": "E21 overdrive five-speed",
+ "other_ratios": [
+  {
+   "for": "E21 sport five-speed, dog-leg gate",
+   "ratios": [
+    {
+     "gear": "1",
+     "ratio": 3.764
+    },
+    {
+     "gear": "2",
+     "ratio": 2.325
+    },
+    {
+     "gear": "3",
+     "ratio": 1.612
+    },
+    {
+     "gear": "4",
+     "ratio": 1.229
+    },
+    {
+     "gear": "5",
+     "ratio": 1.0
+    },
+    {
+     "gear": "R",
+     "ratio": 4.096
+    }
+   ]
+  }
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 3.682,
+   "2": 2.002,
+   "3": 1.33,
+   "4": 1.0,
+   "5": 0.805,
+   "R": 3.682
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    ""
+   ]
+  ]
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

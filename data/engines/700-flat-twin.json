@@ -1,0 +1,309 @@
+{
+ "key": "700-flat-twin",
+ "code": "700 flat twin",
+ "layout": "Flat twin",
+ "kind": "One and two",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1959 to 1965",
+ "year": 1959,
+ "story": "The enlarged version of the 600's motorcycle-based flat twin. In the BMW 700 it helped rescue the company and won many races.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Light alloy crankcase"
+  },
+  {
+   "k": "Valve control",
+   "v": "Central camshaft, pushrods and rockers"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "One Solex carburettor; two on the Sport"
+  },
+  {
+   "k": "Compression",
+   "v": "7.5:1; 9.0:1 in the Sport"
+  },
+  {
+   "k": "Cooling",
+   "v": "Air, with a fan on the crankshaft"
+  }
+ ],
+ "known_for": [
+  "Tuned to 44 kW for racing and rallies"
+ ],
+ "before": "600-flat-twin",
+ "doubts": [
+  "Rod length not found.",
+  "Sport: compression 9.0.",
+  "No source gives an engine code.",
+  "Gear drive from our engine data (motorcycle R67 family). Crown worked out.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: No catalyst is drawn; the engine is older than BMW's catalysts."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_700",
+  "https://de.wikipedia.org/wiki/BMW_700"
+ ],
+ "model": {
+  "spec": {
+   "layout": "flat",
+   "cylinders": 2,
+   "bank_angle": 180,
+   "bore": 78.0,
+   "stroke": 73.0,
+   "cams": "ohv",
+   "valves_per_cylinder": 2,
+   "timing_side": "front",
+   "injection": "carburettor",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "gear",
+    "path": "both"
+   },
+   "piston": {
+    "crown": "dome",
+    "pockets": 0,
+    "skirt": "full",
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "single"
+   }
+  },
+  "order": [
+   1,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 5700,
+  "red_line": null,
+  "built": "Built from the measures of the 700 flat twin: bore 78 mm, stroke 73 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Light alloy crankcase",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "2"
+    },
+    {
+     "k": "Bore",
+     "v": "78 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "349 cc"
+    },
+    {
+     "k": "Cooling",
+     "v": "Air, with a fan on the crankshaft"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "4, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "7.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "73 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "2"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Plain cast pistons with full skirts.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "78 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "73 mm"
+    },
+    {
+     "k": "Skirt",
+     "v": "full"
+    },
+    {
+     "k": "Metal",
+     "v": "light alloy"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One camshaft low in the engine, with pushrods",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Central camshaft, pushrods and rockers"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Gears turn a camshaft in the middle of the engine, and pushrods work the valves on both sides.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Drive",
+     "v": "gears"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one, central"
+    }
+   ]
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "One Solex carburettor; two on the Sport"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "697 cc",
+   "cc": 697,
+   "bore": 78.0,
+   "stroke": 73.0,
+   "kw": 22,
+   "rpm": 5000,
+   "nm": 50,
+   "cars": "700, 700 Coupé, LS",
+   "years": "1959 to 1963"
+  },
+  {
+   "code": "697 cc",
+   "cc": 697,
+   "bore": 78.0,
+   "stroke": 73.0,
+   "kw": 23.5,
+   "rpm": 5000,
+   "cars": "700, LS",
+   "years": "1963 to 1965"
+  },
+  {
+   "code": "697 cc",
+   "cc": 697,
+   "bore": 78.0,
+   "stroke": 73.0,
+   "kw": 29.4,
+   "rpm": 5700,
+   "nm": 51,
+   "cars": "700 Sport, CS, Cabriolet, LS Coupé",
+   "years": "1960 to 1965"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "note": "None. Air cools this engine."
+  }
+ ]
+}

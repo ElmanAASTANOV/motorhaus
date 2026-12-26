@@ -1,0 +1,243 @@
+{
+ "slug": "E9",
+ "position": 101,
+ "name": "E9 coupé (2800 CS to 3.0 CSL)",
+ "codes": [
+  "E9"
+ ],
+ "series": "Classic",
+ "from": 1968,
+ "to": 1975,
+ "bodies": [
+  "Coupé"
+ ],
+ "story": "BMW's large six-cylinder coupé, built by Karmann and grown from the four-cylinder 2000 CS. The light 3.0 CSL version won the European Touring Car Championship many times. The 6 Series replaced it.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/E9",
+  "caption": "BMW 3.0 CS (E9)",
+  "author": "Olli1800",
+  "source": "https://commons.wikimedia.org/wiki/File:BMWE9CSc.jpg"
+ },
+ "facts": [
+  {
+   "k": "Lead designer",
+   "v": "Wilhelm Hofmeister"
+  },
+  {
+   "k": "Built",
+   "v": "30,546"
+  },
+  {
+   "k": "Built at",
+   "v": "Karmann, Rheine"
+  },
+  {
+   "k": "Engines",
+   "v": "M30 straight six, 2.5 to 3.2 litres"
+  },
+  {
+   "k": "Replaced by",
+   "v": "6 Series (E24)"
+  }
+ ],
+ "size": {
+  "length_mm": "4660",
+  "width_mm": "1670",
+  "height_mm": "1370",
+  "wheelbase_mm": "2624",
+  "weight_kg": "1165 to 1420"
+ },
+ "body_list": [
+  {
+   "name": "Coupé",
+   "code": "E9",
+   "from": 1968,
+   "to": 1975,
+   "made": 30546
+  }
+ ],
+ "special": [
+  {
+   "name": "3.0 CSL",
+   "years": "1971 to 1975",
+   "made": 1265,
+   "what": "Light homologation coupé with aluminium doors and bonnet and plastic side windows. The winged version was nicknamed Batmobile."
+  },
+  {
+   "name": "3.0 CSL Art Cars",
+   "years": "1975 to 1976",
+   "made": 2,
+   "what": "Painted by Alexander Calder and Frank Stella, raced at Le Mans."
+  }
+ ],
+ "models": [
+  {
+   "name": "2500 CS",
+   "engine": "M30B25V",
+   "family": "M30",
+   "kw": 110,
+   "from": 1974,
+   "to": 1975,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "2800 CS",
+   "engine": "M30B28V",
+   "family": "M30",
+   "kw": 125,
+   "from": 1968,
+   "to": 1971,
+   "fuel": "Petrol",
+   "nm": 235
+  },
+  {
+   "name": "3.0 CS",
+   "engine": "M30B30V",
+   "family": "M30",
+   "kw": 132,
+   "from": 1971,
+   "to": 1975,
+   "fuel": "Petrol",
+   "nm": 255
+  },
+  {
+   "name": "3.0 CSi",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 147,
+   "from": 1971,
+   "to": 1975,
+   "fuel": "Petrol",
+   "nm": 272,
+   "t100": 7.7,
+   "vmax": 220
+  },
+  {
+   "name": "3.0 CSL",
+   "engine": "M30B30V",
+   "family": "M30",
+   "kw": 132,
+   "from": 1971,
+   "to": 1972,
+   "fuel": "Petrol",
+   "nm": 255
+  },
+  {
+   "name": "3.0 CSL",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 147,
+   "from": 1972,
+   "to": 1973,
+   "fuel": "Petrol",
+   "nm": 272,
+   "t100": 6.9,
+   "vmax": 220
+  },
+  {
+   "name": "3.0 CSL",
+   "engine": "M30B32",
+   "family": "M30",
+   "kw": 152,
+   "from": 1973,
+   "to": 1975,
+   "fuel": "Petrol",
+   "nm": 286
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "gears": 4,
+   "models": "E9 coupés",
+   "years": "1968 to 1975"
+  },
+  {
+   "name": "3-speed automatic",
+   "code": "ZF",
+   "gears": 3,
+   "models": "CSA versions",
+   "years": "1969 to 1975"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Drive",
+   "v": "Rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1971,
+   "model": "3.0 CSL",
+   "what": "Often called the first M car: built with what later became BMW Motorsport, and already in its colours."
+  },
+  {
+   "year": 1975,
+   "model": "3.0 CSL",
+   "what": "The first BMW Art Car was a CSL, painted by Alexander Calder."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1968-12",
+   "what": "Production of the 2800 CS starts at Karmann."
+  },
+  {
+   "when": "1971-04",
+   "what": "3.0 CS replaces the 2800 CS."
+  },
+  {
+   "when": "1971",
+   "what": "Fuel-injected 3.0 CSi and the first light CSL."
+  },
+  {
+   "when": "1973-07",
+   "what": "CSL with 3,153 cc and the wing package."
+  },
+  {
+   "when": "1974",
+   "what": "2.5 CS added after the oil crisis."
+  },
+  {
+   "when": "1975-12",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E9-rear",
+   "kind": "rear",
+   "caption": "BMW 3.0 CSi, 1973, rear three-quarter",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:1973_BMW_3.0_CSi_Paul_Pietsch_Classic_2025_retouched_DSC_9084.jpg"
+  },
+  {
+   "image": "photo/E9-inside",
+   "kind": "inside",
+   "caption": "E9 3.0 CS interior with an Alpina steering wheel",
+   "author": "The original uploader was Coupeguy at English Wikipedia.",
+   "source": "https://commons.wikimedia.org/wiki/File:CS-Interior.jpg"
+  },
+  {
+   "image": "photo/E9-body",
+   "kind": "body",
+   "caption": "BMW 3.0 CSL",
+   "author": "nakhon100",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_3.0_CSL_(5710918715).jpg"
+  }
+ ],
+ "doubts": [
+  "3.0 CSL count: 1,265 (English table sums) against other splits in the German text.",
+  "Width: 1670 mm (English) against 1648 mm (German).",
+  "CSL launch: 1971 (German, production table) against May 1972 (English text)."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_E9",
+  "https://de.wikipedia.org/wiki/BMW_E9"
+ ]
+}

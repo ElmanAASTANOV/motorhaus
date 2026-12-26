@@ -1,0 +1,252 @@
+{
+ "slug": "F40",
+ "position": 26,
+ "name": "1 Series",
+ "codes": [
+  "F40"
+ ],
+ "series": "1 Series",
+ "from": 2019,
+ "to": 2024,
+ "bodies": [
+  "Hatchback"
+ ],
+ "story": "The third 1 Series and the first hatchback of the line with front wheel drive. It gained cabin and boot space over the F20 although it is slightly shorter.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/F40",
+  "caption": "2019 BMW 118i SE (F40)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_118i_SE_1.5_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Sebastian Simm (exterior)"
+  },
+  {
+   "k": "Built at",
+   "v": "Leipzig and Regensburg"
+  },
+  {
+   "k": "Shown",
+   "v": "First official photos 27 May 2019"
+  },
+  {
+   "k": "Followed",
+   "v": "F20"
+  }
+ ],
+ "size": {
+  "length_mm": "4319",
+  "width_mm": "1799",
+  "height_mm": "1434",
+  "wheelbase_mm": "2670",
+  "weight_kg": "1365 to 1600",
+  "cd": "0.26 to 0.34",
+  "boot_l": "380",
+  "tank_l": "42 to 50"
+ },
+ "body_list": [
+  {
+   "name": "Hatchback",
+   "code": "F40",
+   "from": 2019,
+   "to": 2024
+  }
+ ],
+ "special": [
+  {
+   "name": "128ti",
+   "years": "2020 to 2024",
+   "what": "Front drive sporty version with 195 kW."
+  },
+  {
+   "name": "M135i xDrive",
+   "years": "2019 to 2024",
+   "what": "Top version, 225 kW and all wheel drive only."
+  }
+ ],
+ "models": [
+  {
+   "name": "116i",
+   "engine": "B38A15",
+   "family": "B38",
+   "kw": 80,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 10.6,
+   "vmax": 200
+  },
+  {
+   "name": "118i",
+   "engine": "B38A15",
+   "family": "B38",
+   "kw": 103,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "120i",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 131,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.0,
+   "vmax": 235
+  },
+  {
+   "name": "128ti",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 195,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "M135i xDrive",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 225,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 4.8,
+   "vmax": 250
+  },
+  {
+   "name": "116d",
+   "engine": "B37C15",
+   "family": "B37",
+   "kw": 85,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 270,
+   "t100": 10.3,
+   "vmax": 200
+  },
+  {
+   "name": "118d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 110,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 8.5,
+   "vmax": 218
+  },
+  {
+   "name": "120d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.3,
+   "vmax": 231
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "116i, 118i, 116d, 118d"
+  },
+  {
+   "name": "7-speed dual clutch",
+   "gears": 7,
+   "models": "120i"
+  },
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "128ti, M135i xDrive, 120d"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts and lower links"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link axle"
+  },
+  {
+   "k": "Steering",
+   "v": "Electric, speed dependent; ratio 15:1, 14:1 on 128ti and M135i"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs; four piston M Sport brake optional"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Front; all wheels (xDrive) on stronger versions"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2019,
+   "model": "all",
+   "what": "First 1 Series hatchback generation with front wheel drive and engines mounted across the car."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2019-05",
+   "what": "First official photos."
+  },
+  {
+   "when": "2019-07",
+   "what": "Production starts in Leipzig."
+  },
+  {
+   "when": "2019-11",
+   "what": "Regensburg joins production; M135i performance package offered."
+  },
+  {
+   "when": "2020-03",
+   "what": "Diesels updated; front drive 120d added."
+  },
+  {
+   "when": "2020-11",
+   "what": "Updated petrol engines arrive."
+  },
+  {
+   "when": "2024-06",
+   "what": "Successor F70 shown."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "doubts": [
+  "English source gives 1290 to 1525 kg; German EU weights used.",
+  "Front wheel drive first is read from the layout given for this generation compared with the F20."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_1_Series_(F40)",
+  "https://de.wikipedia.org/wiki/BMW_F40"
+ ]
+}

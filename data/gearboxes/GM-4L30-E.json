@@ -1,0 +1,234 @@
+{
+ "key": "GM-4L30-E",
+ "code": "GM 4L30-E",
+ "aka": [
+  "A4S 270R"
+ ],
+ "match": [
+  "4L30"
+ ],
+ "maker": "GM",
+ "kind": "Automatic",
+ "gears": 4,
+ "years": "1991 to 2004",
+ "story": "GM's four-speed automatic, built in Strasbourg. BMW used it in smaller petrol and diesel cars.",
+ "max_nm": 350,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 2.4
+  },
+  {
+   "gear": "2",
+   "ratio": 1.467
+  },
+  {
+   "gear": "3",
+   "ratio": 1.0
+  },
+  {
+   "gear": "4",
+   "ratio": 0.723
+  },
+  {
+   "gear": "R",
+   "ratio": 2.0
+  }
+ ],
+ "cars": [
+  {
+   "car": "E39",
+   "models": "some early six-cylinder petrol"
+  },
+  {
+   "car": "Z3",
+   "models": "1.9, 2.0, 2.5, 2.8"
+  },
+  {
+   "car": "E36",
+   "models": "318i, 323i, 325i, 328i",
+   "years": "1992 to 1999"
+  },
+  {
+   "car": "E34",
+   "models": "518i, 525i, 525td",
+   "years": "1990 to 1996"
+  }
+ ],
+ "doubts": [
+  "We found the name A4S 270R in one place only.",
+  "No clean photo found.",
+  "No shift table was found: the layout is the usual one for this box, solved so that the published ratios come out.",
+  "Tooth counts were worked out from the ratios.",
+  "The letters are ours, and one-way clutches are left out.",
+  "Oil, amount and weight not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/GM_4L30-E_transmission"
+ ],
+ "how": [
+  "A front overdrive set sits ahead of a pair of sets with a shared carrier and ring (Ravigneaux).",
+  "The front set turns as one in gears 1 to 3 and speeds up for fourth."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In most gears"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Brake A",
+   "v": "Holds the large sun of the rear pair"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the shared carrier"
+  },
+  {
+   "k": "Clutch D",
+   "v": "Joins the front set to the small sun"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the front set to the large sun"
+  },
+  {
+   "k": "Clutch F",
+   "v": "Locks the front set so it turns as one"
+  },
+  {
+   "k": "Brake G",
+   "v": "Holds the front sun for top gear"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "4l30",
+  "ratios": {
+   "1": 2.4,
+   "2": 1.467,
+   "3": 1.0,
+   "4": 0.723,
+   "R": 2.0
+  },
+  "max_nm": 350,
+  "lockup": "most",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 31,
+     "ring": 81
+    },
+    {
+     "id": "2",
+     "sun": 30,
+     "ring": 72,
+     "pinions": 2
+    },
+    {
+     "id": "3",
+     "sun": 36,
+     "ring": 72
+    }
+   ],
+   "joins": [
+    [
+     "in",
+     "C1"
+    ],
+    [
+     "C2",
+     "C3"
+    ],
+    [
+     "R2",
+     "R3"
+    ],
+    [
+     "R2",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "brake",
+     "between": [
+      "S3",
+      "case"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "C3",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "clutch",
+     "between": [
+      "R1",
+      "S2"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "R1",
+      "S3"
+     ]
+    },
+    {
+     "id": "F",
+     "kind": "clutch",
+     "between": [
+      "C1",
+      "S1"
+     ]
+    },
+    {
+     "id": "G",
+     "kind": "brake",
+     "between": [
+      "S1",
+      "case"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "C",
+     "D",
+     "F"
+    ],
+    "2": [
+     "A",
+     "D",
+     "F"
+    ],
+    "3": [
+     "D",
+     "E",
+     "F"
+    ],
+    "4": [
+     "D",
+     "E",
+     "G"
+    ],
+    "R": [
+     "C",
+     "E",
+     "F"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out. We worked out the tooth counts from the ratios."
+}

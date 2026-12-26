@@ -1,0 +1,246 @@
+{
+ "slug": "700",
+ "position": 97,
+ "name": "700",
+ "series": "Classic",
+ "from": 1959,
+ "to": 1965,
+ "bodies": [
+  "Sedan",
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "A small rear-engined car with a flat-twin from BMW's motorcycles and neat lines shaped with Giovanni Michelotti. It sold well and helped save the company in 1959, when a take-over by Daimler-Benz was close.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/700",
+  "caption": "BMW 700 at Schaffen-Diest",
+  "author": "Charles01",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_700_at_Schaffen-Diest.jpg"
+ },
+ "facts": [
+  {
+   "k": "Design",
+   "v": "Drawn by Michelotti, brought by Wolfgang Denzel, finished by BMW"
+  },
+  {
+   "k": "Built",
+   "v": "181,411 (700 and LS)"
+  },
+  {
+   "k": "Cabriolet by",
+   "v": "Baur, Stuttgart"
+  },
+  {
+   "k": "Engine",
+   "v": "697 cc air-cooled flat-twin at the back"
+  },
+  {
+   "k": "Price, 1959",
+   "v": "4,760 DM"
+  }
+ ],
+ "size": {
+  "length_mm": "3540",
+  "width_mm": "1480",
+  "height_mm": "1345",
+  "wheelbase_mm": "2120",
+  "weight_kg": "640 to 690",
+  "tank_l": "32"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "from": 1959,
+   "to": 1965
+  },
+  {
+   "name": "Coupé",
+   "from": 1959,
+   "to": 1965
+  },
+  {
+   "name": "Cabriolet",
+   "from": 1961,
+   "to": 1964
+  }
+ ],
+ "special": [
+  {
+   "name": "700 RS",
+   "years": "1961 to 1964",
+   "made": 2,
+   "what": "Racing car with a tube frame, aluminium body and 70 PS, under 600 kg."
+  }
+ ],
+ "models": [
+  {
+   "name": "700",
+   "kw": 22,
+   "from": 1959,
+   "to": 1964,
+   "fuel": "Petrol",
+   "nm": 50,
+   "vmax": 120
+  },
+  {
+   "name": "700 Coupé",
+   "kw": 22,
+   "from": 1959,
+   "to": 1964,
+   "fuel": "Petrol",
+   "nm": 50,
+   "vmax": 120
+  },
+  {
+   "name": "700 Sport",
+   "kw": 29,
+   "from": 1960,
+   "to": 1964,
+   "fuel": "Petrol",
+   "nm": 51,
+   "vmax": 135
+  },
+  {
+   "name": "700 CS",
+   "kw": 29,
+   "from": 1960,
+   "to": 1964,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "700 Cabriolet",
+   "kw": 29,
+   "from": 1961,
+   "to": 1964,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "LS Luxus",
+   "kw": 22,
+   "from": 1962,
+   "to": 1965,
+   "fuel": "Petrol",
+   "nm": 50,
+   "vmax": 120
+  },
+  {
+   "name": "LS",
+   "kw": 22,
+   "from": 1963,
+   "to": 1965,
+   "fuel": "Petrol",
+   "nm": 50,
+   "vmax": 120
+  },
+  {
+   "name": "LS Coupé",
+   "kw": 29,
+   "from": 1964,
+   "to": 1965,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, floor shift",
+   "gears": 4,
+   "models": "All",
+   "years": "1959 to 1965"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Body",
+   "v": "Self-supporting steel body"
+  },
+  {
+   "k": "Front suspension",
+   "v": "Pushed swinging arms, coil springs"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Trailing arms, coil springs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, rear engine"
+  },
+  {
+   "k": "Tyres",
+   "v": "5.20-12 or 5.50-12"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1959,
+   "model": "700",
+   "what": "BMW's first car with a self-supporting body."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1958-10",
+   "what": "Michelotti's design is chosen."
+  },
+  {
+   "when": "1959-08",
+   "what": "Production starts, coupé first."
+  },
+  {
+   "when": "1960",
+   "what": "Coupé Sport with 40 PS."
+  },
+  {
+   "when": "1961",
+   "what": "Cabriolet added."
+  },
+  {
+   "when": "1962",
+   "what": "Longer LS arrives."
+  },
+  {
+   "when": "1965-09",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "1962",
+  "changes": [
+   "LS saloon: wheelbase longer by 16 cm",
+   "Better engine cooling",
+   "Improved engine and rear axle mounting"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/700-rear",
+   "kind": "rear",
+   "caption": "BMW 700 Sport, rear",
+   "author": "Berthold Werner",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_700_sport_BW_2.JPG"
+  },
+  {
+   "image": "photo/700-inside",
+   "kind": "inside",
+   "caption": "BMW 700 interior",
+   "author": "Andrew Bone from Weymouth, England",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_700_-_interior_(8204279400).jpg"
+  },
+  {
+   "image": "photo/700-body",
+   "kind": "body",
+   "caption": "BMW 700 Cabriolet",
+   "author": "Spurzem - Lothar Spurzem",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_700_Cabrio_(ret2).JPG"
+  }
+ ],
+ "doubts": [
+  "Size is for the short saloon; the LS is 3860 mm long on a 2280 mm wheelbase."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_700",
+  "https://de.wikipedia.org/wiki/BMW_700"
+ ]
+}

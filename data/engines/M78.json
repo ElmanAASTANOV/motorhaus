@@ -1,0 +1,441 @@
+{
+ "key": "M78",
+ "code": "M78",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1933 to 1950",
+ "year": 1933,
+ "size": "1.2 to 1.9 L",
+ "story": "BMW's first straight six car engine, designed by Rudolf Schleicher. It started at 1.2 litres in the 303 and grew to 2 litres.",
+ "m": false,
+ "photo": {
+  "image": "engine/M78",
+  "caption": "M78 engine on display in the BMW Museum, Munich",
+  "author": "Jiří Sedláček (CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M78_engine_in_BMW-Museum_in_Munich,_Bayern.JPG",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Iron reverse-flow head, two overhead valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Chain driven camshaft in the block, pushrods"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Carburettors (one to three)"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "5.6 to 6.8 to 1"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1933,
+   "what": "BMW's first straight six car engine"
+  }
+ ],
+ "after": "M337",
+ "doubts": [
+  "Rod length and firing order not found.",
+  "Other versions 56 x 80, 58 x 94, 65 x 96.",
+  "kW values converted from the PS figures on the English page where it gives PS only.",
+  "1.5 litre bore 58 mm is from the infobox list.",
+  "Some 2 litre uses run to 1953 and 1955, past the 1950 end of the family.",
+  "Coolant data not found: type, amount, thermostat and cap.",
+  "Chain rows worked out from the M328, which grew from the M78. Tensioner and piston not known.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: No catalyst is drawn; the engine is older than BMW's catalysts.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M78"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 66.0,
+   "stroke": 96.0,
+   "cams": "ohv",
+   "valves_per_cylinder": 2,
+   "timing_drive": "chain",
+   "timing_side": "front",
+   "injection": "carburettor",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller"
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 0,
+    "skirt": "full",
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "axis": [
+     0.25,
+     -0.84,
+     0.1
+    ],
+    "start": [
+     4,
+     -74.4,
+     34
+    ]
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "dynamo": true,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "water",
+        0,
+        150,
+        56
+       ],
+       [
+        "alt",
+        150,
+        88,
+        40
+       ]
+      ]
+     }
+    ],
+    "damp": false
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 4500,
+  "red_line": null,
+  "built": "Built from the measures of the M78 (326): bore 66 mm, stroke 96 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "66 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "328 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Iron reverse-flow head, two overhead valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "6 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "96 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Plain cast pistons with full skirts.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "66 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "96 mm"
+    },
+    {
+     "k": "Skirt",
+     "v": "full"
+    },
+    {
+     "k": "Metal",
+     "v": "light alloy"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One camshaft low in the engine, with pushrods",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Chain driven camshaft in the block, pushrods"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A chain runs from the crankshaft to the camshaft in the block, and pushrods work the valves.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "to the camshaft"
+    },
+    {
+     "k": "Camshaft",
+     "v": "in the block"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One V-belt runs round the crank pulley and turns the water pump and dynamo. The dynamo sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft and turns with it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Carburettors (one to three)"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "M78 1.2",
+   "cc": 1182,
+   "bore": 56,
+   "stroke": 80,
+   "kw": 22,
+   "nm": 68,
+   "cars": "303",
+   "years": "1933 to 1934"
+  },
+  {
+   "code": "M78 1.5",
+   "cc": 1490,
+   "bore": 58,
+   "stroke": 94,
+   "kw": 25,
+   "rpm": 4000,
+   "cars": "315",
+   "years": "1934 to 1937"
+  },
+  {
+   "code": "M78 1.5",
+   "cc": 1490,
+   "bore": 58,
+   "stroke": 94,
+   "kw": 29,
+   "rpm": 4000,
+   "cars": "315/1",
+   "years": "1934 to 1937"
+  },
+  {
+   "code": "M78 1.9",
+   "cc": 1911,
+   "bore": 65,
+   "stroke": 96,
+   "kw": 33,
+   "rpm": 3750,
+   "cars": "319, 329",
+   "years": "1935 to 1937"
+  },
+  {
+   "code": "M78 1.9",
+   "cc": 1911,
+   "bore": 65,
+   "stroke": 96,
+   "kw": 40,
+   "rpm": 4000,
+   "cars": "319/1",
+   "years": "1935 to 1937"
+  },
+  {
+   "code": "M78 2.0",
+   "cc": 1971,
+   "bore": 66,
+   "stroke": 96,
+   "kw": 33,
+   "rpm": 3750,
+   "cars": "320, 321",
+   "years": "1937 to 1941"
+  },
+  {
+   "code": "M78 2.0",
+   "cc": 1971,
+   "bore": 66,
+   "stroke": 96,
+   "kw": 37,
+   "rpm": 3750,
+   "cars": "326, 321",
+   "years": "1936 to 1950"
+  },
+  {
+   "code": "M78 2.0",
+   "cc": 1971,
+   "bore": 66,
+   "stroke": 96,
+   "kw": 40,
+   "rpm": 4500,
+   "cars": "327, 340",
+   "years": "1937 to 1953"
+  }
+ ]
+}

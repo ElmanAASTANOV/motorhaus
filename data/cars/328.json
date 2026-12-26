@@ -1,0 +1,196 @@
+{
+ "slug": "328",
+ "position": 86,
+ "name": "328",
+ "series": "Classic",
+ "from": 1936,
+ "to": 1940,
+ "bodies": [
+  "Roadster"
+ ],
+ "story": "The 328 was BMW's pre-war sports car, a light open two-seater with a two-litre six. It won its class at its first race in 1936 and went on to win many more, including the 1940 Mille Miglia in closed coupé form.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/328",
+  "caption": "1937 BMW 328",
+  "author": "Mr.choppers",
+  "source": "https://commons.wikimedia.org/wiki/File:1937_BMW_328_in_Green%2C_front_left_%28Greenwich_2025%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Peter Szymanowski (body), Rudolf Schleicher (cylinder head)"
+  },
+  {
+   "k": "Built",
+   "v": "464"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach"
+  },
+  {
+   "k": "Price at launch",
+   "v": "7,400 Reichsmarks"
+  },
+  {
+   "k": "Fuel tank",
+   "v": "50 litres, 100 on request"
+  }
+ ],
+ "size": {
+  "length_mm": "3900",
+  "width_mm": "1550",
+  "height_mm": "1400",
+  "wheelbase_mm": "2400",
+  "weight_kg": "830",
+  "tank_l": "50"
+ },
+ "body_list": [
+  {
+   "name": "Roadster",
+   "from": 1936,
+   "to": 1940,
+   "made": 464
+  }
+ ],
+ "special": [
+  {
+   "name": "328 Mille Miglia",
+   "years": "1939 to 1940",
+   "what": "Works racers: an aluminium coupé by Touring of Milan, a Kamm coupé and three light roadsters."
+  }
+ ],
+ "models": [
+  {
+   "name": "328",
+   "engine": "M328",
+   "family": "M328",
+   "kw": 59,
+   "from": 1936,
+   "to": 1940,
+   "fuel": "Petrol",
+   "nm": 126,
+   "vmax": 150
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, ZF or Hurth, synchromesh on 3rd and 4th",
+   "gears": 4,
+   "models": "328",
+   "years": "1936 to 1940"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones below, a leaf spring across the car above"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on two lengthwise leaf springs"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, hydraulic, 280 mm, self-adjusting"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, hydraulic, 280 mm, self-adjusting"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  },
+  {
+   "k": "Tyres",
+   "v": "5.25 or 5.50-16"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1936,
+   "model": "328",
+   "what": "Its new aluminium head had domed combustion chambers and V-set valves, worked from one low camshaft with a second set of pushrods across the head."
+  },
+  {
+   "year": 2004,
+   "model": "328 Mille Miglia coupé",
+   "what": "First car to win both the original Mille Miglia (1940) and its modern classic revival."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1936",
+   "what": "First shown in a race, the Eifelrennen at the Nürburgring. It wins its class."
+  },
+  {
+   "when": "1937-02",
+   "what": "Goes on sale."
+  },
+  {
+   "when": "1938",
+   "what": "Class win in the Mille Miglia."
+  },
+  {
+   "when": "1939",
+   "what": "Wins the RAC Rally. A Touring coupé wins its class at Le Mans."
+  },
+  {
+   "when": "1940",
+   "what": "The Touring coupé wins the Mille Miglia at 166.7 km/h on average."
+  },
+  {
+   "when": "1940",
+   "what": "Last cars built."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/328-rear",
+   "kind": "rear",
+   "caption": "328 roadster from the rear",
+   "author": "Robotriot",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_328_Heck.jpg"
+  },
+  {
+   "image": "photo/328-inside",
+   "kind": "inside",
+   "caption": "328 dashboard and steering wheel",
+   "author": "Eckhard Henkel",
+   "source": "https://commons.wikimedia.org/wiki/File:2007-07-15_Lenkrad_und_Armaturenbrett_eines_BMW_328_IMG_3238.jpg"
+  },
+  {
+   "image": "photo/328-engine",
+   "kind": "engine",
+   "caption": "328 six-cylinder engine",
+   "author": "Spurzem",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_328_6-Zylinder-Motor.jpg"
+  },
+  {
+   "image": "photo/328-body",
+   "kind": "body",
+   "caption": "328 Mille Miglia racing coupé",
+   "author": "Rutger van der Maar",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_328_MM.jpg"
+  }
+ ],
+ "doubts": [
+  "Production 464 (BMW) or 462.",
+  "One source credits the body to Szymanowski; we found no second one.",
+  "Last car: early 1940."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_328",
+  "https://en.wikipedia.org/wiki/BMW_328",
+  "https://en.wikipedia.org/wiki/BMW_M328"
+ ]
+}

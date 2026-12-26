@@ -1,0 +1,437 @@
+{
+ "slug": "G30",
+ "position": 14,
+ "name": "5 Series",
+ "codes": [
+  "G30",
+  "G31",
+  "G38",
+  "F90"
+ ],
+ "series": "5 Series",
+ "from": 2016,
+ "to": 2023,
+ "bodies": [
+  "Sedan",
+  "Touring",
+  "Long sedan"
+ ],
+ "story": "The seventh 5 Series, built on the CLAR platform with much aluminium. It brought rear-wheel steering, mild and plug-in hybrids and an all-wheel-drive M5.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/G30",
+  "caption": "2018 BMW 520d M Sport (G30)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_520d_M_Sport_Automatic_2.0_%281%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designers",
+   "v": "Karim Habib (outside), Daniel Mayerle (inside)"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing, Graz (Magna Steyr), Shenyang and others"
+  },
+  {
+   "k": "Platform",
+   "v": "CLAR"
+  },
+  {
+   "k": "Aluminium",
+   "v": "Bonnet, boot lid, roof and doors"
+  }
+ ],
+ "size": {
+  "length_mm": "4936",
+  "width_mm": "1868",
+  "height_mm": "1479",
+  "wheelbase_mm": "2975",
+  "weight_kg": "1605 to 2035",
+  "cd": "from 0.22"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "code": "G30",
+   "from": 2016,
+   "to": 2023
+  },
+  {
+   "name": "Touring",
+   "code": "G31",
+   "from": 2017,
+   "to": 2024
+  },
+  {
+   "name": "Long sedan",
+   "code": "G38",
+   "from": 2017,
+   "to": 2023
+  }
+ ],
+ "special": [
+  {
+   "name": "M5",
+   "years": "2018 to 2023",
+   "what": "4.4 V8 with all-wheel drive."
+  },
+  {
+   "name": "M5 CS",
+   "years": "2021 to 2022",
+   "what": "467 kW, the strongest of the range."
+  }
+ ],
+ "models": [
+  {
+   "name": "520i 1.6",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 125,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "520i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 135,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 290,
+   "t100": 7.8,
+   "vmax": 235
+  },
+  {
+   "name": "530i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 185,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 6.2,
+   "vmax": 250
+  },
+  {
+   "name": "540i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 250,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.1,
+   "vmax": 250
+  },
+  {
+   "name": "540i xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 250,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.1,
+   "vmax": 250
+  },
+  {
+   "name": "M550i xDrive",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 340,
+   "from": 2018,
+   "to": 2020,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M550i xDrive",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 390,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 3.8,
+   "vmax": 250
+  },
+  {
+   "name": "M5",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 441,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 3.4,
+   "vmax": 250
+  },
+  {
+   "name": "M5 Competition",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 460,
+   "from": 2019,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 3.3,
+   "vmax": 250
+  },
+  {
+   "name": "M5 CS",
+   "engine": "S63",
+   "family": "S63",
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 3.0,
+   "vmax": 305
+  },
+  {
+   "name": "520e",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 150,
+   "from": 2021,
+   "to": 2023,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "530e",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 185,
+   "from": 2017,
+   "to": 2020,
+   "fuel": "Hybrid",
+   "nm": 420,
+   "t100": 6.1,
+   "vmax": 235
+  },
+  {
+   "name": "530e",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 218,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "545e xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 290,
+   "from": 2021,
+   "to": 2023,
+   "fuel": "Hybrid",
+   "nm": 600,
+   "t100": 4.6,
+   "vmax": 250
+  },
+  {
+   "name": "518d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2017,
+   "to": 2020,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 8.8,
+   "vmax": 220
+  },
+  {
+   "name": "520d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.7,
+   "vmax": 238
+  },
+  {
+   "name": "525d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 170,
+   "from": 2017,
+   "to": 2020,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "530d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 195,
+   "from": 2017,
+   "to": 2020,
+   "fuel": "Diesel",
+   "nm": 620,
+   "t100": 5.7,
+   "vmax": 250
+  },
+  {
+   "name": "530d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 210,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "540d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 235,
+   "from": 2017,
+   "to": 2020,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "540d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 250,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "M550d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 294,
+   "from": 2017,
+   "to": 2020,
+   "fuel": "Diesel",
+   "nm": 760,
+   "t100": 4.4,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "520d",
+   "years": "2017 to 2020"
+  },
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All other models",
+   "years": "2016 to 2024",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle; Touring has self-levelling air springs"
+  },
+  {
+   "k": "Steering",
+   "v": "Optional Integral Active Steering, rear wheels turn up to 3 degrees"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2018,
+   "model": "M5",
+   "what": "First M5 sold only with an automatic gearbox."
+  },
+  {
+   "year": 2018,
+   "model": "M5",
+   "what": "First M5 with all-wheel drive, which can also be switched to rear drive."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2016-10",
+   "what": "Sedan shown."
+  },
+  {
+   "when": "2017-02",
+   "what": "Sedan on sale; Touring shown."
+  },
+  {
+   "when": "2017-09",
+   "what": "M5 (F90) shown at the Frankfurt show."
+  },
+  {
+   "when": "2019-11",
+   "what": "48-volt mild hybrid on the 520d."
+  },
+  {
+   "when": "2020-05",
+   "what": "Facelift shown."
+  },
+  {
+   "when": "2021-03",
+   "what": "M5 CS production starts."
+  },
+  {
+   "when": "2024-02",
+   "what": "Production of the last versions ends."
+  }
+ ],
+ "facelift": {
+  "when": "2020-05",
+  "changes": [
+   "New bumpers and sharper kidney grille",
+   "Slimmer headlights with L-shaped daytime lights",
+   "Adaptive LED headlights standard in some markets",
+   "New tail lights with L-shaped graphics",
+   "48-volt mild hybrid across the range"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G30-rear",
+   "kind": "rear",
+   "caption": "2018 BMW 540i xDrive M Sport sedan (G30), rear",
+   "author": "Elise240SX",
+   "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_540i_xDrive_with_M_Sport_package_in_Alpine_White%2C_rear_left%2C_2025-10-06.jpg"
+  },
+  {
+   "image": "photo/G30-body",
+   "kind": "body",
+   "caption": "BMW 5 Series Touring (G31), rear",
+   "author": "User3204",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_5_Series_G31_%28rear%29.jpg"
+  }
+ ],
+ "doubts": [
+  "M5 CS is 467 kW per German Wikipedia table.",
+  "Sedan production end given as 2023 by English Wikipedia; German table runs to 02/2024.",
+  "We have no boot volume."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G30",
+  "https://en.wikipedia.org/wiki/BMW_5_Series_(G30)"
+ ]
+}

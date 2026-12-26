@@ -1,0 +1,245 @@
+{
+ "key": "ZF-4HP24",
+ "code": "ZF 4HP24",
+ "match": [
+  "4HP24",
+  "4HP 24"
+ ],
+ "maker": "ZF",
+ "kind": "Automatic",
+ "gears": 4,
+ "years": "from 1987",
+ "story": "The stronger four-speed for the V12. It went into the 750i and 850i.",
+ "cars": [
+  {
+   "car": "E31",
+   "models": "V12"
+  },
+  {
+   "car": "E32",
+   "models": "750i, 750iL",
+   "years": "1986 to 1994"
+  }
+ ],
+ "doubts": [
+  "The letters D and E are swapped against Wikipedia's notes so that the published ratios come out.",
+  "Which gears the one-way clutch carries in is read from the shift table.",
+  "The overdrive set tooth counts (31 and 83) were worked out from the 0.728 ratio.",
+  "Names G and H for the overdrive clutch and brake are ours; the real box has more parts there.",
+  "Oil amount not found.",
+  "Lock-up differs between versions.",
+  "No ratios in Wikipedia for the 4HP24 by name; a forum post gives 2.48, 1.48, 1.00, 0.73, R 2.09, the same as the 4HP22. Weak source.",
+  "The 4HP24 may be built with other gear sets than shown.",
+  "Torque limit and weight not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_4HP_transmission",
+  "https://vs-protech-portal.mmm.azure.zf.com/lubricants/de/te-ml_11-de.pdf",
+  "https://audiworld.com/forums/audi-5000-200-v8-discussion-27/v8-quattro-transmission-2198469"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 2.479
+  },
+  {
+   "gear": "2",
+   "ratio": 1.479
+  },
+  {
+   "gear": "3",
+   "ratio": 1.0
+  },
+  {
+   "gear": "4",
+   "ratio": 0.728
+  },
+  {
+   "gear": "R",
+   "ratio": 2.086
+  }
+ ],
+ "how": [
+  "Two simple gear sets share one long sun gear (Simpson set).",
+  "Their output drives the carrier of a third set behind them.",
+  "Holding that set's sun gives the fourth, overdrive gear."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In top gear"
+  }
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "spec": "Automatic transmission fluid of ZF class 11A or 11B, the Dexron II or III type"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Brake A",
+   "v": "Holds the shared sun"
+  },
+  {
+   "k": "One-way clutch B",
+   "v": "Stops the shared sun turning backwards"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the carrier of set 1"
+  },
+  {
+   "k": "Clutch D",
+   "v": "Joins the input shaft to the ring of set 2"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the input shaft to the shared sun"
+  },
+  {
+   "k": "Clutch G",
+   "v": "Locks the overdrive set so it turns as one"
+  },
+  {
+   "k": "Brake H",
+   "v": "Holds the sun of the overdrive set for top gear"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "4hp22",
+  "ratios": {
+   "1": 2.479,
+   "2": 1.479,
+   "3": 1.0,
+   "4": 0.728,
+   "R": 2.086
+  },
+  "lockup": "top",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 35,
+     "ring": 73
+    },
+    {
+     "id": "2",
+     "sun": 35,
+     "ring": 73
+    },
+    {
+     "id": "3",
+     "sun": 31,
+     "ring": 83
+    }
+   ],
+   "joins": [
+    [
+     "S1",
+     "S2"
+    ],
+    [
+     "C2",
+     "R1"
+    ],
+    [
+     "C2",
+     "C3"
+    ],
+    [
+     "R3",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "brake",
+     "between": [
+      "S1",
+      "case"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "freewheel",
+     "between": [
+      "S1",
+      "case"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "C1",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "R2"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S1"
+     ]
+    },
+    {
+     "id": "G",
+     "kind": "clutch",
+     "between": [
+      "C3",
+      "S3"
+     ]
+    },
+    {
+     "id": "H",
+     "kind": "brake",
+     "between": [
+      "S3",
+      "case"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "C",
+     "D",
+     "G"
+    ],
+    "2": [
+     "A",
+     "B",
+     "D",
+     "G"
+    ],
+    "3": [
+     "D",
+     "E",
+     "G"
+    ],
+    "4": [
+     "D",
+     "E",
+     "H"
+    ],
+    "R": [
+     "C",
+     "E",
+     "G"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out. We worked out the tooth counts from the ratios."
+}

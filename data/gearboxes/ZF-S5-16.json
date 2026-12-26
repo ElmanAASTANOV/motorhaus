@@ -1,0 +1,53 @@
+{
+ "key": "ZF-S5-16",
+ "code": "ZF S5-16",
+ "match": [
+  "S5-16"
+ ],
+ "maker": "ZF",
+ "kind": "Manual",
+ "gears": 5,
+ "story": "A ZF five-speed. BMW lists it among the E28 gearboxes.",
+ "cars": [
+  {
+   "car": "E28"
+  }
+ ],
+ "doubts": [
+  "No ratios, torque limit or weight found.",
+  "We found it in the E28 only."
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 3.72,
+   "2": 2.02,
+   "3": 1.32,
+   "4": 1.0,
+   "5": 0.81,
+   "R": 3.45
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    ""
+   ]
+  ]
+ },
+ "built": "We have not found the ratios of this gearbox, so the picture uses the usual ones. The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_ZF_transmissions"
+ ]
+}

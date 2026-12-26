@@ -1,0 +1,294 @@
+{
+ "slug": "U11",
+ "position": 50,
+ "name": "X1 and iX1",
+ "codes": [
+  "U11",
+  "U12"
+ ],
+ "series": "X1",
+ "from": 2022,
+ "bodies": [
+  "SUV",
+  "Long SUV"
+ ],
+ "story": "The U11 is the third X1, on the same front-drive platform as the 2 Series Active Tourer. For the first time it also comes as the fully electric iX1; China gets a long version (U12).",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/U11",
+  "caption": "2022 BMW X1 sDrive18d M Sport (U11)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_BMW_X1_sDrive18d_M_Sport_MHEV_Automatic_2.0.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Jacek Peplowski"
+  },
+  {
+   "k": "Platform",
+   "v": "UKL2"
+  },
+  {
+   "k": "Battery (iX1)",
+   "v": "About 65 kWh"
+  }
+ ],
+ "size": {
+  "length_mm": "4500 to 4505",
+  "width_mm": "1845",
+  "height_mm": "1616 to 1642",
+  "wheelbase_mm": "2692",
+  "weight_kg": "1575 to 2085",
+  "cd": "0.27",
+  "tank_l": "45 to 54"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "U11",
+   "from": 2022
+  },
+  {
+   "name": "Long SUV (China)",
+   "code": "U12",
+   "from": 2023
+  }
+ ],
+ "special": [
+  {
+   "name": "M35i xDrive",
+   "years": "from 2023",
+   "what": "Most powerful petrol X1."
+  },
+  {
+   "name": "Frozen Pure Grey Edition",
+   "years": "2026",
+   "what": "South Korea only.",
+   "made": 40
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive16i",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 90,
+   "from": 2022,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 10.5,
+   "vmax": 200
+  },
+  {
+   "name": "sDrive18i",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 100,
+   "from": 2022,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 9.2,
+   "vmax": 208
+  },
+  {
+   "name": "xDrive23i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 160,
+   "from": 2022,
+   "fuel": "Petrol",
+   "nm": 360,
+   "t100": 7.1,
+   "vmax": 233
+  },
+  {
+   "name": "M35i xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 221,
+   "from": 2023,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive25e",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 183,
+   "from": 2022,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "xDrive30e",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 240,
+   "from": 2022,
+   "fuel": "Hybrid",
+   "nm": 477,
+   "t100": 5.7,
+   "vmax": 205
+  },
+  {
+   "name": "sDrive18d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2022,
+   "fuel": "Diesel",
+   "nm": 360,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "xDrive23d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 145,
+   "from": 2022,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "iX1 eDrive20",
+   "from": 2023,
+   "fuel": "Electric",
+   "nm": 250,
+   "t100": 8.6,
+   "vmax": 170
+  },
+  {
+   "name": "iX1 xDrive30",
+   "kw": 233,
+   "from": 2022,
+   "fuel": "Electric"
+  },
+  {
+   "name": "iX1 eDrive25L",
+   "from": 2024,
+   "fuel": "Electric"
+  },
+  {
+   "name": "sDrive18Li",
+   "from": 2023,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "sDrive20Li",
+   "from": 2023,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive20Li",
+   "from": 2023,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "7-speed Steptronic dual clutch",
+   "gears": 7,
+   "models": "all combustion models",
+   "years": "from 2022"
+  },
+  {
+   "name": "Single-speed reduction gear",
+   "gears": 1,
+   "models": "iX1",
+   "years": "from 2022"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Independent with control arms, steel and aluminium parts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Three-link axle, steel"
+  },
+  {
+   "k": "Drive",
+   "v": "Front, or all wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2022,
+   "model": "iX1",
+   "what": "First X1 sold as a fully electric car."
+  },
+  {
+   "year": 2022,
+   "model": "all",
+   "what": "20-inch wheels available for the first time on the X1."
+  },
+  {
+   "year": 2022,
+   "model": "M Sport",
+   "what": "Adaptive suspension available for the first time on the X1."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2022-06",
+   "what": "X1 and iX1 announced."
+  },
+  {
+   "when": "2022-10",
+   "what": "Sales start."
+  },
+  {
+   "when": "2023-06",
+   "what": "X1 M35i shown."
+  },
+  {
+   "when": "2023-11",
+   "what": "M35i on sale in Europe."
+  },
+  {
+   "when": "2024-03",
+   "what": "Front-drive iX1 eDrive25L due in China."
+  },
+  {
+   "when": "2026-01",
+   "what": "iX1 gets silicon carbide power electronics."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/U11-rear",
+   "kind": "rear",
+   "caption": "BMW X1 sDrive18d (U11), rear, 2022",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:2022_BMW_X1_sDrive18d_M_Sport_MHEV_Automatic_2.0_Rear.jpg"
+  },
+  {
+   "image": "photo/U11-inside",
+   "kind": "inside",
+   "caption": "BMW iX1 xDrive30 cockpit",
+   "author": "Damian B Oh",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_U11_BEV_iX1_xDrive30_M_Sport_Sensatec_Mocha_%283%29.jpg"
+  },
+  {
+   "image": "photo/U11-body",
+   "kind": "body",
+   "caption": "BMW iX1 xDrive30 (U11)",
+   "author": "© M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_iX1_xDrive30_%28U11%29_%E2%80%93_f_05052024.jpg"
+  }
+ ],
+ "doubts": [
+  "Sorted roughly by power; M35i has less power than xDrive30e.",
+  "China long versions not listed in performance."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_U11",
+  "https://en.wikipedia.org/wiki/BMW_X1_(U11)"
+ ]
+}

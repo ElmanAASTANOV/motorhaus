@@ -1,0 +1,676 @@
+{
+ "key": "M60",
+ "code": "M60",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1992 to 1996",
+ "year": 1992,
+ "size": "3.0 to 4.0 L",
+ "story": "BMW's first V8 for cars in more than 25 years. It was compact and light, with four valves per cylinder and a coil on each plug. It came in 3.0 and 4.0 litres.",
+ "m": false,
+ "photo": {
+  "image": "engine/M60",
+  "caption": "Alpina 4.6 version of the M60 V8 in an Alpina B8 E36, engine bay",
+  "author": "nakhon100",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_Alpina_B8_4.6_Coup%C3%A9_E36_(7712800700).jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium alloy with nickel and silicon carbide bore coating, 90 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder, double-row chains, magnesium covers"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection, Bosch Motronic 3.3, plastic intake"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "3.0: 10.5 to 1; 4.0: 10.0 to 1"
+  },
+  {
+   "k": "Weight",
+   "v": "About 209 kg (3.0) and 213 kg (4.0)"
+  }
+ ],
+ "known_for": [
+  "The bare block weighs only about 25 kg.",
+  "The same camshafts serve both the 3.0 and the 4.0.",
+  "BMW was the first car maker to plate only the bores of a mass-made eight with a nickel layer.",
+  "High-sulphur fuel damaged the Nikasil bore coating; BMW replaced engines and moved to Alusil",
+  "Oil pump bolts can work loose",
+  "Otherwise seen as sturdy when serviced"
+ ],
+ "firsts": [
+  {
+   "year": 1992,
+   "what": "First BMW car engine with sintered, fracture-split connecting rods"
+  }
+ ],
+ "before": "M30",
+ "after": "M62",
+ "doubts": [
+  "Rod length 143 mm is from aftermarket rod makers.",
+  "Redline is BMW's maximum permitted speed for the M60/2 B40.",
+  "English gives a weight range of 175 to 203 kg; German figures used.",
+  "End year: German says 1995, English 1996.",
+  "Thermostat temperature comes from a copy of a BMW paper on Scribd, seen only as a search excerpt.",
+  "Coolant change interval: no BMW figure found.",
+  "Chains read from the BMW M60 paper; guide count and tensioner side taken from the later M62 and S62 layout.",
+  "Crown and skirt worked out.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The place of the catalyst and the probe is drawn the usual way."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M60",
+  "https://de.wikipedia.org/wiki/BMW_M60",
+  "https://workshop-manuals.com/bmw/8_series_e31/840i_m60-2_coupe/fullindex/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://fcp-engineering.com/435-m60-m62-n62-m62-m70",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/5_series_e34/540i_m60-2_sal/3_technical_data/17__cooling_system_(m60-2)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e34_m60_1_m60_2/",
+  "https://workshop-manuals.com/bmw/7_series_e38/740il_m60-2_sal/3_technical_data/17__cooling_system_(m60-2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e38_m60_2/",
+  "https://workshop-manuals.com/bmw/8_series_e31/840i_m60-2_coupe/3_technical_data/17__cooling_system_(m60-2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e31_m60_2/",
+  "https://workshop-manuals.com/bmw/8_series_e31/840i_m60-2_coupe/3_technical_data/17__cooling_system_(m60-2)/0__coolant_checking_cooling_system/3_td__radiator_and_mounting_parts_e31_m60_2/",
+  "https://www.scribd.com/document/578532687/BMW-Thermostat-TIS-Document",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 89.0,
+   "stroke": 80.0,
+   "rod": 143.0,
+   "main_journal": 70,
+   "rod_journal": 48,
+   "firing_order": [
+    1,
+    5,
+    4,
+    8,
+    6,
+    3,
+    7,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "valve_angle": 39.5,
+   "intake_valve": 35.0,
+   "exhaust_valve": 30.5,
+   "intake_lift": 9.4,
+   "exhaust_lift": 9.4,
+   "intake_duration": 246,
+   "exhaust_duration": 242,
+   "timing_drive": "double chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "vee-one",
+    "bank_second": true,
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "before",
+    "r": 19.5,
+    "axis": [
+     0.26,
+     -0.604,
+     -0.21
+    ],
+    "start": [
+     60,
+     -101.4,
+     -65.5
+    ],
+    "out_front": 14
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "tension": "hydraulic",
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "tens",
+        118,
+        30,
+        32
+       ],
+       [
+        "water",
+        54,
+        134,
+        56
+       ],
+       [
+        "alt",
+        276,
+        12,
+        32
+       ],
+       [
+        "steer",
+        168,
+        -124,
+        50
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "tens",
+        -122,
+        -30,
+        30
+       ],
+       [
+        "ac",
+        -256,
+        16,
+        54
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   4,
+   8,
+   6,
+   3,
+   7,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the M60B40: bore 89 mm, stroke 80 mm, rod 143 mm. Not known, so worked out: cylinder spacing. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "AlSi9Cu3 aluminium, Nikasil bores",
+   "text": "A very compact, stiff 90 degree aluminium block with a nickel and silicon carbide layer plated on the bores and honed to about 0.04 mm.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "89 mm"
+    },
+    {
+     "k": "Bare weight",
+     "v": "about 25 kg"
+    },
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "498 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium",
+   "text": "Four valves per cylinder with central plugs. The two heads differ in length; covers are magnesium.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Weight",
+     "v": "30 kg each"
+    },
+    {
+     "k": "Valve angles",
+     "v": "20.25 degrees intake, 19.25 degrees exhaust"
+    },
+    {
+     "k": "Valves",
+     "v": "32, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "material": "Forged steel",
+   "text": "Forged in the 4.0, cast in the 3.0.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "80 mm"
+    },
+    {
+     "k": "Main journals",
+     "v": "70 mm"
+    },
+    {
+     "k": "Rod journals",
+     "v": "48 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Colour-coded shells.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Main bearing play",
+     "v": "0.020 to 0.050 mm"
+    },
+    {
+     "k": "Rod bearing play",
+     "v": "0.016 to 0.055 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "material": "Sintered metal",
+   "text": "BMW's first sintered, fracture-split rods in a production car engine.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "143 mm (rod makers)"
+    },
+    {
+     "k": "Big end bore",
+     "v": "52 mm"
+    },
+    {
+     "k": "Pin",
+     "v": "22 mm"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "material": "Aluminium",
+   "text": "Light aluminium pistons with four valve pockets.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "88.98 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "80 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "17.3 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Three uncoated rings.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Chilled cast iron",
+   "text": "Solid chill-cast shafts on five bearings, with offset sections to damp vibration. Lengths differ between banks.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Lift",
+     "v": "9.4 mm"
+    },
+    {
+     "k": "Opening",
+     "v": "246 / 242 degrees"
+    },
+    {
+     "k": "Spread",
+     "v": "108 / 108 degrees"
+    }
+   ]
+  },
+  {
+   "id": "followers",
+   "name": "Lifters",
+   "text": "Hydraulic bucket lifters.",
+   "shows": "cams"
+  },
+  {
+   "id": "valves",
+   "name": "Valves",
+   "text": "Two intake, two exhaust.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Intake",
+     "v": "35 mm"
+    },
+    {
+     "k": "Exhaust",
+     "v": "30.5 mm"
+    },
+    {
+     "k": "Stem",
+     "v": "6 mm"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing chains",
+   "text": "One double roller chain runs from the crankshaft round the intake cams of both banks. A second double chain on each head turns the exhaust cam. Plastic faced rails keep the chain in place.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Primary chain",
+     "v": "double roller, one for both banks"
+    },
+    {
+     "k": "Second chains",
+     "v": "double roller, intake to exhaust cam"
+    },
+    {
+     "k": "Rails",
+     "v": "plastic faced"
+    },
+    {
+     "k": "Sprockets",
+     "v": "rubber damped"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on an arm presses on each belt; a spring with an oil damper pushes the arm.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "intake",
+   "name": "Intake",
+   "material": "Plastic",
+   "text": "A reusable nylon plastic manifold between the banks, smooth inside for low drag.",
+   "shows": "valves"
+  },
+  {
+   "id": "ignition",
+   "name": "Ignition",
+   "text": "A coil for each spark plug and two knock sensing circuits.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Plug",
+     "v": "Bosch F7 LDCR or NGK (Europe)"
+    },
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection, Bosch Motronic 3.3, plastic intake"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust",
+   "text": "Ceramic catalysts from the factory.",
+   "shows": "exhaust"
+  },
+  {
+   "id": "oilpump",
+   "name": "Oil pump",
+   "text": "Pressure-regulated pump.",
+   "shows": "oil",
+   "facts": [
+    {
+     "k": "Regulated pressure",
+     "v": "4.5 bar"
+    }
+   ]
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computer",
+   "text": "Bosch Motronic 3.3 with oxygen and knock control."
+  }
+ ],
+ "versions": [
+  {
+   "code": "M60B30",
+   "kw": 160,
+   "nm": 290,
+   "compression": "10.5 to 1",
+   "cars": "530i E34, 730i E32 and E38",
+   "years": "1992 to 1996",
+   "differs": "84 x 67.6 mm, cast crankshaft"
+  },
+  {
+   "code": "M60B40",
+   "kw": 210,
+   "nm": 400,
+   "compression": "10.0 to 1",
+   "redline": 6500,
+   "cars": "540i E34, 740i E32 and E38, 840Ci E31",
+   "years": "1992 to 1996",
+   "differs": "Version of this page: 89 x 80 mm, forged crankshaft"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "7.5 litres at an oil change with filter"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "12.5 litres in the E31, E32, E34 and E38",
+   "note": "Thermostat opens at 85 degrees C. Cap opens at 2 bar."
+  }
+ ],
+ "service": [
+  {
+   "what": "Valve clearance",
+   "every": "never",
+   "note": "Hydraulic lifters"
+  },
+  {
+   "what": "Oil pump bolts",
+   "every": "check once",
+   "note": "Secure with thread locker"
+  }
+ ],
+ "torques": [
+  {
+   "what": "Cylinder head bolts (new)",
+   "nm": "30 Nm, then 80 degrees, then 80 degrees"
+  },
+  {
+   "what": "Connecting rod bolts",
+   "nm": "5 Nm, then 20 Nm, then 80 degrees"
+  },
+  {
+   "what": "Vibration damper hub to crankshaft (new bolt)",
+   "nm": "100 Nm, then 60, 60 and 30 degrees"
+  },
+  {
+   "what": "Flywheel to crankshaft, manual",
+   "nm": "105 Nm"
+  },
+  {
+   "what": "Main bearing side screws (new)",
+   "nm": "20 Nm, then 45 degrees"
+  },
+  {
+   "what": "Oil drain plug",
+   "nm": "M12: 25 Nm, M18: 35 Nm, M22: 60 Nm"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Nikasil bore damage",
+   "sign": "Rough running, low compression",
+   "fix": "New block; BMW moved to Alusil",
+   "years": "Early cars on high-sulphur fuel, mainly US and UK"
+  },
+  {
+   "what": "Oil pump bolts work loose",
+   "sign": "Low oil pressure; bolts end up in the sump",
+   "fix": "Check and lock the bolts"
+  },
+  {
+   "what": "Ceramic catalysts collapse",
+   "sign": "Blocked exhaust",
+   "fix": "Replace, metal units are available"
+  }
+ ]
+}

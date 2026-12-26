@@ -1,0 +1,283 @@
+{
+ "slug": "E63",
+ "position": 37,
+ "name": "6 Series",
+ "codes": [
+  "E63",
+  "E64"
+ ],
+ "series": "6 Series",
+ "from": 2003,
+ "to": 2010,
+ "bodies": [
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "The return of the 6 Series as a large coupé and convertible, built on a shortened E60 5 Series chassis. Its styling, from the Z9 concept, was much argued over, and the M6 had a V10.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/E63",
+  "caption": "BMW 6 Series Coupé (E63)",
+  "author": "Rudolf Stricker",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_E63_front_20080417.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Adrian van Hooydonk, from the Z9 concept by Chris Bangle's team"
+  },
+  {
+   "k": "Built",
+   "v": "116,748 without the M6, plus 14,152 M6"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Body",
+   "v": "Aluminium doors and bonnet; plastic boot lid and front wings"
+  }
+ ],
+ "size": {
+  "length_mm": "4820",
+  "width_mm": "1855",
+  "height_mm": "1374",
+  "wheelbase_mm": "2780",
+  "weight_kg": "1575 to 1925"
+ },
+ "body_list": [
+  {
+   "name": "Coupé",
+   "code": "E63",
+   "from": 2003,
+   "to": 2010,
+   "made": 62575
+  },
+  {
+   "name": "Convertible",
+   "code": "E64",
+   "from": 2004,
+   "to": 2010,
+   "made": 54173
+  }
+ ],
+ "special": [
+  {
+   "name": "M6",
+   "years": "2005 to 2010",
+   "made": 14152,
+   "what": "V10 with 373 kW; 9,087 coupés and 5,065 convertibles."
+  },
+  {
+   "name": "Alpina B6 / B6 S",
+   "years": "2005 to 2010",
+   "what": "Supercharged 4.4 V8, 368 then 390 kW."
+  }
+ ],
+ "models": [
+  {
+   "name": "630Ci",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 6.5,
+   "vmax": 250
+  },
+  {
+   "name": "630i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "630i",
+   "engine": "N53B30",
+   "family": "N53",
+   "kw": 200,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 6.2,
+   "vmax": 250
+  },
+  {
+   "name": "645Ci",
+   "engine": "N62B44",
+   "family": "N62",
+   "kw": 245,
+   "from": 2003,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.6,
+   "vmax": 250
+  },
+  {
+   "name": "650i",
+   "engine": "N62B48TÜ",
+   "family": "N62",
+   "kw": 270,
+   "from": 2005,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 490,
+   "t100": 5.1,
+   "vmax": 250
+  },
+  {
+   "name": "M6",
+   "engine": "S85B50",
+   "family": "S85",
+   "kw": 373,
+   "from": 2005,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 520,
+   "t100": 4.6,
+   "vmax": 250
+  },
+  {
+   "name": "635d",
+   "engine": "M57D30TÜ",
+   "family": "M57",
+   "kw": 210,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 580,
+   "t100": 6.3,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "code": "ZF S6-37, S6-53",
+   "gears": 6,
+   "models": "630i, 645Ci, 650i; M6 in the US",
+   "gearbox": "ZF-S6-53"
+  },
+  {
+   "name": "6-speed automatic",
+   "code": "ZF 6HP19, 6HP26, 6HP28",
+   "gears": 6,
+   "models": "630i to 650i, 635d",
+   "gearbox": "ZF-6HP26"
+  },
+  {
+   "name": "6-speed SMG",
+   "gears": 6,
+   "models": "630i, 645Ci, 650i"
+  },
+  {
+   "name": "7-speed SMG III",
+   "gears": 7,
+   "models": "M6",
+   "years": "2005 to 2010",
+   "gearbox": "SMG-II"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Steering",
+   "v": "Power steering; Active Steering as an option"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear only"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2007,
+   "model": "635d",
+   "what": "The 6 Series gets a diesel with two turbos."
+  },
+  {
+   "year": 2005,
+   "model": "M6",
+   "what": "V10 shared with the M5, with a carbon roof on the coupé."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2003-08",
+   "what": "Coupé production starts."
+  },
+  {
+   "when": "2003-09",
+   "what": "Shown at the Frankfurt show."
+  },
+  {
+   "when": "2004-04",
+   "what": "Convertible (E64) offered."
+  },
+  {
+   "when": "2005-03",
+   "what": "M6 shown at Geneva."
+  },
+  {
+   "when": "2005-07",
+   "what": "650i replaces the 645Ci."
+  },
+  {
+   "when": "2007-09",
+   "what": "Facelift shown, with the 635d diesel."
+  },
+  {
+   "when": "2010-07",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2007-09",
+  "changes": [
+   "New headlights, tail lights and bumpers",
+   "Third brake light moved into the boot lid on the coupé",
+   "New gear selector with shift paddles",
+   "635d diesel added; 630i gets the N53 engine",
+   "Active head restraints"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E63-rear",
+   "kind": "rear",
+   "caption": "BMW 6 Series E63 Coupé after the facelift, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_6er_Coup%C3%A9_%28E63%29_Facelift_rear_20100814.jpg"
+  },
+  {
+   "image": "photo/E63-inside",
+   "kind": "inside",
+   "caption": "Interior of an E63 BMW M6 Coupé",
+   "author": "Hatsukari715",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E63_M6_Coup%C3%A9_Interior.JPG"
+  },
+  {
+   "image": "photo/E63-body",
+   "kind": "body",
+   "caption": "BMW 650i Convertible E64 after the facelift",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_650i_Cabriolet_%28E64%2C_Facelift%29_%E2%80%93_Heckansicht%2C_2._Juni_2011%2C_Mettmann.jpg"
+  }
+ ],
+ "doubts": [
+  "The diesel firsts note is for this generation; the source does not call it the first diesel 6 Series.",
+  "Performance figures are for the coupé."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E63",
+  "https://en.wikipedia.org/wiki/BMW_6_Series_(E63)"
+ ]
+}

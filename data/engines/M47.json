@@ -1,0 +1,589 @@
+{
+ "key": "M47",
+ "code": "M47",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": true,
+ "fuel": "Diesel",
+ "years": "1998 to 2007",
+ "year": 1998,
+ "size": "2.0 L",
+ "story": "BMW's 2 litre four-cylinder diesel that followed the M41, built at Steyr. It moved from a distributor pump to common rail in its 2001 revision. Rover used a version of it too.",
+ "m": false,
+ "photo": {
+  "image": "engine/M47",
+  "caption": "M47TUD20 engine",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Grey cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two chain-driven overhead camshafts"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection with a distributor pump at first; common rail from the 2001 revision"
+  },
+  {
+   "k": "Turbo",
+   "v": "One turbo; variable geometry from the 2001 revision"
+  },
+  {
+   "k": "Red line",
+   "v": "4750 rpm"
+  },
+  {
+   "k": "Built at",
+   "v": "Steyr, Austria"
+  }
+ ],
+ "known_for": [
+  "A version called M47R powered the Rover 75, MG ZT and Land Rover Freelander.",
+  "Screws in the swirl flaps of the revised engine can come loose and wreck a cylinder or turbo"
+ ],
+ "before": "M41",
+ "after": "N47",
+ "doubts": [
+  "Firing order from a secondary spec site (motor-car.net), not from BMW.",
+  "The German application list gives some outputs differently from the English table",
+  "Thermostat temperature for the M47T2 not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Read from the BMW paper for the first M57. Later M57TU2 and M47TU2 chain only the intake cam and gear the exhaust cam to it.",
+  "Pocket count worked out.",
+  "M47 taken from the M57 design.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M47",
+  "https://de.wikipedia.org/wiki/BMW_M47",
+  "https://workshop-manuals.com/bmw/5_series_e39/520d_m47_sal/3_technical_data/11__engine_(m47)/24__connecting_rod_with_bearing/1_td__connecting_rods_and_bearings_m47/",
+  "https://workshop-manuals.com/bmw/5_series_e39/520d_m47_sal/3_technical_data/11__engine_(m47)/0__engine_general/1_td__engine_in_general_m47/",
+  "https://motor-car.net/mg-engines/item/16047-m47-engine",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e46/318d_m47_sal/3_technical_data/17__cooling_system_(m47)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e46_m47/",
+  "https://workshop-manuals.com/bmw/5_series_e39/520d_m47_sal/3_technical_data/17__cooling_system_(m47)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e39_m47/",
+  "https://workshop-manuals.com/bmw/1_series_e87/118d_m47t2_5-door/3_technical_data/17__cooling_system_(m47t2)/00__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e87___m47t2/",
+  "https://workshop-manuals.com/bmw/3_series_e90/318d_m47t2_sal/3_technical_data/17__cooling_system_(m47t2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e90_e91___m47t2/",
+  "https://workshop-manuals.com/bmw/5_series_e60/520d_m47t2_sal/3_technical_data/17__cooling_system_(m47t2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e60_e61___m47t2/",
+  "https://workshop-manuals.com/bmw/x_series_e83/x3_2.0d_m47t2_offrd/3_technical_data/17__cooling_system_(m47t2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e83___m47t2/",
+  "https://cararac.com/coolant/bmw/3-series.html",
+  "https://workshop-manuals.com/bmw/3_series_e46/318d_m47_sal/3_technical_data/11__engine_(m47)/53__thermostat_and_connections/1_td__thermostat_and_connections_m47/",
+  "https://workshop-manuals.com/bmw/3_series_e46/318d_m47tu_sal/3_technical_data/11__engine_(m47tu)/0__engine_general/15_td__thermostat_and_connections_m47tu/",
+  "https://workshop-manuals.com/bmw/3_series_e46/318d_m47_sal/3_technical_data/17__cooling_system_(m47)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e39_e46__m47/",
+  "https://www.manualslib.com/manual/1566689/Bmw-M57.html?page=33"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 88.0,
+   "rod": 135.0,
+   "firing_order": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Diesel",
+   "turbo": {
+    "after": "cat",
+    "count": 1,
+    "vanes": true,
+    "cooler": "air",
+    "drive": "vacuum",
+    "size": 0.8,
+    "lag": 0.8,
+    "top": 4800,
+    "about": {
+     "lead": "One turbo. Since the 2001 revision small vanes stand round the turbine and steer the gas.",
+     "answer": "The vanes narrow the way at low revs, so even a little gas hits the wheel fast.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with movable vanes from 2001"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Vanes moved by",
+       "v": "Vacuum box and rod"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air, in front"
+      },
+      {
+       "k": "Maker",
+       "v": "Garrett, GTA1749V on the 2001 revision"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "No figure for the boost pressure found.",
+      "Type and vacuum box come from a parts seller."
+     ],
+     "sources": [
+      "https://de.wikipedia.org/wiki/BMW_M47",
+      "https://en.wikipedia.org/wiki/BMW_M47",
+      "https://www.supercheapauto.com.au/p/garrett-turbo-charger-gta1749v-bmw-x3-e83-320d-e46-m47nd-2.0l-7787626f/SPO7538939.html"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "shaft-then-cams",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "omega",
+    "pockets": 0,
+    "skirt": "full",
+    "jets": true,
+    "gallery": true,
+    "made": "cast"
+   },
+   "block": "iron",
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 4800,
+  "red_line": 4750,
+  "built": "Built from the measures of the M47D20: bore 84 mm, stroke 88 mm, rod 135 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Injectors"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Grey cast iron",
+   "text": "Grey cast iron for stiffness and long life.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "488 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium",
+   "text": "Aluminium head to save weight and carry heat away.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "19 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "88 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "4,750 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Thin shell bearings carry the crankshaft and rods on an oil film.",
+   "shows": "crank"
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "The workshop data gives 135 mm between the two bore centres.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "135 mm"
+    },
+    {
+     "k": "Big end bore",
+     "v": "48 mm"
+    },
+    {
+     "k": "Pin bush bore",
+     "v": "30 mm"
+    },
+    {
+     "k": "Weight spread",
+     "v": "within 4 g in one engine"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Diesel pistons with a bowl in the middle of the crown and a cooling channel inside.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "88 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "13.9 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "central bowl"
+    },
+    {
+     "k": "Cooling",
+     "v": "channel in the crown"
+    },
+    {
+     "k": "Metal",
+     "v": "aluminium"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Rings seal each piston against its bore and scrape off oil.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Two chain driven camshafts.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing chain",
+   "text": "A lower chain runs from the crankshaft to the fuel pump sprocket, and an upper chain runs from there to both cam sprockets. One double acting tensioner between the chains presses an aluminium tensioning rail on each, with a guide rail opposite.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two bush roller chains"
+    },
+    {
+     "k": "Middle sprocket",
+     "v": "fuel pump"
+    },
+    {
+     "k": "Tensioner",
+     "v": "one, acting on both chains"
+    },
+    {
+     "k": "Rails",
+     "v": "aluminium with plastic face"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "injectors",
+   "name": "Injection",
+   "text": "A VP44 distributor pump at first; common rail from the September 2001 revision.",
+   "shows": "ignition"
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "One turbocharger; variable vanes from the 2001 revision.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One turbo; variable geometry from the 2001 revision"
+    }
+   ],
+   "image": "engine-part/M47-turbo",
+   "caption": "New aftermarket replacement turbocharger (TurboWorks), not the BMW original. Shop title: Turbocharger TurboWorks 717478 for BMW M47 2.0D 150hp",
+   "author": "xtune.eu product photo",
+   "source": "https://xtune.eu/en/6833-turbocharger-turboworks-717478-for-bmw-m47-20d-150hp-xtnmt-tw-tc-038.html",
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M47D20",
+   "kw": 85,
+   "nm": 265,
+   "compression": "19 to 1",
+   "redline": 4750,
+   "cars": "318d E46",
+   "years": "2001 to 2003"
+  },
+  {
+   "code": "M47D20",
+   "kw": 100,
+   "nm": 280,
+   "compression": "19 to 1",
+   "redline": 4750,
+   "cars": "320d E46, 520d E39",
+   "years": "1998 to 2004"
+  },
+  {
+   "code": "M47D20TÜ",
+   "kw": 85,
+   "nm": 280,
+   "redline": 4750,
+   "cars": "318d E46",
+   "years": "2003 to 2005",
+   "differs": "Common rail, variable vane turbo, 90 mm stroke, 1995 cc."
+  },
+  {
+   "code": "M47D20TÜ",
+   "kw": 110,
+   "nm": 330,
+   "redline": 4750,
+   "cars": "320d E46, X3 2.0d E83",
+   "years": "2001 to 2006",
+   "differs": "Common rail, variable vane turbo, 90 mm stroke, 1995 cc."
+  },
+  {
+   "code": "M47D20TÜ2",
+   "kw": 90,
+   "nm": 280,
+   "redline": 4750,
+   "cars": "118d E87, 318d E90",
+   "years": "2004 to 2007",
+   "differs": "Second revision of the common rail engine."
+  },
+  {
+   "code": "M47D20TÜ2",
+   "kw": 120,
+   "nm": 340,
+   "redline": 4750,
+   "cars": "120d E87, 320d E90, 520d E60",
+   "years": "2004 to 2007",
+   "differs": "Second revision of the common rail engine."
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "note": "Third-party lists disagree on the amount (5 or 6 litres)."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "7.0 litres in the 320d E46 (first M47), 9.4 litres in the 520d E39",
+   "note": "M47TU: 9.3 litres in the 320d E46 and 7.9 in the 318d E46 (CarAraC, a third-party list). M47T2: 7.8 to 8.0 litres in the E87 and E90, 8.0 to 8.6 in the E60, 9.6 in the X3 E83. Thermostat starts to open at 85 degrees C (M47) and 88 degrees C (M47TU). Cap opens at 1.4 bar."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Diesel"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Swirl flap screws come loose",
+   "sign": "Sudden damage to a cylinder or the turbo",
+   "fix": "Remove or replace the flaps",
+   "years": "Revised engines"
+  }
+ ]
+}

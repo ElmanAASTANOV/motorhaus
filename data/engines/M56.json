@@ -1,0 +1,465 @@
+{
+ "key": "M56",
+ "code": "M56",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2002 to 2006",
+ "year": 2002,
+ "size": "2.5 L",
+ "story": "A very clean (SULEV) version of the 2.5 litre M54, sold in a few US states. It was BMW's first engine of that exhaust class.",
+ "m": false,
+ "photo": {
+  "image": "engine/M56",
+  "caption": "M56 SULEV engine bay of a 2004 325i",
+  "author": "Own work by Fooljam (Public domain)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M56_SULEV2.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Head and valves",
+   "v": "Two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS, held still during starting"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Port injection with stainless steel fuel system, secondary air system"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  }
+ ],
+ "known_for": [
+  "Radiator coated to break down ozone in the air passing through"
+ ],
+ "firsts": [
+  {
+   "year": 2002,
+   "what": "First BMW Super Ultra Low Emission Vehicle engine"
+  }
+ ],
+ "doubts": [
+  "Bore and stroke are those of the M54B25 it is built from; check the eng data.",
+  "Rod length not found.",
+  "Bore and stroke are those of the M54B25 on which it is based.",
+  "Page says output equals the M54B25 yet gives 135 kW against 141 kW.",
+  "Coolant amount not found. No page names the 325i with M56.",
+  "Thermostat temperature not found.",
+  "Cap pressure is carried over from the E46 M54.",
+  "Coolant change interval: no BMW figure found.",
+  "Drive worked out from the M50 family; check for this engine.",
+  "Flat crown worked out from photos.",
+  "The M56 is the low emission M54; taken from the M54.",
+  "Exhaust: Drawn like the M54, from which it is built.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M56",
+  "https://en.wikipedia.org/wiki/BMW_M54",
+  "https://de.wikipedia.org/wiki/BMW_M54",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e46/320ci_m54_conver/3_technical_data/17__cooling_system_(m54)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e46_m52tu_m54/",
+  "https://workshop-manuals.com/bmw/3_series_e46/320ci_m54_conver/3_technical_data/17__cooling_system_(m54)/0__coolant_checking_cooling_system/2_td__radiator_and_mounting_parts_m52tu_m54/",
+  "https://workshop-manuals.com/bmw/3_series_e46/325ci_m56_coupe/3_technical_data/11__engine_(m56)/40__oil_supply/1_td__oil_supply_e46___m56/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/03_M54%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 75.0,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "exhaust-then-intake",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 1
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "cat": {
+     "at": "near",
+     "bricks": 2,
+     "stuff": "metal"
+    },
+    "probes": "both",
+    "flange_t": 12,
+    "axis": [
+     0.726,
+     -0.7,
+     0.315
+    ],
+    "start": [
+     20,
+     -86.6,
+     46
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 6000,
+  "red_line": null,
+  "built": "Built from the measures of the M56B25: bore 84 mm, stroke 75 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "416 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "75 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons with four valve pockets. Nozzles spray oil under the crowns.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "75 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Double VANOS, held still during starting"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A single roller chain runs from the crankshaft to the exhaust cam. A short second chain goes on to the intake cam. A hydraulic tensioner on the exhaust side presses a rail on the long chain, and a guide rail sits opposite.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two single row chains"
+    },
+    {
+     "k": "Long chain",
+     "v": "crank to exhaust cam"
+    },
+    {
+     "k": "Short chain",
+     "v": "exhaust cam to intake cam"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Port injection with stainless steel fuel system, secondary air system"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds with catalysts",
+   "text": "The M56 is built from the M54. The drawing shows the layout of the M54: two manifolds, three cylinders each, with the catalysts right below.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "3 into 1, twice"
+    }
+   ],
+   "shows": "exhaust"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M56B25",
+   "cc": 2494,
+   "bore": 84,
+   "stroke": 75,
+   "kw": 135,
+   "cars": "325i E46 SULEV (California, New York, Massachusetts, Vermont)",
+   "years": "2003 to 2006"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "6.5 litres with filter",
+   "note": "E46 workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "note": "Close to the M54, which takes 8.4 litres in the E46. Cap opens at 2 bar in the E46 with M54."
+  }
+ ]
+}

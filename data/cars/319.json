@@ -1,0 +1,175 @@
+{
+ "slug": "319",
+ "position": 84,
+ "name": "319",
+ "series": "Classic",
+ "from": 1935,
+ "to": 1937,
+ "bodies": [
+  "Sedan",
+  "Convertible",
+  "Roadster"
+ ],
+ "story": "The 319 was the 315 with a 1.9-litre six, sold beside it. Its roadster version, the 319/1, gave its steering and suspension to the 328.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/319",
+  "caption": "1936 BMW 319",
+  "author": "The original uploader was DougW at English Wikipedia.",
+  "source": "https://commons.wikimedia.org/wiki/File:1936-bmw-archives.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Peter Szymanowski (319/1 roadster)"
+  },
+  {
+   "k": "Built",
+   "v": "6,646"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach"
+  },
+  {
+   "k": "Price",
+   "v": "From 4,150 Reichsmarks (saloon)"
+  },
+  {
+   "k": "Fuel tank",
+   "v": "40 litres"
+  }
+ ],
+ "size": {
+  "length_mm": "3900",
+  "width_mm": "1440",
+  "height_mm": "1550",
+  "wheelbase_mm": "2400",
+  "weight_kg": "850",
+  "tank_l": "40"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "from": 1935,
+   "to": 1937
+  },
+  {
+   "name": "Tourer",
+   "from": 1935,
+   "to": 1937
+  },
+  {
+   "name": "Cabriolet",
+   "from": 1935,
+   "to": 1937
+  },
+  {
+   "name": "319/1 roadster",
+   "from": 1935,
+   "to": 1936,
+   "made": 102
+  }
+ ],
+ "special": [
+  {
+   "name": "319/1",
+   "years": "1935 to 1936",
+   "what": "Open sports two-seater with 55 PS.",
+   "made": 102
+  }
+ ],
+ "models": [
+  {
+   "name": "319",
+   "engine": "M78",
+   "family": "M78",
+   "kw": 33,
+   "from": 1935,
+   "to": 1937,
+   "fuel": "Petrol",
+   "vmax": 115
+  },
+  {
+   "name": "319/1",
+   "engine": "M78",
+   "family": "M78",
+   "kw": 40,
+   "from": 1934,
+   "to": 1936,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, Hurth",
+   "gears": 4,
+   "models": "319",
+   "years": "1935 to 1937"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones below, a leaf spring across the car above"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on two lengthwise leaf springs"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, worked by cables"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, worked by cables"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1935",
+   "what": "319 goes on sale with the 1.9-litre six."
+  },
+  {
+   "when": "1936",
+   "what": "319/1 roadster ends as the 328 arrives."
+  },
+  {
+   "when": "1937",
+   "what": "The 320 takes over."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/319-rear",
+   "kind": "rear",
+   "caption": "319/1 roadster from the rear",
+   "author": "Späth Chr.",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_319-1_2.JPG"
+  },
+  {
+   "image": "photo/319-body",
+   "kind": "body",
+   "caption": "319 four-window cabriolet, 1936",
+   "author": "Navigator84",
+   "source": "https://commons.wikimedia.org/wiki/File:1936_BMW_319_Four-Window_Cabriolet_--_Shanghai_Automobile_Museum_2012-05-26.JPG"
+  }
+ ],
+ "doubts": [
+  "319/1 may have started in 1934.",
+  "Only one indirect 'first'-type fact found; none that a source calls new on this car."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_319",
+  "https://en.wikipedia.org/wiki/BMW_303",
+  "https://en.wikipedia.org/wiki/BMW_M78"
+ ]
+}

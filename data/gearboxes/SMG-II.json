@@ -1,0 +1,111 @@
+{
+ "key": "SMG-II",
+ "code": "SMG II",
+ "match": [
+  "SMG II"
+ ],
+ "maker": "Getrag",
+ "kind": "Automated manual",
+ "gears": 6,
+ "story": "The E46 M3 six-speed with a hydraulic clutch and gear change run by computer. It has no clutch pedal.",
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.227
+  },
+  {
+   "gear": "2",
+   "ratio": 2.528
+  },
+  {
+   "gear": "3",
+   "ratio": 1.669
+  },
+  {
+   "gear": "4",
+   "ratio": 1.226
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "6",
+   "ratio": 0.828
+  },
+  {
+   "gear": "R",
+   "ratio": 3.746
+  }
+ ],
+ "specs": [
+  {
+   "k": "Shifting",
+   "v": "Lever or wheel paddles"
+  },
+  {
+   "k": "Hydraulic pressure",
+   "v": "45 to 80 bar"
+  }
+ ],
+ "photo": {
+  "image": "gearbox/SMG-II",
+  "caption": "S6S 420G with SMG II hydraulics fitted",
+  "author": "BMW",
+  "source": "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST043%202002%20System%20Diagnosis/7%20SMG%20II.pdf",
+  "cutout": true
+ },
+ "cars": [
+  {
+   "car": "E46"
+  },
+  {
+   "car": "E60",
+   "models": "525i, 530i, 545i, 550i in some markets",
+   "years": "from 2003"
+  }
+ ],
+ "doubts": [
+  "E60 data calls its 6-speed SMG \"SMG II\" too.",
+  "The E60 six-speed SMG uses GS6-37BZ or GS6-53BZ, so its ratios differ."
+ ],
+ "sources": [
+  "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST043%202002%20System%20Diagnosis/7%20SMG%20II.pdf",
+  "https://en.wikipedia.org/wiki/Getrag_420G_transmission",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/05_4th%2520Generation%2520M3%2520Drivetrain.pdf",
+  "https://en.wikipedia.org/wiki/Shift_time"
+ ],
+ "max_nm": 499,
+ "ratios_for": "E46 M3",
+ "shift_ms": 80,
+ "how": [
+  "The Getrag 420G manual box with its two shafts in the usual layout.",
+  "An electric pump builds 45 to 80 bar; hydraulic cylinders work the clutch and turn and slide the selector shaft."
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "spec": "MTF-LT-2, as in the 420G",
+   "amount": "1.0 litre"
+  },
+  {
+   "name": "Hydraulic oil",
+   "spec": "Pentosin CHF 11S",
+   "amount": "0.45 litres"
+  }
+ ],
+ "model": {
+  "kind": "smg",
+  "ratios": {
+   "1": 4.227,
+   "2": 2.528,
+   "3": 1.669,
+   "4": 1.226,
+   "5": 1.0,
+   "6": 0.828,
+   "R": 3.746
+  },
+  "max_nm": 499
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

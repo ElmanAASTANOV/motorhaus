@@ -1,0 +1,304 @@
+{
+ "slug": "F15",
+ "position": 61,
+ "name": "X5",
+ "codes": [
+  "F15",
+  "F85"
+ ],
+ "series": "X5",
+ "from": 2013,
+ "to": 2018,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "The third X5, built in the United States. It added cheaper rear-drive versions and BMW's first plug-in hybrid under its own badge.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/F15",
+  "caption": "2016 BMW X5 xDrive40d M Sport (F15)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2016_BMW_X5_xDrive40d_M_Sport_Automatic_3.0_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Mark Johnson (exterior)"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg (Greer), USA"
+  }
+ ],
+ "size": {
+  "length_mm": "4886",
+  "width_mm": "1938",
+  "height_mm": "1762",
+  "wheelbase_mm": "2933",
+  "weight_kg": "1995 to 2236",
+  "cd": "0.31",
+  "boot_l": "650",
+  "tank_l": "85"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "F15",
+   "from": 2013,
+   "to": 2018
+  },
+  {
+   "name": "X5 M",
+   "code": "F85",
+   "from": 2015,
+   "to": 2018
+  }
+ ],
+ "special": [
+  {
+   "name": "X5 M",
+   "years": "2015 to 2018",
+   "what": "423 kW twin-turbo V8."
+  },
+  {
+   "name": "M50d",
+   "years": "2013 to 2018",
+   "what": "Three-turbo diesel with 280 kW."
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive35i",
+   "engine": "N55",
+   "family": "N55",
+   "kw": 225,
+   "from": 2013,
+   "to": 2018,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive35i",
+   "engine": "N55",
+   "family": "N55",
+   "kw": 225,
+   "from": 2013,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.5,
+   "vmax": 235
+  },
+  {
+   "name": "xDrive50i",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 331,
+   "from": 2013,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 5,
+   "vmax": 250
+  },
+  {
+   "name": "X5 M",
+   "engine": "S63B44T2",
+   "family": "S63",
+   "kw": 423,
+   "from": 2015,
+   "to": 2018,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive40e",
+   "engine": "N20",
+   "family": "N20",
+   "kw": 230,
+   "from": 2015,
+   "to": 2018,
+   "fuel": "Hybrid",
+   "nm": 350,
+   "t100": 6.8,
+   "vmax": 210
+  },
+  {
+   "name": "sDrive25d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 160,
+   "from": 2013,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 450,
+   "t100": 8.2,
+   "vmax": 220
+  },
+  {
+   "name": "xDrive25d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 160,
+   "from": 2013,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 450,
+   "t100": 8.2,
+   "vmax": 220
+  },
+  {
+   "name": "sDrive25d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 170,
+   "from": 2015,
+   "to": 2018,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive25d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 170,
+   "from": 2015,
+   "to": 2018,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 190,
+   "from": 2013,
+   "to": 2018,
+   "fuel": "Diesel",
+   "nm": 560,
+   "t100": 6.9,
+   "vmax": 230
+  },
+  {
+   "name": "xDrive35d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 190,
+   "from": 2013,
+   "to": 2018,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive40d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 230,
+   "from": 2013,
+   "to": 2018,
+   "fuel": "Diesel",
+   "nm": 630,
+   "t100": 5.9,
+   "vmax": 236
+  },
+  {
+   "name": "M50d",
+   "engine": "N57S",
+   "family": "N57",
+   "kw": 280,
+   "from": 2013,
+   "to": 2018,
+   "fuel": "Diesel",
+   "nm": 740,
+   "t100": 5.3,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "All models",
+   "years": "2013 to 2018"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Steering",
+   "v": "Rack and pinion, electric assistance"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive), or rear (sDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "255/55 R18, 285/45 R19, 275/40 R20, 315/35 R20"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2015,
+   "model": "xDrive40e",
+   "what": "First plug-in hybrid sold as a core BMW model."
+  },
+  {
+   "year": 2017,
+   "model": "all",
+   "what": "First X5 with a touch screen for iDrive (2017 model year)."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2013-05",
+   "what": "Shown."
+  },
+  {
+   "when": "2013-09",
+   "what": "Public debut in Frankfurt."
+  },
+  {
+   "when": "2015",
+   "what": "X5 M arrives."
+  },
+  {
+   "when": "2015-04",
+   "what": "Plug-in hybrid xDrive40e shown in Shanghai."
+  },
+  {
+   "when": "2015-08",
+   "what": "xDrive40e on sale."
+  },
+  {
+   "when": "2018",
+   "what": "Replaced by the G05."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/F15-rear",
+   "kind": "rear",
+   "caption": "BMW X5 xDrive30d (F15), 2014, rear three-quarter",
+   "author": "OSX",
+   "source": "https://commons.wikimedia.org/wiki/File:2014_BMW_X5_%28F15%29_xDrive30d_wagon_%282015-06-27%29_02.jpg"
+  }
+ ],
+ "doubts": [
+  "Suspension layout not found in the F15 pages read; left out.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_F15",
+  "https://en.wikipedia.org/wiki/BMW_X5_(F15)",
+  "https://www.auto-data.net/en/bmw-x5-f15-35i-306hp-xdrive-steptronic-18609",
+  "https://www.auto-data.net/en/bmw-x5-f15-50i-450hp-xdrive-steptronic-18608",
+  "https://www.auto-data.net/en/bmw-x5-f15-40e-313hp-plug-in-hybrid-xdrive-steptronic-21372",
+  "https://www.auto-data.net/en/bmw-x5-f15-25d-218hp-sdrive-steptronic-18607"
+ ]
+}

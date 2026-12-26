@@ -1,0 +1,182 @@
+{
+ "slug": "507",
+ "position": 95,
+ "name": "507",
+ "series": "Classic",
+ "from": 1956,
+ "to": 1959,
+ "bodies": [
+  "Roadster"
+ ],
+ "story": "A two-seat roadster with a hand-formed aluminium body and a V8, drawn by Albrecht von Goertz. It was meant to sell well in the USA, but it cost far too much. Only 252 were built, and it is now one of the most sought-after BMWs.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/507",
+  "caption": "BMW 507",
+  "author": "Stefan Krause, Germany",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_507.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Albrecht von Goertz"
+  },
+  {
+   "k": "Built",
+   "v": "252, plus two prototypes"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich-Milbertshofen"
+  },
+  {
+   "k": "Price in Germany, 1957",
+   "v": "About 26,500 DM"
+  },
+  {
+   "k": "Engine",
+   "v": "3,168 cc V8, aluminium block"
+  }
+ ],
+ "size": {
+  "length_mm": "4380",
+  "width_mm": "1650",
+  "height_mm": "1257",
+  "wheelbase_mm": "2480",
+  "weight_kg": "1330",
+  "tank_l": "65 to 110"
+ },
+ "body_list": [
+  {
+   "name": "Roadster, optional hardtop",
+   "from": 1956,
+   "to": 1959,
+   "made": 252
+  }
+ ],
+ "special": [
+  {
+   "name": "165 PS engine",
+   "years": "1956 to 1959",
+   "what": "Optional higher-compression engine; with longer gearing up to 220 km/h."
+  }
+ ],
+ "models": [
+  {
+   "name": "507",
+   "engine": "M507/1",
+   "family": "M50",
+   "kw": 110,
+   "from": 1956,
+   "to": 1959,
+   "fuel": "Petrol",
+   "nm": 235,
+   "t100": 11.5,
+   "vmax": 190
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "code": "ZF",
+   "gears": 4,
+   "models": "507",
+   "years": "1956 to 1959"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Frame",
+   "v": "Box-section frame, a shortened 503 frame"
+  },
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones, torsion bars, anti-roll bar"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Live axle, torsion bars, Panhard rod and central A-arm"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Alfin drums, 284.5 mm; late cars had Girling discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Alfin drums"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1954-11",
+   "what": "BMW hires Goertz to design the 503 and 507."
+  },
+  {
+   "when": "1955",
+   "what": "First shown: in New York in summer, then at the Frankfurt show."
+  },
+  {
+   "when": "1956-11",
+   "what": "Production starts."
+  },
+  {
+   "when": "1957-03",
+   "what": "Series II: smaller fuel tank under the boot, new dashboard."
+  },
+  {
+   "when": "1958-12",
+   "what": "Elvis Presley, then a soldier in Germany, buys one."
+  },
+  {
+   "when": "1959",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/507-rear",
+   "kind": "rear",
+   "caption": "BMW 507 with soft top, rear",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_507_Classic-Gala_2022_1X7A0185.jpg"
+  },
+  {
+   "image": "photo/507-inside",
+   "kind": "inside",
+   "caption": "BMW 507 dashboard and seats",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_507_Retro_Classics_2025_DSC_7650.jpg"
+  },
+  {
+   "image": "photo/507-engine",
+   "kind": "engine",
+   "caption": "V8 of a BMW 507",
+   "author": "Wikisympathisant",
+   "source": "https://commons.wikimedia.org/wiki/File:507-hellblau_metallic_Motorraum-re.jpg"
+  },
+  {
+   "image": "photo/507-body",
+   "kind": "body",
+   "caption": "BMW 507 with the hardtop, in a museum",
+   "author": "More Cars from Berlin, Germany",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_507_(32402740381).jpg"
+  }
+ ],
+ "doubts": [
+  "Power: 110 kW (150 PS) used; the German table also shows 112 kW.",
+  "0 to 100 km/h: 11.5 s (German table); a period road test gave 11.1 s.",
+  "Height: 1257 mm (English) against 1300 mm (German).",
+  "Top speed 190 to 220 km/h, depending on gearing."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_507",
+  "https://de.wikipedia.org/wiki/BMW_507"
+ ]
+}

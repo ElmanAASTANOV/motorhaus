@@ -1,0 +1,390 @@
+{
+ "slug": "F32",
+ "position": 34,
+ "name": "4 Series",
+ "codes": [
+  "F32",
+  "F33",
+  "F36",
+  "F82",
+  "F83"
+ ],
+ "series": "4 Series",
+ "from": 2013,
+ "to": 2020,
+ "bodies": [
+  "Coupé",
+  "Convertible",
+  "Gran Coupe"
+ ],
+ "story": "The first 4 Series. It took over from the 3 Series coupe and convertible, then added a five-door Gran Coupe. The M versions became the first M4.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/F32",
+  "caption": "2018 BMW 420i M Sport (F32)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_420i_M_Sport_Automatic_2.0_Front_%281%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Coupe lead designer Nicolas Huet; model codes F32 and F33 credited to Per Ivar Selvaag"
+  },
+  {
+   "k": "Built at",
+   "v": "Coupe in Munich, Convertible in Regensburg, Gran Coupe in Dingolfing"
+  },
+  {
+   "k": "Followed",
+   "v": "E92 coupe and E93 convertible"
+  }
+ ],
+ "size": {
+  "length_mm": "4638",
+  "width_mm": "1825",
+  "height_mm": "1377",
+  "wheelbase_mm": "2810",
+  "weight_kg": "1525 to 1925",
+  "tank_l": "57 to 60"
+ },
+ "body_list": [
+  {
+   "name": "Coupe",
+   "code": "F32",
+   "from": 2013,
+   "to": 2020
+  },
+  {
+   "name": "Convertible",
+   "code": "F33",
+   "from": 2013,
+   "to": 2020
+  },
+  {
+   "name": "Gran Coupe",
+   "code": "F36",
+   "from": 2014,
+   "to": 2021
+  }
+ ],
+ "special": [
+  {
+   "name": "M4",
+   "years": "2014 to 2020",
+   "what": "Twin turbo straight six, coupe F82 and convertible F83."
+  },
+  {
+   "name": "M4 GTS",
+   "years": "2016",
+   "what": "The strongest version, 368 kW."
+  }
+ ],
+ "models": [
+  {
+   "name": "418i",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 100,
+   "from": 2016,
+   "to": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "420i",
+   "engine": "N20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2014,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 7.3,
+   "vmax": 236
+  },
+  {
+   "name": "420i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 135,
+   "from": 2016,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 7.3,
+   "vmax": 236
+  },
+  {
+   "name": "428i",
+   "engine": "N20",
+   "family": "N20",
+   "kw": 180,
+   "from": 2013,
+   "to": 2016,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "430i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 185,
+   "from": 2016,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 5.9,
+   "vmax": 250
+  },
+  {
+   "name": "435i",
+   "engine": "N55",
+   "family": "N55",
+   "kw": 225,
+   "from": 2013,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "440i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 240,
+   "from": 2016,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.2,
+   "vmax": 250
+  },
+  {
+   "name": "M4",
+   "engine": "S55",
+   "family": "S55",
+   "kw": 317,
+   "from": 2014,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 550,
+   "t100": 4.3,
+   "vmax": 250
+  },
+  {
+   "name": "M4 Competition",
+   "engine": "S55",
+   "family": "S55",
+   "kw": 331,
+   "from": 2016,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 550,
+   "t100": 4.2,
+   "vmax": 250
+  },
+  {
+   "name": "M4 CS",
+   "engine": "S55",
+   "family": "S55",
+   "kw": 338,
+   "from": 2017,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 3.9,
+   "vmax": 280
+  },
+  {
+   "name": "M4 GTS",
+   "engine": "S55",
+   "family": "S55",
+   "kw": 368,
+   "from": 2016,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 3.8,
+   "vmax": 305
+  },
+  {
+   "name": "418d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 105,
+   "from": 2014,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "418d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 320,
+   "t100": 8.6,
+   "vmax": 215
+  },
+  {
+   "name": "420d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 135,
+   "from": 2013,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "420d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.3,
+   "vmax": 240
+  },
+  {
+   "name": "425d",
+   "engine": "N47",
+   "family": "N47",
+   "kw": 160,
+   "from": 2014,
+   "to": 2016,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "425d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 165,
+   "from": 2016,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 450,
+   "t100": 6.5,
+   "vmax": 247
+  },
+  {
+   "name": "430d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 190,
+   "from": 2014,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 560,
+   "t100": 5.5,
+   "vmax": 250
+  },
+  {
+   "name": "435d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 230,
+   "from": 2014,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 630,
+   "t100": 4.7,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Most models below the 430d"
+  },
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "Standard on 430d and 435d, optional elsewhere"
+  },
+  {
+   "name": "7-speed dual clutch (M DCT)",
+   "gears": 7,
+   "models": "M4 range",
+   "gearbox": "M-DCT"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2013,
+   "model": "all",
+   "what": "First car sold as a BMW 4 Series."
+  },
+  {
+   "year": 2014,
+   "model": "M4",
+   "what": "First BMW coupe to carry the M4 name, with its own codes F82 and F83."
+  },
+  {
+   "year": 2014,
+   "model": "Gran Coupe",
+   "what": "First 4 Series with four doors."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2012-12",
+   "what": "Concept 4 Series Coupe shown in Munich."
+  },
+  {
+   "when": "2013-09",
+   "what": "Coupe shown at the Frankfurt show."
+  },
+  {
+   "when": "2013-10",
+   "what": "Coupe on sale."
+  },
+  {
+   "when": "2014-03",
+   "what": "Convertible on sale."
+  },
+  {
+   "when": "2014-07",
+   "what": "Gran Coupe production starts."
+  },
+  {
+   "when": "2016-03",
+   "what": "New 430i and 440i engines."
+  },
+  {
+   "when": "2017-01",
+   "what": "Facelift shown."
+  },
+  {
+   "when": "2020-09",
+   "what": "Production of the first 4 Series ends."
+  }
+ ],
+ "facelift": {
+  "when": "2017-01",
+  "changes": [
+   "New LED headlights and tail lights",
+   "New bumpers",
+   "Newer iDrive system (version 6.0)"
+  ],
+  "known": true
+ },
+ "doubts": [
+  "Size is for the coupe.",
+  "English source gives 1430 to 1850 kg; German 1525 to 1925 kg used.",
+  "Times and speeds are for the coupe, manual where offered; the 430d and 435d are automatic."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_4_Series_(F32)",
+  "https://de.wikipedia.org/wiki/BMW_F32"
+ ]
+}

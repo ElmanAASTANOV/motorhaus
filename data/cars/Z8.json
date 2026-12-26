@@ -1,0 +1,178 @@
+{
+ "slug": "Z8",
+ "position": 44,
+ "name": "Z8",
+ "codes": [
+  "E52"
+ ],
+ "series": "Z",
+ "from": 2000,
+ "to": 2003,
+ "bodies": [
+  "Roadster"
+ ],
+ "story": "A two-seat V8 roadster styled after the 507 of the 1950s. It had an aluminium spaceframe, the engine of the E39 M5 and was finished by hand in small numbers.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/Z8",
+  "caption": "2002 BMW Z8",
+  "author": "Calreyn88",
+  "source": "https://commons.wikimedia.org/wiki/File:2002_BMW_Z8_4.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Henrik Fisker (outside), Scott Lempert (inside)"
+  },
+  {
+   "k": "Built",
+   "v": "5,703"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich; the spaceframe came from Dingolfing"
+  },
+  {
+   "k": "Weight balance",
+   "v": "50:50"
+  },
+  {
+   "k": "Price",
+   "v": "From 235,000 DM"
+  }
+ ],
+ "size": {
+  "length_mm": "4400",
+  "width_mm": "1830",
+  "height_mm": "1317",
+  "wheelbase_mm": "2505",
+  "weight_kg": "1660",
+  "cd": "0.39",
+  "boot_l": "203"
+ },
+ "body_list": [
+  {
+   "name": "Roadster",
+   "code": "E52",
+   "from": 2000,
+   "to": 2003,
+   "made": 5703
+  }
+ ],
+ "special": [
+  {
+   "name": "Alpina Roadster V8",
+   "years": "2002 to 2003",
+   "made": 555,
+   "what": "280 kW and 520 Nm from a 4.8 V8, 5-speed automatic, softer suspension and 20 inch wheels."
+  }
+ ],
+ "models": [
+  {
+   "name": "Z8",
+   "engine": "S62B50",
+   "family": "S62",
+   "kw": 294,
+   "from": 2000,
+   "to": 2003,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 4.7,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Z8",
+   "years": "2000 to 2003"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with lower control arms and anti-roll bar"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Upper control arms and semi-trailing arms with spring struts and anti-roll bar"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Vented discs, 334 mm, two-piston fixed calipers"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Vented discs, 328 mm"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "245/45 R18 front, 275/40 R18 rear, run-flat"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2003,
+   "model": "Alpina Roadster V8",
+   "what": "First Alpina model sold in the United States through BMW dealers."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1997-10",
+   "what": "Z07 concept shown at the Tokyo Motor Show."
+  },
+  {
+   "when": "1999-09",
+   "what": "Production version shown at the Frankfurt show."
+  },
+  {
+   "when": "1999-11",
+   "what": "James Bond drives it in The World Is Not Enough."
+  },
+  {
+   "when": "2000-03",
+   "what": "Production starts."
+  },
+  {
+   "when": "2002",
+   "what": "Alpina Roadster V8 appears, with an automatic gearbox."
+  },
+  {
+   "when": "2003-07",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/Z8-rear",
+   "kind": "rear",
+   "caption": "Silver BMW Z8 with the soft top up, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Z8_rear_20100508.jpg"
+  },
+  {
+   "image": "photo/Z8-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a BMW Z8 with manual gearbox",
+   "author": "Affemitwaffe",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Z8_Interieur.JPG"
+  }
+ ],
+ "doubts": [
+  "English Wikipedia gives 1,317 mm height as about 1,318 mm and production from 1999; German gives 03/2000 to 07/2003.",
+  "The German text rounds height to 1,310 mm; the table says 1,317 mm."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_Z8",
+  "https://en.wikipedia.org/wiki/BMW_Z8"
+ ]
+}

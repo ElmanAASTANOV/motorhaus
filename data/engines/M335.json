@@ -1,0 +1,338 @@
+{
+ "key": "M335",
+ "code": "M335",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1939 to 1941",
+ "year": 1939,
+ "size": "3.5 L",
+ "story": "A large 3.5 litre six for the BMW 335 saloon and convertible, BMW's most powerful engine before the Second World War. War cut production short.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium head, overhead valves"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "One Solex carburettor"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  }
+ ],
+ "before": "M328",
+ "doubts": [
+  "Rod length, firing order, compression not found.",
+  "English page calls the block both cast iron (infobox) and iron (text).",
+  "Coolant data not found: type, amount, thermostat and cap.",
+  "Chain rows worked out from the M328, which grew from the M78. Tensioner and piston not known.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: No catalyst is drawn; the engine is older than BMW's catalysts.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M335",
+  "https://en.wikipedia.org/wiki/BMW_M78"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 82.0,
+   "stroke": 110.0,
+   "cams": "ohv",
+   "valves_per_cylinder": 2,
+   "timing_side": "front",
+   "injection": "carburettor",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller"
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 0,
+    "skirt": "full",
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "axis": [
+     0.37,
+     -0.96,
+     0.1
+    ],
+    "start": [
+     20,
+     -66,
+     46
+    ]
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "dynamo": true,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "water",
+        0,
+        150,
+        56
+       ],
+       [
+        "alt",
+        150,
+        88,
+        40
+       ]
+      ]
+     }
+    ],
+    "damp": false
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 3000,
+  "red_line": null,
+  "built": "Built from the measures of the M335: bore 82 mm, stroke 110 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "82 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "581 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium head, overhead valves",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 2 per cylinder"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "110 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Plain cast pistons with full skirts.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "82 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "110 mm"
+    },
+    {
+     "k": "Skirt",
+     "v": "full"
+    },
+    {
+     "k": "Metal",
+     "v": "light alloy"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One camshaft low in the engine, with pushrods",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A chain runs from the crankshaft to the camshaft in the block, and pushrods work the valves.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "to the camshaft"
+    },
+    {
+     "k": "Camshaft",
+     "v": "in the block"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One V-belt runs round the crank pulley and turns the water pump and dynamo. The dynamo sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft and turns with it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "One Solex carburettor"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "M335",
+   "cc": 3485,
+   "bore": 82,
+   "stroke": 110,
+   "kw": 66,
+   "rpm": 3000,
+   "nm": 180,
+   "cars": "335 saloon and convertible",
+   "years": "1939 to 1941"
+  }
+ ]
+}

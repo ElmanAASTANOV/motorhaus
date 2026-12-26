@@ -1,0 +1,482 @@
+{
+ "key": "M42",
+ "code": "M42",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1989 to 1996",
+ "year": 1989,
+ "size": "1.8 L",
+ "story": "A sporty 16-valve four built on the M40 block, with two chain-driven camshafts. It powered the E30 318is and later E36 models. An update in the E36 added knock control.",
+ "m": false,
+ "photo": {
+  "image": "engine/M42",
+  "caption": "M42B18 four in a BMW E36, engine bay",
+  "author": "User:Stephan W.",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M42B18_Motor.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts, 4 valves per cylinder, double roller chain"
+  },
+  {
+   "k": "Valve control",
+   "v": "None"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection, Bosch Motronic 1.7; two-length DISA intake on later engines"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "10.0 to 1"
+  }
+ ],
+ "known_for": [
+  "Head gasket and timing case gasket leaks",
+  "Early timing chain idler gear could fail; changed in September 1993",
+  "Forged crankshaft"
+ ],
+ "after": "M44",
+ "doubts": [
+  "Rod 140 mm from a CP-Carrillo M42/M44 set.",
+  "Predecessor: German names M10, English M40; left out.",
+  "Coolant amount for the 318is E30 with M42 not confirmed.",
+  "Coolant change interval: no BMW figure found.",
+  "Early M42 engines had a lower idler wheel in place of one rail.",
+  "Guide count and piston crown worked out.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: Drawn as a cast part.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M42",
+  "https://de.wikipedia.org/wiki/BMW_M42",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR5147.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e36/318i_m42_conver/3_technical_data/17__cooling_system_(m42)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e36_m42_m44/",
+  "https://workshop-manuals.com/bmw/3_series_e30/318i_m42_conver/3_technical_data/11__engine_(m42)/53__thermostat_and_connections/1_td__thermostat_and_connections_m42_b_18/",
+  "https://workshop-manuals.com/bmw/3_series_e36/318i_m42_conver/3_technical_data/17__cooling_system_(m42)/0__coolant_checking_cooling_system/4_td__radiator_and_mounting_parts_e36_m42_m44/",
+  "https://workshop-manuals.com/bmw/3_series_e30/318i_m42_conver/3_technical_data/11__engine_(m42)/40__oil_supply/1_td__oil_supply_m42_b_18/",
+  "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-M42-E30-318is-E36-318i-is-thru-1995.html",
+  "https://www.e30zone.net/e30wiki/index.php?title=Exhaust",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics%20%28Archive%201%29/1%20M1-7-2.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 81.0,
+   "rod": 140,
+   "firing_order": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_drive": "chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "before",
+    "probe_at": "cat",
+    "axis": [
+     0.25,
+     -0.894,
+     0.1
+    ],
+    "start": [
+     -10,
+     -78,
+     60
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 6000,
+  "red_line": null,
+  "built": "Built from the measures of the M42B18: bore 84 mm, stroke 81 mm, rod 140 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "449 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two camshafts, 4 valves per cylinder, double roller chain",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "81 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "140 mm"
+    },
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons with four valve pockets.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "81 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A double row chain runs from the crankshaft round both cam sprockets. Plastic rails guide it and a hydraulic tensioner keeps it tight.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    },
+    {
+     "k": "Change",
+     "v": "an early lower idler wheel became a curved rail in 1993"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection, Bosch Motronic 1.7; two-length DISA intake on later engines"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifold",
+   "text": "Four short branches join into one outlet. The gas then passes a catalyst: a block of ceramic with thousands of small channels, held in its shell by a soft mat.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "4 into 1"
+    },
+    {
+     "k": "Catalyst",
+     "v": "Ceramic, coated with platinum and rhodium"
+    },
+    {
+     "k": "Probe",
+     "v": "One, right in front of the catalyst"
+    }
+   ],
+   "shows": "exhaust"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M42B18",
+   "cc": 1796,
+   "bore": 84.0,
+   "stroke": 81.0,
+   "kw": 100,
+   "rpm": 6000,
+   "nm": 172,
+   "cars": "318is E30",
+   "years": "1989 to 1992"
+  },
+  {
+   "code": "M42B18",
+   "cc": 1796,
+   "bore": 84.0,
+   "stroke": 81.0,
+   "kw": 103,
+   "rpm": 6000,
+   "nm": 175,
+   "cars": "318is and 318ti E36",
+   "years": "1992 to 1996"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "5.0 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "6.5 litres in the E36",
+   "note": "6.7 litres with air conditioning. Thermostat starts to open at 92 degrees C. Cap opens at 2 bar."
+  }
+ ]
+}

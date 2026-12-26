@@ -1,0 +1,134 @@
+{
+ "key": "plates",
+ "name": "M limited slip differential",
+ "short": "Clutch plates tie the two rear wheels partly together. 25% lock on the M cars.",
+ "story": "Clutch plates tie the two rear wheels partly together, so one spinning wheel cannot waste all the power. It helps the car pull out of a bend and makes a slide easier to hold.",
+ "years": "1970s to about 2003 in M cars",
+ "how": [
+  "It works like the open one until force goes through it.",
+  "The cross pins sit in V-shaped grooves between two rings. Under power they push the rings apart.",
+  "The rings press two packs of plates. Half of the plates turn with the cage, the other half with a wheel, so the packs hold the wheels back from running apart.",
+  "The more power, the harder they press. With a 25% lock the wheel with grip can get up to five eighths of the force, about 1.7 times as much as the other."
+ ],
+ "specs": [
+  [
+   "Lock",
+   "25%"
+  ],
+  [
+   "Share of force",
+   "Up to 62.5% to one wheel, 37.5% to the other"
+  ],
+  [
+   "Works by",
+   "Friction, with no electronics"
+  ],
+  [
+   "Oil",
+   "Limited slip oil"
+  ],
+  [
+   "Shown here",
+   "3.15 to 1, as in the E39 M5"
+  ]
+ ],
+ "parts": [
+  {
+   "focus": "pinion",
+   "name": "Pinion",
+   "text": "The small gear at the end of the propshaft. Two taper roller bearings hold it, and a crushed sleeve between them sets how tight they run."
+  },
+  {
+   "focus": "crown",
+   "name": "Crown wheel",
+   "text": "The large ring gear. It turns the drive by a right angle and slows it down. Its teeth divided by the pinion's teeth give the final drive ratio."
+  },
+  {
+   "focus": "cage",
+   "name": "Cage",
+   "text": "Bolted to the crown wheel and turns with it. It carries the small gears."
+  },
+  {
+   "focus": "bevels",
+   "name": "Bevel gears",
+   "text": "Two large bevel gears, one for each wheel, with four small ones between them on a cross. The pins of the cross push the pressure rings apart."
+  },
+  {
+   "focus": "plates",
+   "name": "Plates and pressure rings",
+   "text": "Thin steel discs in two packs. The two rings with the V-shaped grooves press them together when the engine pulls."
+  },
+  {
+   "focus": "shafts",
+   "name": "Drive flanges",
+   "text": "One on each side. The half shafts to the rear wheels bolt on here."
+  },
+  {
+   "focus": "case",
+   "name": "Case, bearings and oil",
+   "text": "Holds the four bearings and the oil. The crown wheel dips into the oil and throws it over the gears."
+  }
+ ],
+ "known_for": [
+  "25 percent lock on BMW M cars",
+  "Wears slowly, mechanical, no electronics"
+ ],
+ "model": {
+  "kind": "diff",
+  "type": "plates",
+  "final": 3.15,
+  "teeth": [
+   41,
+   13
+  ],
+  "lock": 25
+ },
+ "cars": [
+  {
+   "car": "E30",
+   "models": "M3",
+   "years": "1986 to 1991"
+  },
+  {
+   "car": "E24",
+   "models": "M635CSi",
+   "years": "1984 to 1989"
+  },
+  {
+   "car": "E28",
+   "models": "M5",
+   "years": "1985 to 1988"
+  },
+  {
+   "car": "E34",
+   "models": "M5",
+   "years": "1988 to 1995"
+  },
+  {
+   "car": "E36",
+   "models": "M3",
+   "years": "1992 to 1999"
+  },
+  {
+   "car": "E39",
+   "models": "M5",
+   "years": "1998 to 2003"
+  },
+  {
+   "car": "E31",
+   "models": "850CSi",
+   "years": "1992 to 1996"
+  }
+ ],
+ "sources": [
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/4%20RunningGear.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST037%20M5%20Complete%20Vehicle/1%20M5%20Complete%20Vehicle.pdf",
+  "https://s14.de/en/models/e24/"
+ ],
+ "doubts": [
+  "The picture is a drawing to scale of the working parts, not a copy of one BMW unit: the case, the sizes and the number of small gears are simplified.",
+  "In the real unit the pinion sits a little below the middle of the crown wheel. The picture puts it on the middle.",
+  "We worked out the tooth counts from the ratio.",
+  "We have no source for the lock value of every car listed; 25% is the value BMW gives for the M5 and M3."
+ ]
+}

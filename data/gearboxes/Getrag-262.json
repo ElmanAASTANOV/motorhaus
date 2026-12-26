@@ -1,0 +1,56 @@
+{
+ "key": "Getrag-262",
+ "code": "Getrag 262",
+ "match": [
+  "GETRAG 262",
+  " 262"
+ ],
+ "maker": "Getrag",
+ "kind": "Manual",
+ "gears": 4,
+ "story": "A Getrag four-speed. It served the bigger saloons and the E24 coupé.",
+ "cars": [
+  {
+   "car": "E12"
+  },
+  {
+   "car": "E24"
+  },
+  {
+   "car": "E28"
+  }
+ ],
+ "doubts": [
+  "No ratios, torque limit or weight found.",
+  "Ratios left out: the only figures (3.86, 2.00, 1.40) come from one forum list seen in a search summary. Gate assumed.",
+  "Torque limit, weight, oil, synchronisers and case not found."
+ ],
+ "sources": [
+  "https://www.bmwman.ru/en/5er/E12/transmission/bmw-242/specifikacii-mehanicheskih-korobok-peredach"
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 3.764,
+   "2": 2.043,
+   "3": 1.32,
+   "4": 1.0,
+   "R": 4.096
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ]
+  ]
+ },
+ "built": "We have not found the ratios of this gearbox, so the picture uses the usual ones. The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

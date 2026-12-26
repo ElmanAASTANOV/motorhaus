@@ -1,0 +1,169 @@
+{
+ "slug": "3000-V8",
+ "position": 99,
+ "name": "BMW-Glas 3000 V8",
+ "series": "Classic",
+ "from": 1967,
+ "to": 1968,
+ "bodies": [
+  "Coupé"
+ ],
+ "story": "A big four-seat coupé designed by Frua for Glas, with Glas's own V8. After buying Glas, BMW sold it for a short time with its badge. It was nicknamed the Glaserati.",
+ "tone": "#214d68",
+ "photo": {
+  "image": "car/3000-V8",
+  "caption": "BMW Glas 3000 V8",
+  "author": "Berthold Werner",
+  "source": "https://commons.wikimedia.org/wiki/File:Glas_V8_BW_2_%28cropped%29.JPG"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Pietro Frua"
+  },
+  {
+   "k": "Built",
+   "v": "418 with the BMW badge (300 more as Glas 2600)"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Price, 1968",
+   "v": "23,848 DM"
+  },
+  {
+   "k": "Nickname",
+   "v": "Glaserati"
+  }
+ ],
+ "size": {
+  "length_mm": "4600",
+  "width_mm": "1750",
+  "height_mm": "1380",
+  "wheelbase_mm": "2500",
+  "weight_kg": "1350",
+  "boot_l": "575"
+ },
+ "body_list": [
+  {
+   "name": "Coupé",
+   "from": 1967,
+   "to": 1968,
+   "made": 418
+  }
+ ],
+ "models": [
+  {
+   "name": "3000 V8",
+   "engine": "Glas V8",
+   "kw": 118,
+   "from": 1967,
+   "to": 1968,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "gears": 4,
+   "models": "3000 V8",
+   "years": "1967 to 1968"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones, coil springs with hollow rubber springs, anti-roll bar"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "De Dion axle, leaf springs, Boge Hydromat self-levelling dampers, Panhard rod"
+  },
+  {
+   "k": "Steering",
+   "v": "ZF recirculating ball, power assisted"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs, mounted inboard at the final drive"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "185 H 14"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1966,
+   "model": "Glas V8",
+   "what": "The first German production car with self-levelling suspension."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1965-09",
+   "what": "Glas shows the 2600 V8 in Frankfurt."
+  },
+  {
+   "when": "1966-08",
+   "what": "First cars delivered."
+  },
+  {
+   "when": "1966-11",
+   "what": "BMW takes over Glas."
+  },
+  {
+   "when": "1967-09",
+   "what": "BMW Glas 3000 V8 goes on sale."
+  },
+  {
+   "when": "1968-05",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/3000-V8-rear",
+   "kind": "rear",
+   "caption": "BMW Glas 3000 V8, rear three-quarter",
+   "author": "No machine-readable author provided. ChiemseeMan assumed (based on copyright claims).",
+   "source": "https://commons.wikimedia.org/wiki/File:Glas_3000_V8_2.jpg"
+  },
+  {
+   "image": "photo/3000-V8-inside",
+   "kind": "inside",
+   "caption": "BMW Glas 3000 V8 dashboard",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW-Glas_3000_1X7A0163.jpg"
+  },
+  {
+   "image": "photo/3000-V8-engine",
+   "kind": "engine",
+   "caption": "Glas V8 engine on a stand, outside the car",
+   "author": "Thomas Vogt",
+   "source": "https://commons.wikimedia.org/wiki/File:Glas_V8_Motorenpr%C3%BCfstand_(55564518280).jpg"
+  }
+ ],
+ "doubts": [
+  "Counts: German 300 Glas and 418 BMW; another source (Oswald) 277 and 389.",
+  "Displacement of the 3.0: 2982 cc (German) against 2962 cc (English infobox).",
+  "The two 'firsts' date from the Glas version."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Glas_V8",
+  "https://de.wikipedia.org/wiki/Glas_V8"
+ ]
+}

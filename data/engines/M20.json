@@ -1,0 +1,601 @@
+{
+ "key": "M20",
+ "code": "M20",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1977 to 1993",
+ "year": 1977,
+ "size": "2.0 to 2.7 L",
+ "story": "The small six, made to fill the gap between BMW's fours and the big M30. It powered the small and middle saloons for about fifteen years and drove its camshaft by belt.",
+ "m": false,
+ "photo": {
+  "image": "engine/M20",
+  "caption": "M20 in the engine bay of an E30",
+  "author": "Beemwej (CC BY-SA 3.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:M20_BMW_e30_PL.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Grey cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium cross-flow, one overhead camshaft, two valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Toothed belt and rocker arms, clearance set by hand"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Carburettor at first, then Bosch K, L and Motronic injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "8.5 to 11.0 to 1"
+  },
+  {
+   "k": "Weight",
+   "v": "About 170 kg"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich (1976 to 1990) and Steyr (1982 to 1992)"
+  }
+ ],
+ "known_for": [
+  "The economy \"eta\" 2.7 was tuned for low revs"
+ ],
+ "firsts": [
+  {
+   "year": 1977,
+   "what": "First BMW engine with a toothed belt driving the camshaft"
+  }
+ ],
+ "after": "M50",
+ "doubts": [
+  "Rod 135 mm from sellers and forum; M20B20 and B23 are reported at 130 mm.",
+  "With catalyst compression 8.8.",
+  "Power rpm of the first 323i: 5300 (English) or 6000 (German).",
+  "Red line differs by version (about 5200 to 6500 rpm), so it is left out.",
+  "Coolant change interval: no BMW figure found.",
+  "Guide: none. Crown and pockets worked out; it varies with engine size.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them.",
+  "Exhaust: The kind of honeycomb and the place of the probe are drawn the usual way.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_M20",
+  "https://en.wikipedia.org/wiki/BMW_M20",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.unixnerd.co.uk/m20.html",
+  "https://www.e30zone.net/forum/viewtopic.php?p=2967873",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/5_series_e34/520i_m20_sal/3_technical_data/17__cooling_system_(m20)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e34_m20_m50/",
+  "https://cararac.com/coolant/bmw/3-series.html",
+  "https://workshop-manuals.com/bmw/3_series_e30/320i_m20_conver/3_technical_data/11__engine_(m20)/53__thermostat_and_connections/1_td__thermostat_and_connections_m20_b_20_b_25/",
+  "https://workshop-manuals.com/bmw/5_series_e34/520i_m20_sal/3_technical_data/17__cooling_system_(m20)/0__coolant_checking_cooling_system/4_td__radiator_and_mounting_parts_e34_m20/",
+  "https://workshop-manuals.com/bmw/3_series_e30/320i_m20_conver/3_technical_data/11__engine_(m20)/40__oil_supply/1_td__oil_supply_m20_b_20/",
+  "https://www.bimmerworld.com/Engine/Pulleys/Timing-Belt-Tensioner-Roller-11311468743.html",
+  "https://www.e30zone.net/e30wiki/index.php?title=Exhaust"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 75.0,
+   "rod": 135,
+   "bore_spacing": 91,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "timing_drive": "belt",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "belt",
+    "path": "both",
+    "links": "tooth",
+    "tensioner": "roller"
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 2,
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "studs": 4,
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "before",
+    "axis": [
+     0.25,
+     -0.84,
+     0
+    ],
+    "start": [
+     -38,
+     -95,
+     40.5
+    ]
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "water",
+        0,
+        146,
+        58
+       ],
+       [
+        "alt",
+        184,
+        96,
+        36
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "steer",
+        176,
+        -66,
+        54
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "ac",
+        -198,
+        -22,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the M20B25: bore 84 mm, stroke 75 mm, rod 135 mm. Not known, so worked out: valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing belt"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Grey cast iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "416 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium cross-flow, one overhead camshaft, two valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "9.7 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "75 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "135 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 16 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "75 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "16.2 m/s"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One overhead camshaft",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Toothed belt and rocker arms, clearance set by hand"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing belt",
+   "text": "A toothed belt runs from the crankshaft to the camshaft and an intermediate shaft. A roller on a spring sets the belt tension.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "What wears",
+     "v": "The belt must be changed on time; if it breaks, valves hit pistons."
+    },
+    {
+     "k": "Drive",
+     "v": "toothed belt"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one"
+    },
+    {
+     "k": "Tensioner",
+     "v": "roller with spring"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Three V-belts run round the crank pulley. The first turns the water pump and alternator, the second the steering pump, the third the air conditioning. The alternator sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft, together with the vibration damper: a heavy ring on a layer of rubber that calms the twisting of the crankshaft.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Carburettor at first, then Bosch K, L and Motronic injection"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifold",
+   "material": "Cast iron",
+   "text": "The manifold is made of two pieces. Each piece joins three cylinders into one outlet.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "3 into 1, twice"
+    },
+    {
+     "k": "Studs at each outlet",
+     "v": "3 before 1987, 4 after"
+    }
+   ],
+   "shows": "exhaust"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M20B20",
+   "cc": 1990,
+   "bore": 80,
+   "stroke": 66,
+   "kw": 90,
+   "rpm": 6000,
+   "nm": 163,
+   "cars": "320/6 E21, 520/6 E12 (carburettor)",
+   "years": "1977 to 1982"
+  },
+  {
+   "code": "M20B20",
+   "cc": 1990,
+   "bore": 80,
+   "stroke": 66,
+   "kw": 92,
+   "rpm": 5800,
+   "nm": 170,
+   "cars": "320i E30, 520i E28",
+   "years": "1982 to 1985"
+  },
+  {
+   "code": "M20B20",
+   "cc": 1990,
+   "bore": 80,
+   "stroke": 66,
+   "kw": 95,
+   "rpm": 6000,
+   "nm": 174,
+   "cars": "320i E30, 520i E28 and E34",
+   "years": "1985 to 1992"
+  },
+  {
+   "code": "M20B23",
+   "cc": 2316,
+   "bore": 80,
+   "stroke": 76.8,
+   "kw": 105,
+   "rpm": 6000,
+   "cars": "323i E21",
+   "years": "1977 to 1982"
+  },
+  {
+   "code": "M20B23",
+   "cc": 2316,
+   "bore": 80,
+   "stroke": 76.8,
+   "kw": 102,
+   "rpm": 5300,
+   "nm": 205,
+   "cars": "323i E30",
+   "years": "1982 to 1983"
+  },
+  {
+   "code": "M20B23",
+   "cc": 2316,
+   "bore": 80,
+   "stroke": 76.8,
+   "kw": 110,
+   "rpm": 6000,
+   "nm": 205,
+   "cars": "323i E30",
+   "years": "1983 to 1985"
+  },
+  {
+   "code": "M20B25",
+   "cc": 2494,
+   "bore": 84,
+   "stroke": 75,
+   "kw": 126,
+   "rpm": 5800,
+   "nm": 226,
+   "cars": "325i E30",
+   "years": "1985 to 1990"
+  },
+  {
+   "code": "M20B25",
+   "cc": 2494,
+   "bore": 84,
+   "stroke": 75,
+   "kw": 125,
+   "rpm": 5800,
+   "nm": 222,
+   "cars": "325i E30, 525i E34, Z1",
+   "years": "1986 to 1993"
+  },
+  {
+   "code": "M20B27",
+   "cc": 2693,
+   "bore": 84,
+   "stroke": 81,
+   "kw": 92,
+   "rpm": 4250,
+   "nm": 240,
+   "cars": "325e E30, 525e E28",
+   "years": "1982 to 1985"
+  },
+  {
+   "code": "M20B27",
+   "cc": 2693,
+   "bore": 84,
+   "stroke": 81,
+   "kw": 95,
+   "rpm": 4250,
+   "nm": 240,
+   "cars": "325e E30, 525e E28",
+   "years": "1985 to 1988"
+  },
+  {
+   "code": "M20B27",
+   "cc": 2693,
+   "bore": 84,
+   "stroke": 81,
+   "kw": 95,
+   "rpm": 4800,
+   "nm": 230,
+   "cars": "Super Eta (United States)",
+   "years": "1987 to 1988"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "4.25 litres with filter",
+   "note": "320i E30 workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "10.5 to 11.0 litres in the 520i and 525i E34",
+   "note": "11.0 litres with air conditioning. 10.5 litres in the 320i E30 (CarAraC, a third-party list). Thermostat starts to open at 80 degrees C. Cap opens at 2 bar."
+  }
+ ]
+}

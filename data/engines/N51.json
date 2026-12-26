@@ -1,0 +1,451 @@
+{
+ "key": "N51",
+ "code": "N51",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2007 to 2013",
+ "year": 2007,
+ "size": "3.0 L",
+ "story": "A very low emission (SULEV) version of the three-litre N52 for the parts of the United States that required it. It has lower compression and a secondary air pump.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Magnesium and aluminium, as the N52"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic and double VANOS, as the N52"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Port injection, three-stage intake manifold, secondary air pump"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "10.0 to 1"
+  }
+ ],
+ "known_for": [
+  "Built to meet SULEV exhaust rules"
+ ],
+ "doubts": [
+  "Rod length not found.",
+  "Bore, stroke and spacing are the N52B30 figures (N51 is its low-emission variant).",
+  "No own article: facts come from the N51 section of the English N52 page.",
+  "Years come from the app list; power figures were not found.",
+  "Bore, stroke, block and valve gear taken as equal to the N52B30, which the page implies but does not state.",
+  "Thermostat temperature not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Chain type (sleeve) and tensioner side worked out, not read.",
+  "Worked out from the N52, same family.",
+  "Iron coat on the piston worked out from the Alusil bores.",
+  "Exhaust: Drawn like the N52, from which it is built.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the N55."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N52",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/03_BMW%20Engines%20Introduction.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/04_Engine%20Mechanical.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e90/328i_n51_sal/3_technical_data/17__cooling_system_(n51)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e90_e92_e93___n51/",
+  "https://workshop-manuals.com/bmw/3_series_e90/328i_n51_sal/3_technical_data/17__cooling_system_(n51)/0__coolant_checking_cooling_system/2_td__radiator_and_mounting_parts_e87_e90_e91_e92_e93___n52_n52k_n51_n54_n53/",
+  "https://workshop-manuals.com/bmw/3_series_e90/328i_n51_sal/3_technical_data/11__engine_(n51)/40__oil_supply/1_td__oil_supply_n51___b30/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology%20%28Archive%201%29/04_N52%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 85.0,
+   "stroke": 88.0,
+   "bore_spacing": 91,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "jets": true,
+    "made": "cast",
+    "coat": "iron"
+   },
+   "block": "magnesium",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "cat": {
+     "at": "near",
+     "bricks": 2,
+     "stuff": "metal"
+    },
+    "probes": "both",
+    "axis": [
+     0.66,
+     -0.7,
+     0.26
+    ],
+    "start": [
+     6,
+     -98.6,
+     46
+    ]
+   },
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 8,
+    "runs": [
+     {
+      "ribs": 6,
+      "double": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        102,
+        58,
+        32
+       ],
+       [
+        "alt",
+        231,
+        52,
+        28
+       ],
+       [
+        "roller",
+        178,
+        -10,
+        26
+       ],
+       [
+        "ac",
+        281,
+        -94,
+        54
+       ],
+       [
+        "steer",
+        175,
+        -158,
+        45
+       ],
+       [
+        "roller",
+        80,
+        -108,
+        25
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 6000,
+  "red_line": null,
+  "built": "Built from the measures of the N51B30: bore 85 mm, stroke 88 mm. Not known, so worked out: rod length, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Magnesium and aluminium, as the N52",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "85 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "88 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons with four valve reliefs. Oil jets cool the underside.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "85 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "88 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic and double VANOS, as the N52"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "One single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and a short upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Guides",
+     "v": "long rail and clip on upper rail"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the alternator, air conditioning and steering pump. The belt has ribs on both sides, so its back can turn a wheel too. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Port injection, three-stage intake manifold, secondary air pump"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds with catalysts",
+   "text": "The N51 is built from the N52. The drawing shows the layout of the N52: two pipe manifolds, three cylinders each, with a first and a main catalyst in one housing.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "3 into 1, twice"
+    }
+   ],
+   "shows": "exhaust"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N51B30",
+   "cc": 2996,
+   "bore": 85,
+   "stroke": 88
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "6.5 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "8.5 litres in the 328i E90 with automatic gearbox",
+   "note": "Cap opens at 1.4 bar."
+  }
+ ]
+}

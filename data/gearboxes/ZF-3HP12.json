@@ -1,0 +1,191 @@
+{
+ "key": "ZF-3HP12",
+ "code": "ZF 3HP12",
+ "match": [
+  "3HP12",
+  "3HP 12"
+ ],
+ "maker": "ZF",
+ "kind": "Automatic",
+ "gears": 3,
+ "years": "from 1963",
+ "story": "ZF's early three-speed automatic. The 2002 Automatic had it.",
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 2.56
+  },
+  {
+   "gear": "2",
+   "ratio": 1.52
+  },
+  {
+   "gear": "3",
+   "ratio": 1.0
+  },
+  {
+   "gear": "R",
+   "ratio": 2.0
+  }
+ ],
+ "cars": [
+  {
+   "car": "02",
+   "models": "2002 Automatic",
+   "years": "from 1969"
+  }
+ ],
+ "doubts": [
+  "ZF made several ratio sets; BMW fitment not stated.",
+  "The letters follow Wikipedia's shift table with D and E read so that the ratios come out.",
+  "Ratios are for the small-engine version; large engines had 2.29 and 1.43.",
+  "Weight and oil amount not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_3HP_transmission",
+  "https://vs-protech-portal.mmm.azure.zf.com/lubricants/de/te-ml_11-de.pdf"
+ ],
+ "max_nm": 160,
+ "how": [
+  "A front pair of sets with a shared carrier and ring (Ravigneaux) does the work.",
+  "The shared ring drives the output.",
+  "Three gears and reverse."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "None"
+  }
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "spec": "Automatic transmission fluid of ZF class 11A or 11B, the Dexron II or III type"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Brake A",
+   "v": "Holds the large sun"
+  },
+  {
+   "k": "One-way clutch B",
+   "v": "Stops the large sun turning backwards"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the shared carrier"
+  },
+  {
+   "k": "Clutch D",
+   "v": "Joins the input to the small sun"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the input to the large sun"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "3hp12",
+  "ratios": {
+   "1": 2.56,
+   "2": 1.52,
+   "3": 1.0,
+   "R": 2.0
+  },
+  "max_nm": 160,
+  "lockup": "none",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 25,
+     "ring": 64,
+     "pinions": 2
+    },
+    {
+     "id": "2",
+     "sun": 32,
+     "ring": 64
+    }
+   ],
+   "joins": [
+    [
+     "C1",
+     "C2"
+    ],
+    [
+     "R1",
+     "R2"
+    ],
+    [
+     "R2",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "brake",
+     "between": [
+      "S2",
+      "case"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "freewheel",
+     "between": [
+      "S2",
+      "case"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "C2",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S1"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S2"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "C",
+     "D"
+    ],
+    "2": [
+     "A",
+     "B",
+     "D"
+    ],
+    "3": [
+     "D",
+     "E"
+    ],
+    "R": [
+     "C",
+     "E"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out."
+}

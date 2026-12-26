@@ -1,0 +1,194 @@
+{
+ "slug": "3-20",
+ "position": 80,
+ "name": "3/20",
+ "series": "Classic",
+ "from": 1932,
+ "to": 1934,
+ "bodies": [
+  "Sedan",
+  "Convertible"
+ ],
+ "story": "The 3/20 was the first car BMW designed itself. It was longer and roomier than the Austin-based 3/15 and had a new overhead-valve engine.",
+ "tone": "#682921",
+ "photo": {
+  "image": "car/3-20",
+  "caption": "1933 BMW 3/20 AM 4",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_3-20HP_AM_4_%281933%29_Classic-Gala_2021_1X7A0137.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Alfred Böning"
+  },
+  {
+   "k": "Built",
+   "v": "7,215"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach, standard bodies from Daimler-Benz in Sindelfingen"
+  },
+  {
+   "k": "Price at launch",
+   "v": "2,825 Reichsmarks (saloon)"
+  }
+ ],
+ "size": {
+  "length_mm": "3200",
+  "width_mm": "1420",
+  "height_mm": "1550",
+  "wheelbase_mm": "2150",
+  "weight_kg": "650"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "from": 1932,
+   "to": 1934
+  },
+  {
+   "name": "Cabriolet and open cars",
+   "from": 1932,
+   "to": 1933
+  }
+ ],
+ "models": [
+  {
+   "name": "3/20 PS AM 1",
+   "engine": "M68",
+   "kw": 15,
+   "from": 1932,
+   "to": 1934,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "3/20 PS AM 3",
+   "engine": "M68",
+   "kw": 15,
+   "from": 1932,
+   "to": 1934,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "3/20 PS AM 4",
+   "engine": "M68",
+   "kw": 15,
+   "from": 1932,
+   "to": 1934,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "3-speed manual, no synchromesh",
+   "gears": 3,
+   "models": "AM 1, AM 3",
+   "years": "1932 to 1933"
+  },
+  {
+   "name": "4-speed manual",
+   "gears": 4,
+   "models": "AM 4",
+   "years": "1933 to 1934"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Leaf spring across the car with leading struts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Swing axle on two leaf springs across the car"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums on all four wheels, mechanical"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums on all four wheels, mechanical"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1932,
+   "model": "3/20",
+   "what": "First BMW car designed by BMW itself."
+  },
+  {
+   "year": 1932,
+   "model": "3/20",
+   "what": "First BMW with a water pump to move the coolant."
+  },
+  {
+   "year": 1932,
+   "model": "3/20",
+   "what": "Gained independent rear wheels on a swing axle; BMW went back to a solid axle on the next model."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1932-03",
+   "what": "AM 1 starts; the Austin licence has just ended."
+  },
+  {
+   "when": "1932-11",
+   "what": "AM 3."
+  },
+  {
+   "when": "1933-02",
+   "what": "AM 4, later with four gears."
+  },
+  {
+   "when": "1934-03",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/3-20-rear",
+   "kind": "rear",
+   "caption": "3/20 AM 4 saloon from the rear, 1934",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_3-20PS_AM4_1934_02.JPG"
+  },
+  {
+   "image": "photo/3-20-inside",
+   "kind": "inside",
+   "caption": "3/20 AM 4 interior",
+   "author": "Reinhard H. Sachse",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_AM4_02.jpg"
+  },
+  {
+   "image": "photo/3-20-engine",
+   "kind": "engine",
+   "caption": "3/20 AM 4 engine",
+   "author": "Reinhard H. Sachse",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_AM4_03.jpg"
+  },
+  {
+   "image": "photo/3-20-body",
+   "kind": "body",
+   "caption": "3/20 AM 4 open two-seater, 1933",
+   "author": "Stahlkocher",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_AM_4_1933_red_vl.jpg"
+  }
+ ],
+ "doubts": [
+  "Capacity 782 cc (de) or 788 cc (en)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_3/20",
+  "https://en.wikipedia.org/wiki/BMW_3/20"
+ ]
+}

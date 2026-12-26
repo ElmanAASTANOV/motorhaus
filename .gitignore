@@ -1,0 +1,10 @@
+target/
+motorhaus.db*
+.playwright-mcp/
+
+# made by `motorhaus import`
+images/_*/
+
+# not ours to publish: photos of other people, and prices from lists for private use
+images/
+data/prices/

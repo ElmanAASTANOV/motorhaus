@@ -1,0 +1,468 @@
+{
+ "key": "B37",
+ "code": "B37",
+ "layout": "Straight three",
+ "kind": "Three",
+ "turbo": true,
+ "fuel": "Diesel",
+ "years": "2012 to today",
+ "year": 2012,
+ "size": "1.5 L",
+ "story": "A 1.5 litre three-cylinder diesel that shares most of its parts with the B38 petrol engine. It replaced small four-cylinder diesels in compact BMW and Mini models.",
+ "m": false,
+ "photo": {
+  "image": "engine/B37",
+  "caption": "B37 three-cylinder diesel in a 216d Active Tourer",
+  "author": "Nikolafilipovic",
+  "source": "https://commons.wikimedia.org/wiki/File:Bmw_216d_active_tourer.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Two overhead camshafts"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Common rail; 2200 bar after the 2017 update"
+  },
+  {
+   "k": "Turbo",
+   "v": "One variable geometry turbo with intercooler"
+  },
+  {
+   "k": "Compression",
+   "v": "16.5:1"
+  }
+ ],
+ "known_for": [
+  "AdBlue injection added on all versions in the 2017 update"
+ ],
+ "before": "N47",
+ "doubts": [
+  "Rod length and firing order not found.",
+  "Production start: English page 2012, German page 2013",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Two part drive stated for Bx8 diesels; cam gears and piston worked out from the N47 and N57.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the N57 from 2011."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_B37",
+  "https://de.wikipedia.org/wiki/BMW_B37",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://cararac.com/coolant/bmw/1-series.html",
+  "https://cararac.com/coolant/bmw/2-series.html",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 3,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "rear",
+   "injection": "direct",
+   "fuel": "Diesel",
+   "turbo": {
+    "after": "filter",
+    "count": 1,
+    "vanes": true,
+    "cooler": "air",
+    "drive": "electric",
+    "size": 0.74,
+    "lag": 0.8,
+    "top": 4000,
+    "about": {
+     "lead": "One small turbo with movable vanes for three cylinders.",
+     "answer": "The vanes narrow the way at low revs, so even a little gas hits the wheel fast.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with movable vanes"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Yes"
+      }
+     ],
+     "built": "We found no drawing of the turbo of this engine. The number is right; its place, size and pipes follow other BMW engines of the same kind.",
+     "doubts": [
+      "What moves the vanes we take from the N57.",
+      "No figure for the boost pressure found."
+     ],
+     "sources": [
+      "https://de.wikipedia.org/wiki/BMW_B37"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "shaft-then-cams",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2,
+    "cam_gears": true,
+    "to": "intake"
+   },
+   "piston": {
+    "crown": "omega",
+    "pockets": 0,
+    "skirt": "full",
+    "coated": true,
+    "jets": true,
+    "gallery": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        68
+       ],
+       [
+        "tens",
+        78,
+        92,
+        29
+       ],
+       [
+        "water",
+        -34,
+        128,
+        45
+       ],
+       [
+        "alt",
+        135,
+        242,
+        30
+       ],
+       [
+        "roller",
+        87,
+        166,
+        31
+       ],
+       [
+        "ac",
+        177,
+        104,
+        53
+       ],
+       [
+        "roller",
+        107,
+        25,
+        25
+       ],
+       [
+        "steer",
+        200,
+        -24,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 4000,
+  "red_line": null,
+  "built": "Built from the measures of the B37C15: bore 84 mm, stroke 90 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Injectors"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "3"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Two overhead camshafts",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "16.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "90 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "3"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Aluminium diesel pistons with a deep bowl and a cooling channel in the crown.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "90 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "deep diesel bowl"
+    },
+    {
+     "k": "Cooling",
+     "v": "channel fed by oil jet"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "The drive sits at the rear. A lower chain runs from the crankshaft to the fuel pump shaft, and an upper chain goes on to the intake cam. Gears turn the exhaust cam. Each chain has a guide rail and a tensioner.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two, one above the other"
+    },
+    {
+     "k": "Position",
+     "v": "rear, gearbox end"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic with spring"
+    },
+    {
+     "k": "Rails",
+     "v": "plastic"
+    },
+    {
+     "k": "Where",
+     "v": "Back of the engine"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the water pump, alternator, air conditioning and steering pump. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel injection",
+   "text": "Fuel goes into hot, tightly pressed air and lights by itself.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Common rail; 2200 bar after the 2017 update"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One variable geometry turbo with intercooler"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "B37C15 / B37D15",
+   "cc": 1496,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 70,
+   "rpm": 4000,
+   "nm": 220,
+   "cars": "214d Active Tourer F45, Mini One D",
+   "years": "from 2014"
+  },
+  {
+   "code": "B37C15 / B37D15",
+   "cc": 1496,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 85,
+   "rpm": 4000,
+   "nm": 270,
+   "cars": "116d F20, 216d, X1 sDrive16d",
+   "years": "from 2014"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "7.0 litres in the 116d F20",
+   "note": "6.3 to 6.4 litres in the 214d Active Tourer F45. From a third-party list (CarAraC)."
+  }
+ ]
+}

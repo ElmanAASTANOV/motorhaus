@@ -1,0 +1,239 @@
+{
+ "slug": "U10",
+ "position": 52,
+ "name": "X2 and iX2",
+ "codes": [
+  "U10"
+ ],
+ "series": "X2",
+ "from": 2023,
+ "bodies": [
+  "SUV coupe"
+ ],
+ "story": "The U10 is the second X2, based on the X1 but with a sloping, coupe-like roof. It grew a lot over the first X2 and for the first time comes as the electric iX2.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/U10",
+  "caption": "BMW X2 (U10)",
+  "author": "Alexander-93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_U10_1X7A2456.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Regensburg"
+  },
+  {
+   "k": "Platform",
+   "v": "Shared with the X1 (U11)"
+  },
+  {
+   "k": "Battery (iX2)",
+   "v": "About 65 kWh"
+  }
+ ],
+ "size": {
+  "length_mm": "4554 to 4567",
+  "width_mm": "1845",
+  "height_mm": "1560 to 1590",
+  "wheelbase_mm": "2692",
+  "weight_kg": "1645 to 2095",
+  "cd": "0.26",
+  "boot_l": "560, iX2 525",
+  "tank_l": "54"
+ },
+ "body_list": [
+  {
+   "name": "SUV coupe",
+   "code": "U10",
+   "from": 2023
+  }
+ ],
+ "special": [
+  {
+   "name": "M35i xDrive",
+   "years": "from 2024",
+   "what": "Most powerful petrol X2, M Sport brakes as standard."
+  },
+  {
+   "name": "Frozen Pure Grey Edition",
+   "years": "2026",
+   "what": "South Korea, based on xDrive20i M Sport.",
+   "made": 10
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive20i",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 125,
+   "from": 2023,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 8.3,
+   "vmax": 213
+  },
+  {
+   "name": "xDrive28i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 180,
+   "from": 2023,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.5,
+   "vmax": 240
+  },
+  {
+   "name": "M35i xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 221,
+   "from": 2023,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "sDrive18d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2023,
+   "fuel": "Diesel",
+   "nm": 360,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "sDrive20d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 120,
+   "from": 2023,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 8.5,
+   "vmax": 210
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 120,
+   "from": 2023,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "iX2 eDrive20",
+   "kw": 150,
+   "from": 2024,
+   "fuel": "Electric",
+   "nm": 250,
+   "t100": 8.6,
+   "vmax": 170
+  },
+  {
+   "name": "iX2 xDrive30",
+   "kw": 230,
+   "from": 2024,
+   "fuel": "Electric",
+   "nm": 494,
+   "t100": 5.6,
+   "vmax": 180
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "7-speed dual clutch",
+   "gears": 7,
+   "models": "all combustion models",
+   "years": "from 2024"
+  },
+  {
+   "name": "Single-speed reduction gear",
+   "gears": 1,
+   "models": "iX2",
+   "years": "from 2024"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "New design for this generation"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs with single-piston floating calipers; four-piston on M35i"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs with single-piston floating calipers"
+  },
+  {
+   "k": "Drive",
+   "v": "Front, or all wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2023,
+   "model": "iX2",
+   "what": "First X2 sold as a fully electric car."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2023-10",
+   "what": "Shown; public debut at the Japan Mobility Show."
+  },
+  {
+   "when": "2024-03",
+   "what": "Sales start."
+  },
+  {
+   "when": "2026-01",
+   "what": "iX2 gets silicon carbide electronics and about 40 km more range."
+  },
+  {
+   "when": "2026-05",
+   "what": "Frozen Pure Grey Edition in South Korea."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/U10-rear",
+   "kind": "rear",
+   "caption": "BMW X2 (U10), rear three-quarter",
+   "author": "Alexander-93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_U10_1X7A2453.jpg"
+  },
+  {
+   "image": "photo/U10-inside",
+   "kind": "inside",
+   "caption": "BMW X2 xDrive20d cockpit, 2026",
+   "author": "Oq10pass",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X2_xDrive20d_M_Sport_%2726_%283%29.jpg"
+  },
+  {
+   "image": "photo/U10-body",
+   "kind": "body",
+   "caption": "BMW iX2 xDrive30 (U10)",
+   "author": "Alexander-93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_iX2_xDrive30_IMG_1811.jpg"
+  }
+ ],
+ "doubts": [
+  "sDrive16i is sold only in Singapore, xDrive28i only in North America.",
+  "Designer left out: the English page covers both generations."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_U10",
+  "https://en.wikipedia.org/wiki/BMW_X2"
+ ]
+}

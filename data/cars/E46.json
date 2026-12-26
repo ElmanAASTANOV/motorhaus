@@ -1,0 +1,7066 @@
+{
+ "slug": "E46",
+ "position": 3,
+ "name": "3 Series",
+ "codes": [
+  "E46"
+ ],
+ "series": "3 Series",
+ "from": 1997,
+ "to": 2006,
+ "bodies": [
+  "Sedan",
+  "Coupé",
+  "Convertible",
+  "Touring",
+  "Compact"
+ ],
+ "story": "The fourth 3 Series, built from 1997 to 2006 in five body styles. It sold more than 3.2 million cars and ran from a 1.6 litre four to the M3 CSL.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/E46",
+  "caption": "BMW E46 sedan before the facelift",
+  "author": "Rudolf Stricker",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_E46_front_20080328.jpg"
+ },
+ "hero_tone": "#33506e",
+ "facts": [
+  {
+   "k": "Built",
+   "v": "3,266,885"
+  },
+  {
+   "k": "Years",
+   "v": "December 1997 to November 2006"
+  },
+  {
+   "k": "Best year",
+   "v": "561,249 cars sold in 2002"
+  },
+  {
+   "k": "Bodies",
+   "v": "Sedan, coupe, Touring, convertible, Compact"
+  },
+  {
+   "k": "Engines",
+   "v": "19 engines, 77 to 265 kW"
+  },
+  {
+   "k": "Gearboxes",
+   "v": "Manual, SMG and automatic"
+  },
+  {
+   "k": "Replaced",
+   "v": "E36"
+  },
+  {
+   "k": "Followed by",
+   "v": "E90"
+  }
+ ],
+ "size": {
+  "length_mm": "4470",
+  "width_mm": "1740",
+  "height_mm": "1410 to 1430",
+  "wheelbase_mm": "2725",
+  "weight_kg": "1285 to 1655",
+  "cd": "0.31 to 0.36",
+  "boot_l": "Touring 435 to 1345",
+  "tank_l": "63"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "from": 1997,
+   "to": 2005,
+   "made": 1918984
+  },
+  {
+   "name": "Coupe",
+   "from": 1998,
+   "to": 2006,
+   "made": 443264
+  },
+  {
+   "name": "Touring",
+   "from": 1999,
+   "to": 2005,
+   "made": 428061
+  },
+  {
+   "name": "Convertible",
+   "from": 1999,
+   "to": 2006,
+   "made": 277146
+  },
+  {
+   "name": "Compact",
+   "from": 2000,
+   "to": 2004,
+   "made": 199430
+  }
+ ],
+ "special": [
+  {
+   "name": "M3",
+   "years": "2000 to 2006",
+   "made": 85766,
+   "what": "Coupe and convertible with a 3.2 litre straight six, 252 kW."
+  },
+  {
+   "name": "M3 CSL",
+   "years": "2003 to 2004",
+   "what": "265 kW coupe with a carbon fibre roof, 110 kg lighter than the M3, SMG II only."
+  },
+  {
+   "name": "M3 GTR road car",
+   "years": "2001",
+   "what": "4.0 litre V8 version so the race car could compete. Ten were planned; few were finished."
+  },
+  {
+   "name": "M3 Competition Package",
+   "years": "2004 to 2006",
+   "what": "19 inch wheels, stiffer springs, quicker steering, bigger brakes. UK name: M3 CS."
+  },
+  {
+   "name": "330i Performance Package (ZHP)",
+   "years": "model years 2003 to 2006",
+   "what": "North America only: 175 kW, shorter final drive, lower firmer suspension."
+  },
+  {
+   "name": "Clubsport coupes",
+   "years": "from 2002",
+   "what": "M Sport 320Ci, 325Ci and 330Ci with less insulation, spoilers and cloth and half-leather seats."
+  },
+  {
+   "name": "325i SULEV",
+   "years": "2003 to 2006",
+   "what": "US version with the low-emission M56 engine, 135 kW."
+  }
+ ],
+ "models": [
+  {
+   "name": "316Ci",
+   "engine": "N40B16",
+   "family": "N40",
+   "kw": 85,
+   "from": 2001,
+   "to": 2004,
+   "fuel": "Petrol",
+   "nm": 150,
+   "t100": 10.9,
+   "vmax": 206,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "coupe"
+   ]
+  },
+  {
+   "name": "316Ci",
+   "engine": "N45B16O1",
+   "family": "N45",
+   "kw": 85,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 150,
+   "t100": 10.9,
+   "vmax": 206,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "coupe"
+   ]
+  },
+  {
+   "name": "316i",
+   "engine": "M43B19",
+   "family": "M43",
+   "kw": 77,
+   "from": 1998,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 165,
+   "t100": 12.4,
+   "vmax": 200,
+   "kg": 1285,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "sedan"
+   ]
+  },
+  {
+   "name": "316i",
+   "engine": "N40B16",
+   "family": "N40",
+   "kw": 85,
+   "from": 2001,
+   "to": 2004,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.9,
+   "vmax": 206,
+   "kg": 1320,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "316i",
+   "engine": "N42B18",
+   "family": "N42",
+   "kw": 85,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.9,
+   "vmax": 206,
+   "kg": 1320,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "316i",
+   "engine": "N46B18",
+   "family": "N46",
+   "kw": 85,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.9,
+   "vmax": 206,
+   "kg": 1320,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "316i",
+   "engine": "N45B16O1",
+   "family": "N45",
+   "kw": 85,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.9,
+   "vmax": 206,
+   "kg": 1320,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "316ti",
+   "engine": "N40B16",
+   "family": "N40",
+   "kw": 85,
+   "from": 2001,
+   "to": 2004,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.9,
+   "vmax": 201,
+   "kg": 1300,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "316ti",
+   "engine": "N42B18",
+   "family": "N42",
+   "kw": 85,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.9,
+   "vmax": 201,
+   "kg": 1300,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "316ti",
+   "engine": "N46B18",
+   "family": "N46",
+   "kw": 85,
+   "from": 2001,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.9,
+   "vmax": 201,
+   "kg": 1300,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "316ti",
+   "engine": "N45B16O1",
+   "family": "N45",
+   "kw": 85,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.9,
+   "vmax": 201,
+   "kg": 1300,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "318Ci",
+   "engine": "M43B19",
+   "family": "M43",
+   "kw": 87,
+   "from": 1998,
+   "to": 2001,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "318Ci",
+   "engine": "N42B20",
+   "family": "N42",
+   "kw": 105,
+   "from": 2001,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 200,
+   "t100": 9.3,
+   "vmax": 218,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "coupe",
+    "convertible"
+   ]
+  },
+  {
+   "name": "318Ci",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 105,
+   "from": 2001,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 200,
+   "t100": 9.3,
+   "vmax": 218,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "coupe",
+    "convertible"
+   ]
+  },
+  {
+   "name": "318Ci",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 110,
+   "from": 2005,
+   "to": 2006,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "318i",
+   "engine": "M43B19",
+   "family": "M43",
+   "kw": 87,
+   "from": 1998,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 180,
+   "t100": 10.4,
+   "vmax": 206,
+   "kg": 1285,
+   "gearboxes": [
+    "S5D 250G",
+    "A4S 270R"
+   ],
+   "bodies": [
+    "sedan"
+   ]
+  },
+  {
+   "name": "318i",
+   "engine": "N42B20",
+   "family": "N42",
+   "kw": 105,
+   "from": 2001,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 200,
+   "t100": 9.3,
+   "vmax": 218,
+   "kg": 1320,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "318i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 105,
+   "from": 2001,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 200,
+   "t100": 9.3,
+   "vmax": 218,
+   "kg": 1320,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "318ti",
+   "engine": "N42B20",
+   "family": "N42",
+   "kw": 105,
+   "from": 2001,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 200,
+   "t100": 9.3,
+   "vmax": 214,
+   "kg": 1375,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "318ti",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 105,
+   "from": 2001,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 200,
+   "t100": 9.3,
+   "vmax": 214,
+   "kg": 1375,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "320Ci",
+   "engine": "M52TÜB20",
+   "family": "M52",
+   "kw": 110,
+   "from": 1998,
+   "to": 2000,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "320Ci",
+   "engine": "M54B22",
+   "family": "M54",
+   "kw": 125,
+   "from": 2000,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 8.2,
+   "vmax": 226,
+   "gearboxes": [
+    "S5D 250G",
+    "A5S 325Z"
+   ],
+   "bodies": [
+    "coupe",
+    "convertible"
+   ]
+  },
+  {
+   "name": "320i",
+   "engine": "M52TÜB20",
+   "family": "M52",
+   "kw": 110,
+   "from": 1998,
+   "to": 2000,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 9.9,
+   "vmax": 219,
+   "kg": 1365,
+   "gearboxes": [
+    "S5D 250G"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "320i",
+   "engine": "M54B22",
+   "family": "M54",
+   "kw": 125,
+   "from": 2000,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 8.3,
+   "vmax": 226,
+   "kg": 1390,
+   "gearboxes": [
+    "S5D 250G",
+    "A5S 325Z"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "323Ci",
+   "engine": "M52TÜB25",
+   "family": "M52",
+   "kw": 125,
+   "from": 1998,
+   "to": 2000,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 8.0,
+   "vmax": 233,
+   "gearboxes": [
+    "S5D 250G",
+    "A5S 360R",
+    "A5S 325Z"
+   ],
+   "bodies": [
+    "coupe",
+    "convertible"
+   ]
+  },
+  {
+   "name": "323i",
+   "engine": "M52TÜB25",
+   "family": "M52",
+   "kw": 125,
+   "from": 1998,
+   "to": 2000,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 8.0,
+   "vmax": 231,
+   "kg": 1370,
+   "gearboxes": [
+    "S5D 250G",
+    "A5S 360R",
+    "A5S 325Z"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "325Ci",
+   "engine": "M54B25",
+   "family": "M54",
+   "kw": 141,
+   "from": 2000,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 7.2,
+   "vmax": 240,
+   "gearboxes": [
+    "S5D 250G",
+    "A5S 325Z",
+    "GS6S37BZ"
+   ],
+   "bodies": [
+    "coupe",
+    "convertible"
+   ]
+  },
+  {
+   "name": "325i",
+   "engine": "M54B25",
+   "family": "M54",
+   "kw": 141,
+   "from": 2000,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 7.2,
+   "vmax": 240,
+   "kg": 1395,
+   "gearboxes": [
+    "S5D 250G",
+    "A5S 325Z"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "325i SULEV",
+   "engine": "M56B25",
+   "family": "M56",
+   "kw": 135,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "325ti",
+   "engine": "M54B25",
+   "family": "M54",
+   "kw": 141,
+   "from": 2000,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 7.1,
+   "vmax": 235,
+   "kg": 1405,
+   "gearboxes": [
+    "S5D 250G",
+    "GS6-37BZ",
+    "A5S 325Z"
+   ],
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "325xi",
+   "engine": "M54B25",
+   "family": "M54",
+   "kw": 141,
+   "from": 2000,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 7.5,
+   "vmax": 234,
+   "kg": 1475,
+   "gearboxes": [
+    "S5D 280Z",
+    "A5S 360R",
+    "A5S 390R"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "328Ci",
+   "engine": "M52TÜB28",
+   "family": "M52",
+   "kw": 142,
+   "from": 1998,
+   "to": 2000,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.0,
+   "vmax": 242,
+   "gearboxes": [
+    "S5D 320Z",
+    "A5S 360R",
+    "A5S 325Z"
+   ],
+   "bodies": [
+    "coupe"
+   ]
+  },
+  {
+   "name": "328i",
+   "engine": "M52TÜB28",
+   "family": "M52",
+   "kw": 142,
+   "from": 1998,
+   "to": 2000,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.0,
+   "vmax": 240,
+   "kg": 1395,
+   "gearboxes": [
+    "S5D 320Z",
+    "A5S 360R",
+    "A5S 325Z"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "330Ci",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 1999,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 6.5,
+   "vmax": 250,
+   "gearboxes": [
+    "S5D 320Z",
+    "GS6-37BZ",
+    "A5S 325Z",
+    "A5S 390R",
+    "GS6S37BZ"
+   ],
+   "bodies": [
+    "coupe",
+    "convertible"
+   ]
+  },
+  {
+   "name": "330i",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 1999,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 6.5,
+   "vmax": 250,
+   "kg": 1430,
+   "gearboxes": [
+    "S5D 320Z",
+    "GS6-37BZ",
+    "A5S 325Z",
+    "A5S 390R",
+    "GS6S37BZ"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "330xi",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 1999,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 6.6,
+   "vmax": 247,
+   "kg": 1540,
+   "gearboxes": [
+    "S5D 280Z",
+    "GS6-37BZ",
+    "A5S 360R",
+    "A5S 390R"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "M3",
+   "engine": "S54B32",
+   "family": "S54",
+   "kw": 252,
+   "from": 2000,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 365,
+   "t100": 5.2,
+   "vmax": 250,
+   "kg": 1495,
+   "gearboxes": [
+    "S6S 420G",
+    "SMG II"
+   ],
+   "bodies": [
+    "coupe",
+    "convertible"
+   ]
+  },
+  {
+   "name": "M3 CSL",
+   "engine": "S54B32HP",
+   "family": "S54",
+   "kw": 265,
+   "from": 2003,
+   "to": 2004,
+   "fuel": "Petrol",
+   "nm": 370,
+   "t100": 4.9,
+   "vmax": 250,
+   "kg": 1385,
+   "gearboxes": [
+    "SMG II"
+   ],
+   "bodies": [
+    "coupe"
+   ]
+  },
+  {
+   "name": "318d",
+   "engine": "M47D20",
+   "family": "M47",
+   "kw": 85,
+   "from": 2001,
+   "to": 2003,
+   "fuel": "Diesel",
+   "nm": 280,
+   "t100": 10.6,
+   "vmax": 202,
+   "kg": 1395,
+   "gearboxes": [
+    "A5S 390R"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "318d",
+   "engine": "M47D20TÜ",
+   "family": "M47",
+   "kw": 85,
+   "from": 2003,
+   "to": 2005,
+   "fuel": "Diesel",
+   "nm": 280,
+   "t100": 10.6,
+   "vmax": 202,
+   "kg": 1395,
+   "gearboxes": [
+    "A5S 390R"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "318td",
+   "engine": "M47D20",
+   "family": "M47",
+   "kw": 85,
+   "from": 2001,
+   "to": 2003,
+   "fuel": "Diesel",
+   "nm": 280,
+   "t100": 10.5,
+   "vmax": 202,
+   "kg": 1400,
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "318td",
+   "engine": "M47D20TÜ",
+   "family": "M47",
+   "kw": 85,
+   "from": 2003,
+   "to": 2005,
+   "fuel": "Diesel",
+   "nm": 280,
+   "t100": 10.5,
+   "vmax": 202,
+   "kg": 1400,
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "320Cd",
+   "engine": "M47D20TÜ",
+   "family": "M47",
+   "kw": 110,
+   "from": 2001,
+   "to": 2006,
+   "fuel": "Diesel",
+   "nm": 330,
+   "t100": 8.8,
+   "vmax": 221,
+   "gearboxes": [
+    "GS6-37DZ",
+    "A5S 390R"
+   ],
+   "bodies": [
+    "coupe",
+    "convertible"
+   ]
+  },
+  {
+   "name": "320d",
+   "engine": "M47D20",
+   "family": "M47",
+   "kw": 100,
+   "from": 1998,
+   "to": 2001,
+   "fuel": "Diesel",
+   "nm": 280,
+   "t100": 9.9,
+   "vmax": 207,
+   "kg": 1375,
+   "bodies": [
+    "sedan"
+   ]
+  },
+  {
+   "name": "320d",
+   "engine": "M47D20TÜ",
+   "family": "M47",
+   "kw": 110,
+   "from": 2001,
+   "to": 2006,
+   "fuel": "Diesel",
+   "nm": 330,
+   "t100": 8.9,
+   "vmax": 221,
+   "kg": 1415,
+   "gearboxes": [
+    "GS6-37DZ",
+    "A5S 390R"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "320td",
+   "engine": "M47D20TÜ",
+   "family": "M47",
+   "kw": 110,
+   "from": 2001,
+   "to": 2006,
+   "fuel": "Diesel",
+   "nm": 330,
+   "t100": 8.7,
+   "vmax": 222,
+   "kg": 1470,
+   "gearboxes": [
+    "GS6-37DZ"
+   ],
+   "bodies": [
+    "compact"
+   ]
+  },
+  {
+   "name": "330Cd",
+   "engine": "M57D30TÜ",
+   "family": "M57",
+   "kw": 150,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Diesel",
+   "nm": 410,
+   "t100": 7.2,
+   "vmax": 242,
+   "gearboxes": [
+    "GS6-53DZ"
+   ],
+   "bodies": [
+    "coupe",
+    "convertible"
+   ]
+  },
+  {
+   "name": "330d",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 135,
+   "from": 1999,
+   "to": 2003,
+   "fuel": "Diesel",
+   "nm": 390,
+   "t100": 7.8,
+   "vmax": 227,
+   "kg": 1520,
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "330d",
+   "engine": "M57D30TÜ",
+   "family": "M57",
+   "kw": 150,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Diesel",
+   "nm": 410,
+   "t100": 7.2,
+   "vmax": 242,
+   "kg": 1655,
+   "gearboxes": [
+    "GS6-53DZ"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "330xd",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 135,
+   "from": 1999,
+   "to": 2003,
+   "fuel": "Diesel",
+   "nm": 390,
+   "t100": 8.5,
+   "vmax": 224,
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  },
+  {
+   "name": "330xd",
+   "engine": "M57D30TÜ",
+   "family": "M57",
+   "kw": 150,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Diesel",
+   "nm": 410,
+   "t100": 7.7,
+   "vmax": 234,
+   "kg": 1655,
+   "gearboxes": [
+    "GS6-53DZ"
+   ],
+   "bodies": [
+    "sedan",
+    "touring"
+   ]
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "code": "S5D 250G",
+   "gears": 5,
+   "models": "316i, 316Ci, 316ti, 318i, 318Ci, 318ti, 320i, 320Ci, 323i, 323Ci, 325i, 325Ci, 325ti",
+   "years": "1998 to 2006",
+   "gearbox": "Getrag-250G",
+   "image": "gearbox/unit-S5D-250G",
+   "cutout": true
+  },
+  {
+   "name": "5-speed manual, four-wheel drive",
+   "code": "S5D 280Z",
+   "gears": 5,
+   "models": "325xi, 330xi",
+   "years": "2000 to 2005"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "S5D 320Z",
+   "gears": 5,
+   "models": "328i, 328Ci, 330i, 330Ci",
+   "years": "1998 to 2003",
+   "gearbox": "ZF-S5-31",
+   "image": "gearbox/unit-S5D-320Z",
+   "cutout": true
+  },
+  {
+   "name": "6-speed manual",
+   "code": "GS6-37BZ",
+   "gears": 6,
+   "models": "325ti, 330xi, 330i, 330Ci",
+   "years": "2003 to 2006",
+   "gearbox": "ZF-S6-37",
+   "image": "gearbox/unit-GS6-37BZ",
+   "cutout": true
+  },
+  {
+   "name": "6-speed manual, diesel",
+   "code": "GS6-37DZ",
+   "gears": 6,
+   "models": "320td, 320Cd, 320d",
+   "years": "2003 to 2006",
+   "gearbox": "ZF-S6-37",
+   "image": "gearbox/unit-GS6-37DZ",
+   "cutout": true
+  },
+  {
+   "name": "6-speed manual, big diesel",
+   "code": "GS6-53DZ",
+   "gears": 6,
+   "models": "330xd, 330d, 330Cd",
+   "years": "2003 to 2006",
+   "gearbox": "ZF-S6-53",
+   "image": "gearbox/unit-GS6-53DZ",
+   "cutout": true
+  },
+  {
+   "name": "6-speed manual",
+   "code": "S6S 420G",
+   "gears": 6,
+   "models": "M3",
+   "years": "2000 to 2006",
+   "gearbox": "Getrag-420G"
+  },
+  {
+   "name": "4-speed automatic",
+   "code": "A4S 270R",
+   "gears": 4,
+   "models": "318i",
+   "years": "1998 to 2001"
+  },
+  {
+   "name": "5-speed automatic (ZF 5HP19)",
+   "code": "A5S 325Z",
+   "gears": 5,
+   "models": "320Ci, 320i, 323i, 323Ci, 325i, 325Ci, 325ti, 328i, 328Ci, 330i, 330Ci",
+   "years": "2000 to 2006",
+   "gearbox": "ZF-5HP19"
+  },
+  {
+   "name": "5-speed automatic (GM 5L40-E)",
+   "code": "A5S 360R",
+   "gears": 5,
+   "models": "323i, 323Ci, 325xi, 328i, 328Ci, 330xi",
+   "years": "1998 to 2003",
+   "gearbox": "GM-5L40-E",
+   "image": "gearbox/unit-A5S-360R",
+   "cutout": true
+  },
+  {
+   "name": "5-speed automatic (GM)",
+   "code": "A5S 390R",
+   "gears": 5,
+   "models": "318d, 320Cd, 320d, 325xi, 330xi, 330i, 330Ci",
+   "years": "2001 to 2006",
+   "gearbox": "GM-5L40-E",
+   "image": "gearbox/unit-A5S-390R",
+   "cutout": true
+  },
+  {
+   "name": "6-speed SMG",
+   "code": "SMG (GS6S37BZ)",
+   "gears": 6,
+   "models": "325Ci, 330i, 330Ci",
+   "years": "2002 to 2006"
+  },
+  {
+   "name": "6-speed SMG II",
+   "code": "SMG II",
+   "gears": 6,
+   "models": "M3, M3 CSL",
+   "years": "2001 to 2006",
+   "gearbox": "SMG-II"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Strut with coil spring at each wheel, one curved forged aluminium arm (steel on xi), anti-roll bar"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Central link axle: a trailing arm and two cross links on each side, on a steel subframe"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion with engine-driven hydraulic help; 11 to 12% quicker from September 2001"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Vented discs, 286 to 325 mm; M3 CSL 345 mm"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs, 276 to 320 mm; M3 328 mm"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels on 325xi, 330xi and 330xd (38% front, 62% rear)"
+  },
+  {
+   "k": "Tyres",
+   "v": "195/65 R15 on small models up to 235/35 R19 front and 265/30 R19 rear on the M3 CSL"
+  },
+  {
+   "k": "Stability control",
+   "v": "Traction control, then DSC; standard from September 2001 (German market)"
+  },
+  {
+   "k": "Differential",
+   "v": "No limited slip on standard cars; variable M differential lock on the M3"
+  },
+  {
+   "k": "Body",
+   "v": "Welded steel shell; BMW claimed 70% more stiffness than the E36"
+  },
+  {
+   "k": "Weight split",
+   "v": "About 50:50 with rear drive"
+  }
+ ],
+ "chassis_parts": [
+  {
+   "id": "front-suspension",
+   "name": "Front suspension",
+   "intro": "A strut at each wheel with a coil spring round the damper, held below by one curved control arm with a single ball joint. An anti-roll bar links the two sides. The design grew out of the E36's.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Single-joint spring strut"
+    },
+    {
+     "k": "Control arms",
+     "v": "Forged aluminium (steel on xi)"
+    },
+    {
+     "k": "Rear bush of the arm",
+     "v": "Fluid-filled (hydraulic)"
+    },
+    {
+     "k": "Weight saved on unsprung parts",
+     "v": "5.72 lb (2.6 kg)"
+    },
+    {
+     "k": "Piston rods",
+     "v": "Hollow"
+    },
+    {
+     "k": "Brake shields",
+     "v": "Aluminium"
+    },
+    {
+     "k": "Against the E36",
+     "v": "More caster, wider track"
+    },
+    {
+     "k": "Camber",
+     "v": "Can be set by up to about 0.5 degrees at the strut top"
+    },
+    {
+     "k": "Anti-roll bar",
+     "v": "23 mm; 24 mm with sport suspension"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Sport suspension",
+     "what": "24 mm front bar (standard 23 mm). The xi could not have it.",
+     "years": "US launch cars"
+    },
+    {
+     "name": "Facelift tuning",
+     "what": "New spring and damper tuning; sport set about 15 mm lower; stiffer axle carrier mounts.",
+     "years": "from September 2001"
+    },
+    {
+     "name": "xi/xd all-wheel drive",
+     "what": "Fully new, all steel: box-shaped carrier, smaller steel arms with a separate ball joint, 23.5 mm bar, shorter struts, about 20 mm less travel, 17 mm more ground clearance for the car.",
+     "years": "2000 to 2005"
+    },
+    {
+     "name": "M3",
+     "what": "Own aluminium arms (40% lighter than E36 M3), aluminium stiffening plate, 26 mm bar, 1508 mm track, stiffer springs, offset strut mounts for more caster.",
+     "years": "2000 to 2006"
+    },
+    {
+     "name": "M3 CSL",
+     "what": "Stiffer springs and changed dampers.",
+     "years": "2003 to 2004"
+    }
+   ],
+   "image": "chassis/E46-front-suspension",
+   "caption": "Bilstein B12 Pro-Kit front strut (B8 damper) and Eibach spring, kit 46-000613. Fits E46 M3.",
+   "author": "Bilstein",
+   "source": "https://cart.bilsteinus.com/complete-kit-46-000613.html",
+   "cutout": true
+  },
+  {
+   "id": "rear-suspension",
+   "name": "Rear suspension",
+   "intro": "BMW's central link axle: a long trailing arm at each side takes the pull of driving and braking, and two cross links take cornering forces. All of it sits on a steel subframe mounted to the body on rubber.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Central link (\"C\" link), multi-link independent"
+    },
+    {
+     "k": "Trailing arms",
+     "v": "Cast iron, one rubber bush to the body"
+    },
+    {
+     "k": "Upper cross arms",
+     "v": "Cast aluminium"
+    },
+    {
+     "k": "Subframe",
+     "v": "Steel tubes and sections, on four rubber mounts"
+    },
+    {
+     "k": "Differential mount",
+     "v": "Fluid-filled"
+    },
+    {
+     "k": "Alignment",
+     "v": "Camber and toe can be set"
+    },
+    {
+     "k": "Anti-roll bar",
+     "v": "18 mm; 19 mm with sport suspension"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Sport suspension",
+     "what": "19 mm rear bar (standard 18 mm).",
+     "years": "US launch cars"
+    },
+    {
+     "name": "xi/xd all-wheel drive",
+     "what": "Same axle as 2WD 325i/330i, about 17 mm less travel, 20 mm bar.",
+     "years": "2000 to 2005"
+    },
+    {
+     "name": "M3",
+     "what": "V-shaped brace to the body, 1525 mm track, aluminium upper arm, ball joints at outer ends, 21.5 mm bar, progressive springs, bigger dampers.",
+     "years": "2000 to 2006"
+    }
+   ],
+   "image": "chassis/E46-rear-suspension",
+   "caption": "Full Bilstein B12 Pro-Kit: two front struts, two rear dampers, four springs, 46-000613. Fits E46 M3.",
+   "author": "Bilstein",
+   "source": "https://cart.bilsteinus.com/complete-kit-46-000613.html",
+   "cutout": true
+  },
+  {
+   "id": "steering",
+   "name": "Steering",
+   "intro": "Rack and pinion steering with engine-driven hydraulic help. The column adjusts for reach and height.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Rack and pinion, power assisted"
+    },
+    {
+     "k": "Column adjustment",
+     "v": "30 mm up/down and in/out"
+    },
+    {
+     "k": "M3 ratio",
+     "v": "15.4 : 1"
+    },
+    {
+     "k": "M3 turning circle",
+     "v": "11.0 m"
+    },
+    {
+     "k": "xi turning circle",
+     "v": "35.8 ft (10.9 m), 1.4 ft more than 2WD"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Facelift",
+     "what": "Ratio 11 to 12% quicker on all models, with a firmer flexible joint.",
+     "years": "from September 2001"
+    },
+    {
+     "name": "xi/xd all-wheel drive",
+     "what": "Larger rack piston and a double universal joint on the lower column.",
+     "years": "2000 to 2005"
+    },
+    {
+     "name": "Compact",
+     "what": "Faster rack than the other E46 bodies.",
+     "years": "2001 to 2004"
+    },
+    {
+     "name": "M3",
+     "what": "15.4 : 1, 120 bar pump, own outer track rods.",
+     "years": "2000 to 2006"
+    },
+    {
+     "name": "M3 CSL and Competition Package",
+     "what": "14.5 : 1.",
+     "years": "2003 to 2006"
+    }
+   ],
+   "image": "chassis/E46-steering",
+   "caption": "New steering rack from AAE for the rear-drive six-cylinder E46 and the M3.",
+   "author": "BimmerWorld",
+   "source": "https://www.bimmerworld.com/Suspension-Steering/Steering-Rack-New-AAE-E46-3310N.html",
+   "cutout": true
+  },
+  {
+   "id": "brakes",
+   "name": "Brakes",
+   "intro": "Discs at all four wheels with single-piston floating calipers, on two circuits split front and rear. ABS is standard and brake force is shared electronically.",
+   "facts": [
+    {
+     "k": "316i, 318i, 318d, 320i, 320d, 323i front",
+     "v": "286 mm"
+    },
+    {
+     "k": "325i, 325xi, 328i front",
+     "v": "300 mm"
+    },
+    {
+     "k": "330i, 330xi, 330d, 330xd front",
+     "v": "325 mm"
+    },
+    {
+     "k": "316i, 318i (M43) rear",
+     "v": "280 mm"
+    },
+    {
+     "k": "318i (N42), 318d, 320i, 323i, 320d to 9/01 rear",
+     "v": "276 mm"
+    },
+    {
+     "k": "320d from 9/01, 325i, 325xi, 328i rear",
+     "v": "294 mm"
+    },
+    {
+     "k": "330 models rear",
+     "v": "320 mm"
+    },
+    {
+     "k": "Booster",
+     "v": "10 inch vacuum"
+    }
+   ],
+   "versions": [
+    {
+     "name": "M3",
+     "what": "Discs 325 x 28 mm front, 328 x 20 mm rear; 9/10 inch twin booster.",
+     "years": "2000 to 2006"
+    },
+    {
+     "name": "M3 CSL",
+     "what": "Front discs 345 mm, rear 328 mm, larger rear pistons.",
+     "years": "2003 to 2004"
+    },
+    {
+     "name": "M3 Competition Package",
+     "what": "CSL front discs with M3 calipers; larger rear pistons.",
+     "years": "December 2004 to 2006"
+    }
+   ],
+   "image": "chassis/E46-brakes",
+   "caption": "Brembo GT rear 4-piston 345 mm brake kit (caliper and two-piece slotted disc). Fits E46 M3.",
+   "author": "Brembo / BimmerWorld",
+   "source": "https://www.bimmerworld.com/Brakes/Big-Brake-Kits/Brembo-GT-Rear-4-Piston-C-345mm-Brake-System-E46-M3.html",
+   "cutout": true
+  },
+  {
+   "id": "all-wheel-drive",
+   "name": "All-wheel drive",
+   "intro": "A small transfer case behind the gearbox splits drive with a planetary gear set and sends part of it forward to a differential bolted to the engine's oil pan. It has no viscous coupling and no limited slip; the stability system brakes a spinning wheel.",
+   "facts": [
+    {
+     "k": "Models",
+     "v": "325xi, 330xi, 330xd (sedan and Touring)"
+    },
+    {
+     "k": "Torque split",
+     "v": "38% front, 62% rear, fixed"
+    },
+    {
+     "k": "Transfer case",
+     "v": "New Venture NV 124, gear driven, 0.24 l oil"
+    },
+    {
+     "k": "Added weight",
+     "v": "100 kg (220 lb)"
+    },
+    {
+     "k": "Weight split",
+     "v": "52.7/47.3 (2WD: 51.0/49.0)"
+    },
+    {
+     "k": "Front differential",
+     "v": "VAG 174"
+    },
+    {
+     "k": "Rear differential",
+     "v": "HAG 188N"
+    },
+    {
+     "k": "Axle ratios, automatic",
+     "v": "3.46"
+    },
+    {
+     "k": "Axle ratios, manual",
+     "v": "330xi 3.07; 325xi 3.23"
+    },
+    {
+     "k": "Standard US wheels at launch",
+     "v": "17 x 7, 205/50 R17"
+    }
+   ],
+   "versions": [
+    {
+     "name": "US 325xi and 330xi",
+     "what": "First xi cars for the US: sedan and Sport Wagon, model year 2001.",
+     "years": "from August 2000"
+    },
+    {
+     "name": "Hill Descent Control",
+     "what": "Added to the xi.",
+     "years": "from September 2001"
+    },
+    {
+     "name": "325xi wheels",
+     "what": "16 inch, 205/55 R16, became standard.",
+     "years": "from September 2001"
+    }
+   ],
+   "image": "chassis/E46-all-wheel-drive",
+   "author": "BMW",
+   "cutout": true
+  },
+  {
+   "id": "m-differential",
+   "name": "Final drive and M differential lock",
+   "intro": "Standard E46s use a small, light final drive filled for life, with no limited slip. The M3 has its own larger unit with a lock that grips harder as one rear wheel spins faster than the other.",
+   "facts": [
+    {
+     "k": "Standard unit",
+     "v": "Compact HAG 188K, lifetime synthetic oil"
+    },
+    {
+     "k": "Limited slip on standard cars",
+     "v": "Not possible with the compact unit"
+    },
+    {
+     "k": "M3 ring gear",
+     "v": "210 mm"
+    },
+    {
+     "k": "M3 lock",
+     "v": "Variable, clutch pack worked by a silicone oil pump"
+    },
+    {
+     "k": "Pump filling",
+     "v": "About 46 g of silicone oil, up to 38 bar"
+    },
+    {
+     "k": "Developed with",
+     "v": "GKN Viscodrive"
+    },
+    {
+     "k": "Earlier M cars",
+     "v": "Fixed-type lock, 25%"
+    }
+   ],
+   "versions": [
+    {
+     "name": "M3",
+     "what": "Variable M differential lock, finned aluminium cover.",
+     "years": "2000 to 2006"
+    },
+    {
+     "name": "xi/xd all-wheel drive",
+     "what": "HAG 188N rear, open.",
+     "years": "2000 to 2005"
+    }
+   ],
+   "image": "chassis/E46-m-differential",
+   "caption": "Rebuilt E46 M3 differential housing.",
+   "author": "BimmerWorld / Diffsonline",
+   "source": "https://www.bimmerworld.com/Driveline-Shifter/E46-M3-Stock-Rebuild-Differential.html",
+   "cutout": true
+  },
+  {
+   "id": "dsc",
+   "name": "Stability control (ASC, DSC)",
+   "intro": "Sensors on the wheels, steering and body compare where the driver steers with where the car goes. The system then cuts engine power or brakes single wheels.",
+   "facts": [
+    {
+     "k": "ASC",
+     "v": "Traction control; standard on US launch cars"
+    },
+    {
+     "k": "CBC",
+     "v": "Eases pressure on the inner rear brake in bends"
+    },
+    {
+     "k": "DSC III MK20",
+     "v": "US cars from June 1999 (coupe) and September 1999 (sedan)"
+    },
+    {
+     "k": "DSC III MK60",
+     "v": "From September 2000: smaller, no pre-charge pump, adds brake assist"
+    },
+    {
+     "k": "Sensors",
+     "v": "Four wheel speeds, steering angle, yaw, side force, brake pressure"
+    },
+    {
+     "k": "Switch",
+     "v": "Short press: yaw control off. Hold over 2.5 s: all off (MK60)"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Germany at launch",
+     "what": "DSC an 1,800 DM extra on the 328i only.",
+     "years": "1998"
+    },
+    {
+     "name": "xi/xd all-wheel drive",
+     "what": "Bosch DSC III 5.7, braking on all four wheels.",
+     "years": "2000 to 2005"
+    },
+    {
+     "name": "Facelift",
+     "what": "Dynamic Traction Control mode, flat-tyre warning, brake help against oversteer off the throttle.",
+     "years": "from September 2001"
+    },
+    {
+     "name": "M3",
+     "what": "Teves MK20 tuned to work with the M differential lock.",
+     "years": "2000 to 2006"
+    },
+    {
+     "name": "M3 CSL and Competition Package",
+     "what": "Extra M track mode that lets the car slide more.",
+     "years": "2003 to 2006"
+    }
+   ],
+   "image": "chassis/E46-dsc",
+   "caption": "New ATE MK60 unit: the pump and valves behind ABS and DSC.",
+   "author": "ATE (Continental)",
+   "source": "https://ate-brakes.com/products/hydraulic-parts/mk60-abs-control-unit/",
+   "cutout": true
+  },
+  {
+   "id": "body",
+   "name": "Body and structure",
+   "intro": "A welded steel shell with a stiff passenger cell and tubes that crumple at both ends. Coupe and convertible share no body panels with the sedan.",
+   "facts": [
+    {
+     "k": "High strength steel",
+     "v": "50% of body shell weight"
+    },
+    {
+     "k": "Twisting frequency",
+     "v": "29 Hz"
+    },
+    {
+     "k": "Bending frequency",
+     "v": "26 Hz"
+    },
+    {
+     "k": "Crash energy",
+     "v": "1.8 times more than E36 in a 40 mph offset frontal crash"
+    },
+    {
+     "k": "Stiffness",
+     "v": "BMW claimed 70% more than E36"
+    },
+    {
+     "k": "Weight split, 2WD",
+     "v": "About 50:50 (US training paper: 51:49)"
+    },
+    {
+     "k": "Wheelbase",
+     "v": "2725 mm (M3: 2720 mm quoted)"
+    },
+    {
+     "k": "Convertible drag (Cd)",
+     "v": "0.36"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Touring",
+     "what": "Same stiffness goals as the sedan; new shell behind the B pillars; 435 to 1345 l boot.",
+     "years": "1999 to 2005"
+    },
+    {
+     "name": "Convertible",
+     "what": "Reinforced floor and screen frame; 9,000 Nm per degree (E36: 6,000).",
+     "years": "2000 to 2006"
+    },
+    {
+     "name": "M3 CSL",
+     "what": "Carbon fibre roof, thinner rear glass, 1385 kg (110 kg less than M3); Cd 0.33.",
+     "years": "2003 to 2004"
+    }
+   ],
+   "image": "chassis/E46-body",
+   "caption": "Factory see-through picture of the E46 sedan on a road.",
+   "author": "BMW (training paper)",
+   "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST043%202002%20System%20Diagnosis/8%20E46%20Update.pdf",
+   "cutout": true
+  },
+  {
+   "id": "wheels",
+   "name": "Tyres and wheels",
+   "intro": "Alloy wheels on most cars, with sizes rising with power. The M3 runs wider tyres at the back than at the front.",
+   "facts": [
+    {
+     "k": "M3 tyres",
+     "v": "225/45 ZR18 front, 255/40 ZR18 rear"
+    },
+    {
+     "k": "M3 wheels",
+     "v": "8 x 18 front, 9 x 18 rear"
+    },
+    {
+     "k": "M3 CSL tyres",
+     "v": "235/35 R19 front, 265/30 R19 rear"
+    },
+    {
+     "k": "M3 Competition Package wheels",
+     "v": "19 inch, 8 front and 9.5 rear"
+    },
+    {
+     "k": "xi at US launch",
+     "v": "17 x 7, 205/50 R17"
+    }
+   ],
+   "versions": [
+    {
+     "name": "325xi",
+     "what": "16 inch, 205/55 R16.",
+     "years": "from September 2001"
+    },
+    {
+     "name": "M3",
+     "what": "Sealant kit and tyre pressure warning.",
+     "years": "2000 to 2006"
+    },
+    {
+     "name": "M3 CSL",
+     "what": "Michelin Pilot Sport Cup semi-slick tyres.",
+     "years": "2003 to 2004"
+    }
+   ],
+   "image": "chassis/E46-wheels",
+   "caption": "M3 CSL wheel. The tyre is a later Michelin Pilot Sport 4S.",
+   "author": "Land Rover Series 3 (Wikimedia Commons, CC0)",
+   "source": "https://commons.wikimedia.org/wiki/File:2003_BMW_M3_CSL_wheel_(30.7.2022).jpg",
+   "cutout": true
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1998,
+   "model": "320d",
+   "what": "The new four-cylinder M47 diesel in the 320d was the first BMW diesel sold with direct fuel injection."
+  },
+  {
+   "year": 2001,
+   "model": "316ti",
+   "what": "The 316ti Compact was the first car with Valvetronic, which changes how far the intake valves open to control engine power."
+  },
+  {
+   "year": 2001,
+   "model": "M3",
+   "what": "The M3 got the variable M differential lock, which BMW says it used here for the first time. A silicone oil pump works the clutches."
+  },
+  {
+   "year": 1998,
+   "model": "328i",
+   "what": "At launch, electronic stability control cost 1,800 DM extra and only the 328i could have it. It later spread to all models and became standard."
+  },
+  {
+   "year": 1998,
+   "model": "all",
+   "what": "First in the E46: xenon low beam as an option from September 1998."
+  },
+  {
+   "year": 2001,
+   "model": "all",
+   "what": "First in the E46: one xenon lamp for low and high beam, with a small moving shutter."
+  },
+  {
+   "year": 2001,
+   "model": "all",
+   "what": "The wiper sensor gained two light sensors and could now switch the headlights on at dusk or in a tunnel."
+  },
+  {
+   "year": 2003,
+   "model": "coupe and convertible",
+   "what": "Adaptive headlights became an option with bi-xenon on the facelifted coupe and convertible. The beams swivel as you steer."
+  },
+  {
+   "year": 2003,
+   "model": "coupe and convertible",
+   "what": "The March 2003 facelift gave the coupe and convertible new lamps, with LED units at the rear. The M3 kept its shape but also got LED tail lamps."
+  },
+  {
+   "year": 2000,
+   "model": "325xi, 330xi, 330xd",
+   "what": "The xi and xd brought back all-wheel drive, last offered on the E30 325ix. A gear transfer case sends 38% to the front and 62% to the rear."
+  },
+  {
+   "year": 2000,
+   "model": "convertible",
+   "what": "The convertible got a hinged floor under the folded top. Raise it with the top up and you gain about 40 litres."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1997-11",
+   "what": "BMW shows the sedan."
+  },
+  {
+   "when": "1998-12",
+   "what": "Coupe production starts (sources differ; some say April 1999)."
+  },
+  {
+   "when": "1999-10",
+   "what": "Touring arrives (sources differ)."
+  },
+  {
+   "when": "2000-03",
+   "what": "Convertible on sale (sources differ)."
+  },
+  {
+   "when": "2000-04",
+   "what": "Compact production starts."
+  },
+  {
+   "when": "2000-09",
+   "what": "xi and xd all-wheel drive."
+  },
+  {
+   "when": "2001-09",
+   "what": "Sedan and Touring facelift."
+  },
+  {
+   "when": "2003-03",
+   "what": "Coupe and convertible facelift."
+  },
+  {
+   "when": "2005-05",
+   "what": "Last sedan."
+  },
+  {
+   "when": "2006-11",
+   "what": "Last E46 leaves the line."
+  }
+ ],
+ "facelift": {
+  "when": "2001-09",
+  "changes": [
+   "Headlights: New optics, sweeping lower edge",
+   "Front turn signals: Clear, drawn upwards",
+   "Kidney grille: Wider, stretched towards the headlights",
+   "Bonnet: Wider power dome from grille to windscreen pillar",
+   "Front bumper: Flatter, fewer lines, new rubbing strip ends, smaller gaps",
+   "Fog lights: Round",
+   "Front wings: Bulge higher over the crease at the wheel arch",
+   "Side repeaters: Wedge-shaped",
+   "Rear bumper: Flatter; strip takes the four parking sensors",
+   "Tail lights: Same outline, three sections; all bulbs 21 W; extra lamps in the boot lid",
+   "Steering and suspension: Steering about 11-12% quicker; new spring and damper tuning",
+   "Headlight option: Bi-xenon offered",
+   "Navigation screen: Wide screen",
+   "Engines: M54 petrols, M47TU 320d"
+  ],
+  "note": "The coupe changes do not cover the M3.",
+  "pairs": [
+   {
+    "title": "Sedan, front",
+    "before": "Before, 1998 to 2001",
+    "after": "After, 2001 to 2005",
+    "image_before": "facelift/E46-sedan-front-pre",
+    "image_after": "facelift/E46-sedan-front-post"
+   },
+   {
+    "title": "Sedan, rear",
+    "before": "Before, 1998 to 2001",
+    "after": "After, 2001 to 2005",
+    "image_before": "facelift/E46-sedan-rear-pre",
+    "image_after": "facelift/E46-sedan-rear-post"
+   },
+   {
+    "title": "Coupé, front",
+    "before": "Before, until March 2003",
+    "after": "After, from March 2003",
+    "image_before": "facelift/E46-coupe-front-pre",
+    "image_after": "facelift/E46-coupe-front-post"
+   },
+   {
+    "title": "Coupé, rear",
+    "before": "Before, until March 2003",
+    "after": "After, from March 2003",
+    "image_before": "facelift/E46-coupe-rear-pre",
+    "image_after": "facelift/E46-coupe-rear-post"
+   }
+  ],
+  "known": true
+ },
+ "views": [
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "fq",
+   "image": "view/E46-sedan-lci-fq",
+   "caption": "318i sedan UK-spec, 2001 to 2005",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-318i-sedan-uk-spec-e46-2001-05-wallpapers-177883"
+  },
+  {
+   "body": "touring",
+   "version": "lci",
+   "side": "fq",
+   "image": "view/E46-touring-lci-fq",
+   "caption": "318i touring, 2001 to 2005",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/pictures-bmw-318i-touring-e46-2001-05-171927"
+  },
+  {
+   "body": "compact",
+   "version": "pre",
+   "side": "fq",
+   "image": "view/E46-compact-pre-fq",
+   "caption": "318ti compact, 2001 to 2004",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/photos-bmw-318ti-compact-e46-2001-05-171840"
+  },
+  {
+   "body": "compact",
+   "version": "pre",
+   "side": "s",
+   "image": "view/E46-compact-pre-s",
+   "caption": "320td compact, 2001 to 2004",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/images-bmw-320td-compact-e46-2001-05-420035"
+  },
+  {
+   "body": "compact",
+   "version": "pre",
+   "side": "rq",
+   "image": "view/E46-compact-pre-rq",
+   "caption": "316ti compact, 2001 to 2004",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/bmw-316ti-compact-e46-2001-05-photos-421348"
+  },
+  {
+   "body": "compact",
+   "version": "pre",
+   "side": "r",
+   "image": "view/E46-compact-pre-r",
+   "caption": "325ti compact, 2001 to 2004",
+   "author": "BMW press photo (via carswp/favcars)",
+   "source": "https://www.carswp.com/wallpapers-bmw-325ti-compact-e46-2001-05-171846"
+  },
+  {
+   "body": "csl",
+   "version": "pre",
+   "side": "fq",
+   "image": "view/E46-csl-pre-fq",
+   "caption": "M3 CSL, 2003",
+   "author": "RM Sotheby's lot photo",
+   "source": "https://backoffice.rmsothebys.com/auctions/mu25/lots/b0011-2003-bmw-m3-csl"
+  },
+  {
+   "body": "csl",
+   "version": "pre",
+   "side": "s",
+   "image": "view/E46-csl-pre-s",
+   "caption": "M3 CSL, 2003",
+   "author": "RM Sotheby's lot photo",
+   "source": "https://backoffice.rmsothebys.com/auctions/mu25/lots/b0011-2003-bmw-m3-csl"
+  },
+  {
+   "body": "csl",
+   "version": "pre",
+   "side": "rq",
+   "image": "view/E46-csl-pre-rq",
+   "caption": "M3 CSL, 2003",
+   "author": "RM Sotheby's lot photo",
+   "source": "https://backoffice.rmsothebys.com/auctions/mu25/lots/b0011-2003-bmw-m3-csl"
+  },
+  {
+   "body": "csl",
+   "version": "pre",
+   "side": "f",
+   "image": "view/E46-csl-pre-f",
+   "caption": "M3 CSL, 2003",
+   "author": "RM Sotheby's lot photo",
+   "source": "https://backoffice.rmsothebys.com/auctions/mu25/lots/b0011-2003-bmw-m3-csl"
+  },
+  {
+   "body": "csl",
+   "version": "pre",
+   "side": "r",
+   "image": "view/E46-csl-pre-r",
+   "caption": "M3 CSL, 2003",
+   "author": "RM Sotheby's lot photo",
+   "source": "https://backoffice.rmsothebys.com/auctions/mu25/lots/b0011-2003-bmw-m3-csl"
+  }
+ ],
+ "paints": [
+  {
+   "code": "300",
+   "name": "Alpine White III",
+   "hex": "#eceeec"
+  },
+  {
+   "code": "354",
+   "name": "Titanium Silver",
+   "hex": "#b9bdbd"
+  },
+  {
+   "code": "A08",
+   "name": "Silver Grey",
+   "hex": "#83878a"
+  },
+  {
+   "code": "400",
+   "name": "Sterling Grey",
+   "hex": "#6d7378"
+  },
+  {
+   "code": "372",
+   "name": "Steel Blue",
+   "hex": "#6b879f"
+  },
+  {
+   "code": "364",
+   "name": "Topaz Blue",
+   "hex": "#23528f"
+  },
+  {
+   "code": "A07",
+   "name": "Mystic Blue",
+   "hex": "#2c4a78"
+  },
+  {
+   "code": "317",
+   "name": "Orient Blue",
+   "hex": "#1d2b47"
+  },
+  {
+   "code": "448",
+   "name": "Laguna Seca Blue",
+   "hex": "#2a8fd1"
+  },
+  {
+   "code": "445",
+   "name": "Phoenix Yellow",
+   "hex": "#d6a62b"
+  },
+  {
+   "code": "314",
+   "name": "Bright Red",
+   "hex": "#c4161c"
+  },
+  {
+   "code": "405",
+   "name": "Imola Red",
+   "hex": "#99101a"
+  },
+  {
+   "code": "324",
+   "name": "Oxford Green",
+   "hex": "#1c3a31"
+  },
+  {
+   "code": "416",
+   "name": "Carbon Black",
+   "hex": "#1b2233"
+  },
+  {
+   "code": "475",
+   "name": "Black Sapphire",
+   "hex": "#16191f"
+  },
+  {
+   "code": "303",
+   "name": "Cosmos Black",
+   "hex": "#292b2e"
+  },
+  {
+   "code": "668",
+   "name": "Jet Black",
+   "hex": "#0b0b0c"
+  }
+ ],
+ "options": {
+  "cars": [
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "316i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "318i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "320i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "325i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "325xi"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "330i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "330xi"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "318d"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "320d"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "330d"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "330xd"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "316i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "318i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "320i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "325i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "325xi"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "330i"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "330xi"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "318d"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "320d"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "330d"
+   },
+   {
+    "body": "touring",
+    "body_name": "Touring",
+    "model": "330xd"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "316Ci"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "318Ci"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "320Ci"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "325Ci"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "330Ci"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "320Cd"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "330Cd"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "M3"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "M3 CSL"
+   },
+   {
+    "body": "convertible",
+    "body_name": "Convertible",
+    "model": "318Ci"
+   },
+   {
+    "body": "convertible",
+    "body_name": "Convertible",
+    "model": "320Ci"
+   },
+   {
+    "body": "convertible",
+    "body_name": "Convertible",
+    "model": "325Ci"
+   },
+   {
+    "body": "convertible",
+    "body_name": "Convertible",
+    "model": "330Ci"
+   },
+   {
+    "body": "convertible",
+    "body_name": "Convertible",
+    "model": "320Cd"
+   },
+   {
+    "body": "convertible",
+    "body_name": "Convertible",
+    "model": "330Cd"
+   },
+   {
+    "body": "convertible",
+    "body_name": "Convertible",
+    "model": "M3"
+   },
+   {
+    "body": "compact",
+    "body_name": "Compact",
+    "model": "316ti"
+   },
+   {
+    "body": "compact",
+    "body_name": "Compact",
+    "model": "318ti"
+   },
+   {
+    "body": "compact",
+    "body_name": "Compact",
+    "model": "325ti"
+   },
+   {
+    "body": "compact",
+    "body_name": "Compact",
+    "model": "318td"
+   },
+   {
+    "body": "compact",
+    "body_name": "Compact",
+    "model": "320td"
+   }
+  ],
+  "items": [
+   {
+    "code": "481",
+    "name": "Sport seats, front",
+    "what": "Deeper side support for driver and front passenger",
+    "needs": "Comes with M Sport package II (338) and Edition Sport",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "image": "inside/E46-seat-sport"
+   },
+   {
+    "name": "M sport seats",
+    "what": "M-specific front seats, height adjustable",
+    "group": "Seats",
+    "fits": [
+     29,
+     37
+    ],
+    "standard": [
+     29,
+     37
+    ]
+   },
+   {
+    "name": "Fibreglass bucket seats",
+    "what": "Light front race seats",
+    "years": "2003",
+    "group": "Seats",
+    "fits": [
+     30
+    ],
+    "standard": [
+     30
+    ]
+   },
+   {
+    "code": "459",
+    "name": "Electric front seats with driver memory",
+    "what": "Power adjustment, three memory settings, mirrors included",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "standard": [
+     29,
+     33,
+     34,
+     36,
+     37
+    ],
+    "image": "inside/E46-seat-electric"
+   },
+   {
+    "code": "488",
+    "name": "Lumbar support, front seats",
+    "what": "Electric lower-back support",
+    "needs": "Part of Edition Exclusive",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "code": "490",
+    "name": "Backrest width adjustment",
+    "what": "Electric side bolsters on both front seats, with lumbar support",
+    "needs": "M3 list shows one body only; see doubts",
+    "group": "Seats",
+    "fits": [
+     29,
+     37
+    ]
+   },
+   {
+    "code": "494",
+    "name": "Heated front seats",
+    "what": "Warms driver and front passenger seats",
+    "needs": "Comes with leather upholstery and the Editions",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     37
+    ]
+   },
+   {
+    "code": "473",
+    "name": "Front armrest",
+    "what": "Folding armrest with a storage box",
+    "needs": "Part of Comfort and Storage packages",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     5,
+     9,
+     16,
+     20
+    ]
+   },
+   {
+    "code": "465",
+    "name": "Split folding rear seat with ski bag",
+    "what": "Opens the boot into the cabin",
+    "needs": "Touring has it as standard; the 2004 coupe list does not show code 465",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "464",
+    "name": "Ski bag",
+    "what": "Bag that carries skis through the rear armrest",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "name": "ISOFIX child seat mounts",
+    "what": "Fixing points for ISOFIX child seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "240",
+    "name": "Leather steering wheel",
+    "what": "Leather rim, with leather gear knob or selector grip",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     5,
+     9,
+     16,
+     20
+    ]
+   },
+   {
+    "code": "255",
+    "name": "Sport leather steering wheel",
+    "what": "Sport wheel with leather knob",
+    "needs": "Not with M Sport package II",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     40
+    ],
+    "image": "inside/E46-wheel-sport"
+   },
+   {
+    "code": "710",
+    "name": "M leather steering wheel",
+    "what": "Thick three-spoke M wheel",
+    "needs": "Not with SMG; part of M Sport package II",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "image": "inside/E46-wheel-m"
+   },
+   {
+    "code": "249",
+    "name": "Multifunction steering wheel with cruise control",
+    "what": "Buttons for radio, phone and cruise control; leather wheel",
+    "needs": "Comes with SMG and phone options",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     29,
+     37
+    ]
+   },
+   {
+    "name": "M track mode button on the wheel",
+    "what": "One button that changes stability control for track driving",
+    "years": "2003; 2005",
+    "group": "Steering wheel and controls",
+    "fits": [
+     29,
+     30
+    ],
+    "standard": [
+     30
+    ]
+   },
+   {
+    "code": "205",
+    "name": "Automatic gearbox with Steptronic",
+    "what": "Five-speed automatic with manual shift mode",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     42
+    ]
+   },
+   {
+    "code": "206",
+    "name": "SMG sequential manual, six speed",
+    "what": "Automated clutch, shift by lever or paddles",
+    "needs": "Includes multifunction sport wheel",
+    "years": "5 speeds until 2002, 6 after",
+    "group": "Steering wheel and controls",
+    "fits": [
+     3,
+     5,
+     14,
+     16,
+     25,
+     26,
+     33,
+     34,
+     40
+    ]
+   },
+   {
+    "code": "793",
+    "name": "SMG II with Drivelogic",
+    "what": "M automated manual with wheel paddles",
+    "group": "Steering wheel and controls",
+    "fits": [
+     29,
+     37
+    ]
+   },
+   {
+    "code": "620",
+    "name": "Voice control",
+    "what": "Speak commands for the phone system",
+    "needs": "Needs a phone option (and multifunction wheel)",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "319",
+    "name": "Garage door opener, built in",
+    "what": "Universal remote in the car",
+    "needs": "Needs self-dimming mirror (431); on M3 keeps the standard mirror",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "660",
+    "name": "Radio BMW Reverse",
+    "what": "Entry radio with cassette",
+    "needs": "Not with navigation, CD changer, harman/kardon or phone",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "661",
+    "name": "Radio BMW Business",
+    "what": "Better radio with two-aerial reception",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "663",
+    "name": "Radio BMW Professional",
+    "what": "Top radio with CD player",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "code": "650",
+    "name": "CD player",
+    "what": "Single-disc CD, MP3 capable in later lists",
+    "needs": "With Business radio or Navigation Professional",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "651",
+    "name": "MiniDisc player",
+    "what": "Plays MiniDiscs",
+    "needs": "With Business radio or Navigation Professional",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "672",
+    "name": "CD changer, six discs",
+    "what": "Holds six CDs",
+    "needs": "With navigation or a BMW radio",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "676",
+    "name": "HiFi loudspeaker system",
+    "what": "Better speakers",
+    "needs": "Not with harman/kardon",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "674",
+    "name": "harman/kardon HiFi system",
+    "what": "Branded speaker and amplifier set",
+    "needs": "Needs a BMW radio or navigation",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "code": "606",
+    "name": "Navigation Business",
+    "what": "Arrow navigation with radio, on-board computer and map DVD",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "609",
+    "name": "Navigation Professional",
+    "what": "Wide screen with maps, TMC traffic and Professional radio",
+    "needs": "Needs automatic air conditioning",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "633",
+    "name": "Navigation Professional with Bluetooth phone",
+    "what": "Navigation, hands-free phone and BMW Assist emergency call",
+    "group": "Sound and navigation",
+    "fits": [
+     29,
+     37
+    ]
+   },
+   {
+    "code": "601",
+    "name": "TV function",
+    "what": "TV on the navigation screen",
+    "needs": "Needs Navigation Professional (609)",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "644",
+    "name": "Phone preparation with Bluetooth",
+    "what": "Hands-free for a mobile phone in a snap-in cradle",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "638",
+    "name": "Car phone Professional",
+    "what": "Built-in phone with cordless handset",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "640",
+    "name": "Phone pre-wiring",
+    "what": "Aerial and wiring for a later phone",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "534",
+    "name": "Automatic air conditioning",
+    "what": "Holds the set temperature, carbon filter, auto recirculation",
+    "needs": "Part of Comfort package",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     29,
+     37
+    ]
+   },
+   {
+    "code": "530",
+    "name": "Manual air conditioning",
+    "what": "Cools the cabin",
+    "group": "Comfort",
+    "fits": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "name": "Air conditioning on the CSL",
+    "what": "Removed from the CSL; could be put back at no cost",
+    "years": "2003",
+    "group": "Comfort",
+    "fits": [
+     30
+    ]
+   },
+   {
+    "code": "550",
+    "name": "On-board computer",
+    "what": "Trip data and outside temperature",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     2,
+     3,
+     5,
+     9,
+     13,
+     14,
+     16,
+     20,
+     40
+    ]
+   },
+   {
+    "code": "411",
+    "name": "Electric rear windows",
+    "what": "Power windows in the back",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "standard": [
+     5,
+     9,
+     16,
+     20
+    ]
+   },
+   {
+    "code": "362",
+    "name": "Electric pop-out rear side windows",
+    "what": "Rear side windows tilt open",
+    "group": "Comfort",
+    "fits": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "431",
+    "name": "Self-dimming interior mirror",
+    "what": "Darkens against glare; adds interior lights",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "313",
+    "name": "Folding door mirrors package",
+    "what": "Mirrors fold by motor; heated",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "415",
+    "name": "Electric rear window blind",
+    "what": "Sun blind for the rear window",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "code": "403",
+    "name": "Glass sunroof, electric",
+    "what": "Tilts and slides, with sunshade",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "423",
+    "name": "Velour floor mats",
+    "what": "Soft carpet mats",
+    "needs": "Part of Comfort package",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "441",
+    "name": "Smoker package",
+    "what": "Ashtray and lighter",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "775",
+    "name": "Anthracite headliner",
+    "what": "Dark roof lining",
+    "needs": "Part of M Sport package II",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     40
+    ]
+   },
+   {
+    "code": "522",
+    "name": "Xenon headlights",
+    "what": "Brighter gas-discharge lamps, low and high beam from 2001; includes washers",
+    "needs": "Sedan and coupe lists require fog lights",
+    "years": "1998 to 2006; bi-xenon from 09/2001",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "524",
+    "name": "Adaptive headlights",
+    "what": "Headlights turn with the bend",
+    "needs": "Needs xenon and rain sensor",
+    "years": "from 03/2003",
+    "group": "Light and sight",
+    "fits": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "code": "502",
+    "name": "Headlight washers",
+    "what": "Jets that clean the headlights",
+    "needs": "Comes with xenon",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "520",
+    "name": "Front fog lights",
+    "what": "Includes heated mirrors and washer jets on most bodies",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     2,
+     3,
+     5,
+     9,
+     13,
+     14,
+     16,
+     20,
+     40
+    ]
+   },
+   {
+    "code": "521",
+    "name": "Rain sensor and automatic lights",
+    "what": "Wipers and headlights switch on by themselves",
+    "years": "from 09/2001",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "785",
+    "name": "White indicator lenses",
+    "what": "Clear lenses in place of amber",
+    "needs": "Part of M Sport package II and Editions",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "354",
+    "name": "Windscreen with tinted top band",
+    "what": "Green shade strip at the top",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "358",
+    "name": "Climate comfort windscreen",
+    "what": "Reflects heat; includes the tinted band",
+    "needs": "Not with navigation on convertibles",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "356",
+    "name": "Laminated double glazing all round",
+    "what": "Quieter, heat-reflecting side glass",
+    "needs": "4-cylinder cars need electric rear windows",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "761",
+    "name": "Sun protection glazing",
+    "what": "Darker rear glass",
+    "group": "Light and sight",
+    "fits": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "code": "261",
+    "name": "Rear side airbags",
+    "what": "Side airbags for the rear seats",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "251",
+    "name": "Tyre puncture warning (RPA)",
+    "what": "Warns when a tyre loses pressure",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     29,
+     37
+    ]
+   },
+   {
+    "code": "302",
+    "name": "Alarm system",
+    "what": "Cabin and tilt sensors with own siren",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "508",
+    "name": "Park Distance Control, rear",
+    "what": "Beeps as you near an object behind",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "name": "Stability control (DSC)",
+    "what": "Electronic help against skids. At first a paid extra on the 328i only, later on all, standard from 09/2001",
+    "years": "1998 to 2001 as an option",
+    "group": "Safety"
+   },
+   {
+    "name": "Roll bar behind rear headrests",
+    "what": "Pops up in a rollover",
+    "group": "Safety",
+    "fits": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "standard": [
+     37
+    ]
+   },
+   {
+    "code": "226",
+    "name": "Sport suspension",
+    "what": "Lower, firmer springs and dampers",
+    "needs": "Part of M Sport package II and Edition Sport",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "name": "M3 chassis, lowered",
+    "what": "M-specific springs, dampers and ride height",
+    "group": "Suspension and drive",
+    "fits": [
+     29,
+     37
+    ],
+    "standard": [
+     29,
+     37
+    ]
+   },
+   {
+    "name": "Variable M differential lock",
+    "what": "Limited-slip rear differential. Other E46 models could not take one",
+    "group": "Suspension and drive",
+    "fits": [
+     29,
+     30,
+     37
+    ],
+    "standard": [
+     29,
+     37
+    ]
+   },
+   {
+    "name": "Hill Descent Control",
+    "what": "Holds speed downhill",
+    "years": "from 09/2001",
+    "group": "Suspension and drive",
+    "fits": [
+     4,
+     6,
+     10,
+     15,
+     17,
+     21
+    ],
+    "standard": [
+     4,
+     6,
+     10,
+     15,
+     17,
+     21
+    ]
+   },
+   {
+    "code": "201",
+    "name": "Biodiesel (RME) version",
+    "what": "Lets the diesel run on rapeseed fuel",
+    "needs": "Only with automatic (or all-wheel drive)",
+    "group": "Suspension and drive",
+    "fits": [
+     7,
+     8,
+     9,
+     10,
+     18,
+     19,
+     20,
+     21,
+     27,
+     28,
+     35,
+     36,
+     42
+    ]
+   },
+   {
+    "code": "274",
+    "name": "Alloy wheels, double spoke 53, 15 inch",
+    "what": "6.5Jx15, 195/65 R15",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     18,
+     19,
+     20,
+     21,
+     38,
+     41
+    ]
+   },
+   {
+    "code": "2AA",
+    "name": "Alloy wheels, ellipsoid style 46, 16 inch",
+    "what": "7Jx16, 205/55 R16",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "279",
+    "name": "Alloy wheels, star spoke 45, 16 inch",
+    "what": "7Jx16, 205/55 R16",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "image": "option/rim-45",
+    "shape": "round"
+   },
+   {
+    "code": "2CU",
+    "name": "Alloy wheels, star spoke 169, 16 inch",
+    "what": "7Jx16, 205/55 R16",
+    "group": "Wheels",
+    "fits": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     33
+    ]
+   },
+   {
+    "code": "288",
+    "name": "Alloy wheels, cross spoke 42, 16 inch",
+    "what": "7Jx16, 225/50 R16",
+    "group": "Wheels",
+    "fits": [
+     23,
+     24,
+     25,
+     27,
+     31,
+     32,
+     33,
+     35
+    ]
+   },
+   {
+    "code": "2BA",
+    "name": "Alloy wheels, double spoke 88, 16 inch",
+    "what": "7Jx16, 205/55 R16",
+    "group": "Wheels",
+    "fits": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "code": "2BB",
+    "name": "Alloy wheels, double spoke 98, 17 inch",
+    "what": "7Jx17, 205/50 R17",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "image": "option/rim-98",
+    "shape": "round"
+   },
+   {
+    "code": "290",
+    "name": "Alloy wheels, star spoke 44, 17 inch",
+    "what": "8Jx17, 225/45 R17; no snow chains",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "image": "option/rim-44",
+    "shape": "round"
+   },
+   {
+    "code": "2CA",
+    "name": "Alloy wheels, star spoke 119, 17 inch",
+    "what": "8Jx17, 225/45 R17; no snow chains",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "standard": [
+     34,
+     36
+    ],
+    "image": "option/rim-119",
+    "shape": "round"
+   },
+   {
+    "code": "2CE",
+    "name": "Alloy wheels, star spoke 137, 17 inch",
+    "what": "8Jx17, 225/45 R17",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "standard": [
+     5,
+     9,
+     16,
+     20
+    ],
+    "image": "option/rim-137",
+    "shape": "round"
+   },
+   {
+    "code": "788",
+    "name": "M alloy wheels, double spoke 68M, 17 inch",
+    "what": "Wider rear tyres: 225/45 front, 245/40 rear",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "image": "option/rim-68M",
+    "shape": "round"
+   },
+   {
+    "code": "790",
+    "name": "M alloy wheels, double spoke 97M, 17 inch",
+    "what": "Compact version, wider rear tyres",
+    "group": "Wheels",
+    "fits": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "787",
+    "name": "M alloy wheels, double spoke 135M, 18 inch",
+    "what": "225/40 R18 front, 255/35 R18 rear",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "image": "option/rim-135M",
+    "shape": "round"
+   },
+   {
+    "code": "792",
+    "name": "M forged polished wheels, double spoke 67, 19 inch",
+    "what": "225/40 R19 front, 255/35 R19 rear",
+    "group": "Wheels",
+    "fits": [
+     29,
+     37
+    ]
+   },
+   {
+    "name": "M3 18 inch wheels, double spoke 67",
+    "what": "225/45 front, 255/40 rear, 18 inch",
+    "group": "Wheels",
+    "fits": [
+     29,
+     37
+    ],
+    "standard": [
+     29,
+     37
+    ]
+   },
+   {
+    "name": "CSL 19 inch wheels with Cup tyres",
+    "what": "Light wheels with track tyres; M double spoke wheels with road tyres were a no-cost swap",
+    "years": "2003",
+    "group": "Wheels",
+    "fits": [
+     30
+    ],
+    "standard": [
+     30
+    ]
+   },
+   {
+    "name": "Spare wheel",
+    "what": "US sedans had a full-size spare. US convertibles could not have one. M3 has a tyre repair kit (M Mobility System), not a spare",
+    "years": "2003 (US); 2005 (M3)",
+    "group": "Wheels"
+   },
+   {
+    "name": "Metallic paint",
+    "what": "Metallic colours at extra cost",
+    "needs": "Cheaper with Editions; included in Edition Exclusive",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "name": "BMW Individual paint",
+    "what": "Special-order colours",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "code": "716",
+    "name": "M Aerodynamic package II",
+    "what": "M front and rear bumpers and side sills",
+    "needs": "Needs fog lights and 16 inch wheels; no tow bar",
+    "group": "Outside",
+    "fits": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "754",
+    "name": "M rear wing",
+    "what": "Free-standing wing with end plates",
+    "group": "Outside",
+    "fits": [
+     29
+    ]
+   },
+   {
+    "code": "326",
+    "name": "Rear spoiler delete",
+    "what": "Leaves off the boot spoiler or lip",
+    "needs": "Only with M Sport package II on 3er",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "code": "760",
+    "name": "Shadow Line gloss",
+    "what": "Black window trim instead of chrome",
+    "needs": "Part of M Sport package II",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "346",
+    "name": "Chrome Line exterior",
+    "what": "Extra chrome on trim, handles and tailpipes",
+    "needs": "Not with M Sport package II or Shadow Line",
+    "group": "Outside",
+    "fits": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "code": "321",
+    "name": "Exterior parts in body colour",
+    "what": "Door handles and roof strips painted",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "standard": [
+     2,
+     3,
+     5,
+     9,
+     13,
+     14,
+     16,
+     20,
+     40
+    ]
+   },
+   {
+    "code": "320",
+    "name": "Model badge delete",
+    "what": "No model name on the boot",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "982",
+    "name": "Hardtop in body colour",
+    "what": "Removable solid roof",
+    "group": "Outside",
+    "fits": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "code": "380",
+    "name": "Hardtop preparation",
+    "what": "Fittings for a later hardtop",
+    "group": "Outside",
+    "fits": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "code": "388 / 391",
+    "name": "Soft top colour",
+    "what": "388 black, 391 dark blue",
+    "group": "Outside",
+    "fits": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "name": "Carbon roof",
+    "what": "Light carbon fibre roof, about 7 kg saved",
+    "years": "2003",
+    "group": "Outside",
+    "fits": [
+     30
+    ],
+    "standard": [
+     30
+    ]
+   },
+   {
+    "code": "235",
+    "name": "Tow bar with removable ball",
+    "what": "For towing a trailer",
+    "needs": "Not with M Sport package II on Compact",
+    "group": "Practical things",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "386",
+    "name": "Roof rails",
+    "what": "Rails for roof carriers",
+    "group": "Practical things",
+    "fits": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "code": "387",
+    "name": "Wind deflector",
+    "what": "Cuts draught with the roof open",
+    "needs": "Part of Comfort package",
+    "group": "Practical things",
+    "fits": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "code": "493",
+    "name": "Storage package",
+    "what": "Nets, sockets, glasses box and more; contents vary by body",
+    "needs": "Not with Navigation Professional on coupe and Compact",
+    "group": "Practical things",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "code": "338",
+    "name": "M Sport package II",
+    "contains": [
+     "Sport suspension (not on all-wheel drive)",
+     "M aero kit with fog lights (and rear spoiler on sedan, coupe)",
+     "17 inch M wheels 68M (Compact: 97M)",
+     "Front sport seats",
+     "Laser cloth/Alcantara",
+     "Gloss Shadow Line (not listed for Compact)",
+     "M leather wheel (sport leather wheel with SMG)",
+     "Anthracite headliner",
+     "Black Cube aluminium trim",
+     "White indicators",
+     "M door sills and M footrest"
+    ]
+   },
+   {
+    "code": "724",
+    "name": "Edition Sport",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "contains": [
+     "M Sport package II",
+     "Aluminium trim",
+     "Rain sensor",
+     "Heated front seats",
+     "Solid paint; convertible also xenon, washers, multifunction wheel"
+    ]
+   },
+   {
+    "code": "723",
+    "name": "Edition Exclusive",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "contains": [
+     "Leather upholstery",
+     "Metallic paint",
+     "Xenon and headlight washers",
+     "Fog lights",
+     "Lumbar support",
+     "Heated seats",
+     "Multifunction leather wheel",
+     "Anthracite headliner",
+     "16 or 17 inch wheels",
+     "Rain sensor"
+    ]
+   },
+   {
+    "code": "722",
+    "name": "Edition Lifestyle",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "contains": [
+     "Sport leather wheel",
+     "Jacquard cloth (Compact 325ti: Scritto cloth/leather)",
+     "Alloy wheels",
+     "Heated seats",
+     "Fog lights",
+     "Rain sensor",
+     "White indicators",
+     "Chrome kidney bars"
+    ]
+   },
+   {
+    "code": "972",
+    "name": "Comfort package",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "contains": [
+     "Automatic air conditioning",
+     "Radio (Reverse or Business)",
+     "Park Distance Control",
+     "Self-dimming mirror",
+     "Front armrest",
+     "Velour mats",
+     "On-board computer (sedan, touring)"
+    ]
+   },
+   {
+    "code": "730",
+    "name": "Advantage package",
+    "fits": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "contains": [
+     "Business radio",
+     "Velour mats",
+     "Front armrest",
+     "Leather wheel",
+     "Self-dimming mirror",
+     "Fog lights",
+     "Park Distance Control",
+     "On-board computer",
+     "Star spoke 169 wheels"
+    ]
+   },
+   {
+    "code": "753",
+    "name": "Youngline",
+    "fits": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "contains": [
+     "White indicators",
+     "Anthracite headliner",
+     "Sport leather wheel",
+     "Laser cloth/Alcantara matched to paint",
+     "Trim and outside parts in body colour"
+    ]
+   },
+   {
+    "code": "7RM",
+    "name": "Lighting technology package",
+    "fits": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "contains": [
+     "Rain sensor",
+     "Headlight washers",
+     "Xenon",
+     "Adaptive headlights"
+    ]
+   },
+   {
+    "name": "Clubsport package",
+    "needs": "coupe; four of the six engines, see doubts",
+    "fits": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "contains": [
+     "Sport seats in M Textur Alcantara/leather",
+     "M sport wheel",
+     "Aluminium cube trim",
+     "Short gear lever (manual)",
+     "M aero kit and rear wing",
+     "18 inch M wheels",
+     "Gloss Shadow Line"
+    ]
+   },
+   {
+    "code": "7MA",
+    "name": "M3 Competition package (UK: M3 CS)",
+    "fits": [
+     29
+    ],
+    "contains": [
+     "19 inch CSL-design wheels",
+     "Bigger 18 inch brake system",
+     "Changed springs and dampers",
+     "Quicker steering",
+     "M wheel with Alcantara rim and M track mode (no multifunction buttons)",
+     "Alcantara handbrake and SMG knob parts",
+     "Alu Tech trim"
+    ]
+   },
+   {
+    "code": "ZHP",
+    "name": "ZHP Performance Package",
+    "years": "sedan 2003-2005, coupe and convertible 2004-2006",
+    "fits": [
+     5,
+     26,
+     34
+    ],
+    "contains": [
+     "235 hp tune, 6,800 rpm limit",
+     "Sport exhaust",
+     "Shorter final drive 3.07",
+     "M sport suspension",
+     "18 inch style 135 wheels",
+     "M aero bumpers and sills",
+     "Alcantara trim",
+     "6-speed manual, 5-speed automatic also offered"
+    ]
+   },
+   {
+    "code": "ZSP",
+    "name": "Sport Package (US)",
+    "years": "model year 2003",
+    "fits": [
+     3,
+     4,
+     5,
+     33
+    ],
+    "contains": [
+     "Sport suspension (325i, 325Ci)",
+     "Sport seats",
+     "Sport wheel (sedan)",
+     "17 inch wheels",
+     "M aero kit on 330i"
+    ]
+   },
+   {
+    "code": "ZPP",
+    "name": "Premium Package (US)",
+    "years": "model year 2003",
+    "fits": [
+     3,
+     4,
+     5,
+     33
+    ],
+    "contains": [
+     "Moonroof (not convertible)",
+     "Self-dimming mirror",
+     "Myrtle wood trim",
+     "Power seats with memory (325)",
+     "On-board computer (325 sedan)",
+     "Rain sensor and auto headlights",
+     "Leather and lumbar support (330i sedan)"
+    ]
+   },
+   {
+    "code": "ZCW",
+    "name": "Cold Weather Package (US)",
+    "years": "model year 2003",
+    "fits": [
+     3,
+     4,
+     5,
+     6,
+     33
+    ],
+    "contains": [
+     "Heated front seats",
+     "Headlight washers",
+     "Ski bag or folding rear seat",
+     "Rear armrest (sedan)"
+    ]
+   }
+  ],
+  "note": "Codes come from German BMW price lists of 2004 and 2005. Options sold only before 2004 may be missing, so the 323i and 328i, which ended in 2000, are left out. American packages are from model year 2003."
+ },
+ "interior": [
+  {
+   "kind": "dash",
+   "name": "Black dashboard, wood trim",
+   "image": "inside/E46-inside-black",
+   "caption": "Black dashboard, grey lower part, wood trim, sedan",
+   "author": "BMW of North America brochure",
+   "source": "http://www.auto-brochures.com/makes/BMW/3%20Series/BMW_US%203SeriesSedan_2004-1.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Black interior, sport seats",
+   "image": "inside/E46-inside-black-sport",
+   "caption": "Black sport seats and wood trim, coupe",
+   "author": "BMW of North America brochure",
+   "source": "https://drivingpassion.nl/wp-content/uploads/2018/10/BMW-E46-Coupe.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Beige interior",
+   "image": "inside/E46-inside-beige",
+   "caption": "Beige interior with sport seats and wood trim, wagon",
+   "author": "BMW of North America brochure",
+   "source": "http://www.auto-brochures.com/makes/BMW/3%20Series/BMW_US%203SeriesWagon_2004.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Grey interior",
+   "image": "inside/E46-inside-grey",
+   "caption": "Grey interior seen from above, convertible",
+   "author": "BMW of North America brochure",
+   "source": "http://www.auto-brochures.com/makes/BMW/3%20Series/BMW_US%203SeriesConvertible_2004.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "Natural Brown interior"
+  },
+  {
+   "kind": "dash",
+   "name": "Imola Red interior (M3)"
+  },
+  {
+   "kind": "dash",
+   "name": "Cinnamon interior (M3)"
+  },
+  {
+   "kind": "dash",
+   "name": "M3 black dashboard",
+   "image": "inside/E46-inside-m3-black",
+   "caption": "M3 dashboard, black with silver-grey trim",
+   "author": "BMW of North America brochure",
+   "source": "http://www.auto-brochures.com/makes/BMW/3%20Series/BMW_US%20M3_2004.pdf"
+  },
+  {
+   "kind": "dash",
+   "name": "M3 grey interior"
+  },
+  {
+   "kind": "dash",
+   "name": "M3 CSL cockpit",
+   "image": "inside/E46-inside-csl",
+   "caption": "M3 CSL cockpit",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/ve23/lots/r0011-2003-bmw-m3-csl/"
+  },
+  {
+   "kind": "seats",
+   "name": "Standard front seat",
+   "what": "The base seat with flat side bolsters.",
+   "models": "not M3"
+  },
+  {
+   "kind": "seats",
+   "name": "Sport seat, front",
+   "code": "481",
+   "what": "Deeper side bolsters. Part of the sport packages.",
+   "models": "not M3"
+  },
+  {
+   "kind": "seats",
+   "name": "Electric front seats with driver memory",
+   "code": "459",
+   "what": "Power seat adjustment; memory buttons for the driver.",
+   "models": "all"
+  },
+  {
+   "kind": "seats",
+   "name": "M sport seat (M3 coupe)",
+   "what": "M3 front sport seat.",
+   "models": "M3 coupe",
+   "years": "2000 to 2006"
+  },
+  {
+   "kind": "seats",
+   "name": "M3 convertible seat with built-in belt",
+   "what": "The belt is part of the seat.",
+   "models": "M3 convertible",
+   "years": "2001 to 2006",
+   "image": "inside/E46-seat-m3cabrio",
+   "caption": "M3 convertible front seat with built-in belt and M stitching",
+   "author": "BMW of North America brochure",
+   "source": "http://www.auto-brochures.com/makes/BMW/3%20Series/BMW_US%20M3_2004.pdf"
+  },
+  {
+   "kind": "seats",
+   "name": "CSL bucket seat",
+   "what": "Fixed-back glass-fibre shells with cloth and Amaretta.",
+   "models": "M3 CSL",
+   "years": "2003",
+   "image": "inside/E46-seat-csl",
+   "caption": "M3 CSL bucket seats",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/lf23/lots/r0002-2003-bmw-m3-csl/"
+  },
+  {
+   "kind": "wheels",
+   "name": "Four-spoke wheel, multifunction",
+   "what": "Leather wheel with four spokes and thumb buttons.",
+   "models": "sedan, wagon",
+   "image": "inside/E46-wheel-four",
+   "caption": "Four-spoke multifunction wheel, 3 Series sedan",
+   "author": "BMW of North America brochure",
+   "source": "http://www.auto-brochures.com/makes/BMW/3%20Series/BMW_US%203SeriesSedan_2004-1.pdf"
+  },
+  {
+   "kind": "wheels",
+   "name": "Sport leather steering wheel, three spokes",
+   "code": "255",
+   "what": "Three-spoke sport wheel, shown here with multifunction buttons.",
+   "models": "not M3"
+  },
+  {
+   "kind": "wheels",
+   "name": "M leather steering wheel",
+   "code": "710",
+   "what": "Thicker three-spoke wheel with M badge.",
+   "models": "not M3 (M Sport and performance packages)"
+  },
+  {
+   "kind": "wheels",
+   "name": "M3 multifunction steering wheel",
+   "what": "Three spokes, M badge and M colour stitching.",
+   "models": "M3",
+   "years": "2000 to 2006",
+   "image": "inside/E46-wheel-m3",
+   "caption": "M3 multifunction wheel with M stitching",
+   "author": "BMW of North America brochure",
+   "source": "http://www.auto-brochures.com/makes/BMW/3%20Series/BMW_US%20M3_2004.pdf"
+  },
+  {
+   "kind": "wheels",
+   "name": "M3 Alcantara steering wheel",
+   "what": "Rim in Alcantara.",
+   "models": "M3 (photo: 2005 coupe)"
+  },
+  {
+   "kind": "wheels",
+   "name": "CSL steering wheel",
+   "what": "Alcantara rim with few buttons.",
+   "models": "M3 CSL",
+   "years": "2003",
+   "image": "inside/E46-wheel-csl",
+   "caption": "M3 CSL Alcantara wheel",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/mu25/lots/b0011-2003-bmw-m3-csl/"
+  },
+  {
+   "kind": "wheels",
+   "name": "Three-spoke wheel with wood inserts",
+   "what": "Multifunction wheel with wood on the lower spokes.",
+   "models": "3 Series (US brochure)",
+   "years": "2004",
+   "image": "inside/E46-wheel-wood",
+   "caption": "Three-spoke multifunction wheel with wood inserts, natural wood trim",
+   "author": "BMW of North America brochure",
+   "source": "http://www.auto-brochures.com/makes/BMW/3%20Series/BMW_US%203SeriesSedan_2004-1.pdf"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Leatherette, black",
+   "code": "K4SW",
+   "hex": "#101011",
+   "models": "not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Leatherette, sand",
+   "hex": "#9d7a60",
+   "models": "not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Leather Montana, black",
+   "code": "N6SW",
+   "hex": "#121213",
+   "models": "not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Leather Montana, grey",
+   "code": "N6TT",
+   "hex": "#545454",
+   "models": "not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Leather Montana, sand (light beige)",
+   "code": "N6HC",
+   "hex": "#9d7a60",
+   "models": "not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Leather Montana, natural brown",
+   "code": "N6NG",
+   "hex": "#82563a",
+   "models": "not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Leather Montana, tannin red",
+   "code": "N6TD",
+   "hex": "#7d2420",
+   "models": "not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Leather Montana, poetic blue",
+   "code": "N6AU",
+   "hex": "#2b3a5c",
+   "models": "not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Cloth Jacquard (base cloth, Europe)",
+   "hex": "#2a2a2c",
+   "models": "Europe, not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Cloth Tex 2000",
+   "code": "J1",
+   "hex": "#2a2a2c",
+   "models": "Europe, not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Cloth and leather Scritto",
+   "hex": "#2a2a2c",
+   "models": "Europe, Edition Lifestyle"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Cloth and Alcantara Laser",
+   "hex": "#1c1c1e",
+   "models": "Europe, M Sport package"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Cloth and Alcantara, anthracite black",
+   "hex": "#161616",
+   "models": "330i and 330Ci performance package (ZHP)",
+   "years": "2003 to 2006"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Exclusive leather Nappa (option V5)",
+   "code": "V5",
+   "hex": "#2a2422",
+   "models": "Europe, not M3"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Individual Alcantara, anthracite",
+   "hex": "#2b2b2d",
+   "models": "BMW Individual"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Impuls cloth with black Nappa, anthracite",
+   "code": "G8AT",
+   "hex": "#2c2d30",
+   "models": "M3",
+   "years": "2000 to 2005"
+  },
+  {
+   "kind": "upholstery",
+   "name": "M Texture Alcantara with black Nappa, anthracite",
+   "code": "F2AT",
+   "hex": "#26262a",
+   "models": "M3",
+   "years": "2000 to 2006"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Reflex cloth with Amaretta, anthracite",
+   "code": "ADAT",
+   "hex": "#303236",
+   "models": "M3 CSL",
+   "years": "2003",
+   "image": "inside/E46-cloth-csl",
+   "caption": "M3 CSL seat: cloth centre and Amaretta sides",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/lf23/lots/r0002-2003-bmw-m3-csl/"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa, black",
+   "code": "N5SW",
+   "hex": "#141415",
+   "models": "M3",
+   "years": "2000 to 2006"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa, grey",
+   "code": "N5TT",
+   "hex": "#6c6c6e",
+   "models": "M3",
+   "years": "2000 to 2006"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa, Imola Red",
+   "code": "N5IM",
+   "hex": "#a5231c",
+   "models": "M3",
+   "years": "2000 to 2006"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa, cinnamon",
+   "code": "N5ZM",
+   "hex": "#a4502a",
+   "models": "M3",
+   "years": "2000 to 2006"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa, Laguna Seca Blue",
+   "code": "N5LS",
+   "hex": "#1d5fa8",
+   "models": "M3",
+   "years": "2000 to 2006"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa, Kiwi",
+   "code": "N5OV",
+   "hex": "#8a9a2c",
+   "models": "M3",
+   "years": "2000 to 2006"
+  },
+  {
+   "kind": "trims",
+   "name": "Myrtle wood",
+   "code": "438",
+   "hex": "#5a2a1f",
+   "models": "not M3"
+  },
+  {
+   "kind": "trims",
+   "name": "Birch wood",
+   "code": "435",
+   "hex": "#b98a55",
+   "models": "Europe"
+  },
+  {
+   "kind": "trims",
+   "name": "Aluminium Brushed Columns",
+   "code": "426",
+   "hex": "#b9bcbd",
+   "models": "not M3",
+   "image": "inside/E46-trim-alu-columns",
+   "caption": "Printed brochure sample of Aluminum Brushed Columns trim (strip, not a car photo)",
+   "author": "BMW of North America brochure",
+   "source": "https://drivingpassion.nl/wp-content/uploads/2018/10/BMW-E46-Coupe.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Alu Cube silver",
+   "code": "770",
+   "hex": "#7d7f81",
+   "models": "performance and M Sport packages",
+   "image": "inside/E46-trim-silver-cube",
+   "caption": "Printed brochure sample of Silver Cube trim (strip, not a car photo)",
+   "author": "BMW of North America brochure",
+   "source": "https://drivingpassion.nl/wp-content/uploads/2018/10/BMW-E46-Coupe.pdf"
+  },
+  {
+   "kind": "trims",
+   "name": "Black Cube aluminium",
+   "code": "772",
+   "hex": "#24272a",
+   "models": "330i and 330Ci performance package (ZHP)"
+  },
+  {
+   "kind": "trims",
+   "name": "Titan II",
+   "hex": "#8e9092",
+   "models": "Europe"
+  },
+  {
+   "kind": "trims",
+   "name": "Dark grey Sieblack",
+   "code": "434",
+   "hex": "#4a4b4d",
+   "models": "Europe"
+  },
+  {
+   "kind": "trims",
+   "name": "Graphit",
+   "hex": "#46484b",
+   "models": "Europe"
+  },
+  {
+   "kind": "trims",
+   "name": "Titan Shadow",
+   "code": "771",
+   "hex": "#57534f",
+   "models": "M3"
+  },
+  {
+   "kind": "trims",
+   "name": "Alu Shadow, brushed",
+   "code": "737",
+   "hex": "#b4b5b6",
+   "models": "M3"
+  },
+  {
+   "kind": "trims",
+   "name": "High-gloss black",
+   "hex": "#0e0e0f",
+   "models": "M3"
+  },
+  {
+   "kind": "trims",
+   "name": "Milled-effect aluminium",
+   "hex": "#a7a9aa",
+   "models": "M3 (photo: 2005 coupe)"
+  },
+  {
+   "kind": "trims",
+   "name": "Carbon fibre (CSL)",
+   "hex": "#2a2c2e",
+   "models": "M3 CSL",
+   "years": "2003",
+   "image": "inside/E46-trim-carbon-csl",
+   "caption": "M3 CSL centre console with carbon-fibre panels",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/ve23/lots/r0011-2003-bmw-m3-csl/"
+  }
+ ],
+ "doubts": [
+  "Times and speeds are for one body and gearbox, mostly the manual. Most Ci models have no weight of their own.",
+  "318Ci with 110 kW (2005 to 2006) has no figures of its own. The 325i SULEV has none either, and no source says which body it had.",
+  "330Cd convertible appears in the model list but has no figures of its own.",
+  "We have no codes for some five-speed diesel gearboxes, the five-speed automatics of the 320d and 330d, and the 318i automatic of 2001.",
+  "Sources differ on gearbox years and on which models had them.",
+  "Coupe start: April 1999 (German Wikipedia) or December 1998 (English). Touring: January or October 1999. Convertible: December 1999 to March 2000.",
+  "316Ci shows the N40 torque (150 Nm) and the coupe figures from the 316i page.",
+  "We don't know if the coupe and convertible counts include the M3."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E46",
+  "https://en.wikipedia.org/wiki/BMW_3_Series_(E46)",
+  "https://en.wikipedia.org/wiki/BMW_M3",
+  "https://en.wikipedia.org/wiki/Valvetronic",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/1%20models.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST043%202002%20System%20Diagnosis/8%20E46%20Update.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST047%202003%20System%20Diagnosis/5%20E46%20FL.pdf",
+  "https://catatwo.github.io/e46vault/overview/paint-codes/",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1260-bmw-3er-e46-1998-2007/19815-2004-03-preisliste-bmw-3er-limousine",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1260-bmw-3er-e46-1998-2007/19814-2004-03-preisliste-bmw-3er-coupe",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1260-bmw-3er-e46-1998-2007/19816-2004-03-preisliste-bmw-3er-touring",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1260-bmw-3er-e46-1998-2007/19819-2004-09-preisliste-bmw-3er-compact",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1260-bmw-3er-e46-1998-2007/19824-2005-03-preisliste-bmw-3er-cabrio",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1260-bmw-3er-e46-1998-2007/19827-2005-03-preisliste-bmw-m3",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1260-bmw-3er-e46-1998-2007/19817-2004-03-preisliste-bmw-m3",
+  "https://www.new-cars.com/2003/bmw/2003-bmw-325i-sedan.html",
+  "https://www.new-cars.com/2003/bmw/2003-bmw-325xi-sedan.html",
+  "https://www.new-cars.com/2003/bmw/2003-bmw-330i-sedan.html",
+  "https://catatwo.github.io/e46vault/overview/zhp-package/",
+  "https://bmwmregistry.com/model_faq.php?id=19"
+ ]
+}

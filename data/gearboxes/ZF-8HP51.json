@@ -1,0 +1,273 @@
+{
+ "key": "ZF-8HP51",
+ "code": "ZF 8HP51",
+ "match": [
+  "8HP51"
+ ],
+ "maker": "ZF",
+ "kind": "Automatic",
+ "gears": 8,
+ "years": "from 2018",
+ "story": "The third-generation eight-speed for mid-sized engines. Its first gear is shorter than before.",
+ "max_nm": 500,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 5.25
+  },
+  {
+   "gear": "2",
+   "ratio": 3.36
+  },
+  {
+   "gear": "3",
+   "ratio": 2.172
+  },
+  {
+   "gear": "4",
+   "ratio": 1.72
+  },
+  {
+   "gear": "5",
+   "ratio": 1.316
+  },
+  {
+   "gear": "6",
+   "ratio": 1.0
+  },
+  {
+   "gear": "7",
+   "ratio": 0.822
+  },
+  {
+   "gear": "8",
+   "ratio": 0.64
+  },
+  {
+   "gear": "R",
+   "ratio": 3.712
+  }
+ ],
+ "before": "8HP50",
+ "cars": [
+  {
+   "car": "G20"
+  },
+  {
+   "car": "G22"
+  },
+  {
+   "car": "G29"
+  },
+  {
+   "car": "G42"
+  }
+ ],
+ "doubts": [
+  "Weight not found.",
+  "Wikipedia lists models for the group, not per box.",
+  "Tooth counts were worked out from the exact ratio fractions Wikipedia gives, not read from a parts list.",
+  "Reverse 3.712 (464/125) is from Wikipedia.",
+  "Oil amount not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_8HP_transmission",
+  "https://vs-protech-portal.mmm.azure.zf.com/lubricants/de/te-ml_11-de.pdf"
+ ],
+ "how": [
+  "Four simple gear sets sit in a row, with the input on the carrier of set 2 and the output on the carrier of set 4.",
+  "Five clutches and brakes are used, three closed at a time.",
+  "Only two are open in each gear, which keeps drag low."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In most gears"
+  }
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "spec": "ZF LifeguardFluid 8"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Brake A",
+   "v": "Holds the shared sun of sets 1 and 2"
+  },
+  {
+   "k": "Brake B",
+   "v": "Holds the ring of set 1"
+  },
+  {
+   "k": "Clutch C",
+   "v": "Joins the input shaft to the sun of set 4"
+  },
+  {
+   "k": "Clutch D",
+   "v": "Joins the carrier of set 3 to the output shaft"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the sun and ring of set 3, so the set turns as one"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "8hp",
+  "ratios": {
+   "1": 5.25,
+   "2": 3.36,
+   "3": 2.172,
+   "4": 1.72,
+   "5": 1.316,
+   "6": 1.0,
+   "7": 0.822,
+   "8": 0.64,
+   "R": 3.712
+  },
+  "max_nm": 500,
+  "lockup": "most",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 48,
+     "ring": 96
+    },
+    {
+     "id": "2",
+     "sun": 54,
+     "ring": 96
+    },
+    {
+     "id": "3",
+     "sun": 60,
+     "ring": 96
+    },
+    {
+     "id": "4",
+     "sun": 24,
+     "ring": 102
+    }
+   ],
+   "joins": [
+    [
+     "in",
+     "C2"
+    ],
+    [
+     "S1",
+     "S2"
+    ],
+    [
+     "C1",
+     "R4"
+    ],
+    [
+     "R2",
+     "S3"
+    ],
+    [
+     "R3",
+     "S4"
+    ],
+    [
+     "C4",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "brake",
+     "between": [
+      "S1",
+      "case"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "brake",
+     "between": [
+      "R1",
+      "case"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S4"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "clutch",
+     "between": [
+      "C3",
+      "out"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "S3",
+      "R3"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "A",
+     "B",
+     "C"
+    ],
+    "2": [
+     "A",
+     "B",
+     "E"
+    ],
+    "3": [
+     "B",
+     "C",
+     "E"
+    ],
+    "4": [
+     "B",
+     "D",
+     "E"
+    ],
+    "5": [
+     "B",
+     "C",
+     "D"
+    ],
+    "6": [
+     "C",
+     "D",
+     "E"
+    ],
+    "7": [
+     "A",
+     "C",
+     "D"
+    ],
+    "8": [
+     "A",
+     "D",
+     "E"
+    ],
+    "R": [
+     "A",
+     "B",
+     "D"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out. We worked out the tooth counts from the ratios."
+}

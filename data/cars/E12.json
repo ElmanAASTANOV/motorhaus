@@ -1,0 +1,396 @@
+{
+ "slug": "E12",
+ "position": 7,
+ "name": "5 Series",
+ "codes": [
+  "E12"
+ ],
+ "series": "5 Series",
+ "from": 1972,
+ "to": 1981,
+ "bodies": [
+  "Sedan"
+ ],
+ "story": "The first 5 Series, built from 1972 to 1981 in place of the New Class sedans. It set the shape and the naming that every BMW sedan line has followed since.",
+ "tone": "#682129",
+ "photo": {
+  "image": "car/E12",
+  "caption": "BMW 525 (E12)",
+  "author": "nakhon100",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_525_%283538948081%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Paul Bracq, his first design for BMW; Marcello Gandini helped on the exterior"
+  },
+  {
+   "k": "Built",
+   "v": "722,435"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing and Munich; also Rosslyn (South Africa)"
+  },
+  {
+   "k": "Replaced",
+   "v": "New Class sedans"
+  },
+  {
+   "k": "Followed by",
+   "v": "E28"
+  },
+  {
+   "k": "Lived on",
+   "v": "Assembly in South Africa until 1984"
+  }
+ ],
+ "size": {
+  "length_mm": "4620",
+  "width_mm": "1690",
+  "height_mm": "1425",
+  "wheelbase_mm": "2636",
+  "weight_kg": "1240 to 1530",
+  "cd": "0.44",
+  "boot_l": "440",
+  "tank_l": "70"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "from": 1972,
+   "to": 1981,
+   "made": 722435
+  }
+ ],
+ "special": [
+  {
+   "name": "M535i",
+   "years": "1980 to 1981",
+   "made": 1650,
+   "what": "3.5 litre six, close-ratio gearbox, Recaro seats and the M1 steering wheel."
+  },
+  {
+   "name": "530 MLE",
+   "made": 218,
+   "what": "Lightened South African racing homologation car."
+  },
+  {
+   "name": "518 Deluxe",
+   "years": "1979 to 1980",
+   "made": 1000,
+   "what": "Richly equipped 518 sold in Belgium and Greece."
+  }
+ ],
+ "models": [
+  {
+   "name": "518",
+   "engine": "M118",
+   "kw": 66,
+   "from": 1974,
+   "to": 1981,
+   "fuel": "Petrol",
+   "nm": 145,
+   "t100": 13.9,
+   "vmax": 160
+  },
+  {
+   "name": "520",
+   "engine": "M17",
+   "kw": 85,
+   "from": 1972,
+   "to": 1977,
+   "fuel": "Petrol",
+   "nm": 165,
+   "t100": 12.3,
+   "vmax": 176
+  },
+  {
+   "name": "520i",
+   "engine": "M64",
+   "kw": 96,
+   "from": 1972,
+   "to": 1975,
+   "fuel": "Petrol",
+   "nm": 181,
+   "t100": 11.1,
+   "vmax": 183
+  },
+  {
+   "name": "520i",
+   "engine": "M64",
+   "kw": 92,
+   "from": 1975,
+   "to": 1977,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "520",
+   "engine": "M20B20",
+   "family": "M20",
+   "kw": 90,
+   "from": 1976,
+   "to": 1981,
+   "fuel": "Petrol",
+   "nm": 160,
+   "t100": 12.4,
+   "vmax": 180
+  },
+  {
+   "name": "525",
+   "engine": "M30B25",
+   "family": "M30",
+   "kw": 107,
+   "from": 1973,
+   "to": 1976,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "525",
+   "engine": "M30B25",
+   "family": "M30",
+   "kw": 110,
+   "from": 1976,
+   "to": 1981,
+   "fuel": "Petrol",
+   "nm": 215,
+   "t100": 10.1,
+   "vmax": 193
+  },
+  {
+   "name": "528",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 121,
+   "from": 1974,
+   "to": 1976,
+   "fuel": "Petrol",
+   "nm": 238,
+   "t100": 9.5,
+   "vmax": 198
+  },
+  {
+   "name": "528",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 125,
+   "from": 1976,
+   "to": 1978,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "528i",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 130,
+   "from": 1977,
+   "to": 1981,
+   "fuel": "Petrol",
+   "nm": 235,
+   "t100": 9.3,
+   "vmax": 208
+  },
+  {
+   "name": "528i",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 135,
+   "from": 1978,
+   "to": 1981,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "528i (US)",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 126,
+   "from": 1979,
+   "to": 1981,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "530 (South Africa)",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 130,
+   "from": 1975,
+   "to": 1978,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "530i (US)",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 131,
+   "from": 1975,
+   "to": 1978,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "530 MLE (South Africa)",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 147,
+   "from": 1976,
+   "to": 1976,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "533i",
+   "engine": "M30B32",
+   "family": "M30",
+   "kw": 147,
+   "from": 1974,
+   "to": 1979,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M535i",
+   "engine": "M90",
+   "kw": 160,
+   "from": 1980,
+   "to": 1981,
+   "fuel": "Petrol",
+   "nm": 305,
+   "t100": 7.2,
+   "vmax": 229
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "code": "Getrag 242, 262 or ZF S4-18/3",
+   "gears": 4,
+   "gearbox": "ZF-S4-18"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 235, 245 or 265",
+   "gears": 5,
+   "gearbox": "Getrag-235"
+  },
+  {
+   "name": "3-speed automatic",
+   "code": "ZF 3HP or BorgWarner BW65",
+   "gears": 3
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with coil springs"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms with coil springs"
+  },
+  {
+   "k": "Steering",
+   "v": "Worm and sector; power assisted from the 528 up"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums on 518 and 520, discs from the 525 up"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "175 or 195 wide on 14 inch wheels"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1972,
+   "model": "all",
+   "what": "The first 5 Series, starting BMW's numbered series names."
+  },
+  {
+   "year": 1972,
+   "model": "all",
+   "what": "BMW used computers for the first time to work out front and rear crumple zones."
+  },
+  {
+   "year": 1972,
+   "model": "all",
+   "what": "First BMW with the indicator stalk on the left of the wheel."
+  },
+  {
+   "year": 1980,
+   "model": "M535i",
+   "what": "The first M-badged 5 Series, forerunner of the M5."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1972",
+   "what": "Sales start with the 520 and 520i."
+  },
+  {
+   "when": "1973",
+   "what": "First six-cylinder model, the 525."
+  },
+  {
+   "when": "1974",
+   "what": "518 and 528."
+  },
+  {
+   "when": "1976-09",
+   "what": "Facelift."
+  },
+  {
+   "when": "1977",
+   "what": "528i and the small six in the 520."
+  },
+  {
+   "when": "1980",
+   "what": "M535i."
+  },
+  {
+   "when": "1981",
+   "what": "E28 takes over."
+  }
+ ],
+ "facelift": {
+  "when": "1976-09",
+  "changes": [
+   "Power bulge on the bonnet around the kidneys",
+   "Wider tail lights",
+   "Fuel filler moved from the rear to the side",
+   "Better dashboard ventilation",
+   "520 got a six-cylinder engine"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E12-rear",
+   "kind": "rear",
+   "caption": "E12 520i, rear three-quarter",
+   "author": "Farzadhosseini",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E12_520i%2C_rear_%28cropped%29.jpg"
+  },
+  {
+   "image": "photo/E12-inside",
+   "kind": "inside",
+   "caption": "E12 dashboard (520i)",
+   "author": "Farzadhosseini",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E12_Interior.jpg"
+  }
+ ],
+ "doubts": [
+  "Build count from German Wikipedia (722,435) is almost the same as the E28 figure; worth a second check.",
+  "Top speed and times are manual cars from auto-data; kW converted from metric hp."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E12",
+  "https://en.wikipedia.org/wiki/BMW_5_Series_(E12)",
+  "https://www.auto-data.net/en/bmw-5-series-model-944"
+ ]
+}

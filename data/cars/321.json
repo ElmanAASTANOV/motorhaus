@@ -1,0 +1,159 @@
+{
+ "slug": "321",
+ "position": 90,
+ "name": "321",
+ "series": "Classic",
+ "from": 1938,
+ "to": 1941,
+ "bodies": [
+  "Sedan",
+  "Convertible"
+ ],
+ "story": "The 321 was the updated 320: wider, with the front suspension of the 326 and doors hinged at the back. After the war Eisenach went on building it until 1950.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/321",
+  "caption": "BMW 321",
+  "author": "Schwer13",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_321.JPG"
+ },
+ "facts": [
+  {
+   "k": "Built",
+   "v": "3,697 before the war stopped production"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach"
+  },
+  {
+   "k": "Price",
+   "v": "4,800 Reichsmarks (saloon)"
+  }
+ ],
+ "size": {
+  "length_mm": "4500",
+  "width_mm": "1540",
+  "height_mm": "1500",
+  "wheelbase_mm": "2750",
+  "weight_kg": "1000"
+ },
+ "body_list": [
+  {
+   "name": "Two-door saloon",
+   "from": 1938,
+   "to": 1941
+  },
+  {
+   "name": "Cabriolet",
+   "from": 1938,
+   "to": 1941
+  }
+ ],
+ "special": [
+  {
+   "name": "321/2",
+   "years": "1945 to 1950",
+   "what": "Post-war Eisenach cars, mostly sent to the Soviet Union; not under Munich's control.",
+   "made": 8996
+  }
+ ],
+ "models": [
+  {
+   "name": "321",
+   "engine": "M78",
+   "family": "M78",
+   "kw": 33,
+   "from": 1938,
+   "to": 1941,
+   "fuel": "Petrol",
+   "vmax": 115
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, as in the 326",
+   "gears": 4,
+   "models": "321",
+   "years": "1938 to 1941"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones above, a leaf spring across the car below"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on two lengthwise leaf springs"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, hydraulic"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, hydraulic"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1938",
+   "what": "First 55 cars."
+  },
+  {
+   "when": "1939-01",
+   "what": "Replaces the 320."
+  },
+  {
+   "when": "1939",
+   "what": "Best year: 3,073 cars."
+  },
+  {
+   "when": "1941",
+   "what": "Production stops."
+  },
+  {
+   "when": "1945",
+   "what": "Eisenach, now under Soviet control, starts building it again."
+  },
+  {
+   "when": "1950",
+   "what": "Last cars."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/321-rear",
+   "kind": "rear",
+   "caption": "321 saloon from the rear",
+   "author": "Schwer13",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_321a.JPG"
+  },
+  {
+   "image": "photo/321-body",
+   "kind": "body",
+   "caption": "321 cabriolet",
+   "author": "Silar",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_321_03762.jpg"
+  }
+ ],
+ "doubts": [
+  "Pre-war count 3,697 (de) or 3,814 (en).",
+  "Width 1540 mm (en) or 1670 mm (de).",
+  "No true 'first' found.",
+  "Yearly figures: de table lists 1938 55, 1939 3,073, 1940 490, 1941 79.",
+  "Sliding roof by Golde offered."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_320",
+  "https://en.wikipedia.org/wiki/BMW_321"
+ ]
+}

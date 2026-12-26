@@ -1,0 +1,501 @@
+{
+ "key": "M43",
+ "code": "M43",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1991 to 2002",
+ "year": 1991,
+ "size": "1.6 to 1.9 L",
+ "story": "The two-valve four that replaced the M40. It swapped the timing belt for a chain and added roller rockers and a two-length intake. A 1.9 litre update served the early E46.",
+ "m": false,
+ "photo": {
+  "image": "engine/M43",
+  "caption": "M43 four in a 1996 316i Compact, engine bay",
+  "author": "Benjamin.nagel",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M43_Engine_316i_Compact_1996.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, one chain-driven camshaft, 2 valves per cylinder, roller rockers"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection, DISA two-length intake; also a petrol and natural gas version"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "9.7 to 1"
+  },
+  {
+   "k": "Built at",
+   "v": "Steyr"
+  }
+ ],
+ "known_for": [
+  "BMW sold it in cars that ran on petrol or natural gas, the 316g and 518g.",
+  "Chain needs no routine changes",
+  "Suited natural gas versions (316g, 518g)"
+ ],
+ "before": "M40",
+ "after": "N42",
+ "doubts": [
+  "The rod length comes from one parts seller, for the M43B19.",
+  "Coolant change interval: no BMW figure found.",
+  "Guide count, side and piston shape worked out.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The kind of honeycomb and the place of the probe are drawn the usual way.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M43",
+  "https://de.wikipedia.org/wiki/BMW_M43",
+  "https://www.athousakis.gr/en/mpiela/connecting-rod-m43b19-194e1-1432091-for-bmw.html",
+  "https://workshop-manuals.com/bmw/3_series_e36/316i_m43_sal/3_technical_data/12__engine_electrical_system_(m43)/12__ignition_wires_spark_plugs/1_td__ignition_harness_spark_plugs_e36/",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e46/316ci_m43tu_coupe/3_technical_data/17__cooling_system_(m43tu)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e46_m43tu/",
+  "https://workshop-manuals.com/bmw/3_series_e36/316g_m43_comp/3_technical_data/17__cooling_system_(m43)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e36_m40_m43/",
+  "https://workshop-manuals.com/bmw/5_series_e34/518g_m43_tour/3_technical_data/17__cooling_system_(m43)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e34_m43/",
+  "https://workshop-manuals.com/bmw/3_series_e36/316g_m43_comp/3_technical_data/11__engine_(m43)/53__thermostat_and_connections/1_td__thermostat_and_connections_m43_b_18/",
+  "https://workshop-manuals.com/bmw/3_series_e36/316i_m43tu_comp/3_technical_data/11__engine_(m43tu)/53__thermostat_and_connections/1_td__thermostat_and_connections_m43tu_b_19/",
+  "https://workshop-manuals.com/bmw/3_series_e46/316ci_m43tu_coupe/3_technical_data/17__cooling_system_(m43tu)/0__coolant_checking_cooling_system/3_td__radiator_and_mounting_parts_e46___m43tu/",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 85.0,
+   "stroke": 83.5,
+   "rod": 140.0,
+   "firing_order": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 2,
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "before",
+    "axis": [
+     0.25,
+     -0.96,
+     0.1
+    ],
+    "start": [
+     -2.3,
+     -78,
+     35
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 5500,
+  "red_line": null,
+  "built": "Built from the measures of the M43B19: bore 85 mm, stroke 83.5 mm, rod 140 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Cast iron",
+   "text": "Cast iron block taken over unchanged from the M40.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "85 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "474 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium",
+   "text": "Aluminium head with one camshaft and two valves per cylinder.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "8, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "9.7 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Lighter than on the M40.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "83.5 mm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Thin shell bearings carry the crankshaft and rods on an oil film.",
+   "shows": "crank"
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "A replacement rod maker gives these sizes for the M43B19.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "140 mm"
+    },
+    {
+     "k": "Big end bore",
+     "v": "48 mm"
+    },
+    {
+     "k": "Pin",
+     "v": "22 mm"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons for a two valve head.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "85 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "83.5 mm"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Rings seal each piston against its bore and scrape off oil.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One overhead camshaft",
+   "text": "One camshaft in the head, driven by chain.",
+   "shows": "cams"
+  },
+  {
+   "id": "followers",
+   "name": "Roller rockers",
+   "text": "Roller rockers cut friction in the valve gear.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing chain",
+   "text": "A single row chain runs from the crankshaft to the one camshaft. Plastic rails guide it and a hydraulic tensioner keeps it tight.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    },
+    {
+     "k": "Service",
+     "v": "no set change interval"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "intake",
+   "name": "Intake manifold",
+   "text": "Two-length intake (DISA).",
+   "shows": "valves"
+  },
+  {
+   "id": "ignition",
+   "name": "Ignition",
+   "text": "Coils without a distributor, which had given trouble on the M40.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection, DISA two-length intake; also a petrol and natural gas version"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "M43B16",
+   "kw": 75,
+   "nm": 150,
+   "compression": "9.7 to 1",
+   "cars": "316i E36",
+   "years": "1993 to 1999",
+   "differs": "84 by 72 mm."
+  },
+  {
+   "code": "M43B18",
+   "kw": 85,
+   "nm": 168,
+   "compression": "9.7 to 1",
+   "cars": "318i E36, 518i E34, Z3 1.8",
+   "years": "1993 to 1999",
+   "differs": "84 by 81 mm."
+  },
+  {
+   "code": "M43B19",
+   "kw": 77,
+   "nm": 165,
+   "compression": "9.7 to 1",
+   "cars": "316i E46, 316i Compact E36",
+   "years": "1998 to 2002",
+   "differs": "M43TU: bigger bore and longer stroke, 1895 cc."
+  },
+  {
+   "code": "M43B19",
+   "kw": 87,
+   "nm": 180,
+   "compression": "9.7 to 1",
+   "cars": "318i E46, Z3 1.9i",
+   "years": "1998 to 2001",
+   "differs": "M43TU in the higher output."
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "spec": "BMW Longlife-01 or Longlife-04"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "6.0 litres in the E46",
+   "note": "E36: 6.1 litres, 6.3 with air conditioning. 518i E34: 7.2 or 7.5 litres. Thermostat opens at 95 degrees C. The M43TU in the E46 has a map thermostat stamped 105 degrees C. Cap opens at 2 bar."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Petrol; some versions also natural gas"
+  }
+ ]
+}

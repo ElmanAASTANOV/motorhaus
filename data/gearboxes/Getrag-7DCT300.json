@@ -1,0 +1,85 @@
+{
+ "key": "Getrag-7DCT300",
+ "code": "Getrag 7DCT300",
+ "aka": [
+  "Magna 7DCT300"
+ ],
+ "match": [
+  "7DCT300"
+ ],
+ "maker": "Getrag (Magna)",
+ "kind": "Dual clutch",
+ "gears": 7,
+ "years": "from 2018",
+ "story": "A seven-speed wet dual-clutch box for front-drive layouts. BMW and Mini use it as Steptronic.",
+ "cars": [
+  {
+   "car": "F45",
+   "models": "From the facelift",
+   "years": "2018 to 2021"
+  },
+  {
+   "car": "F52"
+  },
+  {
+   "car": "F70",
+   "models": "All models",
+   "years": "2024 on"
+  },
+  {
+   "car": "F39"
+  },
+  {
+   "car": "F40"
+  },
+  {
+   "car": "F48"
+  },
+  {
+   "car": "U06"
+  },
+  {
+   "car": "U10"
+  },
+  {
+   "car": "U11"
+  },
+  {
+   "car": "F74"
+  },
+  {
+   "car": "F44"
+  }
+ ],
+ "doubts": [
+  "No ratios or weight found.",
+  "Pairing of later cars rests on the car data naming a 7-speed dual clutch.",
+  "No ratios, shaft count or which clutch has which gears found.",
+  "Figures seen through search summaries; another page says up to 320 (360) Nm."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Getrag",
+  "https://gearboxlist.com/getrag/7dct300/"
+ ],
+ "max_nm": 300,
+ "weight_kg": 71,
+ "how": [
+  "A seven-speed box with two wet clutches, set across the car.",
+  "Electric and hydraulic parts work the clutches only when needed."
+ ],
+ "model": {
+  "kind": "dct",
+  "ratios": {
+   "1": 4.78,
+   "2": 3.056,
+   "3": 2.153,
+   "4": 1.678,
+   "5": 1.39,
+   "6": 1.203,
+   "7": 1.0,
+   "R": 4.454
+  },
+  "max_nm": 300
+ },
+ "built": "We have not found the ratios or the plan of this gearbox, which sits across the car. The picture uses the ratios and plan of the M dual clutch. We have not found the ratios of this gearbox, so the picture uses the usual ones. Every gear turns at its true speed. The plan is simplified: each clutch has its own lower shaft here, so you can follow both halves."
+}

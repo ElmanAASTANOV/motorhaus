@@ -1,0 +1,298 @@
+{
+ "slug": "E3",
+ "position": 100,
+ "name": "E3 sedan (2500 to 3.3 Li)",
+ "codes": [
+  "E3"
+ ],
+ "series": "Classic",
+ "from": 1968,
+ "to": 1977,
+ "bodies": [
+  "Sedan",
+  "Long saloon"
+ ],
+ "story": "BMW's return to large saloons, with the new M30 straight six, a self-supporting body and disc brakes on all wheels. It drove more like a sports car than its rivals. The first 7 Series replaced it.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/E3",
+  "caption": "BMW 2800 (E3)",
+  "author": "Wikisympathisant",
+  "source": "https://commons.wikimedia.org/wiki/File:2800frnt-weiss_Villa-Erba-2022-05-23_resized.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Wilhelm Hofmeister"
+  },
+  {
+   "k": "Built",
+   "v": "About 190,000"
+  },
+  {
+   "k": "Price at launch",
+   "v": "15,485 DM (2500)"
+  },
+  {
+   "k": "Engines",
+   "v": "M30 straight six, 2.5 to 3.3 litres"
+  },
+  {
+   "k": "Replaced by",
+   "v": "7 Series (E23)"
+  }
+ ],
+ "size": {
+  "length_mm": "4700",
+  "width_mm": "1750",
+  "height_mm": "1450",
+  "wheelbase_mm": "2692",
+  "weight_kg": "1360 to 1520",
+  "boot_l": "600",
+  "tank_l": "75"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "code": "E3",
+   "from": 1968,
+   "to": 1977
+  },
+  {
+   "name": "Long wheelbase saloon (L)",
+   "code": "E3",
+   "from": 1974,
+   "to": 1977
+  }
+ ],
+ "models": [
+  {
+   "name": "2500",
+   "engine": "M30B25",
+   "family": "M30",
+   "kw": 110,
+   "from": 1968,
+   "to": 1977,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 11,
+   "vmax": 190
+  },
+  {
+   "name": "2800",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 125,
+   "from": 1968,
+   "to": 1974,
+   "fuel": "Petrol",
+   "nm": 233,
+   "t100": 10,
+   "vmax": 200
+  },
+  {
+   "name": "2.8 L",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 125,
+   "from": 1975,
+   "to": 1977,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "3.0 S",
+   "engine": "M30B30V",
+   "family": "M30",
+   "kw": 132,
+   "from": 1971,
+   "to": 1977,
+   "fuel": "Petrol",
+   "nm": 255,
+   "t100": 9,
+   "vmax": 205
+  },
+  {
+   "name": "3.0 L",
+   "engine": "M30B30V",
+   "family": "M30",
+   "kw": 132,
+   "from": 1975,
+   "to": 1977,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "3.0 Si",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 147,
+   "from": 1971,
+   "to": 1975,
+   "fuel": "Petrol",
+   "nm": 272,
+   "t100": 8.5,
+   "vmax": 210
+  },
+  {
+   "name": "3.3 L",
+   "engine": "M30B33V",
+   "family": "M30",
+   "kw": 140,
+   "from": 1974,
+   "to": 1975,
+   "fuel": "Petrol",
+   "nm": 289,
+   "t100": 9,
+   "vmax": 205
+  },
+  {
+   "name": "3.3 Li",
+   "engine": "M30B32LE",
+   "family": "M30",
+   "kw": 145,
+   "from": 1975,
+   "to": 1977,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 9,
+   "vmax": 205
+  },
+  {
+   "name": "Bavaria",
+   "engine": "M30B28",
+   "family": "M30",
+   "from": 1971,
+   "to": 1971,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "Bavaria",
+   "engine": "M30B30",
+   "family": "M30",
+   "from": 1972,
+   "to": 1974,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "code": "ZF",
+   "gears": 4,
+   "models": "2500 to 3.0 Si",
+   "years": "1968 to 1977"
+  },
+  {
+   "name": "3-speed automatic",
+   "gears": 3,
+   "models": "Option; standard on 3.3",
+   "years": "1968 to 1977"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with coil springs"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms with coil springs; Boge Nivomat self-levelling on some cars"
+  },
+  {
+   "k": "Steering",
+   "v": "Recirculating ball"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "175/70 HR 14 (2500), 195/70 HR 14 or VR 14 on the others"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1968,
+   "model": "2500 and 2800",
+   "what": "First cars with the M30 straight six, which was built until 1994."
+  },
+  {
+   "year": 1968,
+   "model": "E3",
+   "what": "Twin headlights, new for BMW."
+  },
+  {
+   "year": 1968,
+   "model": "E3",
+   "what": "A plastic (ABS) radiator grille, not yet usual at the time."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1968-08",
+   "what": "2500 and 2800 go into production."
+  },
+  {
+   "when": "1971-05",
+   "what": "3.0 S added."
+  },
+  {
+   "when": "1971-09",
+   "what": "Fuel-injected 3.0 Si; second series with small outside changes."
+  },
+  {
+   "when": "1974-03",
+   "what": "3.3 L in the longer body."
+  },
+  {
+   "when": "1975",
+   "what": "2.8 L replaces the 2800; 3.3 Li with L-Jetronic."
+  },
+  {
+   "when": "1977",
+   "what": "Replaced by the 7 Series."
+  }
+ ],
+ "facelift": {
+  "when": "1971",
+  "changes": [
+   "Matt black grille instead of chrome",
+   "New tail light layout",
+   "Grilles on the rear pillar removed",
+   "Extra trim strips and new wheels"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E3-rear",
+   "kind": "rear",
+   "caption": "BMW E3 saloon, 1971 to 1977 type, rear three-quarter",
+   "author": "Sven Storbeck",
+   "source": "https://commons.wikimedia.org/wiki/File:Bmw_2500_h_sst.jpg"
+  },
+  {
+   "image": "photo/E3-inside",
+   "kind": "inside",
+   "caption": "BMW 3.3 Li cockpit, 1976",
+   "author": "Charles from Port Chester, New York",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_3.3_Li_Automatic-1976_(52858944695mod).jpg"
+  }
+ ],
+ "doubts": [
+  "Length 4700 to 4800 mm and wheelbase 2692 to 2792 mm; short figures used.",
+  "Total about 190,000; the per-model table adds up to more."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_E3",
+  "https://de.wikipedia.org/wiki/BMW_E3"
+ ]
+}

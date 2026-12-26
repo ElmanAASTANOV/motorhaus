@@ -1,0 +1,243 @@
+{
+ "slug": "F26",
+ "position": 57,
+ "name": "X4",
+ "codes": [
+  "F26"
+ ],
+ "series": "X4",
+ "from": 2014,
+ "to": 2018,
+ "bodies": [
+  "SUV coupe"
+ ],
+ "story": "The first X4: an X3 with a lower, sloping roof, made as a smaller sibling to the X6. It had a short life because the X3 under it was already updated at launch.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/F26",
+  "caption": "2018 BMW X4 xDrive20d M Sport (F26)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_X4_xDrive20d_M_Sport_Automatic_2.0.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Spartanburg, USA"
+  }
+ ],
+ "size": {
+  "length_mm": "4671",
+  "width_mm": "1881",
+  "height_mm": "1624",
+  "wheelbase_mm": "2810",
+  "weight_kg": "1735 to 1860",
+  "cd": "0.33",
+  "boot_l": "500",
+  "tank_l": "67"
+ },
+ "body_list": [
+  {
+   "name": "SUV coupe",
+   "code": "F26",
+   "from": 2014,
+   "to": 2018
+  }
+ ],
+ "special": [
+  {
+   "name": "M40i",
+   "years": "2015 to 2018",
+   "what": "265 kW straight six, the top model."
+  }
+ ],
+ "models": [
+  {
+   "name": "xDrive20i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 8.1,
+   "vmax": 212
+  },
+  {
+   "name": "xDrive28i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 180,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 6.4,
+   "vmax": 232
+  },
+  {
+   "name": "xDrive35i",
+   "engine": "N55B30M0",
+   "family": "N55",
+   "kw": 225,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.5,
+   "vmax": 247
+  },
+  {
+   "name": "M40i",
+   "engine": "N55B30T0",
+   "family": "N55",
+   "kw": 265,
+   "from": 2015,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 465,
+   "t100": 4.9,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 8,
+   "vmax": 212
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "N57D30",
+   "family": "N57",
+   "kw": 190,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Diesel",
+   "nm": 560,
+   "t100": 5.8,
+   "vmax": 234
+  },
+  {
+   "name": "xDrive35d",
+   "engine": "N57D30",
+   "family": "N57",
+   "kw": 230,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Diesel",
+   "nm": 630,
+   "t100": 5.2,
+   "vmax": 247
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Some four-cylinder models",
+   "years": "2014 to 2018"
+  },
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "Option or standard, depending on model",
+   "years": "2014 to 2018"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion, electric assistance"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "225/60 R17 99V"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2014,
+   "model": "all",
+   "what": "First BMW X4."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2013-04",
+   "what": "Concept X4 shown in Shanghai."
+  },
+  {
+   "when": "2014-04",
+   "what": "Production car shown in New York."
+  },
+  {
+   "when": "2014",
+   "what": "Sales start."
+  },
+  {
+   "when": "2015-12",
+   "what": "M40i added."
+  },
+  {
+   "when": "2018",
+   "what": "Replaced by the G02."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/F26-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a BMW X4 xDrive28i M Sport (F26)",
+   "author": "TTTNIS",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X4_xDrive28i_M_Sport_interior.jpg"
+  },
+  {
+   "image": "photo/F26-rear",
+   "kind": "rear",
+   "caption": "BMW X4 xDrive28i M Sport (F26), rear three-quarter",
+   "author": "Tokumeigakarinoaoshima",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X4_xDrive28i_M_Sport_%28F26%29_rear.JPG"
+  }
+ ],
+ "doubts": [
+  "English Wikipedia says sales from February 2016, which looks wrong; 2014 used.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_F26",
+  "https://en.wikipedia.org/wiki/BMW_X4",
+  "https://www.auto-data.net/en/bmw-x4-f26-20i-184hp-xdrive-steptronic-19901",
+  "https://www.auto-data.net/en/bmw-x4-f26-28i-245hp-xdrive-steptronic-19941",
+  "https://www.auto-data.net/en/bmw-x4-f26-35i-306hp-xdrive-steptronic-19931",
+  "https://www.auto-data.net/en/bmw-x4-f26-m40i-360hp-xdrive-steptronic-22739"
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "slug": "501",
+ "position": 92,
+ "name": "501 / 502",
+ "series": "Classic",
+ "from": 1952,
+ "to": 1963,
+ "bodies": [
+  "Sedan",
+  "Convertible",
+  "Coupé"
+ ],
+ "story": "BMW's first car built in Munich after the war, a large curved saloon known as the Baroque Angel. It began with a small six and gained an all-aluminium V8 in the 502. It was too costly to earn money.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/501",
+  "caption": "BMW 502 V8",
+  "author": "No machine-readable author provided. Kici assumed (based on ",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_502_V8_%2803%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Peter Szymanowski"
+  },
+  {
+   "k": "Built",
+   "v": "Just over 23,000 of the 501 and 502 family"
+  },
+  {
+   "k": "Coupés and cabriolets",
+   "v": "About 280, by Baur and Autenrieth"
+  },
+  {
+   "k": "Nickname",
+   "v": "Barockengel (Baroque Angel)"
+  },
+  {
+   "k": "Price",
+   "v": "11,500 DM (501) to about 22,000 DM"
+  }
+ ],
+ "size": {
+  "length_mm": "4730",
+  "width_mm": "1780",
+  "height_mm": "1530",
+  "wheelbase_mm": "2835",
+  "weight_kg": "1340 to 1490"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "from": 1952,
+   "to": 1964
+  },
+  {
+   "name": "Coupés and cabriolets (Baur, Autenrieth)",
+   "made": 280
+  }
+ ],
+ "models": [
+  {
+   "name": "501",
+   "engine": "M337/1",
+   "family": "M337",
+   "kw": 48,
+   "from": 1952,
+   "to": 1954,
+   "fuel": "Petrol",
+   "nm": 130,
+   "vmax": 135
+  },
+  {
+   "name": "501 A",
+   "engine": "M337/2",
+   "family": "M337",
+   "from": 1954,
+   "to": 1958,
+   "fuel": "Petrol",
+   "nm": 130,
+   "vmax": 135
+  },
+  {
+   "name": "501 B",
+   "engine": "M337/2",
+   "family": "M337",
+   "from": 1954,
+   "to": 1958,
+   "fuel": "Petrol",
+   "nm": 130,
+   "vmax": 135
+  },
+  {
+   "name": "501/3",
+   "engine": "M337/3",
+   "family": "M337",
+   "from": 1955,
+   "to": 1958,
+   "fuel": "Petrol",
+   "nm": 130,
+   "vmax": 135
+  },
+  {
+   "name": "501 V8",
+   "engine": "M502/1",
+   "family": "M50",
+   "from": 1955,
+   "to": 1961,
+   "fuel": "Petrol",
+   "nm": 130,
+   "vmax": 135
+  },
+  {
+   "name": "2600",
+   "engine": "M502/1",
+   "family": "M50",
+   "from": 1955,
+   "to": 1961,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "502 2.6",
+   "engine": "M502/1",
+   "family": "M50",
+   "kw": 74,
+   "from": 1954,
+   "to": 1961,
+   "fuel": "Petrol",
+   "nm": 180,
+   "vmax": 160
+  },
+  {
+   "name": "2.6 Luxus",
+   "engine": "M502/1",
+   "family": "M50",
+   "kw": 74,
+   "from": 1954,
+   "to": 1961,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "2600 L",
+   "engine": "M502/110",
+   "family": "M50",
+   "kw": 81,
+   "from": 1961,
+   "to": 1963,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "502 3.2",
+   "engine": "M506/1",
+   "family": "M50",
+   "kw": 88,
+   "from": 1955,
+   "to": 1961,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "3.2 Super",
+   "engine": "M503/1",
+   "family": "M50",
+   "kw": 103,
+   "from": 1957,
+   "to": 1961,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "3200 L",
+   "engine": "M506/140",
+   "family": "M50",
+   "kw": 103,
+   "from": 1961,
+   "to": 1963,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "3200 S",
+   "engine": "M503/160",
+   "family": "M50",
+   "kw": 118,
+   "from": 1961,
+   "to": 1963,
+   "fuel": "Petrol",
+   "nm": 240,
+   "vmax": 190
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, fully synchronised, column shift",
+   "gears": 4,
+   "models": "501, 502, 3200",
+   "years": "1952 to 1963"
+  },
+  {
+   "name": "4-speed manual, floor shift",
+   "gears": 4,
+   "models": "Late cars",
+   "years": "from 1963"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Frame",
+   "v": "Box-section frame welded to a steel body"
+  },
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones, lengthwise torsion bars, telescopic dampers"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Live axle on torsion bars, with a triangular upper link"
+  },
+  {
+   "k": "Steering",
+   "v": "Bevel pinion and sector"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums; discs standard on the 502 from 1961"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "6.40-15 (six), 6.50 or 6.70-15 (V8)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1952,
+   "model": "501",
+   "what": "The first BMW passenger car built in Munich; earlier ones came from Eisenach."
+  },
+  {
+   "year": 1954,
+   "model": "502",
+   "what": "BMW's first V8, and the first eight-cylinder car from Germany after the war."
+  },
+  {
+   "year": 1954,
+   "model": "502",
+   "what": "For a time the only series-built light-alloy V8 in Europe."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1951-04",
+   "what": "BMW announces the 501."
+  },
+  {
+   "when": "1952-11",
+   "what": "First cars reach dealers."
+  },
+  {
+   "when": "1954",
+   "what": "502 with a 2.6-litre V8."
+  },
+  {
+   "when": "1955",
+   "what": "3.2-litre V8 added."
+  },
+  {
+   "when": "1961",
+   "what": "3200 S with 160 PS; front disc brakes standard."
+  },
+  {
+   "when": "1963-02",
+   "what": "Floor gear lever."
+  },
+  {
+   "when": "1964",
+   "what": "Last cars for public authorities."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/501-rear",
+   "kind": "rear",
+   "caption": "BMW 502 Coupé, rear three-quarter",
+   "author": "Norbert Schnitzler",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_502_Coup%C3%A9_hr.jpg"
+  },
+  {
+   "image": "photo/501-inside",
+   "kind": "inside",
+   "caption": "BMW 502 Baur Cabriolet cockpit",
+   "author": "Lothar Spurzem",
+   "source": "https://commons.wikimedia.org/wiki/File:2007-07-22_BMW_502_-_Baur-Cabriolet_Cockpit.jpg"
+  },
+  {
+   "image": "photo/501-engine",
+   "kind": "engine",
+   "caption": "V8 of a 1957 BMW 502",
+   "author": "Lothar Spurzem",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_502,_Bj._1957,_Motorraum.JPG"
+  },
+  {
+   "image": "photo/501-body",
+   "kind": "body",
+   "caption": "BMW 502 Baur Cabriolet",
+   "author": "Lothar Spurzem / Spurzem",
+   "source": "https://commons.wikimedia.org/wiki/File:2007-07-22_BMW_502_-_Baur-Cabriolet_in_Montabaur_(01a_klein_r).jpg"
+  }
+ ],
+ "doubts": [
+  "End of production: 1963 or 1964, depending on the version.",
+  "Torque converted from the German table's kpm values."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_501",
+  "https://de.wikipedia.org/wiki/BMW_501/502"
+ ]
+}

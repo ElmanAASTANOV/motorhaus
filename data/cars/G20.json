@@ -1,0 +1,428 @@
+{
+ "slug": "G20",
+ "position": 6,
+ "name": "3 Series",
+ "codes": [
+  "G20",
+  "G21",
+  "G28",
+  "G80",
+  "G81"
+ ],
+ "series": "3 Series",
+ "from": 2018,
+ "bodies": [
+  "Sedan",
+  "Touring",
+  "Long sedan"
+ ],
+ "story": "The seventh 3 Series, shown in Paris in 2018. It grew, lost up to 55 kg compared with the F30 and moved to BMW's CLAR platform.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/G20",
+  "caption": "2019 BMW 318d SE (G20)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_318d_SE_Automatic_2.0_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designers",
+   "v": "Alexey Kezha, Marc Michael Markefka"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich, San Luis Potosí, Shenyang and others"
+  },
+  {
+   "k": "Platform",
+   "v": "CLAR"
+  },
+  {
+   "k": "Weight distribution",
+   "v": "50:50 on four-cylinder models"
+  },
+  {
+   "k": "Before it",
+   "v": "3 Series F30"
+  }
+ ],
+ "size": {
+  "length_mm": "4709",
+  "width_mm": "1827",
+  "height_mm": "1442",
+  "wheelbase_mm": "2851",
+  "weight_kg": "1450 to 2025",
+  "cd": "0.23 to 0.26",
+  "boot_l": "480",
+  "tank_l": "59 (40 plug-in hybrid)"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "code": "G20",
+   "from": 2018,
+   "to": 2026
+  },
+  {
+   "name": "Touring",
+   "code": "G21",
+   "from": 2019
+  },
+  {
+   "name": "Long sedan",
+   "code": "G28",
+   "from": 2019
+  }
+ ],
+ "special": [
+  {
+   "name": "M3",
+   "years": "2021 on",
+   "what": "S58 straight-six, large kidney grille from the 4 Series."
+  },
+  {
+   "name": "M3 CS",
+   "years": "2023 to 2024",
+   "what": "Limited-time, 405 kW sedan; a CS Touring followed in 2025."
+  },
+  {
+   "name": "330is",
+   "years": "2020",
+   "what": "South Africa only, a nod to the E30 325is.",
+   "made": 230
+  },
+  {
+   "name": "330i Iconic Edition",
+   "years": "2021",
+   "what": "Australia only.",
+   "made": 200
+  }
+ ],
+ "models": [
+  {
+   "name": "318i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 115,
+   "from": 2020,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 8.4,
+   "vmax": 223
+  },
+  {
+   "name": "320Li",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 115,
+   "from": 2020,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "320i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 135,
+   "from": 2019,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 7.1,
+   "vmax": 235
+  },
+  {
+   "name": "325Li",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 135,
+   "from": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "320i 1.6",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 125,
+   "from": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "330i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 190,
+   "from": 2019,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.8,
+   "vmax": 250
+  },
+  {
+   "name": "330Li",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 190,
+   "from": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M340i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 285,
+   "from": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M3",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 353,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 550,
+   "t100": 4.2,
+   "vmax": 250
+  },
+  {
+   "name": "M3 Competition",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 375,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.9,
+   "vmax": 250
+  },
+  {
+   "name": "M3 Competition xDrive",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 375,
+   "from": 2021,
+   "to": 2025,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.5,
+   "vmax": 250
+  },
+  {
+   "name": "M3 Competition xDrive",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 390,
+   "from": 2025,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M3 CS",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 405,
+   "from": 2023,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.4,
+   "vmax": 302
+  },
+  {
+   "name": "320e",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 150,
+   "from": 2021,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "330e",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 215,
+   "from": 2019,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "316d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 90,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "318d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2019,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "320d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2019,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "320Ld",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2019,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "330d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 195,
+   "from": 2019,
+   "to": 2020,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "330d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 210,
+   "from": 2020,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "M340d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 250,
+   "from": 2020,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "i3 eDrive35L",
+   "from": 2022,
+   "to": 2026,
+   "fuel": "Electric"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Early four-cylinder diesels, M3",
+   "years": "2019 to 2022 (M3 longer)"
+  },
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "Most models; all except M3 from 2022",
+   "years": "2019 on",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with separate lower links"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Dampers",
+   "v": "Travel-dependent dampers"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2021,
+   "model": "M3",
+   "what": "First M3 that could be had with all-wheel drive."
+  },
+  {
+   "year": 2022,
+   "model": "M3 Touring",
+   "what": "First M3 Touring that BMW put on sale."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2018-10",
+   "what": "Shown at the Paris Motor Show."
+  },
+  {
+   "when": "2019-03",
+   "what": "Sedan goes on sale."
+  },
+  {
+   "when": "2019-09",
+   "what": "Touring goes on sale."
+  },
+  {
+   "when": "2020-09",
+   "what": "M3 sedan (G80) shown."
+  },
+  {
+   "when": "2022-05",
+   "what": "Facelift shown; on sale in July."
+  },
+  {
+   "when": "2024-07",
+   "what": "Second update with a new cockpit and steering wheels."
+  },
+  {
+   "when": "2025-01",
+   "what": "M3 CS Touring shown."
+  }
+ ],
+ "facelift": {
+  "when": "2022-05",
+  "changes": [
+   "New headlights",
+   "Curved Display with OS 8 replaces the analogue dials",
+   "Smaller gear selector",
+   "More standard equipment, including three-zone climate control",
+   "Automatic only, except the M3"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G20-rear",
+   "kind": "rear",
+   "caption": "2019 BMW 330i M Sport sedan (G20), rear",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_330i_M_Sport_2.0_Rear.jpg"
+  },
+  {
+   "image": "photo/G20-inside",
+   "kind": "inside",
+   "caption": "2023 BMW 318i dashboard, after the facelift",
+   "author": "Michał Derela",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_BMW_318i_dashboard.jpg"
+  },
+  {
+   "image": "photo/G20-body",
+   "kind": "body",
+   "caption": "BMW 3 Series Touring (G21), rear",
+   "author": "Jason Lawrence",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_3-Series_%28G21%2C_rear%29.jpg"
+  }
+ ],
+ "doubts": [
+  "English Wikipedia says production ran to 2026; the German page shows no end year.",
+  "Torque and times for diesels not filled in.",
+  "Manual gearbox years differ by market."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_3_Series_(G20)",
+  "https://de.wikipedia.org/wiki/BMW_G20"
+ ]
+}

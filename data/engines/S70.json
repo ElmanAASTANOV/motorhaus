@@ -1,0 +1,706 @@
+{
+ "key": "S70",
+ "code": "S70",
+ "layout": "V12",
+ "kind": "V12",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1992 to 2000",
+ "year": 1992,
+ "size": "5.6 to 6.1 L",
+ "story": "The big V12 name of BMW M. The S70B56 was an enlarged M70 for the E31 850CSi. The S70/2 was a largely new four-valve engine for the McLaren F1, and the S70/3 raced at Le Mans.",
+ "m": true,
+ "photo": {
+  "image": "engine/S70",
+  "caption": "S70B56 V12 in an 850CSi E31, Techno-Classica Essen",
+  "author": "Matti Blume",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW,_TC_24,_Essen_(TCE42968).jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, 60 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium. S70B56: 2 valves per cylinder. S70/2 and S70/3: 4 valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "S70/2: VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "S70/2: single throttles, dry sump"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "S70B56 9.8 to 1, S70/2 11.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "S70B56 6,400 rpm, S70/2 7,500 rpm, S70/3 8,000 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "S70/2: 265 kg with ancillaries and full exhaust"
+  }
+ ],
+ "known_for": [
+  "1,510 S70B56 engines were built, the lowest number for a BMW car engine.",
+  "McLaren lined the F1 engine bay with about 16 g of gold foil as a heat shield.",
+  "The McLaren S70/2 has no knock sensor.",
+  "1,510 S70B56 engines were made, the lowest number for a BMW car engine",
+  "The McLaren F1 engine"
+ ],
+ "firsts": [
+  {
+   "year": 1995,
+   "what": "McLaren F1 GTR with the S70/2 won the 24 Hours of Le Mans"
+  },
+  {
+   "year": 1999,
+   "what": "BMW V12 LMR with this V12 won the 24 Hours of Le Mans"
+  }
+ ],
+ "doubts": [
+  "Connecting rod length not found for S70B56 or S70/2: the 3D engine needs a stand-in.",
+  "Single-row chain is taken from the M70 it derives from.",
+  "Bore spacing 91 mm is the M70 figure (enthusiast source).",
+  "Faults listed are those reported for the BMW road V12s, not S70B56 alone.",
+  "S70/2 power and torque speeds differ between sources.",
+  "S70/2 rpm and torque differ: German table 461 kW at 7,500 and 651 Nm at 5,600; English 461 kW at 7,400 and 651 Nm at 6,700.",
+  "Both S70/3 rpm figures vary between sources (6,500 to 8,000 depending on tune).",
+  "Coolant change interval: no BMW figure found.",
+  "Taken from the M70 paper; S70B56 shares its layout.",
+  "Guide count worked out.",
+  "Taken from the M70 paper; the S70B56 shares its layout. The McLaren S70/2 is a different engine with two cams per head.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: Four downpipes are drawn as on the M70; the catalysts sit behind the end of the drawn pipes.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M70",
+  "https://de.wikipedia.org/wiki/BMW_M70",
+  "https://workshop-manuals.com/bmw/8_series_e31/850csi_s70_coupe/fullindex/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "http://www.unixnerd.demon.co.uk/m70.html",
+  "https://en.wikipedia.org/wiki/McLaren_F1",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/8_series_e31/850csi_s70_coupe/3_technical_data/17__cooling_system_(s70)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e31_s70/",
+  "https://workshop-manuals.com/bmw/8_series_e31/850csi_s70_coupe/3_technical_data/11__engine_(s70)/53__thermostat_and_connections/1_td__thermostat_and_connections_s70_b_56/",
+  "https://workshop-manuals.com/bmw/8_series_e31/850csi_s70_coupe/3_technical_data/17__cooling_system_(s70)/0__coolant_checking_cooling_system/3_td__radiator_and_mounting_parts_e31_s70/",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 12,
+   "bank_angle": 60,
+   "bore": 86.0,
+   "stroke": 80.0,
+   "bore_spacing": 91.0,
+   "main_journal": 75,
+   "rod_journal": 45,
+   "firing_order": [
+    1,
+    7,
+    5,
+    11,
+    3,
+    9,
+    6,
+    12,
+    2,
+    8,
+    4,
+    10
+   ],
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "intake_valve": 42.0,
+   "exhaust_valve": 36.0,
+   "timing_drive": "single chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "vee-one",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 2,
+    "skirt": "slipper",
+    "coated": false,
+    "coat": "iron",
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      7,
+      8,
+      9
+     ],
+     [
+      10,
+      11,
+      12
+     ]
+    ],
+    "bolts": 2,
+    "axis": [
+     0.62,
+     -0.724,
+     -0.18
+    ],
+    "start": [
+     34,
+     -105,
+     -40
+    ],
+    "out_front": 22
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "tension": "hydraulic",
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "ac",
+        -236,
+        14,
+        56
+       ],
+       [
+        "water",
+        0,
+        168,
+        58
+       ],
+       [
+        "tens",
+        82,
+        84,
+        32
+       ]
+      ]
+     },
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "tens",
+        126,
+        2,
+        32
+       ],
+       [
+        "alt",
+        262,
+        44,
+        32
+       ],
+       [
+        "steer",
+        176,
+        -124,
+        52
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   7,
+   5,
+   11,
+   3,
+   9,
+   6,
+   12,
+   2,
+   8,
+   4,
+   10
+  ],
+  "order_known": true,
+  "top_rpm": 6400,
+  "red_line": 6400,
+  "built": "Built from the measures of the S70B56: bore 86 mm, stroke 80 mm. Not known, so worked out: rod length. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Aluminium alloy",
+   "text": "A 60 degree aluminium V12, an enlarged M70.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "86 mm"
+    },
+    {
+     "k": "Bore spacing",
+     "v": "91 mm"
+    },
+    {
+     "k": "Cylinders",
+     "v": "12"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "60 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "465 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium",
+   "text": "Two valves per cylinder, one camshaft per head.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Intake valve seat",
+     "v": "41.5 mm"
+    },
+    {
+     "k": "Valves",
+     "v": "24, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "9.8 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Seven main bearings; a longer stroke than the M70.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "80 mm"
+    },
+    {
+     "k": "Main journals",
+     "v": "75 mm"
+    },
+    {
+     "k": "Rod journals",
+     "v": "45 mm"
+    },
+    {
+     "k": "End float",
+     "v": "0.085 to 0.174 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,400 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Colour-coded shells.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Rod bearing play",
+     "v": "0.016 to 0.058 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Two rods share each crank pin.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Big end bore",
+     "v": "48 mm"
+    },
+    {
+     "k": "Pin",
+     "v": "22 mm"
+    },
+    {
+     "k": "Weight spread",
+     "v": "within 4 g"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "material": "Aluminium",
+   "text": "Light aluminium pistons with an iron coat. They differ between the banks because the pin sits off centre.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "85.987 mm"
+    },
+    {
+     "k": "Compression",
+     "v": "9.8 to 1"
+    },
+    {
+     "k": "Travel",
+     "v": "80 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "17.1 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "bowl towards the spark plug"
+    },
+    {
+     "k": "Coat",
+     "v": "iron"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Two compression rings and a sprung oil ring.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "One overhead camshaft per bank",
+   "text": "One chain-driven camshaft in each head.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "S70/2: VANOS"
+    }
+   ]
+  },
+  {
+   "id": "valves",
+   "name": "Valves",
+   "text": "Sodium-filled exhaust valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Intake",
+     "v": "42 mm"
+    },
+    {
+     "k": "Exhaust",
+     "v": "36 mm"
+    },
+    {
+     "k": "Stem",
+     "v": "7 mm"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "One single row chain runs from the crankshaft round the one cam in each head. Plastic guide tubes and tensioning rails hold it, and a hydraulic tensioner keeps it tight.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row, one for both banks"
+    },
+    {
+     "k": "Cams",
+     "v": "one in each head"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the air conditioning and water pump, the second the alternator and steering pump. A roller on an arm presses on each belt; a spring with an oil damper pushes the arm.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Ignition",
+   "text": "Two distributors, one for each bank.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Plug",
+     "v": "Bosch F8 LCR2, from 9/98 NGK BKR 6 EQUP"
+    },
+    {
+     "k": "Fuel feed",
+     "v": "S70/2: single throttles, dry sump"
+    }
+   ]
+  },
+  {
+   "id": "oilpump",
+   "name": "Oil pump",
+   "text": "Pressure-regulated pump.",
+   "shows": "oil",
+   "facts": [
+    {
+     "k": "Regulated pressure",
+     "v": "4.3 bar"
+    },
+    {
+     "k": "Idle minimum",
+     "v": "0.5 bar"
+    }
+   ]
+  },
+  {
+   "id": "thermostat",
+   "name": "Thermostat",
+   "text": "Wax thermostat.",
+   "shows": "water",
+   "facts": [
+    {
+     "k": "Opens at",
+     "v": "85 C"
+    }
+   ]
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computers",
+   "text": "Bosch Motronic, one for each bank, with a separate throttle control unit."
+  }
+ ],
+ "versions": [
+  {
+   "code": "S70B56",
+   "kw": 280,
+   "nm": 550,
+   "compression": "9.8 to 1",
+   "redline": 6400,
+   "cars": "850CSi E31",
+   "years": "1992 to 1996",
+   "differs": "Base version of this page: M70 enlarged, two valves per cylinder"
+  },
+  {
+   "code": "S70/2",
+   "kw": 461,
+   "nm": 651,
+   "compression": "11.0 to 1",
+   "redline": 7500,
+   "cars": "McLaren F1, F1 LM, F1 GTR",
+   "years": "1993 to 1998",
+   "differs": "Largely a new engine: 86 x 87 mm, 6064 cc, four valves per cylinder, VANOS, twelve throttles, dry sump, Nikasil bores, forged pistons, coil on each cylinder, magnesium cam carriers, covers and sumps, about 266 kg"
+  },
+  {
+   "code": "S70/3",
+   "kw": 467,
+   "nm": 670,
+   "redline": 8000,
+   "cars": "BMW V12 LM and V12 LMR race cars",
+   "years": "1998 to 2000",
+   "differs": "Racing S70/2: 86 x 85.9 mm, 5990 cc, air restrictors required by the rules"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "7.5 litres at an oil change with filter"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "13.0 litres in the 850CSi E31",
+   "note": "Thermostat starts to open at 85 degrees C. Cap opens at 2 bar."
+  }
+ ],
+ "service": [
+  {
+   "what": "Valve clearance",
+   "every": "never",
+   "note": "Hydraulic lifters"
+  },
+  {
+   "what": "Spark plug gap",
+   "note": "0.7 mm on standard plugs"
+  }
+ ],
+ "torques": [
+  {
+   "what": "Cylinder head bolts (new)",
+   "nm": "30 Nm, then 60 degrees, then 60 degrees"
+  },
+  {
+   "what": "Connecting rod bolts",
+   "nm": "5 Nm, then 20 Nm, then 70 degrees"
+  },
+  {
+   "what": "Vibration damper hub to crankshaft (new bolt)",
+   "nm": "100 Nm, then 60 and 60 degrees"
+  },
+  {
+   "what": "Flywheel to crankshaft (new bolts)",
+   "nm": "120 Nm"
+  },
+  {
+   "what": "Main bearing side screws (new)",
+   "nm": "20 Nm, then 45 degrees"
+  },
+  {
+   "what": "Oil drain plug",
+   "nm": "M12: 25 Nm, M18: 35 Nm, M22: 60 Nm"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Distributor caps and rotor arms wear",
+   "sign": "Down on power, high fuel use",
+   "fix": "Replace; check at about 130,000 km"
+  },
+  {
+   "what": "Intake rubber couplers perish",
+   "sign": "Air leak, rough running",
+   "fix": "Replace the couplers between manifolds and heads"
+  },
+  {
+   "what": "Throttle control (EML) faults",
+   "sign": "EML warning",
+   "fix": "Clean or replace the throttle motors"
+  },
+  {
+   "what": "Loose oil spray bar bolts",
+   "sign": "Top end oiling problems",
+   "fix": "Refit and secure the banjo bolts"
+  }
+ ]
+}

@@ -1,0 +1,457 @@
+{
+ "key": "N45",
+ "code": "N45",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2003 to 2011",
+ "year": 2003,
+ "size": "1.6 to 2.0 L",
+ "story": "The plain version of the N46 without Valvetronic, mostly 1.6 litres, for the 116i and for tax-bound markets. A special 2.0 in the E90 320si was built to qualify for world touring car racing.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium; 320si has a bedplate block and aluminium liners"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts, 4 valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS, no Valvetronic"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "1.6: 10.5 to 1; 320si: 11.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "1.6: 6,500 rpm; 320si: 7,300 rpm"
+  },
+  {
+   "k": "Built at",
+   "v": "320si engine built largely by hand at Hams Hall"
+  }
+ ],
+ "known_for": [
+  "320si engine has a carbon fibre valve cover; 2,600 cars",
+  "No balance shafts"
+ ],
+ "before": "N40",
+ "after": "N43",
+ "doubts": [
+  "Firing order not listed for this engine by name in the sources read.",
+  "N45B20S: 85 x 88, compression 11.0.",
+  "320si power: German table 127 kW, its usage list 126 kW.",
+  "Thermostat temperature not found.",
+  "Coolant amount in the E46 not confirmed for the N45.",
+  "Coolant change interval: no BMW figure found.",
+  "Worked out from the N42 family; not read.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst right behind the manifold is drawn the usual way.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N45",
+  "https://de.wikipedia.org/wiki/BMW_N45",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/1_series_e87/116i_n45_5-door/3_technical_data/17__cooling_system_(n45)/00__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e81_e87___n45_n45t/",
+  "https://workshop-manuals.com/bmw/3_series_e90/316i_n45_sal/3_technical_data/17__cooling_system_(n45)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e90___n45_n45t/",
+  "https://workshop-manuals.com/bmw/1_series_e87/116i_n45_5-door/3_technical_data/17__cooling_system_(n45)/00__coolant_checking_cooling_system/2_td__radiator_and_mounting_parts_n42_n40_n46_n45_n43/",
+  "https://workshop-manuals.com/bmw/1_series_e87/116i_n45_5-door/3_technical_data/11__engine_(n45)/40__oil_supply/1_td__oil_supply_n40/",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 72.0,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "near",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "both",
+    "axis": [
+     0.42,
+     -0.52,
+     0.2
+    ],
+    "start": [
+     34,
+     -132,
+     46
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the N45B16: bore 84 mm, stroke 72 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium; 320si has a bedplate block and aluminium liners",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "399 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two camshafts, 4 valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "72 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 16 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "72 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "15.6 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Double VANOS, no Valvetronic"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and an upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "N45B16",
+   "cc": 1596,
+   "bore": 84.0,
+   "stroke": 72.0,
+   "kw": 85,
+   "rpm": 6000,
+   "nm": 150,
+   "cars": "116i E87, 316i E90, 316ci and 316ti E46",
+   "years": "2003 to 2011"
+  },
+  {
+   "code": "N45B20S",
+   "cc": 1997,
+   "bore": 85.0,
+   "stroke": 88.0,
+   "kw": 127,
+   "rpm": 7000,
+   "nm": 200,
+   "cars": "320si E90",
+   "years": "2006"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "4.25 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "7.0 to 7.6 litres in the 116i E87",
+   "note": "E90: 7.2 (manual) to 8.0 (automatic). Cap opens at 2 bar."
+  }
+ ]
+}

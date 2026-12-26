@@ -1,0 +1,678 @@
+{
+ "key": "M57",
+ "code": "M57",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Diesel",
+ "years": "1998 to 2013",
+ "year": 1998,
+ "size": "2.5 to 3.0 L",
+ "story": "A straight-six diesel with common rail injection, built at Steyr in Austria as successor to the M51. It was revised twice and powered most larger BMW diesels for over ten years.",
+ "m": false,
+ "photo": {
+  "image": "engine/M57",
+  "caption": "M57D30TU diesel in an E60 5 Series",
+  "author": "Dandle",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M57D30TU.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron; aluminium from the second revision"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Two chain-driven overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Bosch common rail, 1350 or 1600 bar"
+  },
+  {
+   "k": "Turbo",
+   "v": "One turbo with intercooler; two in stages on the strongest versions"
+  },
+  {
+   "k": "Compression",
+   "v": "16.5:1 to 18:1"
+  },
+  {
+   "k": "Red line",
+   "v": "4750 rpm"
+  },
+  {
+   "k": "Built at",
+   "v": "Steyr, Austria"
+  }
+ ],
+ "known_for": [
+  "The M57 was built at Steyr in Austria.",
+  "The first M57 3.0 and the later 3.0 differ by 2 mm of stroke: 88 and 90 mm.",
+  "Before the revisions, the metal swirl flaps in the intake could break off and damage the engine; later ones are plastic"
+ ],
+ "before": "M51",
+ "after": "N57",
+ "doubts": [
+  "German table gives 84 by 88 for 2926 cc.",
+  "Firing order for the diesel comes from a parts seller guide, not from BMW training papers.",
+  "Oil amount from a third-party list.",
+  "End year: English page says 2013, German infobox 2010",
+  "The German table shows bore and stroke 84 x 88 for the 2926 cc engine",
+  "Coolant change interval: no BMW figure found.",
+  "Read from the BMW paper for the first M57. Later M57TU2 and M47TU2 chain only the intake cam and gear the exhaust cam to it.",
+  "Pocket count worked out.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M57",
+  "https://de.wikipedia.org/wiki/BMW_M57",
+  "https://workshop-manuals.com/bmw/5_series_e39/525d_m57_tour/3_technical_data/11__engine_(m57)/23__vibration_damper/2_td__connecting_rods_and_bearings_m57_d30/",
+  "https://europremiumparts.com/blogs/bmw-buying-guides/bmw-m57-engine-guide-reliability-common-problems-tuning-potential",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e46/330d_m57_sal/3_technical_data/17__cooling_system_(m57)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e46_m57/",
+  "https://workshop-manuals.com/bmw/5_series_e39/525d_m57_sal/3_technical_data/17__cooling_system_(m57)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e39_m57/",
+  "https://workshop-manuals.com/bmw/7_series_e38/730d_m57_sal/3_technical_data/17__cooling_system_(m57)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e38___m51/",
+  "https://workshop-manuals.com/bmw/x_series_e53/x5_3.0d_m57tu_offrd/3_technical_data/17__cooling_system_(m57tu)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e53___m57tu/",
+  "https://workshop-manuals.com/bmw/3_series_e90/325d_m57t2_sal/3_technical_data/17__cooling_system_(m57t2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e90_e91_e92_e93___m57t2/",
+  "https://workshop-manuals.com/bmw/5_series_e60/525d_m57t2_sal/3_technical_data/17__cooling_system_(m57t2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e60_e61_e63_e64___m57t2/",
+  "https://workshop-manuals.com/bmw/x_series_e83/x3_3.0sd_m57t2_offrd/3_technical_data/17__cooling_system_(m57t2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e83___m57t2/",
+  "https://workshop-manuals.com/bmw/x_series_e70/x5_3.0d_m57t2_offrd/3_technical_data/17__cooling_system_(m57t2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e70___m57t2/",
+  "https://workshop-manuals.com/bmw/3_series_e46/330d_m57_sal/3_technical_data/11__engine_(m57)/53__thermostat_and_connections/1_td__thermostat_and_connections_m57/",
+  "https://workshop-manuals.com/bmw/3_series_e46/330d_m57_sal/3_technical_data/17__cooling_system_(m57)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e46_m57/",
+  "https://www.manualslib.com/manual/1566689/Bmw-M57.html?page=33"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 88.0,
+   "rod": 135.0,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Diesel",
+   "turbo": {
+    "after": "cat",
+    "count": 1,
+    "cooler": "air",
+    "lag": 0.8,
+    "sets": [
+     {
+      "name": "One turbo",
+      "car": "530d",
+      "kw": 160,
+      "vanes": true,
+      "drive": "electric"
+     },
+     {
+      "name": "Two in stages",
+      "car": "535d",
+      "kw": 200,
+      "lag": 1.0,
+      "kind": "stages",
+      "high": 1,
+      "low": 1,
+      "at": [
+       1500,
+       3250,
+       4200
+      ],
+      "drive": "vacuum",
+      "count": 2
+     }
+    ],
+    "top": 4800,
+    "about": {
+     "lead": "Most M57 engines have one turbo with movable vanes. The strongest ones have two: a small one that starts early and a large one for high revs. BMW was the first to sell this in a car, in the 535d of 2004.",
+     "answer": "The vanes narrow the way at low revs, so even a little gas hits the wheel fast. The version with two turbos starts with the small one, whose light wheels speed up almost at once.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "One, or two in stages on the strongest"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Up to 1,500 rpm",
+       "v": "The small turbo does most of the work"
+      },
+      {
+       "k": "1,500 to 3,250 rpm",
+       "v": "A flap sends more and more gas to the large one"
+      },
+      {
+       "k": "Above 3,250 rpm",
+       "v": "Only the large turbo works"
+      },
+      {
+       "k": "From 4,200 rpm",
+       "v": "A flap at the large turbo holds the pressure"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air, in front"
+      },
+      {
+       "k": "Maker",
+       "v": "Garrett for one turbo, BorgWarner KP39 and K26 for two"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "The BMW paper gives no figure for the boost pressure.",
+      "The first M57 moved its vanes by vacuum, the revised one by an electric motor, says one source; we draw the motor.",
+      "The makers come from Wikipedia."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST603%20Introduction%20to%20Diesel%20Technology%20Workbook/Introduction%20to%20Diesel%20Technology_WB_web.pdf",
+      "https://de.wikipedia.org/wiki/BMW_M57",
+      "https://en.wikipedia.org/wiki/BMW_M57"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "shaft-then-cams",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "omega",
+    "pockets": 0,
+    "skirt": "full",
+    "jets": true,
+    "gallery": true,
+    "made": "cast"
+   },
+   "block": "iron",
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 4800,
+  "red_line": 4750,
+  "built": "Built from the measures of the M57D30: bore 84 mm, stroke 88 mm, rod 135 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Injectors"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Grey cast iron; aluminium on the TU2",
+   "text": "Grey cast iron up to the second revision, aluminium from then on.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "488 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Two chain-driven overhead camshafts, four valves per cylinder",
+   "text": "Two camshafts and four valves per cylinder.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "16.5:1 to 18:1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "88 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "4,750 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Thin shell bearings carry the crankshaft and rods on an oil film.",
+   "shows": "crank"
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "The workshop data gives 135 mm between the two bore centres.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "135 mm"
+    },
+    {
+     "k": "Big end bore",
+     "v": "48 mm"
+    },
+    {
+     "k": "Pin bush bore",
+     "v": "30 mm"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 14 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "88 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "13.9 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "central bowl with a higher cone than M47"
+    },
+    {
+     "k": "Cooling",
+     "v": "channel in the crown"
+    },
+    {
+     "k": "Metal",
+     "v": "aluminium"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Rings seal each piston against its bore and scrape off oil.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Two chain driven camshafts.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A lower chain runs from the crankshaft to the fuel pump sprocket, and an upper chain runs from there to both cam sprockets. One double acting tensioner between the chains presses an aluminium tensioning rail on each, with a guide rail opposite.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two bush roller chains"
+    },
+    {
+     "k": "Middle sprocket",
+     "v": "fuel pump"
+    },
+    {
+     "k": "Tensioner",
+     "v": "one, acting on both chains"
+    },
+    {
+     "k": "Rails",
+     "v": "aluminium with plastic face"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "intake",
+   "name": "Intake manifold",
+   "text": "Early engines have metal swirl flaps that can break off; later ones use plastic.",
+   "shows": "valves"
+  },
+  {
+   "id": "injectors",
+   "name": "Common rail injectors",
+   "text": "Bosch common rail. 1350 bar on the 2.5, 1600 bar on the others.",
+   "shows": "ignition"
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "One turbocharger with intercooler. The strongest versions use two, one small and one large, working in stages.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One turbo with intercooler; two in stages on the strongest versions"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M57D25",
+   "kw": 120,
+   "nm": 350,
+   "redline": 4750,
+   "cars": "525d E39",
+   "years": "2000 to 2003",
+   "differs": "Narrower bore of 80 mm, 1350 bar rail."
+  },
+  {
+   "code": "M57D25TÜ",
+   "kw": 130,
+   "nm": 400,
+   "redline": 4750,
+   "cars": "525d E60",
+   "years": "2004 to 2007",
+   "differs": "84 by 75.1 mm."
+  },
+  {
+   "code": "M57D30",
+   "kw": 135,
+   "nm": 390,
+   "redline": 4750,
+   "cars": "530d E39, 330d E46",
+   "years": "from 1998"
+  },
+  {
+   "code": "M57D30",
+   "kw": 142,
+   "nm": 430,
+   "redline": 4750,
+   "cars": "730d E38",
+   "years": "from 2000"
+  },
+  {
+   "code": "M57D30TÜ",
+   "kw": 150,
+   "nm": 410,
+   "redline": 4750,
+   "cars": "330d E46, X3 3.0d E83",
+   "years": "from 2003",
+   "differs": "Stroke 90 mm, 2993 cc."
+  },
+  {
+   "code": "M57D30TÜ",
+   "kw": 160,
+   "nm": 500,
+   "redline": 4750,
+   "cars": "530d E60, 730d E65, X5 E53",
+   "years": "from 2002",
+   "differs": "Stroke 90 mm, 2993 cc."
+  },
+  {
+   "code": "M57D30TÜ",
+   "kw": 200,
+   "nm": 560,
+   "redline": 4750,
+   "cars": "535d E60",
+   "years": "from 2004",
+   "differs": "Two turbochargers in stages."
+  },
+  {
+   "code": "M57D30TÜ2",
+   "kw": 145,
+   "nm": 400,
+   "redline": 4750,
+   "cars": "325d E90, 525d E60",
+   "years": "from 2006",
+   "differs": "Aluminium block and reworked combustion chamber."
+  },
+  {
+   "code": "M57D30TÜ2",
+   "kw": 170,
+   "nm": 500,
+   "redline": 4750,
+   "cars": "330d E90, 530d E60, 730d E65",
+   "years": "from 2005",
+   "differs": "Aluminium block and reworked combustion chamber."
+  },
+  {
+   "code": "M57D30TÜ2",
+   "kw": 173,
+   "nm": 500,
+   "redline": 4750,
+   "cars": "530d E60, X5 E70, X6 E71",
+   "years": "from 2007",
+   "differs": "Aluminium block and reworked combustion chamber."
+  },
+  {
+   "code": "M57D30TÜ2",
+   "kw": 210,
+   "nm": 580,
+   "redline": 4750,
+   "cars": "335d E90, 535d E60, X5 and X6",
+   "years": "from 2006",
+   "differs": "Aluminium block and two turbochargers in stages."
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "spec": "BMW Longlife-01 or Longlife-04",
+   "amount": "6.5 litres",
+   "note": "Capacity from third-party list for E39 525d and 530d."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "10.2 litres in the 330d E46, 9.2 litres in the 530d E39",
+   "note": "730d E38: 9.2. X5 E53 and 730d E65: 10.0. E90: 7.8 (manual) to 8.2 (automatic). E60: 8.0 to 8.2. X3 E83: 10.8. X5 E70: 10.4. Thermostat starts to open at 88 degrees C. Cap opens at 1.4 bar."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Diesel"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Metal swirl flaps break off",
+   "sign": "Loss of power or sudden engine damage",
+   "fix": "Remove them or fit the later plastic type",
+   "years": "Before the revisions"
+  }
+ ]
+}

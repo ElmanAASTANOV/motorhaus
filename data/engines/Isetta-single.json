@@ -1,0 +1,297 @@
+{
+ "key": "Isetta-single",
+ "code": "Isetta single",
+ "layout": "Single cylinder",
+ "kind": "One and two",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1955 to 1962",
+ "year": 1955,
+ "story": "The single-cylinder four-stroke of the BMW Isetta, taken from BMW's R25/3 motorcycle and changed for car use. BMW chose it over the two-stroke of the Italian original.",
+ "m": false,
+ "photo": {
+  "image": "engine/Isetta-single",
+  "caption": "Isetta single-cylinder engine and gearbox",
+  "author": "Lothar Spurzem",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_Isetta_-_Motor_u._Getriebe_(Sp).JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Valve control",
+   "v": "Camshaft below, pushrods and rockers, valves in a V"
+  },
+  {
+   "k": "Cooling",
+   "v": "Air, with a fan"
+  },
+  {
+   "k": "Compression",
+   "v": "6.8:1 (250), 7.0:1 (300)"
+  },
+  {
+   "k": "Position",
+   "v": "Across the car, behind the seat on the right"
+  }
+ ],
+ "known_for": [
+  "The 250 used about 3.5 litres per 100 km"
+ ],
+ "doubts": [
+  "Rod length not found.",
+  "Isetta 250: 68 x 68, compression 6.8.",
+  "Size of the 250: 245 cc on the German page, 247 cc on the English page",
+  "No source gives an engine code.",
+  "From parts lists that offer a single row chain; engine comes from the R25 motorcycle. Crown worked out.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: No catalyst is drawn; the engine is older than BMW's catalysts."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_Isetta",
+  "https://en.wikipedia.org/wiki/Isetta",
+  "https://club.autodoc.co.uk/manuals/engine/timing-chain/bmw/isetta"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 1,
+   "bank_angle": 0,
+   "bore": 72.0,
+   "stroke": 73.0,
+   "cams": "ohv",
+   "valves_per_cylinder": 2,
+   "timing_side": "front",
+   "injection": "carburettor",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "roller"
+   },
+   "piston": {
+    "crown": "dome",
+    "pockets": 0,
+    "skirt": "full",
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "single"
+   }
+  },
+  "order": [
+   1
+  ],
+  "order_known": false,
+  "top_rpm": 5800,
+  "red_line": null,
+  "built": "Built from the measures of the Isetta 300: bore 72 mm, stroke 73 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "1"
+    },
+    {
+     "k": "Bore",
+     "v": "72 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "297 cc"
+    },
+    {
+     "k": "Cooling",
+     "v": "Air, with a fan"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "2, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "7 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "73 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "1"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Plain cast pistons with full skirts.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "72 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "73 mm"
+    },
+    {
+     "k": "Skirt",
+     "v": "full"
+    },
+    {
+     "k": "Metal",
+     "v": "light alloy"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One camshaft low in the engine, with pushrods",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Camshaft below, pushrods and rockers, valves in a V"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A chain runs from the crankshaft to the camshaft, and pushrods work the two valves.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Drive",
+     "v": "chain"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one"
+    }
+   ]
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition"
+  }
+ ],
+ "versions": [
+  {
+   "code": "250",
+   "cc": 245,
+   "bore": 68.0,
+   "stroke": 68.0,
+   "kw": 9,
+   "rpm": 5800,
+   "nm": 14,
+   "cars": "Isetta 250",
+   "years": "1955 to 1962"
+  },
+  {
+   "code": "300",
+   "cc": 298,
+   "bore": 72.0,
+   "stroke": 73.0,
+   "kw": 10,
+   "rpm": 5200,
+   "nm": 18,
+   "cars": "Isetta 300",
+   "years": "1956 to 1962"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "note": "None. Air cools this engine."
+  }
+ ]
+}

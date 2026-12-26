@@ -1,0 +1,573 @@
+{
+ "key": "N20",
+ "code": "N20",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2011 to 2017",
+ "year": 2011,
+ "size": "1.6 to 2.0 L",
+ "story": "A turbocharged 2.0 and 1.6 litre four that replaced BMW's naturally aspirated straight sixes in many models. It matched their power with more torque at low revs and used less fuel.",
+ "m": false,
+ "photo": {
+  "image": "engine/N20",
+  "caption": "N20 petrol engine on a display stand with its intercooler",
+  "author": "Hullie",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_N20_Engine.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic variable lift and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection, up to 200 bar"
+  },
+  {
+   "k": "Turbo",
+   "v": "One twin-scroll turbo"
+  },
+  {
+   "k": "Compression",
+   "v": "10:1; 11:1 in the 135 kW version"
+  },
+  {
+   "k": "Red line",
+   "v": "7000 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "167 kg"
+  },
+  {
+   "k": "Cooling",
+   "v": "Electric water pump"
+  }
+ ],
+ "known_for": [
+  "Plastic timing chain guides in early engines can break, which led to a class action lawsuit in the United States",
+  "Named one of Ward's 10 Best Engines in 2012"
+ ],
+ "firsts": [
+  {
+   "year": 2011,
+   "what": "First fitted to the X1 xDrive28i, where it replaced the six-cylinder N52"
+  }
+ ],
+ "before": "N52",
+ "after": "B48",
+ "doubts": [
+  "Valve sizes, compression and cut-off speed come from the N26 sheet, which compares N20B20O0.",
+  "Lower power versions have compression 11.0.",
+  "End year: German page and most of the English page say 2017, the English infobox says 2018",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Sleeve links, side, guide count and bowl crown worked out.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N20",
+  "https://de.wikipedia.org/wiki/BMW_N20",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1111%20N20%20Engine/N20%20Engine.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1215%20N26%20Engine/N26%20Engine.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://cararac.com/coolant/bmw/3-series.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 90.1,
+   "rod": 144.35,
+   "firing_order": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_valve": 32,
+   "exhaust_valve": 28,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "count": 1,
+    "scrolls": 2,
+    "cooler": "air",
+    "water": true,
+    "size": 0.9,
+    "lag": 0.75,
+    "sets": [
+     {
+      "name": "To mid 2012",
+      "drive": "vacuum"
+     },
+     {
+      "name": "From July 2012",
+      "drive": "electric"
+     }
+    ],
+    "top": 7000,
+    "about": {
+     "lead": "One turbo with two inlets. Cylinders 1 and 4 share one channel, cylinders 2 and 3 the other. The exhaust pipes and the turbo are welded into one part.",
+     "answer": "The two channels keep the pushes of the cylinders apart, so even a little gas turns the wheel well. BMW calls this pulse charging, and it works best at low revs.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with two inlets (twin-scroll)"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Flap moved by",
+       "v": "Vacuum box at first, an electric motor from July 2012"
+      },
+      {
+       "k": "Extra valve",
+       "v": "An electric valve lets pressed air back to the inlet when you lift the pedal"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air, in front"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "The BMW paper gives no figure for the boost pressure."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1111%20N20%20Engine/N20%20Engine.pdf",
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1215%20N26%20Engine/N26%20Engine.pdf",
+      "https://de.wikipedia.org/wiki/BMW_N20",
+      "https://en.wikipedia.org/wiki/BMW_N20"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        111,
+        64,
+        33
+       ],
+       [
+        "alt",
+        235,
+        143,
+        28
+       ],
+       [
+        "ac",
+        227,
+        -10,
+        58
+       ]
+      ]
+     },
+     {
+      "ribs": 4,
+      "elastic": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "steer",
+        -155,
+        -6,
+        52
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 7000,
+  "red_line": 7000,
+  "built": "Built from the measures of the N20B20: bore 84 mm, stroke 90.1 mm, rod 144.35 mm. Not known, so worked out: cylinder spacing. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    },
+    {
+     "k": "Cooling",
+     "v": "Electric water pump"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "90.1 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,000 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "144.35 mm"
+    },
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 21 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "90.1 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "21.0 m/s"
+    },
+    {
+     "k": "Skirt",
+     "v": "full slipper"
+    },
+    {
+     "k": "Pin",
+     "v": "set off centre"
+    },
+    {
+     "k": "Rings",
+     "v": "three"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic variable lift and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "One chain runs from the crankshaft to both VANOS sprockets, with a tensioning rail and a hydraulic tensioner that sprays oil on the chain. A second, toothed chain turns the two balance shafts and through them the oil pump.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Cam chain",
+     "v": "single, crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic, with oil spray"
+    },
+    {
+     "k": "Second chain",
+     "v": "tooth chain to balance shafts"
+    },
+    {
+     "k": "Oil pump",
+     "v": "gear driven"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "What wears",
+     "v": "The chain guides and tensioner wear on N20 engines, mostly early ones, and the chain can jump."
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the alternator and air conditioning, the second the steering pump. A roller on a sprung arm keeps the long belt tight. The short belt is elastic and needs no roller.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection, up to 200 bar"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One twin-scroll turbo"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N20B16",
+   "cc": 1592,
+   "bore": 84.0,
+   "stroke": 71.8,
+   "kw": 125,
+   "rpm": 5000,
+   "nm": 250,
+   "cars": "520i F10 (Turkey and Tunisia)",
+   "years": "2013 to 2016"
+  },
+  {
+   "code": "N20B20",
+   "cc": 1997,
+   "bore": 84.0,
+   "stroke": 90.1,
+   "kw": 115,
+   "nm": 240,
+   "cars": "Z4 sDrive18i E89, X3 sDrive18i F25",
+   "years": "2013 to 2017"
+  },
+  {
+   "code": "N20B20",
+   "cc": 1997,
+   "bore": 84.0,
+   "stroke": 90.1,
+   "kw": 135,
+   "nm": 270,
+   "cars": "320i F30, 520i F10, X1 20i E84",
+   "years": "2011 to 2017"
+  },
+  {
+   "code": "N20B20",
+   "cc": 1997,
+   "bore": 84.0,
+   "stroke": 90.1,
+   "kw": 160,
+   "rpm": 5000,
+   "nm": 310,
+   "cars": "125i F20",
+   "years": "2012 to 2016"
+  },
+  {
+   "code": "N20B20",
+   "cc": 1997,
+   "bore": 84.0,
+   "stroke": 90.1,
+   "kw": 180,
+   "nm": 350,
+   "cars": "328i F30, 528i F10, X1 xDrive28i E84",
+   "years": "2011 to 2017"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "9.1 to 9.9 litres in the 520i and 528i F10",
+   "note": "7.0 to 7.6 litres in the 328i F30 (both from CarAraC, a third-party list). Map thermostat: starts to open at 97 degrees C, fully open at 109; electric heat opens it earlier. Electric coolant pump."
+  }
+ ]
+}

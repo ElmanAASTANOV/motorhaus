@@ -1,0 +1,322 @@
+{
+ "slug": "G42",
+ "position": 31,
+ "name": "2 Series Coupe",
+ "codes": [
+  "G42",
+  "G87"
+ ],
+ "series": "2 Series",
+ "from": 2021,
+ "bodies": [
+  "Coupé"
+ ],
+ "story": "The G42 is the rear-wheel-drive 2 Series coupe, on the same platform as the 3 and 4 Series. It is built in Mexico and keeps the line of the compact two-door BMW, with the M2 (G87) at the top.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/G42",
+  "caption": "BMW 2 Series Coupé (G42)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_G42_1X7A0370.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Jose Casas Pena"
+  },
+  {
+   "k": "Built at",
+   "v": "San Luis Potosi, Mexico"
+  },
+  {
+   "k": "Weight balance",
+   "v": "Close to 50:50"
+  }
+ ],
+ "size": {
+  "length_mm": "4537 to 4587",
+  "width_mm": "1838 to 1887",
+  "height_mm": "1390 to 1404",
+  "wheelbase_mm": "2741 to 2747",
+  "weight_kg": "1560 to 1865",
+  "cd": "0.26",
+  "tank_l": "51 to 52"
+ },
+ "body_list": [
+  {
+   "name": "Coupe",
+   "code": "G42",
+   "from": 2021
+  },
+  {
+   "name": "M2 Coupe",
+   "code": "G87",
+   "from": 2023
+  }
+ ],
+ "special": [
+  {
+   "name": "M2",
+   "years": "from 2023",
+   "what": "Six-cylinder S58 engine, rear drive, manual gearbox available."
+  },
+  {
+   "name": "M2 CS",
+   "years": "from 2025",
+   "what": "390 kW version of the M2."
+  },
+  {
+   "name": "325iS Homage",
+   "years": "2025",
+   "what": "South African special based on the M240i xDrive.",
+   "made": 33
+  },
+  {
+   "name": "333i Homage",
+   "years": "2025",
+   "what": "South African special based on the M2.",
+   "made": 33
+  }
+ ],
+ "models": [
+  {
+   "name": "218i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 115,
+   "from": 2022,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 8.7,
+   "vmax": 224
+  },
+  {
+   "name": "220i",
+   "engine": "B48B20M0",
+   "family": "B48",
+   "kw": 135,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 7.5,
+   "vmax": 236
+  },
+  {
+   "name": "230i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 180,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.9,
+   "vmax": 250
+  },
+  {
+   "name": "230i xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 180,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.9,
+   "vmax": 250
+  },
+  {
+   "name": "M240i",
+   "engine": "B58B30O1",
+   "family": "B58",
+   "kw": 285,
+   "from": 2021,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M240i xDrive",
+   "engine": "B58B30O1",
+   "family": "B58",
+   "kw": 285,
+   "from": 2021,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M2",
+   "engine": "S58B30T0",
+   "family": "S58",
+   "kw": 338,
+   "from": 2023,
+   "to": 2025,
+   "fuel": "Petrol",
+   "nm": 550,
+   "t100": 4.1,
+   "vmax": 250
+  },
+  {
+   "name": "M2",
+   "engine": "S58B30T0",
+   "family": "S58",
+   "kw": 353,
+   "from": 2025,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 4.0,
+   "vmax": 250
+  },
+  {
+   "name": "M2 CS",
+   "engine": "S58B30T0",
+   "family": "S58",
+   "kw": 390,
+   "from": 2025,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.8,
+   "vmax": 302
+  },
+  {
+   "name": "220d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2021,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 6.9,
+   "vmax": 237
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed Steptronic automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "all",
+   "years": "from 2021",
+   "gearbox": "ZF-8HP"
+  },
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "M2 (option)",
+   "years": "from 2023"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double-joint strut axle with aluminium parts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Steering",
+   "v": "Electric; variable ratio optional"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Vented discs; four-piston fixed calipers on M240i"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Vented discs, single-piston floating calipers"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2021,
+   "model": "all",
+   "what": "First BMW designed by BMW of Mexico."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2021-07",
+   "what": "Shown."
+  },
+  {
+   "when": "2021-09",
+   "what": "Production starts in Mexico."
+  },
+  {
+   "when": "2022-01",
+   "what": "On sale in Germany."
+  },
+  {
+   "when": "2022-03",
+   "what": "230i added."
+  },
+  {
+   "when": "2022-07",
+   "what": "218i added."
+  },
+  {
+   "when": "2022-10",
+   "what": "M2 (G87) shown."
+  },
+  {
+   "when": "2023-04",
+   "what": "M2 on sale."
+  },
+  {
+   "when": "2024-06",
+   "what": "Small update shown."
+  },
+  {
+   "when": "2025-05",
+   "what": "M2 CS added."
+  }
+ ],
+ "facelift": {
+  "when": "2024-06",
+  "changes": [
+   "Small update of the range and interior",
+   "More power for the M2"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G42-rear",
+   "kind": "rear",
+   "caption": "BMW M240i Coupe (G42), rear three-quarter",
+   "author": "Alexander-93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G42_M240i_IMG_1914.jpg"
+  },
+  {
+   "image": "photo/G42-inside",
+   "kind": "inside",
+   "caption": "BMW 2 Series Coupe (G42) cockpit",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G42_IMG_6407.jpg"
+  },
+  {
+   "image": "photo/G42-engine",
+   "kind": "engine",
+   "caption": "BMW G42 engine bay, B58 six-cylinder",
+   "author": "LStrike",
+   "source": "https://commons.wikimedia.org/wiki/File:G42B58.jpg"
+  },
+  {
+   "image": "photo/G42-body",
+   "kind": "body",
+   "caption": "BMW M2 (G87)",
+   "author": "Alexander-93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G87_M2_Motorworld_Munich_1X7A0071.jpg"
+  }
+ ],
+ "doubts": [
+  "M240i power: 275 kW in Europe (German table), 285 kW elsewhere; one version of 288 kW from 2024.",
+  "0 to 100 and top speed of the M2 are for the automatic.",
+  "German infobox says presented July 2021; details of the 2024 update are thin in the sources."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G42",
+  "https://en.wikipedia.org/wiki/BMW_2_Series_(G42)"
+ ]
+}

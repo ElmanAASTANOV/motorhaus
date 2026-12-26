@@ -1,0 +1,196 @@
+{
+ "slug": "3-15",
+ "position": 79,
+ "name": "3/15 (Dixi)",
+ "series": "Classic",
+ "from": 1929,
+ "to": 1932,
+ "bodies": [
+  "Sedan",
+  "Open two-seater",
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "The 3/15 was the first BMW car. BMW bought the Eisenach works in 1928 and with it the licence to build the Austin Seven, sold until then as the Dixi.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/3-15",
+  "caption": "1929 Dixi 3/15 DA",
+  "author": "LSDSL",
+  "source": "https://commons.wikimedia.org/wiki/File:Dixi_3-15_DA_%281929%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built",
+   "v": "15,948 as a BMW (25,356 with the Austin and Dixi cars)"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach, and at first Berlin-Johannisthal"
+  },
+  {
+   "k": "Based on",
+   "v": "Austin Seven"
+  },
+  {
+   "k": "Price",
+   "v": "From 2,175 Reichsmarks (1930)"
+  }
+ ],
+ "size": {
+  "length_mm": "3000",
+  "width_mm": "1275",
+  "height_mm": "1625",
+  "wheelbase_mm": "1905",
+  "weight_kg": "410 to 550"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "from": 1929,
+   "to": 1932
+  },
+  {
+   "name": "Tourer and two-seater",
+   "from": 1929,
+   "to": 1932
+  },
+  {
+   "name": "Coupé",
+   "from": 1931,
+   "to": 1932,
+   "made": 210
+  }
+ ],
+ "special": [
+  {
+   "name": "DA 3 Wartburg",
+   "years": "1930 to 1931",
+   "what": "Low open two-seater with 18 PS, used in hill climbs and circuit races.",
+   "made": 150
+  }
+ ],
+ "models": [
+  {
+   "name": "3/15 PS DA 2",
+   "kw": 11,
+   "from": 1929,
+   "to": 1932,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "3/15 PS DA 3 Wartburg",
+   "from": 1930,
+   "to": 1931,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "3/15 PS DA 4",
+   "kw": 11,
+   "from": 1931,
+   "to": 1932,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "3-speed manual",
+   "gears": 3,
+   "models": "3/15",
+   "years": "1929 to 1932"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Solid axle with a leaf spring across the car; from the DA 4 independent, on the leaf spring"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums on all four wheels, worked by cables"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums on all four wheels, worked by cables"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1929,
+   "model": "3/15",
+   "what": "The first car sold as a BMW."
+  },
+  {
+   "year": 1930,
+   "model": "3/15 Wartburg",
+   "what": "BMW's first sports car."
+  },
+  {
+   "year": 1931,
+   "model": "3/15 DA 4",
+   "what": "First BMW with independent front suspension."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1928-10",
+   "what": "BMW buys the Eisenach car works."
+  },
+  {
+   "when": "1929-07",
+   "what": "First BMW-badged car goes on sale: the 3/15 DA 2."
+  },
+  {
+   "when": "1930-04",
+   "what": "Sporty DA 3 Wartburg appears."
+  },
+  {
+   "when": "1931-01",
+   "what": "DA 4 with independent front wheels and a bigger body."
+  },
+  {
+   "when": "1932-03",
+   "what": "The Austin licence ends and the 3/20 takes over."
+  },
+  {
+   "when": "1932",
+   "what": "Last cars sold."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/3-15-rear",
+   "kind": "rear",
+   "caption": "3/15 DA 2 tourer from the rear, 1929",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_3-15PS_Dixi_DA2_1929_02.JPG"
+  },
+  {
+   "image": "photo/3-15-body",
+   "kind": "body",
+   "caption": "3/15 DA 3 Wartburg sports two-seater",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_3-15PS_Wartburg_01.JPG"
+  }
+ ],
+ "doubts": [
+  "en.wikipedia gives 18,976 BMW 3/15s; the German yearly table gives 15,948.",
+  "747 cc (en) or 749 cc (de).",
+  "DA 4 date: January or mid-February 1931."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_3/15",
+  "https://en.wikipedia.org/wiki/BMW_3/15"
+ ]
+}

@@ -1,0 +1,3877 @@
+{
+ "slug": "E38",
+ "position": 18,
+ "name": "7 Series",
+ "codes": [
+  "E38"
+ ],
+ "series": "7 Series",
+ "from": 1994,
+ "to": 2001,
+ "bodies": [
+  "Sedan",
+  "Long saloon"
+ ],
+ "story": "The third 7 Series, built from 1994 to 2001 with six, eight and twelve cylinders, petrol and diesel. It brought satellite navigation and curtain airbags to BMW's big sedan, and many call it the last pretty 7.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/E38",
+  "caption": "1999 BMW 750iL (E38)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_E38_750_IL_(1999)_1X7A0278.jpg"
+ },
+ "hero": {
+  "image": "hall/E38-7",
+  "edge": "hall/E38-7-edge",
+  "caption": "BMW 7 Series (E38) after the facelift, a 728i Sport repainted in Mora Metallic (359) on the computer"
+ },
+ "hero_tone": "#4a3350",
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Boyke Boyer"
+  },
+  {
+   "k": "Built",
+   "v": "327,598 (BMW Group Archive total quoted by German Wikipedia)"
+  },
+  {
+   "k": "Years",
+   "v": "April 1994 to 27 July 2001"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Replaced",
+   "v": "E32"
+  },
+  {
+   "k": "Followed by",
+   "v": "E65"
+  },
+  {
+   "k": "Most built model",
+   "v": "740i, 129,356"
+  },
+  {
+   "k": "750iL",
+   "v": "Nearly 17,000 built"
+  },
+  {
+   "k": "Drag coefficient",
+   "v": "0.30 (V8), 0.32 (V12)"
+  },
+  {
+   "k": "Body stiffness",
+   "v": "25,000 Nm per degree"
+  },
+  {
+   "k": "Airbags",
+   "v": "10 as standard from spring 1999"
+  },
+  {
+   "k": "Price of a 750iL",
+   "v": "DM 168,000"
+  },
+  {
+   "k": "Film role",
+   "v": "Tomorrow Never Dies (1997); the car used was a 740iL"
+  }
+ ],
+ "size": {
+  "length_mm": "4984 to 5374",
+  "width_mm": "1862",
+  "height_mm": "1425 to 1435",
+  "wheelbase_mm": "2930 to 3320",
+  "weight_kg": "1745 to 2260",
+  "cd": "0.30 to 0.32",
+  "boot_l": "500",
+  "tank_l": "85 to 95"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "from": 1994,
+   "to": 2001
+  },
+  {
+   "name": "Long sedan (iL)",
+   "from": 1994,
+   "to": 2001
+  },
+  {
+   "name": "L7 limousine",
+   "from": 1997,
+   "to": 2001,
+   "made": 899
+  }
+ ],
+ "special": [
+  {
+   "name": "L7",
+   "years": "1997 to 2001",
+   "made": 899,
+   "what": "A 750iL with 250 mm more wheelbase and a rear compartment fitted out for passengers. Sold in Europe, the Middle East and Southeast Asia."
+  },
+  {
+   "name": "740iL and 750iL Protection",
+   "years": "1999 to 2001",
+   "what": "Light armour of aramid fibre mats and security glass against handguns, with safety tyres, at about 145 kg extra."
+  },
+  {
+   "name": "750iL Security",
+   "years": "facelift cars",
+   "what": "BMW's highest level of armour, for heads of state and managers at risk. About 950 kg heavier than a normal 750iL."
+  },
+  {
+   "name": "M Sports Package",
+   "years": "after the facelift",
+   "what": "M sports suspension, 18 inch M parallel-spoke wheels, bumpers and sills in body colour, sports seats and M leather wheel."
+  },
+  {
+   "name": "750hL",
+   "years": "2000",
+   "made": 15,
+   "what": "V12 that runs on hydrogen or petrol, 150 kW on hydrogen. A test fleet used at Expo 2000 and on a world tour in 2001."
+  },
+  {
+   "name": "Alpina B12 5.7",
+   "years": "1995 to 1998",
+   "made": 202,
+   "what": "Alpina's 5.6 litre V12 with 285 kW and 560 Nm, Switch-Tronic buttons on the wheel, 20 inch wheels, over 280 km/h. Sedan or long."
+  },
+  {
+   "name": "Alpina B12 6.0",
+   "years": "1999 to 2001",
+   "made": 94,
+   "what": "The facelift car with a 6.0 litre V12, 316 kW and 600 Nm, about 291 km/h."
+  },
+  {
+   "name": "M7 prototype",
+   "years": "1997",
+   "what": "BMW M built an E38 with the 5.0 litre V8 and six-speed manual of the E39 M5. It stayed a prototype."
+  }
+ ],
+ "models": [
+  {
+   "name": "728i",
+   "engine": "M52B28",
+   "family": "M52",
+   "kw": 142,
+   "from": 1995,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 8.6,
+   "vmax": 227
+  },
+  {
+   "name": "728iL",
+   "engine": "M52B28",
+   "family": "M52",
+   "kw": 142,
+   "from": 1995,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 8.6,
+   "vmax": 227
+  },
+  {
+   "name": "730i",
+   "engine": "M60B30",
+   "family": "M60",
+   "kw": 160,
+   "from": 1994,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 290,
+   "t100": 8.3,
+   "vmax": 235
+  },
+  {
+   "name": "730iL",
+   "engine": "M60B30",
+   "family": "M60",
+   "kw": 160,
+   "from": 1994,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 290,
+   "t100": 8.3,
+   "vmax": 235
+  },
+  {
+   "name": "735i",
+   "engine": "M62B35",
+   "family": "M62",
+   "kw": 173,
+   "from": 1996,
+   "to": 1998,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 7.6,
+   "vmax": 244
+  },
+  {
+   "name": "735i",
+   "engine": "M62B35",
+   "family": "M62",
+   "kw": 175,
+   "from": 1998,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 7.6,
+   "vmax": 244
+  },
+  {
+   "name": "735iL",
+   "engine": "M62B35",
+   "family": "M62",
+   "kw": 173,
+   "from": 1996,
+   "to": 1998,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 7.6,
+   "vmax": 244
+  },
+  {
+   "name": "735iL",
+   "engine": "M62B35",
+   "family": "M62",
+   "kw": 175,
+   "from": 1998,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 7.6,
+   "vmax": 244
+  },
+  {
+   "name": "740i",
+   "engine": "M60B40",
+   "family": "M60",
+   "kw": 210,
+   "from": 1994,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.9,
+   "vmax": 250
+  },
+  {
+   "name": "740i",
+   "engine": "M62B44",
+   "family": "M62",
+   "kw": 210,
+   "from": 1996,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.9,
+   "vmax": 250
+  },
+  {
+   "name": "740iL",
+   "engine": "M60B40",
+   "family": "M60",
+   "kw": 210,
+   "from": 1994,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.9,
+   "vmax": 250
+  },
+  {
+   "name": "740iL",
+   "engine": "M62B44",
+   "family": "M62",
+   "kw": 210,
+   "from": 1996,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.9,
+   "vmax": 250
+  },
+  {
+   "name": "750i",
+   "engine": "M73B54",
+   "family": "M73",
+   "kw": 240,
+   "from": 1994,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 490,
+   "t100": 6.6,
+   "vmax": 250
+  },
+  {
+   "name": "750iL",
+   "engine": "M73B54",
+   "family": "M73",
+   "kw": 240,
+   "from": 1994,
+   "to": 2001,
+   "fuel": "Petrol",
+   "nm": 490,
+   "t100": 6.6,
+   "vmax": 250
+  },
+  {
+   "name": "L7",
+   "engine": "M73B54",
+   "family": "M73",
+   "kw": 240,
+   "from": 1997,
+   "to": 2001,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "725tds",
+   "engine": "M51D25",
+   "family": "M51",
+   "kw": 105,
+   "from": 1996,
+   "to": 2000,
+   "fuel": "Diesel",
+   "nm": 280,
+   "t100": 11.5,
+   "vmax": 206
+  },
+  {
+   "name": "730d",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 135,
+   "from": 1998,
+   "to": 2000,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "730d",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 142,
+   "from": 2000,
+   "to": 2001,
+   "fuel": "Diesel",
+   "nm": 430,
+   "t100": 8.9,
+   "vmax": 220
+  },
+  {
+   "name": "740d",
+   "engine": "M67D40",
+   "family": "M67",
+   "kw": 175,
+   "from": 1999,
+   "to": 1999,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "740d",
+   "engine": "M67D40",
+   "family": "M67",
+   "kw": 180,
+   "from": 1999,
+   "to": 2001,
+   "fuel": "Diesel",
+   "nm": 560,
+   "t100": 8.4,
+   "vmax": 242
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "code": "S5D 310Z",
+   "gears": 5,
+   "models": "730i, 735i",
+   "years": "1994 to 1998",
+   "gearbox": "ZF-S5-31"
+  },
+  {
+   "name": "5-speed manual",
+   "gears": 5,
+   "models": "725tds, 728i (many markets)",
+   "years": "1995 to 2001"
+  },
+  {
+   "name": "6-speed manual",
+   "code": "Getrag 420G",
+   "gears": 6,
+   "models": "740i",
+   "years": "1994 to 1998",
+   "gearbox": "Getrag-420G",
+   "image": "gearbox/Getrag-420G",
+   "cutout": true
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP18",
+   "gears": 5,
+   "models": "725tds, 728i, 730i",
+   "years": "1994 to 2000",
+   "gearbox": "ZF-5HP18"
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP19",
+   "gears": 5,
+   "models": "728i",
+   "years": "2000 to 2001",
+   "gearbox": "ZF-5HP19",
+   "image": "gearbox/ZF-5HP19",
+   "cutout": true
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP24",
+   "gears": 5,
+   "models": "735i, 740i, 730d",
+   "years": "1997 to 2001",
+   "gearbox": "ZF-5HP24",
+   "image": "gearbox/E31-5HP24",
+   "cutout": true
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP30",
+   "gears": 5,
+   "models": "740i (to 1997), 750i, 740d",
+   "years": "1994 to 2001",
+   "gearbox": "ZF-5HP30",
+   "image": "gearbox/E31-5HP30",
+   "cutout": true
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  },
+  {
+   "k": "Front suspension",
+   "v": "Double-joint spring struts with aluminium links"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Patented integral multi-link axle"
+  },
+  {
+   "k": "Dampers",
+   "v": "Gas dampers, Electronic Damper Control optional or standard on 750iL"
+  },
+  {
+   "k": "Self-levelling",
+   "v": "Rear, standard on 750i and long cars"
+  },
+  {
+   "k": "Steering",
+   "v": "Recirculating ball, 16.9:1, Servotronic on 750i"
+  },
+  {
+   "k": "Brakes",
+   "v": "Discs all round with ABS, 316 to 348 mm at the front"
+  },
+  {
+   "k": "Stability",
+   "v": "ASC, DSC or both, by model and year"
+  },
+  {
+   "k": "Parking brake",
+   "v": "Foot-operated drum in the rear discs"
+  },
+  {
+   "k": "Wheels",
+   "v": "16 inch standard, 17 and 18 inch for some versions"
+  },
+  {
+   "k": "Body",
+   "v": "Welded steel, 25,000 Nm per degree"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1994,
+   "model": "All models",
+   "what": "First car from a European maker with factory satellite navigation."
+  },
+  {
+   "year": 1994,
+   "model": "All models",
+   "what": "First BMW with a foot-operated parking brake."
+  },
+  {
+   "year": 1994,
+   "model": "All models",
+   "what": "BMW's new patented integral rear axle."
+  },
+  {
+   "year": 1994,
+   "model": "750i",
+   "what": "BMW's first twelve-cylinder with a five-speed automatic."
+  },
+  {
+   "year": 1995,
+   "model": "750i",
+   "what": "Electrically heated catalytic converter, which BMW calls a first for any car."
+  },
+  {
+   "year": 1996,
+   "model": "725tds",
+   "what": "First 7 Series with a diesel engine."
+  },
+  {
+   "year": 1997,
+   "model": "All models",
+   "what": "Tubular ITS head airbag, which BMW calls a world first."
+  },
+  {
+   "year": 1998,
+   "model": "All models",
+   "what": "Theft-resisting laminated side glass with a polycarbonate core, first offered in the 7 Series."
+  },
+  {
+   "year": 1998,
+   "model": "All models",
+   "what": "Active seat that gently tilts the driver's hips to ease the back, a world first."
+  },
+  {
+   "year": 1998,
+   "model": "All models",
+   "what": "Voice control for telephone and navigation in a BMW."
+  },
+  {
+   "year": 1999,
+   "model": "740d",
+   "what": "BMW's first V8 diesel, and by BMW's account the world's first direct-injection V8 diesel in a passenger car."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1994-02-18",
+   "what": "BMW presents the E38."
+  },
+  {
+   "when": "1994-04",
+   "what": "Series production starts with the 730i and 740i."
+  },
+  {
+   "when": "1994-06",
+   "what": "Sales start in Germany; 740iL built from this month."
+  },
+  {
+   "when": "1994-09",
+   "what": "Satellite navigation offered; 750i V12 production begins."
+  },
+  {
+   "when": "1995-09",
+   "what": "728i with a six-cylinder engine enters production."
+  },
+  {
+   "when": "1996-03",
+   "what": "M62 V8s replace the M60: 735i and a 4.4 litre 740i."
+  },
+  {
+   "when": "1996-04",
+   "what": "725tds, the first diesel 7 Series."
+  },
+  {
+   "when": "1997-03",
+   "what": "L7 limousine enters production."
+  },
+  {
+   "when": "1997-09",
+   "what": "Head airbags and rear side airbags become standard."
+  },
+  {
+   "when": "1998-09",
+   "what": "Facelift, VANOS V8s and the common-rail 730d."
+  },
+  {
+   "when": "1999",
+   "what": "740d V8 diesel, rear head airbags and the Protection cars."
+  },
+  {
+   "when": "2000-05-11",
+   "what": "Fleet of 15 hydrogen 750hL shown in Berlin."
+  },
+  {
+   "when": "2000-06",
+   "what": "New navigation computer with a 16:9 screen."
+  },
+  {
+   "when": "2001-07-27",
+   "what": "Last E38 leaves the line."
+  }
+ ],
+ "facelift": {
+  "when": "1998-09",
+  "changes": [
+   "Headlights: Clear covers, with a lower edge that follows the two round lamps",
+   "Front indicators: Narrower; white ones could be ordered",
+   "Kidney grille: Upright bars with a stronger outward curve",
+   "Front wings: Reshaped to suit the new lamps",
+   "Tail lights: Same outline with a clear, brighter look",
+   "Boot lid: Chrome strip between the tail lights",
+   "Side sills: One unbroken cover",
+   "Door handles: Lamps that light the handle and the ground when unlocked",
+   "V8 engines: VANOS; 735i torque 345 Nm, 740i 440 Nm",
+   "Six-cylinder petrol: Double VANOS on the 728i",
+   "Diesel: New common-rail 730d, followed by the 740d",
+   "Gearboxes: 735i and 740i sold only with the five-speed automatic",
+   "Brakes and stability: Dynamic Brake Control added to DSC",
+   "Seats: Seat cushions 20 mm longer; active seat offered",
+   "Safety: Tyre pressure control and theft-resisting glass offered",
+   "Controls: Voice control, key memory and new seat heating switches"
+  ],
+  "known": true,
+  "note": "Changes for the 1999 model year. The shark fin aerial followed in April 1999 and the 16:9 screen in June 2000.",
+  "pairs": [
+   {
+    "title": "Sedan, front",
+    "before": "Before, 1994 to 1998",
+    "after": "After, 1998 to 2001",
+    "image_before": "facelift/E38-sedan-front-pre",
+    "image_after": "facelift/E38-sedan-front-post"
+   },
+   {
+    "title": "Long sedan, front",
+    "before": "Before, 1994 to 1998",
+    "after": "After, 1998 to 2001",
+    "image_before": "facelift/E38-long-front-pre",
+    "image_after": "facelift/E38-long-front-post"
+   },
+   {
+    "title": "Long sedan, rear",
+    "before": "Before, 1994 to 1998",
+    "after": "After, 1998 to 2001",
+    "image_before": "facelift/E38-long-rear-pre",
+    "image_after": "facelift/E38-long-rear-post"
+   }
+  ]
+ },
+ "photos": [
+  {
+   "image": "photo/E38-rear",
+   "kind": "rear",
+   "caption": "E38 sedan, rear three-quarter",
+   "author": "Rudolf Stricker",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E38_rear_20080108.jpg"
+  },
+  {
+   "image": "photo/E38-inside",
+   "kind": "inside",
+   "caption": "Cockpit of a 1996 740iA",
+   "author": "Fredrik rr",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E38_740iA-96_interior.jpg"
+  },
+  {
+   "image": "photo/E38-body",
+   "kind": "body",
+   "caption": "2001 L7 long limousine (E38)",
+   "author": "OSX",
+   "source": "https://commons.wikimedia.org/wiki/File:2001_BMW_L7_%28E38%29_sedan_%282015-02-13%29_01.jpg"
+  }
+ ],
+ "doubts": [
+  "English Wikipedia calls it the first European car with satellite navigation in one place and one of the first in another; we use the softer one.",
+  "725tds listed among 1994 launch cars in one source, from 1996 in the German table.",
+  "Acceleration of the 735i TU and some automatic-only figures left out; 730d, 740d figures are for the automatic.",
+  "We have no figures yet for suspension, brakes, drag and boot.",
+  "Total built: BMW Group Archive figure 327,598 (German Wikipedia) used; English Wikipedia gives 340,242 and notes it takes in early E65 cars.",
+  "Weight: 1745 to 2260 kg (EU norm, German Wikipedia); English Wikipedia says 1710 to 2085 kg.",
+  "750iL count of nearly 17,000 from BMW Group Classic; an English Wikipedia list says 15,000.",
+  "Alpina B12 5.7 count 202 from English Wikipedia and dealers; another Wikipedia article gives 57. B12 6.0 count 94 rests on English Wikipedia.",
+  "BMW's 1999 press text dates rear head airbags to spring 1999 and calls the electrically heated catalyst a world first; Alpina claims the same first.",
+  "740iL sales from June 1994 and 750i production from autumn 1994 rest on the German and English Wikipedia; English Wikipedia says November 1994 for the 750i.",
+  "Manual gearbox for 725tds and 728i: unit code not found. 5HP30 for the 740d follows Wikipedia and BMW's 1999 gear ratios.",
+  "Turns lock to lock, spring rates and anti-roll bar diameters: no source found.",
+  "Facelift pairs compare two separate cars each (different market, wheels and trim), not one car before and after. The later car in the long sedan rear pair is a 750iL Security (armoured, with extra aerials).",
+  "Photo dates: carswp.com gives only the model range of each press photo (1994 to 98, 1998 to 2001), so captions give the range.",
+  "Paint colours on screen are approximations: most come from the values used for the same BMW codes elsewhere in the app, the rest are read from the scanned 1995 brochure chart.",
+  "Upholstery screen colours are read from the scanned 1995 brochure and may differ from the real material. The second order number for the 750i is left out.",
+  "The wood sample photo shows Vavona and walnut root side by side; the crop takes the left sample.",
+  "No price list with options after March 1996 was used, so later prices are missing and the 725tds, 728i and 735i figures rest on the 1996 list alone.",
+  "The 1996 list prints code 294 for the Classic wheels; the 1994 list prints 296, which we use.",
+  "The 1996 list has no 730i; its options rest on the 1994 list.",
+  "The 1996 list calls the M parallel spoke rear wheel 9.5J, the 1999 press brochure 9J.",
+  "The radial and M parallel spoke wheels are pictured with styles 32 and 37, matched by name and size. No picture was matched for the Exclusive and cross spoke wheels.",
+  "No picture yet for: sedan before facelift (front, rear three-quarter, rear) and long sedan before facelift (front, rear).",
+  "The long sedan after facelift, rear view, is a 1999 US 750iL; a dealer badge was painted out.",
+  "Pictures after the facelift show press cars, partly US versions.",
+  "No wheel was added to the rim list: no new style could be matched to its number from a source.",
+  "Pictures: the body cutaway is BMW artwork joined from two brochure pages; no clean photo found for the differential, EDC, self-levelling or the ZF 5HP18, 5HP24, 5HP30 and S5D 310Z gearboxes.",
+  "No picture yet for: sedan before facelift (front and rear) and long sedan before facelift (front and rear). The sedan rear three-quarter before facelift comes from a small photo of two cars, so it is softer than the rest.",
+  "Mora Metallic (359, BMW Individual): the code comes from the E38 register; the screen colour is read from the app's computer repaint of the car, not from a factory sample.",
+  "The radial and M parallel spoke wheels are pictured with styles 32 and 37, matched by name and size. The cross spoke picture shows the wheel of a 1999 740iL; the photo does not show its width. No picture could be matched to the Exclusive wheels (295)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E38",
+  "https://en.wikipedia.org/wiki/BMW_7_Series_(E38)",
+  "https://www.carswp.com/bmw/bmw-7-series/all27999",
+  "https://www.carswp.com/bmw/bmw-7-series/all3572",
+  "https://en.wikipedia.org/wiki/Alpina_B12",
+  "https://en.wikipedia.org/wiki/ZF_5HP_transmission",
+  "https://en.wikipedia.org/wiki/Getrag_420G_transmission",
+  "https://archive.org/details/TheNewBMW7Series",
+  "https://archive.org/details/TheNewBMW7Series_201611",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments",
+  "https://www.7-forum.com/modelle/e38/facelift.php",
+  "https://www.7-forum.com/modelle/e38/technische_aenderungen_modell1999.php",
+  "https://www.7-forum.com/modelle/e38/alpina/alpina_b12_5.7.php",
+  "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-209-1.bmw-750il-e38.html",
+  "https://www.carswp.com/bmw/bmw-7-series/all3584",
+  "https://www.carswp.com/bmw/bmw-7-series/all27264",
+  "https://www.carswp.com/bmw/bmw-7-series/all3580",
+  "https://www.carswp.com/bmw/bmw-7-series/all3574",
+  "https://www.carswp.com/bmw/bmw-7-series/all28001",
+  "https://www.carswp.com/bmw/bmw-7-series/all3561",
+  "https://archive.org/details/brochure2505_bmw-7-serie_1995",
+  "https://www.e38registry.org/color-summary/",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1279-bmw-7er-e38-1994-2001/20523-1994-08-preisliste-bmw-7er",
+  "https://www.auto-preisliste.de/download-preislisten-aller-marken/14-bmw/1279-bmw-7er-e38-1994-2001/20526-1996-03-preisliste-bmw-7er",
+  "https://rmsothebys.com/auctions/0421/lots/r0125-1999-bmw-750il/",
+  "https://www.carswp.com/bmw/bmw-7-series/all27953",
+  "https://oembimmerparts.com/products/bmw-e38-7-series-front-strut-oem-31311091569-or-31311091570",
+  "https://oembimmerparts.com/products/bmw-e38-center-steering-link-febi-32211096057",
+  "https://oembimmerparts.com/products/bmw-e38-7-series-front-brake-kit-by-pagid-ate-w-pads-sensor-34116757747",
+  "https://oembimmerparts.com/products/bmw-e38-steering-angle-sensor-32306793632",
+  "https://www.xoutpost.com/wheels/wheel/bmw_wheel_037.jpg",
+  "https://www.carswp.com/images-bmw-735i-uk-spec-e38-1995-98-170231",
+  "https://rmsothebys.com/auctions/es19/lots/r0037-2000-bmw-750il/",
+  "https://rmsothebys.com/auctions/af19/lots/r0033-1999-bmw-740il/",
+  "https://rmsothebys.com/auctions/es19/lots/r0023-1999-bmw-750il/",
+  "https://rmsothebys.com/auctions/sd10/lots/r135-2001-bmw-740i/"
+ ],
+ "views": [
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "fq",
+   "image": "view/E38-sedan-lci-fq",
+   "caption": "740i, 1998 to 2001",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27999"
+  },
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "rq",
+   "image": "view/E38-sedan-lci-rq",
+   "caption": "740d, 1999 to 2001",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3572"
+  },
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "s",
+   "image": "view/E38-sedan-lci-s",
+   "caption": "740d, 1999 to 2001",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3572"
+  },
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "f",
+   "image": "view/E38-sedan-lci-f",
+   "caption": "740d, 1999 to 2001",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3572"
+  },
+  {
+   "body": "sedan",
+   "version": "lci",
+   "side": "r",
+   "image": "view/E38-sedan-lci-r",
+   "caption": "740d, 1999 to 2001",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3572"
+  },
+  {
+   "body": "long",
+   "version": "lci",
+   "side": "fq",
+   "image": "view/E38-long-lci-fq",
+   "caption": "750iL, 1998 to 2001",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3584"
+  },
+  {
+   "body": "long",
+   "version": "lci",
+   "side": "rq",
+   "image": "view/E38-long-lci-rq",
+   "caption": "750iL, 1998 to 2001",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3584"
+  },
+  {
+   "body": "long",
+   "version": "lci",
+   "side": "s",
+   "image": "view/E38-long-lci-s",
+   "caption": "750iL, 1998 to 2001",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3584"
+  },
+  {
+   "body": "long",
+   "version": "lci",
+   "side": "f",
+   "image": "view/E38-long-lci-f",
+   "caption": "750iL, 1998 to 2001",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3584"
+  },
+  {
+   "body": "long",
+   "version": "pre",
+   "side": "fq",
+   "image": "view/E38-long-pre-fq",
+   "caption": "750iL, 1994 to 1998",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27264"
+  },
+  {
+   "body": "long",
+   "version": "pre",
+   "side": "s",
+   "image": "view/E38-long-pre-s",
+   "caption": "750iL, 1994 to 1998",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27264"
+  },
+  {
+   "body": "sedan",
+   "version": "pre",
+   "side": "fq",
+   "image": "view/E38-sedan-pre-fq",
+   "caption": "750i, 1994 to 1998",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3580"
+  },
+  {
+   "body": "sedan",
+   "version": "pre",
+   "side": "s",
+   "image": "view/E38-sedan-pre-s",
+   "caption": "740i, 1994 to 1998",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3574"
+  },
+  {
+   "body": "long",
+   "version": "pre",
+   "side": "rq",
+   "image": "view/E38-long-pre-rq",
+   "caption": "750iL, 1994 to 1998",
+   "author": "BMW",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27264"
+  },
+  {
+   "body": "long",
+   "version": "lci",
+   "side": "r",
+   "image": "view/E38-long-lci-r",
+   "caption": "750iL, 1999",
+   "author": "Courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/0421/lots/r0125-1999-bmw-750il/"
+  },
+  {
+   "body": "sedan",
+   "version": "pre",
+   "side": "rq",
+   "image": "view/E38-sedan-pre-rq",
+   "caption": "735i, 1994 to 1998",
+   "author": "BMW",
+   "source": "https://www.carswp.com/images-bmw-735i-uk-spec-e38-1995-98-170231"
+  }
+ ],
+ "chassis_parts": [
+  {
+   "id": "front-suspension",
+   "name": "Front suspension",
+   "intro": "A spring strut at each front wheel, located by two aluminium links, a control arm and a thrust rod, so the axle has two lower joints. It sits on a light subframe of welded tubes in a cross shape and can be built and set up before it goes into the car.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Double-joint spring strut"
+    },
+    {
+     "k": "Links",
+     "v": "Aluminium control arms and thrust rods"
+    },
+    {
+     "k": "Subframe",
+     "v": "Welded steel tubes, cross shaped"
+    },
+    {
+     "k": "Dampers",
+     "v": "Twin-tube, gas filled, wet strut design"
+    },
+    {
+     "k": "Springs",
+     "v": "Barrel-shaped coils with varying wire thickness"
+    },
+    {
+     "k": "Thrust rod bushes",
+     "v": "Large, hydraulically damped"
+    },
+    {
+     "k": "Geometry",
+     "v": "Positive scrub radius, castor offset, anti-dive"
+    },
+    {
+     "k": "Front track",
+     "v": "1552 mm"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "what": "Steel springs and gas dampers."
+    },
+    {
+     "name": "EDC III",
+     "what": "Electronic Damper Control with soft, medium and hard settings.",
+     "years": "standard on 750iL, option on the others at launch"
+    },
+    {
+     "name": "M sports suspension",
+     "what": "Part of the M Sports Package, with 18 inch wheels.",
+     "years": "after the facelift"
+    }
+   ],
+   "image": "chassis/E38-front-suspension",
+   "caption": "Front strut for the E38, part 31311091569 or 31311091570",
+   "author": "OEM BimmerParts",
+   "source": "https://oembimmerparts.com/products/bmw-e38-7-series-front-strut-oem-31311091569-or-31311091570",
+   "cutout": true
+  },
+  {
+   "id": "rear-suspension",
+   "name": "Rear suspension",
+   "intro": "BMW's integral rear axle, new and patented with this car. Four links at each side join the wheel carrier to a welded tubular subframe, and a short upright integral link between carrier and lower arm takes the twisting forces of driving and braking.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Integral axle, multi-link"
+    },
+    {
+     "k": "Links per side",
+     "v": "Lower trapezoid arm, two upper links, integral link"
+    },
+    {
+     "k": "Subframe",
+     "v": "Welded tubular structure, also carries the final drive"
+    },
+    {
+     "k": "Isolation",
+     "v": "Rubber bushes on the arms, elastic mounts for the final drive"
+    },
+    {
+     "k": "Geometry",
+     "v": "Anti-squat and anti-dive, track and camber hold under load"
+    },
+    {
+     "k": "Rear track",
+     "v": "1568 mm (Alpina B12 5.7: 1544 mm)"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "what": "Steel springs.",
+     "years": "sedan with six or eight cylinders"
+    },
+    {
+     "name": "Self-levelling",
+     "what": "Hydropneumatic struts hold the ride height under load, with damping that follows the load.",
+     "years": "standard on 750i and all long cars"
+    },
+    {
+     "name": "EDC III",
+     "what": "Adaptive damping with automatic and sport programmes.",
+     "years": "standard on 750iL, option on the others at launch"
+    }
+   ],
+   "image": "chassis/E38-rear-suspension",
+   "caption": "The integral rear axle of the E38, BMW launch brochure, 1995",
+   "author": "BMW",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995",
+   "cutout": true
+  },
+  {
+   "id": "steering",
+   "name": "Steering",
+   "intro": "A hydraulically assisted recirculating ball steering box, whose help falls away as the effort at the wheel drops. BMW's Servotronic, which also changes the help with road speed, was fitted to the V12 and could be ordered with the V8s.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Ball and nut with power assistance"
+    },
+    {
+     "k": "Overall ratio",
+     "v": "16.9:1"
+    },
+    {
+     "k": "Turning circle",
+     "v": "11.6 m, long wheelbase 12.2 m"
+    },
+    {
+     "k": "Column",
+     "v": "Adjusts 40 mm for reach and for height"
+    },
+    {
+     "k": "Wheel diameter",
+     "v": "395 mm, sports wheel 385 mm"
+    },
+    {
+     "k": "Wheel buttons",
+     "v": "Radio, telephone, cruise control, air recirculation"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "what": "Torque-dependent assistance."
+    },
+    {
+     "name": "Servotronic",
+     "what": "Assistance that also depends on road speed.",
+     "years": "standard on 750i, option on V8"
+    },
+    {
+     "name": "Multi-function wheel",
+     "what": "Fitted as standard, with airbag."
+    },
+    {
+     "name": "Sports wheel",
+     "what": "Smaller three-spoke option with cruise control buttons."
+    }
+   ],
+   "image": "chassis/E38-steering",
+   "caption": "Centre steering link of the E38 steering linkage (Febi, part 32211096057)",
+   "author": "OEM BimmerParts",
+   "source": "https://oembimmerparts.com/products/bmw-e38-center-steering-link-febi-32211096057",
+   "cutout": true
+  },
+  {
+   "id": "brakes",
+   "name": "Brakes",
+   "intro": "Disc brakes all round with anti-lock control, sized for 16 inch and larger wheels. The parking brake is a small drum inside each rear disc, worked by a foot pedal, a first for BMW.",
+   "facts": [
+    {
+     "k": "730i front, 1994",
+     "v": "316 x 28 mm vented, four-piston aluminium callipers"
+    },
+    {
+     "k": "740i front, 1994",
+     "v": "324 x 30 mm vented, one-piston callipers"
+    },
+    {
+     "k": "750i front, 1994",
+     "v": "324 mm vented, two-piston callipers"
+    },
+    {
+     "k": "730i and 740i rear, 1994",
+     "v": "324 x 12 mm solid"
+    },
+    {
+     "k": "750i rear, 1994",
+     "v": "328 x 20 mm vented"
+    },
+    {
+     "k": "750i front and rear, 2000",
+     "v": "334 mm and 328 mm, both vented"
+    },
+    {
+     "k": "740d front and rear, 2000",
+     "v": "334 mm and 328 mm, both vented"
+    },
+    {
+     "k": "Protection front and rear",
+     "v": "348 mm and 328 mm, both vented"
+    },
+    {
+     "k": "Parking brake",
+     "v": "180 mm drum in the rear discs, foot operated"
+    }
+   ],
+   "versions": [
+    {
+     "name": "ABS",
+     "what": "Anti-lock brakes on every car."
+    },
+    {
+     "name": "DBC",
+     "what": "Dynamic Brake Control builds full pressure fast in an emergency stop, using the hydraulics of DSC.",
+     "years": "from September 1998"
+    }
+   ],
+   "image": "chassis/E38-brakes",
+   "caption": "E38 front discs, pads and wear sensor (Pagid and ATE kit)",
+   "author": "OEM BimmerParts",
+   "source": "https://oembimmerparts.com/products/bmw-e38-7-series-front-brake-kit-by-pagid-ate-w-pads-sensor-34116757747",
+   "cutout": true
+  },
+  {
+   "id": "differential",
+   "name": "Differential",
+   "intro": "The final drive sits on rubber mounts in the rear subframe. BMW did not rely on a limited-slip differential here: the traction control brakes a spinning rear wheel and so does much the same job.",
+   "facts": [
+    {
+     "k": "Drive",
+     "v": "Rear wheels"
+    },
+    {
+     "k": "730i, 1994",
+     "v": "3.23:1"
+    },
+    {
+     "k": "740i, 1994",
+     "v": "3.15:1"
+    },
+    {
+     "k": "735i and 740i, 2000",
+     "v": "3.15:1 and 2.93:1"
+    },
+    {
+     "k": "750i, 2000",
+     "v": "2.81:1"
+    },
+    {
+     "k": "730d and 740d, 2000",
+     "v": "3.08:1 and 2.65:1"
+    },
+    {
+     "k": "Alpina B12 5.7",
+     "v": "3.15:1"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "what": "Open differential with brake-based traction control from ASC or DSC."
+    }
+   ]
+  },
+  {
+   "id": "adaptive-suspension",
+   "name": "Electronic Damper Control",
+   "intro": "EDC III changes the damper setting by itself from sensors for body movement, steering angle and road speed. A button on the dash switches between a comfort and a sport programme.",
+   "facts": [
+    {
+     "k": "Settings",
+     "v": "Soft, medium and hard"
+    },
+    {
+     "k": "Fastest change",
+     "v": "30 milliseconds"
+    },
+    {
+     "k": "Sensors",
+     "v": "Front and rear body acceleration, steering angle, road speed"
+    },
+    {
+     "k": "Valves",
+     "v": "Two solenoids inside each strut"
+    },
+    {
+     "k": "Front dampers",
+     "v": "Twin-tube, gas filled"
+    },
+    {
+     "k": "Rear dampers",
+     "v": "Single tube"
+    },
+    {
+     "k": "If power fails",
+     "v": "Stays on the hard setting"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Comfort programme",
+     "what": "Starts soft and stiffens when the car moves more."
+    },
+    {
+     "name": "Sport programme",
+     "what": "Uses only medium and hard."
+    }
+   ]
+  },
+  {
+   "id": "rear-air-suspension",
+   "name": "Self-levelling rear suspension",
+   "intro": "The E38 levels its rear axle with oil and nitrogen gas, not with air springs. A pump driven with the steering pump feeds the rear struts, and a valve worked by the rear anti-roll bar raises or lowers the car.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Hydropneumatic"
+    },
+    {
+     "k": "Pump",
+     "v": "Tandem pump shared with the power steering"
+    },
+    {
+     "k": "Highest pressure",
+     "v": "130 bar"
+    },
+    {
+     "k": "Lowest pressure kept",
+     "v": "30 bar"
+    },
+    {
+     "k": "Gas accumulators",
+     "v": "One for each rear strut"
+    },
+    {
+     "k": "Control",
+     "v": "Mechanical valve on the rear anti-roll bar"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Long wheelbase",
+     "what": "Standard."
+    },
+    {
+     "name": "750i",
+     "what": "Standard."
+    },
+    {
+     "name": "Protection",
+     "what": "Standard.",
+     "years": "from 1999"
+    }
+   ]
+  },
+  {
+   "id": "dsc",
+   "name": "Stability control (ASC and DSC)",
+   "intro": "ASC cuts engine power and brakes a spinning rear wheel. DSC adds a watch on the car's sideways movement and brakes single wheels to hold its line.",
+   "facts": [
+    {
+     "k": "At launch",
+     "v": "ASC an option on V8, DSC II standard on the V12"
+    },
+    {
+     "k": "DSC II",
+     "v": "One unit for ABS, ASC and DSC with shared hydraulics"
+    },
+    {
+     "k": "DSC III, V8 and V12",
+     "v": "Bosch 5.3 from September 1997, Bosch 5.7 from March 1998"
+    },
+    {
+     "k": "After the facelift",
+     "v": "ASC+T on 728i and 730d, DSC with DBC on the rest"
+    },
+    {
+     "k": "Sensors",
+     "v": "Wheel speeds, steering angle, sideways movement"
+    }
+   ],
+   "versions": [
+    {
+     "name": "ASC",
+     "what": "Traction and engine drag control."
+    },
+    {
+     "name": "DSC",
+     "what": "Stability control with braking of single wheels."
+    }
+   ],
+   "image": "chassis/E38-dsc",
+   "caption": "Steering angle sensor for the E38, one of the inputs of DSC (Uro, part 32306793632)",
+   "author": "OEM BimmerParts",
+   "source": "https://oembimmerparts.com/products/bmw-e38-steering-angle-sensor-32306793632",
+   "cutout": true
+  },
+  {
+   "id": "driver-assistance",
+   "name": "Driver aids",
+   "intro": "The E38 gathered aids that were then rare: parking sensors, a rain sensor, a tyre pressure monitor, satellite navigation and voice control. Most were options.",
+   "facts": [
+    {
+     "k": "Park Distance Control",
+     "v": "Four sensors in the rear bumper, warning from about 120 cm"
+    },
+    {
+     "k": "Tyre pressure control",
+     "v": "Sensor in each wheel and the spare, battery good for at least 5 years"
+    },
+    {
+     "k": "Rain sensor",
+     "v": "Sets the wiper interval by infra-red reading"
+    },
+    {
+     "k": "Navigation",
+     "v": "From September 1994, map on CD"
+    },
+    {
+     "k": "Voice control",
+     "v": "Telephone and navigation, German only at first"
+    },
+    {
+     "k": "Screen",
+     "v": "4:3, then 16:9 from June 2000"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Before the facelift",
+     "what": "Parking sensors and navigation as options.",
+     "years": "1994 to 1998"
+    },
+    {
+     "name": "After the facelift",
+     "what": "Adds tyre pressure control and voice control.",
+     "years": "from September 1998"
+    }
+   ],
+   "image": "chassis/E38-driver-assistance",
+   "caption": "Navigation on the E38 board monitor, BMW launch brochure, 1995",
+   "author": "BMW",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995",
+   "cutout": false
+  },
+  {
+   "id": "body",
+   "name": "Body",
+   "intro": "A welded steel body with bonded windscreen and rear window, much stiffer than the E32. BMW used more high-strength steel, made each side frame in one piece and put diagonal beams in all four doors.",
+   "facts": [
+    {
+     "k": "Torsional stiffness",
+     "v": "25,000 Nm per degree, more than 70% up on the E32"
+    },
+    {
+     "k": "Flexural stiffness of the tunnel",
+     "v": "About 100% better than before"
+    },
+    {
+     "k": "Share of body in car weight",
+     "v": "19.5% (E32: 21%)"
+    },
+    {
+     "k": "Rust protection",
+     "v": "Galvanised panels, phosphate and dip coating, cavity wax"
+    },
+    {
+     "k": "Bumpers",
+     "v": "Aluminium beams, no damage up to 4 km/h"
+    },
+    {
+     "k": "Crumple boxes",
+     "v": "Protect the structure up to 15 km/h"
+    },
+    {
+     "k": "Head-on crash design speed",
+     "v": "56 km/h"
+    },
+    {
+     "k": "Drag coefficient",
+     "v": "0.30 (V8), 0.32 (V12)"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Sedan",
+     "what": "Wheelbase 2930 mm, length 4984 mm."
+    },
+    {
+     "name": "Long (iL)",
+     "what": "Wheelbase 3070 mm, length 5124 mm."
+    },
+    {
+     "name": "L7",
+     "what": "A further 250 mm between the axles, length about 5374 mm.",
+     "years": "1997 to 2001"
+    },
+    {
+     "name": "Protection",
+     "what": "Aramid fibre mats and security glass, about 145 kg extra.",
+     "years": "from 1999"
+    }
+   ],
+   "image": "chassis/E38-body",
+   "caption": "Cutaway of the E38 sedan body, BMW launch brochure, 1995",
+   "author": "BMW",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995",
+   "cutout": true
+  },
+  {
+   "id": "wheels",
+   "name": "Wheels and tyres",
+   "intro": "The E38 moved from the 15 inch wheels of its forerunner to 16 inch, which made room for larger brakes. Sizes grew to 18 inch with the M Sports Package.",
+   "facts": [
+    {
+     "k": "Base wheel",
+     "v": "7.5J x 16, light alloy"
+    },
+    {
+     "k": "Base tyre",
+     "v": "215/65 R16"
+    },
+    {
+     "k": "735i and 740i, 2000",
+     "v": "235/60 R16"
+    },
+    {
+     "k": "Protection",
+     "v": "8J x 17, tyres 235/55 R17"
+    },
+    {
+     "k": "M Sports Package front",
+     "v": "8J x 18, 235/50 R18"
+    },
+    {
+     "k": "M Sports Package rear",
+     "v": "9J x 18, 255/45 R18"
+    },
+    {
+     "k": "Alpina B12 5.7",
+     "v": "9J and 10J x 20, 245/40 and 275/35 R20"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "what": "16 inch alloy wheels."
+    },
+    {
+     "name": "M Sports Package",
+     "what": "Staggered 18 inch parallel-spoke wheels.",
+     "years": "after the facelift"
+    },
+    {
+     "name": "Run-flat safety tyres",
+     "what": "On Protection cars, up to 500 km at 80 km/h without air.",
+     "years": "from 1999"
+    }
+   ],
+   "image": "chassis/E38-wheels",
+   "caption": "BMW M Parallel Spoke wheel, style 37",
+   "author": "xoutpost wheel gallery (X5world)",
+   "source": "https://www.xoutpost.com/wheels/wheel/bmw_wheel_037.jpg",
+   "cutout": true
+  }
+ ],
+ "paints": [
+  {
+   "code": "359",
+   "name": "Mora Metallic",
+   "hex": "#5a2d4d"
+  },
+  {
+   "code": "303",
+   "name": "Cosmos Black Metallic",
+   "hex": "#292b2e"
+  },
+  {
+   "code": "668",
+   "name": "Jet Black",
+   "hex": "#0b0b0c"
+  },
+  {
+   "code": "317",
+   "name": "Orient Blue Metallic",
+   "hex": "#1d2b47"
+  },
+  {
+   "code": "324",
+   "name": "Oxford Green Metallic",
+   "hex": "#1c3a31"
+  },
+  {
+   "code": "354",
+   "name": "Titanium Silver Metallic",
+   "hex": "#b9bdbd"
+  },
+  {
+   "code": "309",
+   "name": "Arctic Silver Metallic",
+   "hex": "#b0c5b7"
+  },
+  {
+   "code": "300",
+   "name": "Alpine White III",
+   "hex": "#eceeec"
+  },
+  {
+   "code": "339",
+   "name": "Aspen Silver Metallic",
+   "hex": "#7f8584"
+  },
+  {
+   "code": "363",
+   "name": "Biarritz Blue Metallic",
+   "hex": "#092d45"
+  },
+  {
+   "code": "397",
+   "name": "Anthracite Metallic",
+   "hex": "#2a2d3a"
+  },
+  {
+   "code": "346",
+   "name": "Navarra Violet Metallic",
+   "hex": "#31242d"
+  },
+  {
+   "code": "301",
+   "name": "Cashmere Beige Metallic",
+   "hex": "#b5ab92"
+  },
+  {
+   "code": "360",
+   "name": "Sorrento Blue Metallic",
+   "hex": "#212c3b"
+  },
+  {
+   "code": "310",
+   "name": "Fjord Grey Metallic",
+   "hex": "#264650"
+  },
+  {
+   "code": "353",
+   "name": "Ascot Green Metallic",
+   "hex": "#183236"
+  },
+  {
+   "code": "252",
+   "name": "Calypso Red Metallic",
+   "hex": "#6e1f25"
+  },
+  {
+   "code": "430",
+   "name": "Oxford Green II Metallic",
+   "hex": "#343f35"
+  },
+  {
+   "code": "269",
+   "name": "Arctic Grey Metallic",
+   "hex": "#5e7483"
+  },
+  {
+   "code": "390",
+   "name": "Royal Red Metallic",
+   "hex": "#94081d"
+  },
+  {
+   "code": "356",
+   "name": "Vermont Green Metallic",
+   "hex": "#173e40"
+  },
+  {
+   "code": "263",
+   "name": "Dark Blue",
+   "hex": "#0c1533"
+  },
+  {
+   "code": "331",
+   "name": "Mojave Brown Metallic",
+   "hex": "#37292b"
+  },
+  {
+   "code": "372",
+   "name": "Steel Blue Metallic",
+   "hex": "#6b879f"
+  },
+  {
+   "code": "343",
+   "name": "Canyon Red Metallic",
+   "hex": "#422021"
+  },
+  {
+   "code": "334",
+   "name": "Glacier Green Metallic",
+   "hex": "#92afa6"
+  },
+  {
+   "code": "259",
+   "name": "Brocade Red Metallic",
+   "hex": "#34212e"
+  },
+  {
+   "code": "449",
+   "name": "Slate Green Metallic",
+   "hex": "#445860"
+  },
+  {
+   "code": "405",
+   "name": "Imola Red II",
+   "hex": "#99101a"
+  }
+ ],
+ "interior": [
+  {
+   "kind": "dash",
+   "name": "Black leather interior",
+   "models": "750iL",
+   "years": "1998 to 2001",
+   "image": "inside/E38-dash-black",
+   "caption": "Whole dashboard of a 1999 750iL with four-spoke wheel, monitor and wood",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/0421/lots/r0125-1999-bmw-750il/"
+  },
+  {
+   "kind": "dash",
+   "name": "BMW Individual, champagne and blue",
+   "models": "750iL",
+   "years": "1998 to 2001",
+   "image": "inside/E38-dash-individual",
+   "caption": "2000 750iL with two-tone leather and three-spoke wheel",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/es19/lots/r0037-2000-bmw-750il/"
+  },
+  {
+   "kind": "dash",
+   "name": "Tan leather interior",
+   "models": "740iL",
+   "years": "1998 to 2001",
+   "image": "inside/E38-dash-tan",
+   "caption": "1999 740iL with tan leather and burr wood",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/af19/lots/r0033-1999-bmw-740il/"
+  },
+  {
+   "kind": "dash",
+   "name": "Grey leather interior, long sedan",
+   "models": "750iL",
+   "years": "1998 to 2001",
+   "image": "inside/E38-dash-grey-long",
+   "caption": "1999 750iL with grey leather and wood",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/es19/lots/r0023-1999-bmw-750il/"
+  },
+  {
+   "kind": "dash",
+   "name": "Grey interior after the facelift",
+   "years": "1998 to 2001",
+   "image": "inside/E38-dash-lci-grey",
+   "caption": "750iL cockpit with grey leather, wood and on-board monitor",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3584"
+  },
+  {
+   "kind": "dash",
+   "name": "M Sports interior",
+   "years": "1998 to 2001",
+   "image": "inside/E38-dash-lci-msport",
+   "caption": "740i with light grey leather, wood strips and M sports wheel, US car",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27999"
+  },
+  {
+   "kind": "dash",
+   "name": "Sand beige leather interior",
+   "years": "1994 to 1998",
+   "image": "inside/E38-dash-beige",
+   "caption": "Sand beige leather with walnut root wood",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "dash",
+   "name": "Grey leather interior, early cars",
+   "years": "1994 to 1998",
+   "image": "inside/E38-dash-grey-leather",
+   "caption": "Front of the cabin with grey leather and wood",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "dash",
+   "name": "Sand beige with on-board monitor",
+   "years": "1994 to 1998",
+   "image": "inside/E38-dash-beige-monitor",
+   "caption": "750iL, right-hand drive, with car telephone in the armrest",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27264"
+  },
+  {
+   "kind": "dash",
+   "name": "Cream interior, L7",
+   "models": "L7",
+   "years": "1997",
+   "image": "inside/E38-dash-l7-cream",
+   "caption": "L7 with cream leather and dark wood",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27953"
+  },
+  {
+   "kind": "seats",
+   "name": "Comfort seats",
+   "what": "Upper backrest, lumbar support and head rest adjust on their own",
+   "image": "inside/E38-seats-comfort",
+   "caption": "Comfort seats in beige and blue leather",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Contour seat",
+   "code": "457",
+   "what": "Stronger side bolsters and adjustable thigh support, with driver memory",
+   "image": "inside/E38-seat-contour",
+   "caption": "Contour seat in grey leather",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Comfort seat, wool velour",
+   "code": "456",
+   "image": "inside/E38-seat-comfort-velour",
+   "caption": "Comfort seat in grey wool velour",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Comfort seat, Nappa leather",
+   "code": "456",
+   "image": "inside/E38-seat-comfort-nappa",
+   "caption": "Comfort seat in lavender grey Nappa leather",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Comfort seat, Montana leather",
+   "code": "456",
+   "image": "inside/E38-seat-comfort-montana",
+   "caption": "Comfort seat in sand beige Montana leather",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Standard seat, flock velour",
+   "models": "730i, 740i",
+   "image": "inside/E38-seat-standard-flock",
+   "caption": "Standard seat in navy blue flock velour",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Standard seat, Epinglé and leather",
+   "image": "inside/E38-seat-standard-epingle",
+   "caption": "Standard seat in pastel green Epinglé and leather",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Contour seat, two-tone Nappa",
+   "code": "457",
+   "image": "inside/E38-seat-contour-nappa",
+   "caption": "Contour seat in grey and light grey Nappa leather",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Rear seats",
+   "what": "On the 750iL the backrests, lumbar support and head rests move by motor",
+   "image": "inside/E38-seats-rear",
+   "caption": "Rear bench in grey leather",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Rear seats, long sedan",
+   "code": "460",
+   "image": "inside/E38-seats-rear-long",
+   "caption": "Rear seats of the long sedan in beige leather",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Seat memory",
+   "what": "Three positions for seat and mirrors",
+   "image": "inside/E38-seat-memory",
+   "caption": "Memory buttons in the door",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "seats",
+   "name": "Sports seat",
+   "what": "Part of the M Sports Package",
+   "years": "1998 to 2001",
+   "image": "inside/E38-seat-msport",
+   "caption": "Front sports seat of a 740i in light grey leather",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27999"
+  },
+  {
+   "kind": "seats",
+   "name": "Rear seats after the facelift",
+   "years": "1998 to 2001",
+   "image": "inside/E38-seats-rear-lci",
+   "caption": "Rear bench of a 740i in grey leather",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27999"
+  },
+  {
+   "kind": "seats",
+   "name": "Rear seats with picnic tables",
+   "code": "462",
+   "years": "1998 to 2001",
+   "image": "inside/E38-seats-rear-tables",
+   "caption": "Rear of a 750iL with folding tables and rear climate panel",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3584"
+  },
+  {
+   "kind": "seats",
+   "name": "Rear seats with centre console, long sedan",
+   "models": "750iL",
+   "years": "1998 to 2001",
+   "image": "inside/E38-seats-rear-individual",
+   "caption": "Rear of a 1999 750iL with a console between the seats",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/es19/lots/r0023-1999-bmw-750il/"
+  },
+  {
+   "kind": "wheels",
+   "name": "Four-spoke multifunction wheel",
+   "what": "Buttons for radio, telephone, cruise control and air recirculation",
+   "years": "1994 to 1998",
+   "image": "inside/E38-wheel-four-spoke",
+   "caption": "Leather four-spoke wheel before the facelift",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "wheels",
+   "name": "Four-spoke wheel after the facelift",
+   "years": "1998 to 2001",
+   "image": "inside/E38-wheel-lci",
+   "caption": "Four-spoke multifunction wheel of a 750iL",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3584"
+  },
+  {
+   "kind": "wheels",
+   "name": "M leather sports wheel",
+   "what": "Part of the M Sports Package",
+   "years": "1998 to 2001",
+   "image": "inside/E38-wheel-msport",
+   "caption": "Three-spoke M sports wheel with multifunction buttons",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all27999"
+  },
+  {
+   "kind": "wheels",
+   "name": "Three-spoke wheel, two-tone leather",
+   "models": "750iL",
+   "years": "1998 to 2001",
+   "image": "inside/E38-wheel-individual",
+   "caption": "Three-spoke wheel of a BMW Individual 750iL",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/es19/lots/r0037-2000-bmw-750il/"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Flock velour, grey",
+   "code": "0528",
+   "hex": "#67656b",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Flock velour, anthracite",
+   "code": "0529",
+   "hex": "#141416",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Flock velour, navy blue",
+   "code": "0530",
+   "hex": "#0a1733",
+   "years": "1995 brochure",
+   "image": "inside/E38-cloth-flock",
+   "caption": "Flock velour, navy blue: sample of the material",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Wool velour, grey",
+   "code": "0532",
+   "hex": "#67656b",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Wool velour, anthracite",
+   "code": "0533",
+   "hex": "#141416",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Wool velour, navy blue",
+   "code": "0534",
+   "hex": "#0a1733",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Wool velour, lavender grey",
+   "code": "0536",
+   "hex": "#524351",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Epinglé cloth with leather, grey",
+   "code": "0542",
+   "hex": "#67656b",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Epinglé cloth with leather, anthracite",
+   "code": "0543",
+   "hex": "#141416",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Epinglé cloth with leather, english green",
+   "code": "0544",
+   "hex": "#1e1e20",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Epinglé cloth with leather, pastel green",
+   "code": "0545",
+   "hex": "#8a937b",
+   "years": "1995 brochure",
+   "image": "inside/E38-cloth-epingle",
+   "caption": "Epinglé cloth with leather, pastel green: sample of the material",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Montana leather, grey",
+   "code": "0550",
+   "hex": "#67656b",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Montana leather, black",
+   "code": "0551",
+   "hex": "#0f1312",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Montana leather, navy blue",
+   "code": "0552",
+   "hex": "#0a1733",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Montana leather, sand beige",
+   "code": "0553",
+   "hex": "#c2a780",
+   "years": "1995 brochure",
+   "image": "inside/E38-cloth-montana",
+   "caption": "Montana leather, sand beige: sample of the material",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Montana leather, lavender grey",
+   "code": "0554",
+   "hex": "#524351",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa full leather, Soft, grey",
+   "code": "0565",
+   "hex": "#67656b",
+   "years": "1995 brochure",
+   "image": "inside/E38-cloth-nappa",
+   "caption": "Nappa full leather, Soft, grey: sample of the material",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa full leather, Soft, black",
+   "code": "0566",
+   "hex": "#0f1312",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa full leather, Soft, navy blue",
+   "code": "0567",
+   "hex": "#0a1733",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa full leather, Soft, sand beige",
+   "code": "0568",
+   "hex": "#c2a780",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa full leather, Soft, lavender grey",
+   "code": "0569",
+   "hex": "#524351",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa full leather, Casual, grey and light grey",
+   "code": "0579",
+   "hex": "#76687c",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa full leather, Casual, black and anthracite",
+   "code": "0580",
+   "hex": "#17191e",
+   "years": "1995 brochure",
+   "image": "inside/E38-cloth-nappa-casual",
+   "caption": "Nappa full leather, Casual, black and anthracite: sample of the material",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa full leather, Casual, english green, two shades",
+   "code": "0581",
+   "hex": "#1f2826",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Nappa full leather, Casual, pastel green, two shades",
+   "code": "0582",
+   "hex": "#8a937b",
+   "years": "1995 brochure"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Buffalo full leather, anthracite",
+   "code": "0577",
+   "hex": "#141414",
+   "years": "1995 brochure",
+   "image": "inside/E38-cloth-buffalo",
+   "caption": "Buffalo full leather, anthracite: sample of the material",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "trims",
+   "name": "Walnut root wood, beige console",
+   "years": "1994 to 1998",
+   "image": "inside/E38-dash-console-manual",
+   "caption": "Centre console with manual gearbox and walnut root wood",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "trims",
+   "name": "Walnut root wood",
+   "code": "438",
+   "what": "High gloss; standard on the 750i, extra cost on the 730i and 740i",
+   "image": "inside/E38-trim-walnut",
+   "caption": "Walnut root wood on the centre console",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "trims",
+   "name": "Vavona wood",
+   "what": "Standard on the 730i and 740i",
+   "years": "1995 brochure",
+   "image": "inside/E38-trim-vavona",
+   "caption": "Vavona (left) and walnut root wood samples",
+   "author": "BMW brochure, 1995",
+   "source": "https://archive.org/details/brochure2505_bmw-7-serie_1995"
+  },
+  {
+   "kind": "trims",
+   "name": "Dark burr wood, high gloss",
+   "years": "1998 to 2001",
+   "image": "inside/E38-trim-walnut-console",
+   "caption": "Wood around the gear lever of a 750iL",
+   "author": "BMW press photo",
+   "source": "https://www.carswp.com/bmw/bmw-7-series/all3584"
+  },
+  {
+   "kind": "trims",
+   "name": "Light burr wood, M Sports car",
+   "models": "740i",
+   "years": "1998 to 2001",
+   "image": "inside/E38-trim-sport-wood",
+   "caption": "Light burr wood around the gear lever of a 2001 740i Sport",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/sd10/lots/r135-2001-bmw-740i/"
+  },
+  {
+   "kind": "trims",
+   "name": "Burr wood console",
+   "models": "740iL",
+   "years": "1998 to 2001",
+   "image": "inside/E38-trim-burr-740",
+   "caption": "Burr wood around the gear lever of a 1999 740iL",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/af19/lots/r0033-1999-bmw-740il/"
+  }
+ ],
+ "options": {
+  "cars": [
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "725tds"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "728i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "730i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "735i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "740i"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "750i"
+   },
+   {
+    "body": "long",
+    "body_name": "Long sedan",
+    "model": "728iL"
+   },
+   {
+    "body": "long",
+    "body_name": "Long sedan",
+    "model": "730iL"
+   },
+   {
+    "body": "long",
+    "body_name": "Long sedan",
+    "model": "735iL"
+   },
+   {
+    "body": "long",
+    "body_name": "Long sedan",
+    "model": "740iL"
+   },
+   {
+    "body": "long",
+    "body_name": "Long sedan",
+    "model": "750iL"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "730d"
+   },
+   {
+    "body": "sedan",
+    "body_name": "Sedan",
+    "model": "740d"
+   }
+  ],
+  "items": [
+   {
+    "code": "295",
+    "name": "Exclusive styling wheels, 16 inch",
+    "what": "7.5J x 16 alloy wheels with 235/60 tyres",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "292",
+    "name": "Cross spoke wheels, 16 inch",
+    "what": "8J x 16 alloy wheels with 245/55 tyres",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-wheel-cross-spoke",
+    "shape": "round"
+   },
+   {
+    "code": "294",
+    "name": "Multi spoke wheels, 16 inch",
+    "what": "8J x 16 alloy wheels with 235/60 tyres",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "rim/4",
+    "shape": "round"
+   },
+   {
+    "code": "296",
+    "name": "Classic wheels, 16 inch forged",
+    "what": "8J x 16 forged alloy wheels with 245/55 tyres",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-wheel-classic-photo",
+    "shape": "round"
+   },
+   {
+    "code": "299",
+    "name": "Radial spoke wheels, 18 inch",
+    "what": "8J front and 9J rear with 235/50 and 255/45 tyres",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ],
+    "image": "rim/32",
+    "shape": "round"
+   },
+   {
+    "code": "780",
+    "name": "M parallel spoke wheels, 18 inch",
+    "what": "8J front and 9.5J rear with 235/50 and 255/45 tyres",
+    "group": "Wheels",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ],
+    "image": "rim/37",
+    "shape": "round"
+   },
+   {
+    "code": "609",
+    "name": "Navigation system",
+    "what": "Satellite navigation with on-board monitor, TV and computer",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-monitor"
+   },
+   {
+    "code": "602",
+    "name": "On-board monitor with TV",
+    "what": "Colour screen with TV and on-board computer",
+    "needs": "Part of the navigation system; not with the Professional radio",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-monitor"
+   },
+   {
+    "code": "629",
+    "name": "Car telephone, D network",
+    "what": "GSM telephone with hands-free kit, armrest and on-board computer",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-armrest"
+   },
+   {
+    "code": "622",
+    "name": "Second handset in the rear",
+    "what": "Extra handset for the car telephone",
+    "needs": "Car telephone",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "670",
+    "name": "BMW Professional RDS radio",
+    "what": "Radio with cassette player and RDS",
+    "needs": "Not with the on-board monitor",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "672",
+    "name": "CD changer, 6 discs",
+    "what": "Changer for six discs",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "676",
+    "name": "HiFi loudspeaker system",
+    "what": "More and better loudspeakers",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-speakers"
+   },
+   {
+    "code": "677",
+    "name": "HiFi Professional DSP",
+    "what": "Digital sound processor with 14 channels and subwoofer",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "690",
+    "name": "Cassette holder",
+    "what": "Holder for music cassettes",
+    "needs": "Not with rear air conditioning",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "534",
+    "name": "Automatic air conditioning",
+    "what": "Carbon filter and automatic air recirculation",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ],
+    "image": "inside/E38-ac-panel"
+   },
+   {
+    "code": "533",
+    "name": "Rear air conditioning",
+    "what": "Own air conditioning for the rear, with sliding front armrest",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-rear-climate"
+   },
+   {
+    "code": "536",
+    "name": "Independent heating",
+    "what": "Heats or airs the parked car, with remote control from 1996",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "245",
+    "name": "Electric steering column adjustment",
+    "what": "Motor adjusts the wheel",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "415",
+    "name": "Electric rear window sunblind",
+    "what": "Blind for the rear window",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "standard": [
+     5
+    ]
+   },
+   {
+    "code": "416",
+    "name": "Rear window and side sunblinds",
+    "what": "Electric rear blind and two hand blinds for the rear side windows",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "430",
+    "name": "Self-dimming mirrors, inside and outside",
+    "what": "Both dim by themselves; outside mirrors fold",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "431",
+    "name": "Self-dimming interior mirror",
+    "what": "Mirror dims by itself",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "555",
+    "name": "On-board computer",
+    "what": "Trip data and independent ventilation",
+    "needs": "Part of the car telephone",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "423",
+    "name": "Velour floor mats",
+    "what": "Deep pile mats",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "441",
+    "name": "Smoker package",
+    "what": "Ashtrays and lighter",
+    "group": "Comfort",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "Metallic paint",
+    "what": "Any metallic colour",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "320",
+    "name": "Model badge delete",
+    "what": "No model name on the boot lid",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "235",
+    "name": "Tow bar",
+    "what": "Removable ball head",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "352",
+    "name": "Double glazing",
+    "what": "Two-pane side and rear windows",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "354",
+    "name": "Green tinted windscreen band",
+    "what": "Shade strip at the top of the windscreen",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "339",
+    "name": "Shadow Line",
+    "what": "Black window trim in place of chrome",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "403",
+    "name": "Glass sunroof, electric",
+    "what": "Glass tilt and slide roof with wind deflector",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "401",
+    "name": "Steel sunroof, electric",
+    "what": "Tilt and slide roof",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "803",
+    "name": "Third brake light delete",
+    "what": "Car delivered without the high brake light",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "459",
+    "name": "Electric front seats with driver memory",
+    "what": "Power adjustment for both front seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     6,
+     8,
+     9
+    ],
+    "standard": [
+     4,
+     9
+    ],
+    "image": "inside/E38-seat-memory"
+   },
+   {
+    "code": "458",
+    "name": "Electric front seats",
+    "what": "Power adjustment for driver and passenger",
+    "needs": "Part of comfort and contour seats",
+    "group": "Seats",
+    "fits": [
+     2,
+     4,
+     7,
+     9
+    ],
+    "standard": [
+     4,
+     9
+    ]
+   },
+   {
+    "code": "456",
+    "name": "Comfort seats, front",
+    "what": "Backrest head adjustment, lumbar support and driver memory",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ],
+    "image": "inside/E38-seats-comfort"
+   },
+   {
+    "code": "457",
+    "name": "Contour seats, front",
+    "what": "Deeper bolsters and adjustable thigh support, with driver memory",
+    "needs": "Not with flock or wool velour in 1994, nor with lumbar support",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-seat-contour"
+   },
+   {
+    "code": "462",
+    "name": "Comfort seats with picnic tables",
+    "what": "Tables, writing board and lit mirrors behind the front seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-tables"
+   },
+   {
+    "code": "460",
+    "name": "Electric rear seats",
+    "what": "Motors for outer backrests, head rests and lumbar support",
+    "group": "Seats",
+    "fits": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     10
+    ],
+    "image": "inside/E38-seats-rear-long"
+   },
+   {
+    "code": "488",
+    "name": "Lumbar support, front seats",
+    "what": "Electric lower back support",
+    "needs": "Not with contour seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "494",
+    "name": "Heated front seats",
+    "what": "Warms driver and passenger seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "496",
+    "name": "Heated rear seats",
+    "what": "Warms the outer rear seats",
+    "needs": "Heated front seats and leather",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "499",
+    "name": "Electric rear head rests",
+    "what": "Head rests move by motor",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "473",
+    "name": "Sliding front armrest",
+    "what": "Armrest with a storage box",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ],
+    "image": "inside/E38-armrest"
+   },
+   {
+    "code": "438",
+    "name": "Walnut root wood trim",
+    "what": "High gloss wood",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     4,
+     5,
+     9,
+     10
+    ],
+    "image": "inside/E38-trim-walnut"
+   },
+   {
+    "code": "775",
+    "name": "Anthracite headliner",
+    "what": "Dark roof lining",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "Wool velour upholstery",
+    "what": "Velour cloth seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "Epinglé and leather upholstery",
+    "what": "Cloth centre panels with leather",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-cloth-epingle"
+   },
+   {
+    "name": "Montana leather upholstery",
+    "what": "Leather seats",
+    "needs": "Heated front seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ],
+    "image": "inside/E38-cloth-montana"
+   },
+   {
+    "name": "Nappa full leather",
+    "what": "Leather on seats and trim, with armrest and walnut",
+    "needs": "Heated front seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-cloth-nappa"
+   },
+   {
+    "name": "Buffalo full leather",
+    "what": "Grained leather with armrest, walnut and sunblinds",
+    "needs": "Heated front seats and comfort seats",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-cloth-buffalo"
+   },
+   {
+    "code": "446",
+    "name": "Rear comfort package",
+    "what": "Passenger seat remote, rear blinds, electric rear seats, tables and more wood",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "248",
+    "name": "Heated steering wheel",
+    "what": "Warms the rim at the press of a button",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "522",
+    "name": "Xenon headlights",
+    "what": "Gas discharge headlights",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "500",
+    "name": "Headlight washers",
+    "what": "Intensive washers; rain sensor for the wipers from 1996",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "302",
+    "name": "Anti-theft alarm",
+    "what": "Alarm with remote control",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "260",
+    "name": "Side airbags, front",
+    "what": "Airbags for driver and front passenger",
+    "years": "from 1996",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "508",
+    "name": "Park Distance Control",
+    "what": "Warns of obstacles by sound; the 1994 list names front and rear, the 1996 list rear",
+    "group": "Safety",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "Automatic gearbox",
+    "what": "Five-speed automatic with adaptive control",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "code": "214",
+    "name": "ASC+T traction control",
+    "what": "Stability and traction control",
+    "needs": "Listed separately in 1994 only",
+    "group": "Suspension and drive",
+    "fits": [
+     2,
+     4,
+     5,
+     7,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "216",
+    "name": "Servotronic steering",
+    "what": "Speed-dependent power assistance",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "220",
+    "name": "Self-levelling rear suspension",
+    "what": "Keeps the tail level under load",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     7
+    ]
+   },
+   {
+    "code": "223",
+    "name": "Electronic Damper Control (EDC)",
+    "what": "Adaptive dampers",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "standard": [
+     5,
+     10
+    ]
+   },
+   {
+    "code": "464",
+    "name": "Ski bag",
+    "what": "Carries skis through the rear seat",
+    "group": "Practical things",
+    "fits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "inside/E38-boot"
+   },
+   {
+    "name": "Active seat",
+    "what": "Hydraulic chambers move the driver's seat base to ease the back",
+    "years": "1998 to 2001",
+    "group": "Seats",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "image": "inside/E38-seats-comfort"
+   },
+   {
+    "name": "Theft-inhibiting glass",
+    "what": "Laminated side glass with a polycarbonate layer",
+    "years": "1998 to 2001",
+    "group": "Safety",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Insulating double glazing",
+    "what": "Two panes with a 3 mm air gap at the sides",
+    "years": "1998 to 2001",
+    "group": "Outside",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "standard": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Climate comfort windscreen",
+    "what": "Reflects infrared heat",
+    "years": "1998 to 2001",
+    "group": "Comfort",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Tyre Pressure Control (TPC)",
+    "what": "Watches the pressure in all tyres, spare included",
+    "years": "1998 to 2001",
+    "group": "Safety",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Voice control for telephone and navigation",
+    "what": "Spoken commands, German only at first",
+    "years": "1998 to 2001",
+    "group": "Sound and navigation",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Rear monitor",
+    "what": "Second screen with TV and video input",
+    "years": "1998 to 2001",
+    "group": "Sound and navigation",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "ITS head airbags, front",
+    "what": "Tube airbags that protect the head in a side impact",
+    "years": "1998 to 2001",
+    "group": "Safety",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "standard": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "DSC III with Dynamic Brake Control",
+    "what": "Stability control with full brake boost in an emergency",
+    "years": "1998 to 2001",
+    "group": "Suspension and drive",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Outside lights in the door handles",
+    "what": "Lit handles and ground when you unlock by remote",
+    "years": "1998 to 2001",
+    "group": "Light and sight",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Car Memory and Key Memory",
+    "what": "Stores settings for the car and for each key",
+    "years": "1998 to 2001",
+    "group": "Comfort",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Rain sensor wipers",
+    "what": "Wiper interval follows the rain",
+    "years": "1998 to 2001",
+    "group": "Light and sight",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "M Sports Package",
+    "what": "Sporting package for the 7 Series",
+    "years": "1998 to 2001",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "image": "rim/37",
+    "shape": "round",
+    "contains": [
+     "M sports suspension",
+     "18 inch M parallel spoke wheels, 8J front and 9J rear",
+     "Satin chrome trim",
+     "Bumpers and sills in body colour",
+     "White indicator lenses",
+     "Sports seats for driver and passenger",
+     "Alcantara and Nappa upholstery in anthracite and black",
+     "Anthracite headliner",
+     "M leather sports wheel with multifunction buttons",
+     "Trim strips with special wood"
+    ]
+   },
+   {
+    "name": "M leather sports steering wheel",
+    "what": "Sports wheel with multifunction buttons",
+    "needs": "Part of the M Sports Package",
+    "years": "1998 to 2001",
+    "group": "Steering wheel and controls",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "image": "inside/E38-wheel-msport"
+   },
+   {
+    "name": "Sports seats, front",
+    "what": "Sports seats for driver and passenger",
+    "needs": "Part of the M Sports Package",
+    "years": "1998 to 2001",
+    "group": "Seats",
+    "fits": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "image": "inside/E38-seat-msport"
+   }
+  ],
+  "note": "Codes come from the German BMW price lists of 29 August 1994 and 1 March 1996. The 730d and 740d and the items from 1998 come from the 1999 press brochure."
+ }
+}

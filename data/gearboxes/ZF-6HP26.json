@@ -1,0 +1,253 @@
+{
+ "key": "ZF-6HP26",
+ "code": "ZF 6HP26 / 6HP28 / 6HP32",
+ "match": [
+  "6HP26",
+  "6HP28",
+  "6HP32"
+ ],
+ "maker": "ZF",
+ "kind": "Automatic",
+ "gears": 6,
+ "years": "2000 to 2014",
+ "story": "The first six-speed automatic in a production car, new in the E65 7 Series. The 6HP28 is its second generation.",
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.171
+  },
+  {
+   "gear": "2",
+   "ratio": 2.34
+  },
+  {
+   "gear": "3",
+   "ratio": 1.521
+  },
+  {
+   "gear": "4",
+   "ratio": 1.143
+  },
+  {
+   "gear": "5",
+   "ratio": 0.867
+  },
+  {
+   "gear": "6",
+   "ratio": 0.691
+  },
+  {
+   "gear": "R",
+   "ratio": 3.403
+  }
+ ],
+ "cars": [
+  {
+   "car": "E63",
+   "models": "630i to 650i, 635d"
+  },
+  {
+   "car": "E65",
+   "models": "All models, column selector",
+   "years": "2001 to 2008"
+  },
+  {
+   "car": "E70",
+   "models": "All models before the facelift; X5 M throughout",
+   "years": "2006 to 2013"
+  },
+  {
+   "car": "E60",
+   "models": "Larger engines",
+   "years": "2003 to 2010"
+  },
+  {
+   "car": "F01",
+   "models": "Most before facelift",
+   "years": "2008 to 2012"
+  },
+  {
+   "car": "E53",
+   "models": "V8 and 3.0d",
+   "years": "2004 to 2006"
+  }
+ ],
+ "doubts": [
+  "Torque limit per model not found; family weighs 72 to 99 kg.",
+  "Wikipedia calls it the first in a production passenger car.",
+  "Tooth counts are those Wikipedia gives for the 6HP19, 6HP26 and 6HP32 as one group.",
+  "Which gears the converter locks in is not confirmed."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_6HP_transmission",
+  "https://vs-protech-portal.mmm.azure.zf.com/lubricants/de/te-ml_11-de.pdf"
+ ],
+ "how": [
+  "A front gear set with its sun held turns one shaft slower than the engine side.",
+  "A rear pair of sets with a shared carrier and ring mixes that slow speed with input speed to give six gears and reverse.",
+  "The ring of the rear pair drives the output."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In most gears"
+  }
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "spec": "ZF LifeguardFluid 6"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Clutch A",
+   "v": "Joins the front carrier to the small rear sun"
+  },
+  {
+   "k": "Clutch B",
+   "v": "Joins the front carrier to the large rear sun"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the large rear sun"
+  },
+  {
+   "k": "Brake D",
+   "v": "Holds the rear carrier"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the input shaft to the rear carrier"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "lepelletier",
+  "ratios": {
+   "1": 4.171,
+   "2": 2.34,
+   "3": 1.521,
+   "4": 1.143,
+   "5": 0.867,
+   "6": 0.691,
+   "R": 3.403
+  },
+  "lockup": "most",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 37,
+     "ring": 71
+    },
+    {
+     "id": "2",
+     "sun": 38,
+     "ring": 85
+    },
+    {
+     "id": "3",
+     "sun": 31,
+     "ring": 85,
+     "pinions": 2
+    }
+   ],
+   "joins": [
+    [
+     "in",
+     "R1"
+    ],
+    [
+     "S1",
+     "case"
+    ],
+    [
+     "C2",
+     "C3"
+    ],
+    [
+     "R2",
+     "R3"
+    ],
+    [
+     "R2",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "clutch",
+     "between": [
+      "C1",
+      "S3"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "clutch",
+     "between": [
+      "C1",
+      "S2"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "C2"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "S2",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "brake",
+     "between": [
+      "C2",
+      "case"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "A",
+     "D"
+    ],
+    "2": [
+     "A",
+     "C"
+    ],
+    "3": [
+     "A",
+     "B"
+    ],
+    "4": [
+     "A",
+     "E"
+    ],
+    "5": [
+     "B",
+     "E"
+    ],
+    "6": [
+     "C",
+     "E"
+    ],
+    "R": [
+     "B",
+     "D"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out."
+}

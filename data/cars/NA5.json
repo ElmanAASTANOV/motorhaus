@@ -1,0 +1,193 @@
+{
+ "slug": "NA5",
+ "position": 73,
+ "name": "iX3 (Neue Klasse)",
+ "codes": [
+  "NA5"
+ ],
+ "series": "i",
+ "from": 2025,
+ "bodies": [
+  "SUV",
+  "Long SUV"
+ ],
+ "story": "The iX3 is the first series model of BMW's Neue Klasse, a new generation of electric cars with an 800-volt system and a new cabin layout. It is built in a new plant in Debrecen, Hungary.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/NA5",
+  "caption": "BMW iX3 50 xDrive M Sport Pro (NA5), 2026",
+  "author": "© M 93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_M_Sportpaket_Pro_%28NA5%29_%E2%80%93_f_17052026.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Debrecen, Hungary; long version in Shenyang"
+  },
+  {
+   "k": "Battery",
+   "v": "82.6 or 108.7 kWh usable"
+  },
+  {
+   "k": "Fastest charging",
+   "v": "400 kW, 10 to 80 percent in 21 minutes"
+  },
+  {
+   "k": "Range (WLTP)",
+   "v": "Up to 805 km"
+  }
+ ],
+ "size": {
+  "length_mm": "4782",
+  "width_mm": "1895",
+  "height_mm": "1635",
+  "wheelbase_mm": "2897",
+  "weight_kg": "2160 to 2360",
+  "cd": "0.24",
+  "boot_l": "520, plus 58 in the front"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "NA5",
+   "from": 2025
+  },
+  {
+   "name": "Long SUV (China)",
+   "code": "NA6",
+   "from": 2026
+  }
+ ],
+ "models": [
+  {
+   "name": "iX3 50 xDrive",
+   "kw": 345,
+   "from": 2025,
+   "fuel": "Electric",
+   "nm": 645,
+   "t100": 4.9,
+   "vmax": 210
+  },
+  {
+   "name": "iX3 30L",
+   "kw": 195,
+   "from": 2026,
+   "fuel": "Electric"
+  },
+  {
+   "name": "iX3 40L xDrive",
+   "kw": 275,
+   "from": 2026,
+   "fuel": "Electric"
+  },
+  {
+   "name": "iX3 50L xDrive",
+   "kw": 345,
+   "from": 2026,
+   "fuel": "Electric"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "Single-speed reduction gear",
+   "gears": 1,
+   "models": "all",
+   "years": "from 2025"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with two lower links"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Vented discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Vented discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "Wheels up to 22 inch"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2025,
+   "model": "all",
+   "what": "First series model of the Neue Klasse."
+  },
+  {
+   "year": 2025,
+   "model": "all",
+   "what": "BMW Panoramic iDrive, a display across the base of the windscreen, in a series car."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2023-09",
+   "what": "Vision Neue Klasse sedan concept shown."
+  },
+  {
+   "when": "2024-03",
+   "what": "Vision Neue Klasse X concept shown."
+  },
+  {
+   "when": "2025-09",
+   "what": "iX3 shown."
+  },
+  {
+   "when": "2025-10",
+   "what": "Production starts in Debrecen."
+  },
+  {
+   "when": "2026-03",
+   "what": "European market launch."
+  },
+  {
+   "when": "2026-07",
+   "what": "50,000th car built in Hungary; iX3 40 added."
+  },
+  {
+   "when": "2026-10",
+   "what": "iX4 with sloping roof shown."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/NA5-rear",
+   "kind": "rear",
+   "caption": "BMW iX3 50 xDrive (NA5), rear three-quarter, 2026",
+   "author": "© M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_M_Sportpaket_Pro_%28NA5%29_%E2%80%93_h_17052026.jpg"
+  },
+  {
+   "image": "photo/NA5-inside",
+   "kind": "inside",
+   "caption": "BMW iX3 long version for China (NA6), cockpit",
+   "author": "Dinkun Chen",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA6_INTERIOR.jpg"
+  }
+ ],
+ "doubts": [
+  "M60 and 40 xDrive are announced, not yet on sale.",
+  "Production start given as late October 2025; first deliveries January 2026, market launch March 2026."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_NA5",
+  "https://en.wikipedia.org/wiki/BMW_iX3"
+ ]
+}

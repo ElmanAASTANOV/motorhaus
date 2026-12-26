@@ -1,0 +1,378 @@
+{
+ "slug": "E24",
+ "position": 36,
+ "name": "6 Series",
+ "codes": [
+  "E24"
+ ],
+ "series": "6 Series",
+ "from": 1976,
+ "to": 1989,
+ "bodies": [
+  "Coupé"
+ ],
+ "story": "BMW's big coupe from 1976 to 1989, successor to the E9. Its long nose and glassy cabin by Paul Bracq made it one of the best loved BMW shapes, and it gave the brand its first M6.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/E24",
+  "caption": "BMW 633 CSi (E24)",
+  "author": "galant",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_633_CSi_Front-Side.JPG"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Paul Bracq"
+  },
+  {
+   "k": "Built",
+   "v": "86,216"
+  },
+  {
+   "k": "Built at",
+   "v": "Karmann at first, then Dingolfing"
+  },
+  {
+   "k": "Replaced",
+   "v": "E9 coupe"
+  },
+  {
+   "k": "Based on",
+   "v": "E12 5 Series, moved to E28 parts in 1982"
+  }
+ ],
+ "size": {
+  "length_mm": "4755 to 4815 (US cars 4923)",
+  "width_mm": "1725 to 1740",
+  "height_mm": "1355 to 1365",
+  "wheelbase_mm": "2625",
+  "weight_kg": "1410 to 1515",
+  "cd": "0.39 to 0.41",
+  "boot_l": "413 to 415 (M635CSi 335)",
+  "tank_l": "70"
+ },
+ "body_list": [
+  {
+   "name": "Coupe",
+   "from": 1976,
+   "to": 1989,
+   "made": 86216
+  }
+ ],
+ "special": [
+  {
+   "name": "M635CSi / M6",
+   "years": "1983 to 1989",
+   "made": 5855,
+   "what": "The M1's six in the coupe; 1,767 of them for North America."
+  },
+  {
+   "name": "L6",
+   "years": "1987",
+   "what": "North American luxury version with leather roof lining and automatic."
+  }
+ ],
+ "models": [
+  {
+   "name": "628CSi",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 135,
+   "from": 1979,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 240,
+   "t100": 9.3,
+   "vmax": 208
+  },
+  {
+   "name": "630CS",
+   "engine": "M30B30V",
+   "family": "M30",
+   "kw": 136,
+   "from": 1976,
+   "to": 1979,
+   "fuel": "Petrol",
+   "nm": 255,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "630CSi (US)",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 131,
+   "from": 1977,
+   "to": 1978,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "633CSi",
+   "engine": "M30B32",
+   "family": "M30",
+   "kw": 147,
+   "from": 1976,
+   "to": 1984,
+   "fuel": "Petrol",
+   "nm": 284,
+   "t100": 7.9,
+   "vmax": 215
+  },
+  {
+   "name": "633CSi (US)",
+   "engine": "M30B32",
+   "family": "M30",
+   "kw": 132,
+   "from": 1978,
+   "to": 1984,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "635CSi",
+   "engine": "M90",
+   "kw": 160,
+   "from": 1978,
+   "to": 1982,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 7.6,
+   "vmax": 222
+  },
+  {
+   "name": "635CSi",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 160,
+   "from": 1982,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 7.6,
+   "vmax": 222
+  },
+  {
+   "name": "635CSi",
+   "engine": "M30B35",
+   "family": "M30",
+   "kw": 162,
+   "from": 1987,
+   "to": 1989,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 7.6,
+   "vmax": 222
+  },
+  {
+   "name": "635CSi (US)",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 136,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "L6 (US)",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 136,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "635CSi (US)",
+   "engine": "M30B35",
+   "family": "M30",
+   "kw": 155,
+   "from": 1988,
+   "to": 1989,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M635CSi",
+   "engine": "M88/3",
+   "family": "M88",
+   "kw": 210,
+   "from": 1984,
+   "to": 1989,
+   "fuel": "Petrol",
+   "nm": 340,
+   "t100": 6.4,
+   "vmax": 255
+  },
+  {
+   "name": "M635CSi",
+   "engine": "S38B35",
+   "family": "S38",
+   "kw": 191,
+   "from": 1986,
+   "to": 1989,
+   "fuel": "Petrol",
+   "nm": 330,
+   "t100": 6.9,
+   "vmax": 242
+  },
+  {
+   "name": "M6 (US)",
+   "engine": "S38B35",
+   "family": "S38",
+   "kw": 191,
+   "from": 1987,
+   "to": 1989,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "code": "Getrag 262",
+   "gears": 4,
+   "gearbox": "Getrag-262"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 265",
+   "gears": 5,
+   "gearbox": "Getrag-265"
+  },
+  {
+   "name": "3-speed automatic",
+   "code": "ZF 3HP22",
+   "gears": 3,
+   "years": "1976 to 1983",
+   "gearbox": "ZF-3HP22"
+  },
+  {
+   "name": "4-speed automatic",
+   "code": "ZF 4HP22",
+   "gears": 4,
+   "years": "1983 to 1989",
+   "gearbox": "ZF-4HP22"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts; two lower links from 1982"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms; self-levelling on US 635CSi and M6 from 1987"
+  },
+  {
+   "k": "Steering",
+   "v": "Power-assisted recirculating ball"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs, solid again from 1982"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "195/70 R14 and 205/70 R14"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1976,
+   "model": "all",
+   "what": "Check Control, a panel that checks lamps and fluid levels, came as a technical novelty."
+  },
+  {
+   "year": 1983,
+   "model": "M635CSi",
+   "what": "The first of BMW's M6 line."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1976-01",
+   "what": "Production starts at Karmann."
+  },
+  {
+   "when": "1976-03",
+   "what": "Shown to the press with the 630CS and 633CSi."
+  },
+  {
+   "when": "1977-08",
+   "what": "Final assembly moves to Dingolfing."
+  },
+  {
+   "when": "1978-07",
+   "what": "635CSi."
+  },
+  {
+   "when": "1979",
+   "what": "628CSi replaces the 630CS; ABS offered."
+  },
+  {
+   "when": "1982-05",
+   "what": "Big technical update with E28 parts."
+  },
+  {
+   "when": "1983",
+   "what": "M635CSi shown in Frankfurt."
+  },
+  {
+   "when": "1987",
+   "what": "Second update."
+  },
+  {
+   "when": "1989-04",
+   "what": "Last E24 built."
+  }
+ ],
+ "facelift": {
+  "when": "1982-05",
+  "changes": [
+   "Chassis, engines and electronics brought up to E28 level",
+   "Front struts with two lower links",
+   "Revised trailing-arm rear axle",
+   "Better rust protection",
+   "New 3430 cc engine in the 635CSi",
+   "1987: oval-lens headlights and new bumpers"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E24-rear",
+   "kind": "rear",
+   "caption": "1976 633 CSi (E24), rear three-quarter",
+   "author": "Rutger van der Maar",
+   "source": "https://commons.wikimedia.org/wiki/File:1976_BMW_633_CSi_%28E24%29_rear.jpg"
+  },
+  {
+   "image": "photo/E24-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a US market E24 M6",
+   "author": "Micham6",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E24_M6_US_Dashboard_w_extra_padded_lower_trim_panel.JPG"
+  },
+  {
+   "image": "photo/E24-engine",
+   "kind": "engine",
+   "caption": "M Power six in a US market E24 M6",
+   "author": "Micham6",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E24_M6_US_Engine_bay_Intake.JPG"
+  }
+ ],
+ "doubts": [
+  "M88/3 M635CSi shown in 1983, sold 1984 onwards in the auto-data table.",
+  "Power in kW converted from metric hp (auto-data)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E24",
+  "https://en.wikipedia.org/wiki/BMW_6_Series_(E24)",
+  "https://www.auto-data.net/en/bmw-6-series-model-949"
+ ]
+}

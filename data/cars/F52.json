@@ -1,0 +1,129 @@
+{
+ "slug": "F52",
+ "position": 25,
+ "name": "1 Series Sedan (China)",
+ "codes": [
+  "F52"
+ ],
+ "series": "1 Series",
+ "from": 2017,
+ "to": 2023,
+ "bodies": [
+  "Sedan"
+ ],
+ "story": "A four-door 1 Series with front wheel drive, built in China by BMW Brilliance mainly for Chinese buyers. It was later also sold in Mexico.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/F52",
+  "caption": "BMW 1 Series sedan (F52), sold in China",
+  "author": "Rutger van der Maar",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_1_Series_Sedan_%28F52%3B_China%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Anne Forschner"
+  },
+  {
+   "k": "Built at",
+   "v": "Shenyang (BMW Brilliance)"
+  },
+  {
+   "k": "Built",
+   "v": "About 219,000 sold in China from 2017 to 2022"
+  },
+  {
+   "k": "Shown",
+   "v": "Guangzhou show, 2016"
+  }
+ ],
+ "size": {
+  "length_mm": "4456",
+  "width_mm": "1803",
+  "height_mm": "1446",
+  "wheelbase_mm": "2670"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "code": "F52",
+   "from": 2017,
+   "to": 2023
+  }
+ ],
+ "models": [
+  {
+   "name": "118i",
+   "engine": "B38",
+   "family": "B38",
+   "fuel": "Petrol"
+  },
+  {
+   "name": "120i",
+   "engine": "B48",
+   "family": "B48",
+   "fuel": "Petrol"
+  },
+  {
+   "name": "125i",
+   "engine": "B48",
+   "family": "B48",
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed automatic",
+   "gears": 6
+  },
+  {
+   "name": "8-speed automatic",
+   "gears": 8
+  },
+  {
+   "name": "7-speed dual clutch",
+   "code": "Magna 7DCT300",
+   "gears": 7,
+   "gearbox": "Getrag-7DCT300"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Drive",
+   "v": "Front"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2016-11",
+   "what": "Shown at Auto Guangzhou."
+  },
+  {
+   "when": "2017-02",
+   "what": "Sales start in China."
+  },
+  {
+   "when": "2018",
+   "what": "Sales start in Mexico."
+  },
+  {
+   "when": "2019-10",
+   "what": "M Sport version on sale in Mexico."
+  },
+  {
+   "when": "2023",
+   "what": "Production ends; F78 follows."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "doubts": [
+  "No performance figures found.",
+  "Built figure is China sales added from the yearly table (219,290), not a production count.",
+  "A facelift exists (photo caption 2022) but no date or changes were found, so the facelift key is left out."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_1_Series_(F52)"
+ ]
+}

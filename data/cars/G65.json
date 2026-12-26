@@ -1,0 +1,198 @@
+{
+ "slug": "G65",
+ "position": 63,
+ "name": "X5",
+ "codes": [
+  "G65",
+  "G78"
+ ],
+ "series": "X5",
+ "from": 2026,
+ "bodies": [
+  "SUV",
+  "Long SUV"
+ ],
+ "story": "The G65 is the fifth X5. It looks like the Neue Klasse cars but keeps the CLAR platform, so it comes with petrol, diesel, plug-in hybrid and, for the first time, fully electric (iX5) drive.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/G65",
+  "caption": "BMW iX5 60 xDrive (G65), 2026",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Spartanburg; long version in Shenyang"
+  },
+  {
+   "k": "Seats",
+   "v": "Five only"
+  },
+  {
+   "k": "Battery (iX5)",
+   "v": "141 kWh usable"
+  },
+  {
+   "k": "Coming",
+   "v": "V8 petrol in 2027, fuel cell version in 2028"
+  }
+ ],
+ "size": {
+  "length_mm": "4994",
+  "width_mm": "2000",
+  "height_mm": "1751",
+  "wheelbase_mm": "3035",
+  "weight_kg": "2365 to 2900",
+  "tank_l": "63 to 83"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "G65",
+   "from": 2026
+  },
+  {
+   "name": "Long SUV (China)",
+   "code": "G78",
+   "from": 2026
+  }
+ ],
+ "models": [
+  {
+   "name": "40 xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 294,
+   "from": 2026,
+   "fuel": "Petrol",
+   "nm": 580,
+   "t100": 5.3,
+   "vmax": 250
+  },
+  {
+   "name": "50e xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 360,
+   "from": 2026,
+   "fuel": "Hybrid",
+   "nm": 700,
+   "t100": 5.0,
+   "vmax": 250
+  },
+  {
+   "name": "M60e xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 450,
+   "from": 2026,
+   "fuel": "Hybrid",
+   "nm": 800,
+   "t100": 4.5,
+   "vmax": 250
+  },
+  {
+   "name": "40d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 230,
+   "from": 2026,
+   "fuel": "Diesel",
+   "nm": 670,
+   "t100": 6.1,
+   "vmax": 230
+  },
+  {
+   "name": "iX5 60 xDrive",
+   "kw": 425,
+   "from": 2026,
+   "fuel": "Electric",
+   "nm": 805,
+   "t100": 4.6,
+   "vmax": 210
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed Steptronic automatic",
+   "gears": 8,
+   "models": "all with a combustion engine",
+   "years": "from 2026"
+  },
+  {
+   "name": "Single-speed, one per motor",
+   "gears": 1,
+   "models": "iX5",
+   "years": "from 2026"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones, adaptive steel springs"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Steering",
+   "v": "Rear-wheel steering with optional air suspension"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2026,
+   "model": "iX5",
+   "what": "First fully electric X5."
+  },
+  {
+   "year": 2026,
+   "model": "all",
+   "what": "Headlights with a double-X light signature."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2026-06",
+   "what": "Shown."
+  },
+  {
+   "when": "2026-07",
+   "what": "Long version G78 for China shown."
+  },
+  {
+   "when": "2026-10",
+   "what": "40 and 40d on sale."
+  },
+  {
+   "when": "2026-11",
+   "what": "Plug-in hybrids and iX5 on sale."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G65-rear",
+   "kind": "rear",
+   "caption": "BMW iX5 60 xDrive (G65), rear three-quarter, 2026",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9155.jpg"
+  }
+ ],
+ "doubts": [
+  "Sales dates follow the German build table.",
+  "The headlight item is a first for the light graphic; the source wording is brief."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G65",
+  "https://en.wikipedia.org/wiki/BMW_X5_(G65)"
+ ]
+}

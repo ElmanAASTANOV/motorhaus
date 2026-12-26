@@ -1,0 +1,142 @@
+{
+ "slug": "1600-GT",
+ "position": 78,
+ "name": "1600 GT",
+ "series": "New Class and 02",
+ "from": 1967,
+ "to": 1968,
+ "bodies": [
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "A Glas sports coupé with a Frua body that BMW kept building after buying Glas. BMW fitted its own 1.6-litre engine, its rear axle and a kidney grille. It lasted one year.",
+ "tone": "#685f21",
+ "photo": {
+  "image": "car/1600-GT",
+  "caption": "BMW 1600 GT Coupé",
+  "author": "Abehn",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_1600_GT_Coup%C3%A9.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Pietro Frua"
+  },
+  {
+   "k": "Built",
+   "v": "1,255 with the BMW badge"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Price, 1968",
+   "v": "15,850 DM"
+  },
+  {
+   "k": "Based on",
+   "v": "Glas 1300 GT and 1700 GT"
+  }
+ ],
+ "size": {
+  "length_mm": "4050",
+  "width_mm": "1550",
+  "height_mm": "1280",
+  "wheelbase_mm": "2320",
+  "weight_kg": "960"
+ },
+ "body_list": [
+  {
+   "name": "Coupé",
+   "from": 1967,
+   "to": 1968,
+   "made": 1255
+  },
+  {
+   "name": "Cabriolet (prototypes only)",
+   "from": 1967,
+   "to": 1967,
+   "made": 2
+  }
+ ],
+ "models": [
+  {
+   "name": "1600 GT",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 77,
+   "from": 1967,
+   "to": 1968,
+   "fuel": "Petrol",
+   "t100": 11.2,
+   "vmax": 190
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "BMW semi-trailing arms with coil springs, in place of the Glas rigid axle"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1967,
+   "model": "1600 GT",
+   "what": "The first Glas GT with coil-sprung independent rear suspension, taken from BMW."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1963-09",
+   "what": "Glas shows the 1300 GT."
+  },
+  {
+   "when": "1964-03",
+   "what": "Glas GT deliveries start."
+  },
+  {
+   "when": "1967-09",
+   "what": "BMW 1600 GT goes on sale with BMW engine."
+  },
+  {
+   "when": "1967",
+   "what": "Frua starts work on a cabriolet version; it stays at the prototype stage."
+  },
+  {
+   "when": "1968-08",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/1600-GT-rear",
+   "kind": "rear",
+   "caption": "1967 BMW 1600 GT Coupé, rear three-quarter",
+   "author": "Mr.choppers",
+   "source": "https://commons.wikimedia.org/wiki/File:1967_BMW_1600_GT_Coup%C3%A9,_rear_(Lime_Rock).jpg"
+  },
+  {
+   "image": "photo/1600-GT-engine",
+   "kind": "engine",
+   "caption": "Engine bay of a BMW 1600 GT",
+   "author": "Wikisympathisant",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW1600GT_Motorraum.jpg"
+  }
+ ],
+ "doubts": [
+  "BMW-badged count: 1,255 (German) against 1,259 (English).",
+  "One source lists 4 or 5 speeds for the Glas GT cars, but none for the 1600 GT."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Glas_GT",
+  "https://de.wikipedia.org/wiki/Glas_GT"
+ ]
+}

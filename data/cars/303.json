@@ -1,0 +1,165 @@
+{
+ "slug": "303",
+ "position": 81,
+ "name": "303",
+ "series": "Classic",
+ "from": 1933,
+ "to": 1934,
+ "bodies": [
+  "Sedan",
+  "Convertible"
+ ],
+ "story": "The 303 was BMW's first six-cylinder car and the first with the kidney grille. Its light tube frame became the base for several later models.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/303",
+  "caption": "1934 BMW 303",
+  "author": "MartinHansV",
+  "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_303_1934_01.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Fritz Fiedler (chassis), Rudolf Schleicher (engine)"
+  },
+  {
+   "k": "Built",
+   "v": "2,300"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach"
+  },
+  {
+   "k": "Price",
+   "v": "From 3,600 Reichsmarks"
+  }
+ ],
+ "size": {
+  "length_mm": "3900",
+  "width_mm": "1440",
+  "height_mm": "1550",
+  "wheelbase_mm": "2400",
+  "weight_kg": "820"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "from": 1933,
+   "to": 1934
+  },
+  {
+   "name": "Cabriolet",
+   "from": 1933,
+   "to": 1934
+  }
+ ],
+ "models": [
+  {
+   "name": "303",
+   "engine": "M78",
+   "family": "M78",
+   "kw": 22,
+   "from": 1933,
+   "to": 1934,
+   "fuel": "Petrol",
+   "nm": 68,
+   "vmax": 90
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "gears": 4,
+   "models": "303",
+   "years": "1933 to 1934"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones below, a leaf spring across the car above"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on two lengthwise leaf springs"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, worked by cables"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, worked by cables"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1933,
+   "model": "303",
+   "what": "First BMW car with a six-cylinder engine."
+  },
+  {
+   "year": 1933,
+   "model": "303",
+   "what": "First BMW with the kidney grille."
+  },
+  {
+   "year": 1933,
+   "model": "303",
+   "what": "First German car of its size and price with one-shot chassis lubrication."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1933-02",
+   "what": "Shown at the Berlin motor show."
+  },
+  {
+   "when": "1933",
+   "what": "Production starts: 1,386 cars that year."
+  },
+  {
+   "when": "1934",
+   "what": "914 more built, then the 315 takes over."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/303-rear",
+   "kind": "rear",
+   "caption": "303 cabriolet from the rear, 1934",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_303_1934_02.jpg"
+  },
+  {
+   "image": "photo/303-inside",
+   "kind": "inside",
+   "caption": "303 open car dashboard",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_303_03.jpg"
+  },
+  {
+   "image": "photo/303-body",
+   "kind": "body",
+   "caption": "303 saloon",
+   "author": "Späth Chr.",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_303_1.JPG"
+  }
+ ],
+ "doubts": [
+  "Capacity 1,173 cc (de) or 1,182 cc (en)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_303",
+  "https://en.wikipedia.org/wiki/BMW_303",
+  "https://en.wikipedia.org/wiki/BMW_M78"
+ ]
+}

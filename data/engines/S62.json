@@ -1,0 +1,848 @@
+{
+ "key": "S62",
+ "code": "S62",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1998 to 2003",
+ "year": 1998,
+ "size": "4.9 L",
+ "story": "The V8 that BMW M built from the M62 for the E39 M5 and the Z8. It was bigger, revved higher and had one throttle for each cylinder. It was BMW's first V8 with variable timing on both camshafts.",
+ "m": true,
+ "photo": {
+  "image": "engine/S62",
+  "caption": "S62 V8 in a 2002 BMW M5 E39, engine bay",
+  "author": "The Car Spy",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M5_(2002)_-_Flickr_-_The_Car_Spy_(16).jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder, double-row timing chain"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS (intake and exhaust timing)"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection, 8 single throttles, Siemens MSS 52 control"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "11.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "7,000 rpm"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  }
+ ],
+ "known_for": [
+  "Each cylinder bank needs its own pistons because of the pin offset.",
+  "The VANOS works at 100 bar oil pressure.",
+  "An oil pump changes where it sucks from when the car corners harder than 0.9 g.",
+  "Semi dry sump with two extra pumps that work in hard cornering",
+  "Driver could pick a normal or sport throttle response"
+ ],
+ "firsts": [
+  {
+   "year": 1998,
+   "what": "First BMW V8 with VANOS on both intake and exhaust camshafts"
+  }
+ ],
+ "before": "M62",
+ "after": "S85",
+ "doubts": [
+  "Rod length 141.5 mm comes from aftermarket rod makers, not BMW.",
+  "Firing order is from BMW's general 8-cylinder list; the S62 is not named on the BMW training slide.",
+  "Oil: BMW data gives 7.5 litres per change; parts sellers quote 6.5 to 8.",
+  "Bore spacing left out: BMW gives 3 mm between 94 mm bores, which would mean 97 mm, while the M62 family is usually quoted at 98.",
+  "Valve angle and cam durations not found.",
+  "Family list says years run to 2006; Wikipedia gives 1998 to 2003 for BMW cars, later use was by Ascari.",
+  "German S85 article gives S62 compression as 11.5; the S62 data tables give 11.0.",
+  "Flat crown with four pockets worked out from the engine family and compression.",
+  "Tensioner on the outer (exhaust) side of bank 1 to 4 worked out from a front view.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M60."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M62",
+  "https://de.wikipedia.org/wiki/BMW_M62",
+  "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST038%20Z8%20Complete%20Vehicle/5%20M%20Engine%20S62B50.pdf",
+  "https://workshop-manuals.com/bmw/z_series_e52/z8_s62_roadst/fullindex/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://europremiumparts.com/blogs/bmw-buying-guides/bmw-s62-engine-guide-reliability-common-problems-tuning-potential",
+  "https://speeding.fi/p/model-specific/bmw-3230/zrp-h-profile-rods-bmw-s62.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/5_series_e39/m5_s62_sal/3_technical_data/17__cooling_system_(s62)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e39_s62/",
+  "https://workshop-manuals.com/bmw/z_series_e52/z8_s62_roadst/3_technical_data/17__cooling_system_(s62)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e52_s62/",
+  "https://workshop-manuals.com/bmw/5_series_e39/m5_s62_sal/3_technical_data/11__engine_(s62)/53__thermostat_and_connections/1_td__thermostat_and_connections_s62/",
+  "https://workshop-manuals.com/bmw/5_series_e39/m5_s62_sal/3_technical_data/17__cooling_system_(s62)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e39_s62/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST505%20E60%20M5%20Complete%20Vehicle/2_M5%20Engine%20S62B50.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST037%20M5%20Complete%20Vehicle/2%20M5%20Engine%20S62B50.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 94.0,
+   "stroke": 89.0,
+   "rod": 141.5,
+   "main_journal": 70,
+   "rod_journal": 49,
+   "firing_order": [
+    1,
+    5,
+    4,
+    8,
+    6,
+    3,
+    7,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_valve": 35.0,
+   "exhaust_valve": 30.5,
+   "intake_lift": 10.3,
+   "exhaust_lift": 10.2,
+   "timing_drive": "double chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "vee-one",
+    "bank_second": true,
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "coat": "iron and tin",
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "metal"
+    },
+    "probes": "both",
+    "ribs": true,
+    "r": 20,
+    "axis": [
+     0.38,
+     -0.946,
+     -0.28
+    ],
+    "start": [
+     67.7,
+     -105,
+     -65.5
+    ],
+    "out_front": 14
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "tension": "hydraulic",
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "tens",
+        118,
+        30,
+        32
+       ],
+       [
+        "water",
+        54,
+        134,
+        56
+       ],
+       [
+        "alt",
+        276,
+        12,
+        32
+       ],
+       [
+        "steer",
+        168,
+        -124,
+        50
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "tens",
+        -122,
+        -30,
+        30
+       ],
+       [
+        "ac",
+        -256,
+        16,
+        54
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   4,
+   8,
+   6,
+   3,
+   7,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 7000,
+  "red_line": 7000,
+  "built": "Built from the measures of the S62B50: bore 94 mm, stroke 89 mm, rod 141.5 mm. Not known, so worked out: cylinder spacing. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Alusil aluminium alloy",
+   "text": "Die-cast in one aluminium-silicon alloy, with no liners: the bore walls are only etched. Four bolts hold each main bearing cap, the outer two angled.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "94 mm"
+    },
+    {
+     "k": "Bare weight",
+     "v": "about 32 kg"
+    },
+    {
+     "k": "Wall between bores",
+     "v": "3 mm"
+    },
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "618 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium",
+   "text": "One cross-flow head per bank with central spark plugs. The sealing face must not be machined.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Head height",
+     "v": "140.0 mm"
+    },
+    {
+     "k": "Intake valve seat",
+     "v": "34.5 mm"
+    },
+    {
+     "k": "Exhaust valve seat",
+     "v": "30.0 mm"
+    },
+    {
+     "k": "Valves",
+     "v": "32, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "11 to 1"
+    }
+   ]
+  },
+  {
+   "id": "headgasket",
+   "name": "Head gasket",
+   "material": "Steel",
+   "text": "A steel gasket.",
+   "shows": "block"
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "material": "Forged steel",
+   "text": "Forged steel crank with a damper made for the higher engine speed.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Main journals",
+     "v": "70 mm"
+    },
+    {
+     "k": "Rod journals",
+     "v": "49 mm"
+    },
+    {
+     "k": "End float",
+     "v": "0.085 to 0.257 mm"
+    },
+    {
+     "k": "Stroke",
+     "v": "89 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,000 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Shells come in three colour-coded sizes matched to marks on block and crank.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Main bearing play",
+     "v": "0.025 to 0.050 mm"
+    },
+    {
+     "k": "Rod bearing play",
+     "v": "0.029 to 0.067 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "material": "Forged steel",
+   "text": "Forged steel rods whose caps are cracked off, so the two halves fit only each other.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "141.5 mm (rod makers)"
+    },
+    {
+     "k": "Big end bore",
+     "v": "53 mm"
+    },
+    {
+     "k": "Pin",
+     "v": "22 mm"
+    },
+    {
+     "k": "Weight spread",
+     "v": "within 4 g"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "material": "Aluminium, Ferrostan coated",
+   "text": "Short-skirt pistons with a tin-based plating to run in the Alusil bores, cooled by oil jets. The two banks use different pistons because of pin offset.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "93.95 mm"
+    },
+    {
+     "k": "Compression",
+     "v": "11.0 to 1"
+    },
+    {
+     "k": "Travel",
+     "v": "89 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "20.8 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Skirt",
+     "v": "short, iron and tin coated"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Two compression rings and a sprung oil ring.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Top ring",
+     "v": "1.2 mm"
+    },
+    {
+     "k": "Second ring",
+     "v": "1.5 mm, taper face"
+    },
+    {
+     "k": "Oil ring",
+     "v": "2 mm"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Cast iron",
+   "text": "Four hollow cast camshafts, hardened at journals and lobes, each on five bearings.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Double VANOS (intake and exhaust timing)"
+    }
+   ]
+  },
+  {
+   "id": "followers",
+   "name": "Lifters",
+   "text": "Hydraulic lifters, so there is no valve clearance to set.",
+   "shows": "cams"
+  },
+  {
+   "id": "valves",
+   "name": "Valves",
+   "text": "Light valves with thin stems.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Intake",
+     "v": "35 mm"
+    },
+    {
+     "k": "Exhaust",
+     "v": "30.5 mm"
+    },
+    {
+     "k": "Stem",
+     "v": "6 mm"
+    },
+    {
+     "k": "Lift",
+     "v": "10.3 / 10.2 mm"
+    }
+   ]
+  },
+  {
+   "id": "springs",
+   "name": "Valve springs",
+   "text": "One conical spring per valve.",
+   "shows": "valves"
+  },
+  {
+   "id": "timing",
+   "name": "Timing chains",
+   "text": "One double roller chain runs from the crankshaft round the intake cams of both banks. A V shaped rail sits in the middle, a straight rail on cylinders 5 to 8, and a curved tensioning rail on cylinders 1 to 4. A short single chain on each head turns the exhaust cam, with its own tensioner between the two sprockets.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Primary chain",
+     "v": "double roller, one for both banks"
+    },
+    {
+     "k": "Second chains",
+     "v": "single roller, intake to exhaust cam"
+    },
+    {
+     "k": "Guides",
+     "v": "V rail in the middle, straight rail on bank 2"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "What wears",
+     "v": "Chain guide rails wear with age."
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on an arm presses on each belt; a spring with an oil damper pushes the arm.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "vanos",
+   "name": "Double VANOS",
+   "text": "High-pressure oil moves splined shafts that turn all four camshafts. Each bank has its own radial piston pump driven by the intake camshaft, with a shared accumulator.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Oil pressure",
+     "v": "100 bar"
+    },
+    {
+     "k": "Range",
+     "v": "60 crank degrees per camshaft"
+    }
+   ]
+  },
+  {
+   "id": "intake",
+   "name": "Intake",
+   "text": "One large plenum holds a separate air funnel for each cylinder.",
+   "shows": "valves"
+  },
+  {
+   "id": "throttles",
+   "name": "Eight throttles",
+   "text": "One throttle per cylinder, all moved by a single electric motor in the V through two linkages.",
+   "shows": "valves"
+  },
+  {
+   "id": "injectors",
+   "name": "Injectors",
+   "text": "Manifold injectors fed by rails with no return line.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel pressure",
+     "v": "5 bar"
+    }
+   ]
+  },
+  {
+   "id": "ignition",
+   "name": "Ignition",
+   "text": "Central spark plugs.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Plug",
+     "v": "NGK BKR 6 EQUP"
+    },
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection, 8 single throttles, Siemens MSS 52 control"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds",
+   "material": "Stainless steel, double walled",
+   "text": "Each bank has its own steel manifold with a gap of air between two walls. The gap keeps the heat in the gas, so the catalysts warm up fast.",
+   "facts": [
+    {
+     "k": "Catalysts",
+     "v": "2, metal honeycomb, ribbed housing"
+    },
+    {
+     "k": "Probes",
+     "v": "Before and after each catalyst"
+    }
+   ],
+   "shows": "exhaust"
+  },
+  {
+   "id": "oilpump",
+   "name": "Oil pumps",
+   "text": "The main pump shares a housing with two scavenge pumps. Above 0.9 g in a corner a valve switches one of them to draw oil from a cylinder head.",
+   "shows": "oil",
+   "facts": [
+    {
+     "k": "Regulated pressure",
+     "v": "4.5 bar"
+    },
+    {
+     "k": "Idle minimum",
+     "v": "0.5 bar"
+    }
+   ]
+  },
+  {
+   "id": "sump",
+   "name": "Sump",
+   "text": "Two pickup pipes cross over in the pan so oil is collected even in hard corners.",
+   "shows": "oil"
+  },
+  {
+   "id": "waterpump",
+   "name": "Water pump",
+   "text": "Pushes coolant into the block, then across each head.",
+   "shows": "water"
+  },
+  {
+   "id": "thermostat",
+   "name": "Thermostat",
+   "text": "An ordinary wax thermostat on top of the water pump housing.",
+   "shows": "water",
+   "facts": [
+    {
+     "k": "Opens at",
+     "v": "79 C"
+    }
+   ]
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computer",
+   "text": "Siemens MSS 52 runs ignition, injection, VANOS and the electric throttle."
+  }
+ ],
+ "versions": [
+  {
+   "code": "S62B50",
+   "kw": 294,
+   "nm": 500,
+   "compression": "11.0 to 1",
+   "redline": 7000,
+   "cars": "M5 E39, Z8 E52; also Ascari KZ1 and A10",
+   "years": "1998 to 2003",
+   "differs": "From 12/2000 an electric shut-off valve on the VANOS oil accumulator stops a start-up rattle"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "spec": "10W-60, BMW M approved (Castrol TWS)",
+   "amount": "7.5 litres at an oil change with filter",
+   "every": "8,000 to 10,000 km or yearly",
+   "note": "Amount from BMW repair data; interval from a parts seller guide"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "12.0 litres in the M5 E39 and Z8",
+   "every": "3 to 4 years",
+   "note": "M5 E39 with the heat store: 13.5 litres. Thermostat starts to open at 79 degrees C. Cap opens at 2 bar. The interval of 3 to 4 years is from a parts seller guide."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Premium unleaded"
+  }
+ ],
+ "service": [
+  {
+   "what": "Engine oil and filter",
+   "every": "8,000 to 10,000 km or yearly",
+   "note": "Oil analysis advised"
+  },
+  {
+   "what": "Spark plugs",
+   "every": "40,000 to 60,000 km"
+  },
+  {
+   "what": "Air filters",
+   "every": "30,000 km"
+  },
+  {
+   "what": "Coolant",
+   "every": "3 to 4 years"
+  },
+  {
+   "what": "Water pump, thermostat, radiator, expansion tank",
+   "every": "100,000 km or 8 to 10 years"
+  },
+  {
+   "what": "Throttle cleaning and adaptation",
+   "every": "60,000 km or when idle gets uneven"
+  },
+  {
+   "what": "Valve clearance",
+   "every": "never",
+   "note": "Hydraulic lifters"
+  }
+ ],
+ "torques": [
+  {
+   "what": "Cylinder head bolts (new)",
+   "nm": "30 Nm, then 80 degrees, then 80 degrees"
+  },
+  {
+   "what": "Main bearing screws, M11 (new)",
+   "nm": "20 Nm, then 100 degrees"
+  },
+  {
+   "what": "Connecting rod bolts",
+   "nm": "5 Nm, then 20 Nm, then 65 degrees"
+  },
+  {
+   "what": "Vibration damper hub to crankshaft (new bolts)",
+   "nm": "60 Nm, then 50 and 50 degrees"
+  },
+  {
+   "what": "Flywheel to crankshaft",
+   "nm": "105 Nm"
+  },
+  {
+   "what": "Oil drain plug",
+   "nm": "M12: 25 Nm, M18: 35 Nm, M22: 60 Nm"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Throttle motor failure",
+   "sign": "EML light, sudden power loss, limp mode",
+   "fix": "Rebuilt or upgraded motor, then adapt the throttles"
+  },
+  {
+   "what": "Chain guides and tensioners",
+   "sign": "Rattle from the front, mostly on cold start",
+   "fix": "Replace guides and tensioners",
+   "years": "Often from about 150,000 km"
+  },
+  {
+   "what": "VANOS wear or solenoid failure",
+   "sign": "Rough idle, hesitation, fault codes",
+   "fix": "Diagnose first; a solenoid is far cheaper than a unit"
+  },
+  {
+   "what": "Rod bearing wear",
+   "sign": "Often nothing until knocking and low oil pressure",
+   "fix": "Replace bearings before they fail; check oil by analysis"
+  },
+  {
+   "what": "VANOS rattle at start",
+   "sign": "Rattle for a few seconds after starting",
+   "fix": "BMW shut-off valve retrofit",
+   "years": "Built up to 11/2000"
+  },
+  {
+   "what": "Cooling system wear",
+   "sign": "Coolant loss, overheating, cracked tank",
+   "fix": "Replace radiator, tank, pump, thermostat and hoses together"
+  }
+ ]
+}

@@ -1,0 +1,601 @@
+{
+ "key": "N47",
+ "code": "N47",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": true,
+ "fuel": "Diesel",
+ "years": "2007 to 2014",
+ "year": 2007,
+ "size": "2.0 L",
+ "story": "An all-new aluminium four-cylinder diesel that replaced the M47, in 1.6 and 2.0 litres. It was very common in Europe and won awards, but its timing chain became notorious.",
+ "m": false,
+ "photo": {
+  "image": "engine/N47",
+  "caption": "N47D20 diesel in a BMW engine bay",
+  "author": "Calinex",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_N47D20.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium with iron liners; two balance shafts on most versions"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Two overhead camshafts, four valves per cylinder; single-row chain at the rear"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Common rail, 1600 to 2000 bar"
+  },
+  {
+   "k": "Turbo",
+   "v": "Turbocharged; two turbos in stages on the strongest versions"
+  },
+  {
+   "k": "Compression",
+   "v": "16.5:1 (16.1:1 in the 150 kW)"
+  }
+ ],
+ "known_for": [
+  "Timing chain wears and can fail, worst on engines built from March 2007 to January 2009; a rattle at the back is the warning",
+  "International Engine of the Year awards in 2008, 2010 and 2011",
+  "Also used by Toyota in European models"
+ ],
+ "firsts": [
+  {
+   "year": 2007,
+   "what": "Twin-turbo 150 kW version: first production diesel above 100 hp per litre"
+  }
+ ],
+ "before": "M47",
+ "after": "B47",
+ "doubts": [
+  "Firing order not listed for this engine by name in the sources read.",
+  "Rod 138 mm from an aftermarket maker.",
+  "N47D16: 78 x 83.6.",
+  "Turbo count differs by version.",
+  "Thermostat temperature not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Piston details worked out from common diesel practice.",
+  "Drive read for N57TU; the paper says N47TU is the same.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the N57."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N47",
+  "https://de.wikipedia.org/wiki/BMW_N47",
+  "https://fcp-engineering.com/en/n47-n57-m57/2455-bmw-20-n47d20-fcp-h-beam-steel-connecting-rods-138mm.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e90/318d_n47_sal/3_technical_data/17__cooling_system_(n47)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e90_e91_e92___n47/",
+  "https://workshop-manuals.com/bmw/1_series_e87/118d_n47_5-door/3_technical_data/17__cooling_system_(n47)/00__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e81_e82_e87___n47/",
+  "https://workshop-manuals.com/bmw/5_series_e60/520d_n47_sal/3_technical_data/17__cooling_system_(n47)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e60_e61___n47/",
+  "https://workshop-manuals.com/bmw/x_series_e83/x3_2.0d_m47t2_offrd/3_technical_data/17__cooling_system_(m47t2)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e83___m47t2/",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://workshop-manuals.com/bmw/1_series_e87/118d_n47_5-door/3_technical_data/17__cooling_system_(n47)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e87_e81___m47t2_n47/",
+  "https://workshop-manuals.com/bmw/1_series_e81/118d_n47_3-door/3_technical_data/11__engine_(n47)/40__oil_supply/1_td__oil_supply_n47_n47s___d20/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1306%20N57TU%20Engine/N57TU%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "rod": 138,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "rear",
+   "injection": "direct",
+   "fuel": "Diesel",
+   "turbo": {
+    "after": "filter",
+    "count": 1,
+    "cooler": "air",
+    "size": 0.84,
+    "lag": 0.8,
+    "sets": [
+     {
+      "name": "One turbo",
+      "car": "320d",
+      "kw": 135,
+      "vanes": true,
+      "drive": "electric"
+     },
+     {
+      "name": "Two in stages",
+      "car": "123d",
+      "kw": 150,
+      "lag": 1.0,
+      "kind": "stages",
+      "high": 1,
+      "low": 1,
+      "at": [
+       1500,
+       3250,
+       4200
+      ],
+      "drive": "vacuum",
+      "count": 2
+     }
+    ],
+    "top": 4400,
+    "about": {
+     "lead": "One turbo with movable vanes. The strongest version, in the 123d, has two turbos: a small one that starts early and a large one for high revs.",
+     "answer": "The vanes narrow the way at low revs, so even a little gas hits the wheel fast. The version with two turbos starts with the small one.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "One with movable vanes, or two in stages"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Vanes moved by",
+       "v": "A motor and rod, steered by the engine control"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air, in front"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "For the two turbos we use the engine speeds of the M57, because we found none for the N47.",
+      "No figure for the boost pressure found."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1306%20N57TU%20Engine/N57TU%20Engine.pdf",
+      "https://de.wikipedia.org/wiki/BMW_N47",
+      "https://en.wikipedia.org/wiki/BMW_N47"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "shaft-then-cams",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2,
+    "cam_gears": true,
+    "to": "intake"
+   },
+   "piston": {
+    "crown": "omega",
+    "pockets": 0,
+    "skirt": "full",
+    "coated": true,
+    "jets": true,
+    "gallery": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 6,
+      "double": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "tens",
+        88,
+        55,
+        29
+       ],
+       [
+        "water",
+        2,
+        119,
+        45
+       ],
+       [
+        "roller",
+        118,
+        122,
+        27
+       ],
+       [
+        "alt",
+        248,
+        193,
+        30
+       ],
+       [
+        "ac",
+        189,
+        64,
+        54,
+        "back"
+       ],
+       [
+        "steer",
+        182,
+        -60,
+        57
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 4400,
+  "red_line": null,
+  "built": "Built from the measures of the N47D20: bore 84 mm, stroke 90 mm, rod 138 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Injectors"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium with iron liners; two balance shafts on most versions",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Two overhead camshafts, four valves per cylinder; single-row chain at the rear",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "16.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "90 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "138 mm"
+    },
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Aluminium diesel pistons with a deep bowl in the crown. A cooling channel inside the crown takes oil from a jet below.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "90 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "deep diesel bowl"
+    },
+    {
+     "k": "Cooling",
+     "v": "channel fed by oil jet"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "The drive sits at the rear. A lower chain runs from the crankshaft to the fuel pump sprocket, and an upper chain runs from there to the intake cam. Gears turn the exhaust cam. Each chain has a plastic guide rail and a hydraulic tensioner.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two single sleeve chains"
+    },
+    {
+     "k": "Position",
+     "v": "rear, flywheel end"
+    },
+    {
+     "k": "Middle sprocket",
+     "v": "fuel pump"
+    },
+    {
+     "k": "Exhaust cam",
+     "v": "driven by gear"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic"
+    },
+    {
+     "k": "Where",
+     "v": "Back of the engine"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "What wears",
+     "v": "On the N47 the chain and its plastic rails wear, and the engine has to come out to change them."
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the water pump, alternator, air conditioning and steering pump. The belt has ribs on both sides, so its back can turn a wheel too. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel injection",
+   "text": "Fuel goes into hot, tightly pressed air and lights by itself.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Common rail, 1600 to 2000 bar"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Turbocharged; two turbos in stages on the strongest versions"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N47D16",
+   "cc": 1598,
+   "bore": 78.0,
+   "stroke": 83.6,
+   "kw": 70,
+   "rpm": 4000,
+   "nm": 235,
+   "cars": "114d F20",
+   "years": "from 2012"
+  },
+  {
+   "code": "N47D16",
+   "cc": 1598,
+   "bore": 78.0,
+   "stroke": 83.6,
+   "kw": 85,
+   "rpm": 4000,
+   "nm": 260,
+   "cars": "116d EfficientDynamics F20",
+   "years": "from 2012"
+  },
+  {
+   "code": "N47D20",
+   "cc": 1995,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 85,
+   "rpm": 4000,
+   "nm": 260,
+   "cars": "116d, 316d E90",
+   "years": "2009 to 2014"
+  },
+  {
+   "code": "N47D20",
+   "cc": 1995,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 105,
+   "rpm": 4000,
+   "nm": 300,
+   "cars": "118d E87, 318d E90",
+   "years": "from 2007"
+  },
+  {
+   "code": "N47D20",
+   "cc": 1995,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 130,
+   "rpm": 4000,
+   "nm": 350,
+   "cars": "120d E87, 320d E90, 520d E60",
+   "years": "2007 to 2010"
+  },
+  {
+   "code": "N47D20",
+   "cc": 1995,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 135,
+   "rpm": 4000,
+   "nm": 380,
+   "cars": "120d F20, 320d F30, 520d F10",
+   "years": "2010 to 2014"
+  },
+  {
+   "code": "N47D20",
+   "cc": 1995,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 150,
+   "rpm": 4400,
+   "nm": 400,
+   "cars": "123d E82, X1 xDrive23d",
+   "years": "2007 to 2014"
+  },
+  {
+   "code": "N47D20",
+   "cc": 1995,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 160,
+   "rpm": 4400,
+   "nm": 450,
+   "cars": "125d F20, 325d F30, 525d F10",
+   "years": "2011 to 2014"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "5.2 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "7.4 to 7.8 litres in the E90",
+   "note": "Manual to automatic. E87: 7.2 to 7.4. E60: 7.2 to 7.4. X3 E83: 9.4. F20: 7.0 and F10: 7.0 to 7.5 (CarAraC, a third-party list). Cap opens at 1.4 bar."
+  }
+ ]
+}

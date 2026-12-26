@@ -1,0 +1,432 @@
+{
+ "slug": "E28",
+ "position": 8,
+ "name": "5 Series",
+ "codes": [
+  "E28"
+ ],
+ "series": "5 Series",
+ "from": 1981,
+ "to": 1987,
+ "bodies": [
+  "Sedan"
+ ],
+ "story": "The second 5 Series, built from 1981 to 1987. It looked close to the E12 but was far newer underneath, with more electronics, BMW's first diesel and the first M5.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/E28",
+  "caption": "1983 BMW 528i sedan (E28)",
+  "author": "Jeremy from Sydney, Australia",
+  "source": "https://commons.wikimedia.org/wiki/File:1983_BMW_528i_%28E28%29_sedan_%2821539857803%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Developed under chief designer Claus Luthe"
+  },
+  {
+   "k": "Built",
+   "v": "722,328"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing; also Rosslyn (South Africa)"
+  },
+  {
+   "k": "Development",
+   "v": "1975 to 1981"
+  },
+  {
+   "k": "Replaced",
+   "v": "E12"
+  },
+  {
+   "k": "Followed by",
+   "v": "E34"
+  }
+ ],
+ "size": {
+  "length_mm": "4620",
+  "width_mm": "1700",
+  "height_mm": "1415",
+  "wheelbase_mm": "2625",
+  "weight_kg": "1140 to 1410",
+  "cd": "0.385 to 0.39",
+  "boot_l": "460",
+  "tank_l": "70 (63 on some)"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "from": 1981,
+   "to": 1987,
+   "made": 722328
+  }
+ ],
+ "special": [
+  {
+   "name": "M5",
+   "years": "1984 to 1987",
+   "made": 2241,
+   "what": "Hand-built sedan with the six from the M1 line."
+  },
+  {
+   "name": "M535i",
+   "years": "1984 to 1987",
+   "what": "535i drivetrain with M suspension, wheels and body kit."
+  },
+  {
+   "name": "524d",
+   "made": 4239,
+   "what": "Unblown diesel sold in few markets."
+  }
+ ],
+ "models": [
+  {
+   "name": "518",
+   "engine": "M10B18",
+   "family": "M10",
+   "kw": 66,
+   "from": 1981,
+   "to": 1984,
+   "fuel": "Petrol",
+   "nm": 140,
+   "t100": 14.0,
+   "vmax": 164
+  },
+  {
+   "name": "518i",
+   "engine": "M10B18",
+   "family": "M10",
+   "kw": 77,
+   "from": 1981,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 135,
+   "t100": 12.6,
+   "vmax": 175
+  },
+  {
+   "name": "520i",
+   "engine": "M20B20",
+   "family": "M20",
+   "kw": 92,
+   "from": 1981,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 165,
+   "t100": 11.4,
+   "vmax": 190
+  },
+  {
+   "name": "520i",
+   "engine": "M20B20",
+   "family": "M20",
+   "kw": 95,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "525i",
+   "engine": "M30B25",
+   "family": "M30",
+   "kw": 110,
+   "from": 1981,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 215,
+   "t100": 9.8,
+   "vmax": 201
+  },
+  {
+   "name": "525e",
+   "engine": "M20B27",
+   "family": "M20",
+   "kw": 92,
+   "from": 1982,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 10.7,
+   "vmax": 190
+  },
+  {
+   "name": "528e (US)",
+   "engine": "M20B27",
+   "family": "M20",
+   "kw": 90,
+   "from": 1982,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "528i",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 135,
+   "from": 1981,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 235,
+   "t100": 8.4,
+   "vmax": 215
+  },
+  {
+   "name": "533i (US)",
+   "engine": "M30B32",
+   "family": "M30",
+   "kw": 135,
+   "from": 1982,
+   "to": 1984,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "535i",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 160,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 7.2,
+   "vmax": 225
+  },
+  {
+   "name": "M535i",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 160,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 7.2,
+   "vmax": 230
+  },
+  {
+   "name": "535i (US)",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 136,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "535is (US)",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 136,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M5",
+   "engine": "M88/3",
+   "family": "M88",
+   "kw": 210,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M5 (US)",
+   "engine": "S38",
+   "family": "S38",
+   "kw": 191,
+   "from": 1986,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "524d",
+   "engine": "M21D24",
+   "family": "M21",
+   "kw": 63,
+   "from": 1986,
+   "to": 1987,
+   "fuel": "Diesel",
+   "nm": 153,
+   "t100": 18.1,
+   "vmax": 164
+  },
+  {
+   "name": "524td",
+   "engine": "M21D24",
+   "family": "M21",
+   "kw": 85,
+   "from": 1983,
+   "to": 1987,
+   "fuel": "Diesel",
+   "nm": 210,
+   "t100": 12.9,
+   "vmax": 180
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "code": "Getrag 242 or 262",
+   "gears": 4,
+   "gearbox": "Getrag-262"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 240, 260, 265 or ZF S5-16",
+   "gears": 5,
+   "gearbox": "Getrag-260"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 280",
+   "gears": 5,
+   "models": "M5",
+   "gearbox": "Getrag-280"
+  },
+  {
+   "name": "3-speed automatic",
+   "code": "ZF 3HP22",
+   "gears": 3,
+   "models": "US market",
+   "gearbox": "ZF-3HP22"
+  },
+  {
+   "name": "4-speed automatic",
+   "code": "ZF 4HP22",
+   "gears": 4,
+   "gearbox": "ZF-4HP22"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with two lower links, taken from the E23 7 Series"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms"
+  },
+  {
+   "k": "Steering",
+   "v": "Speed-dependent power recirculating ball"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs, vented except on the 518i"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs from 2.5 litres up, drums below"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "14 inch or Michelin TRX; 16 inch on the M5"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1981,
+   "model": "all",
+   "what": "First 5 Series with the centre console angled to the driver."
+  },
+  {
+   "year": 1981,
+   "model": "525i, 528i",
+   "what": "First 5 Series offered with anti-lock brakes."
+  },
+  {
+   "year": 1981,
+   "model": "all",
+   "what": "On-board computer and Check Control arrive in the 5 Series."
+  },
+  {
+   "year": 1983,
+   "model": "524td",
+   "what": "BMW's first diesel passenger car."
+  },
+  {
+   "year": 1984,
+   "model": "M5",
+   "what": "The first BMW M5."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1981-04",
+   "what": "Series production begins."
+  },
+  {
+   "when": "1981-09",
+   "what": "Shown to the public at the Frankfurt Motor Show."
+  },
+  {
+   "when": "1982",
+   "what": "524td pre-series and the 528e for North America."
+  },
+  {
+   "when": "1983",
+   "what": "524td goes on sale."
+  },
+  {
+   "when": "1984",
+   "what": "Facelift, 535i, M535i and M5."
+  },
+  {
+   "when": "1986",
+   "what": "524d."
+  },
+  {
+   "when": "1987-12",
+   "what": "Last E28 built."
+  }
+ ],
+ "facelift": {
+  "when": "1984",
+  "changes": [
+   "The fuel-injected 518i replaced the carburettor 518",
+   "535i replaced the 533i in markets that had it",
+   "ABS fitted more widely"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E28-rear",
+   "kind": "rear",
+   "caption": "E28 sedan, rear three-quarter",
+   "author": "Rudolf Stricker",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E28_rear_20071012.jpg"
+  },
+  {
+   "image": "photo/E28-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a 525i (E28)",
+   "author": "HLW at de.wikipedia",
+   "source": "https://commons.wikimedia.org/wiki/File:525i_innen.jpg"
+  },
+  {
+   "image": "photo/E28-engine",
+   "kind": "engine",
+   "caption": "Engine bay of an E28 M5",
+   "author": "Herranderssvensson",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_M5_E28_engine.jpg"
+  }
+ ],
+ "doubts": [
+  "528i and 535i figures are for cars without catalytic converter.",
+  "525e and 520i both 92 kW.",
+  "Facelift details are thin in the sources."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E28",
+  "https://en.wikipedia.org/wiki/BMW_5_Series_(E28)",
+  "https://www.auto-data.net/en/bmw-5-series-model-944"
+ ]
+}

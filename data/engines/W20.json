@@ -1,0 +1,346 @@
+{
+ "key": "W20",
+ "code": "W20 range extender",
+ "layout": "Straight two",
+ "kind": "One and two",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2013 to 2022",
+ "year": 2013,
+ "story": "A small two-cylinder petrol engine at the back of the i3 REx. It never drives the wheels: it turns a generator that holds the battery charge until the next charging point. It comes from BMW's large maxi scooter.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Head and valves",
+   "v": "Two chain-driven overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Compression",
+   "v": "11.6:1"
+  },
+  {
+   "k": "Cooling",
+   "v": "Liquid, on its own circuit"
+  },
+  {
+   "k": "Built at",
+   "v": "Made by Kymco"
+  },
+  {
+   "k": "Fuel tank",
+   "v": "9 litres"
+  }
+ ],
+ "known_for": [
+  "Adds about 120 to 150 km of range",
+  "Sold only in North America and Japan after the 2018 battery update"
+ ],
+ "doubts": [
+  "Rod length not found.",
+  "4300 rpm is the peak-power speed, not a red line.",
+  "Power: German page 28 kW at 5000 rpm, English page 25 kW at 4300 rpm",
+  "Coolant amount not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Crown and pockets worked out.",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_I01",
+  "https://en.wikipedia.org/wiki/BMW_i3_(hatchback)",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1403a%20I1%20Complete%20Vehicle/12_W20%20Engine.pdf",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 2,
+   "bank_angle": 0,
+   "bore": 79.0,
+   "stroke": 66.0,
+   "firing_order": [
+    1,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "tooth",
+    "tensioner": "spring",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "box",
+    "jets": true,
+    "made": "cast",
+    "pin": 18,
+    "weight": 200
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "near",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "both",
+    "flex": true,
+    "axis": [
+     0.42,
+     -0.88,
+     0.2
+    ],
+    "start": [
+     -5.8,
+     -80,
+     46
+    ]
+   }
+  },
+  "order": [
+   1,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 5000,
+  "red_line": null,
+  "built": "Built from the measures of the W20K06: bore 79 mm, stroke 66 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "2"
+    },
+    {
+     "k": "Bore",
+     "v": "79 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "324 cc"
+    },
+    {
+     "k": "Cooling",
+     "v": "Liquid, on its own circuit"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Two chain-driven overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "8, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.6 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "66 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "2"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast box pistons weighing only 200 g, with an 18 mm pin set 0.8 mm off centre.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "79 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "66 mm"
+    },
+    {
+     "k": "Skirt",
+     "v": "box"
+    },
+    {
+     "k": "Weight",
+     "v": "200 g"
+    },
+    {
+     "k": "Pin",
+     "v": "18 mm"
+    },
+    {
+     "k": "Rings",
+     "v": "three"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A toothed chain runs from a small wheel on the crankshaft round both cam sprockets. An upper chain guide and a guide rail hold it, and a sprung tensioner presses the tensioning rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "toothed"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Guides",
+     "v": "upper guide and one rail"
+    },
+    {
+     "k": "Tensioner",
+     "v": "torsion spring"
+    }
+   ]
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition"
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifold with catalyst",
+   "material": "Steel, double walled",
+   "text": "A manifold with a gap of air between two walls leads both cylinders straight into the catalyst. A flexible piece keeps the shake of the engine away from the silencer.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "2 into 1"
+    },
+    {
+     "k": "Catalyst",
+     "v": "Ceramic, right behind the manifold"
+    },
+    {
+     "k": "Probes",
+     "v": "One before, one after the catalyst"
+    }
+   ],
+   "shows": "exhaust"
+  }
+ ],
+ "versions": [
+  {
+   "code": "W20K06U0",
+   "cc": 647,
+   "bore": 79.0,
+   "stroke": 66.0,
+   "kw": 28,
+   "rpm": 5000,
+   "nm": 55,
+   "cars": "i3 REx",
+   "years": "2013 to 2022"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "note": "Thermostat starts to add a heat exchanger at 85 degrees C and is fully open at 95. Cap opens at 1.4 bar."
+  }
+ ]
+}

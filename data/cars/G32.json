@@ -1,0 +1,234 @@
+{
+ "slug": "G32",
+ "position": 39,
+ "name": "6 Series Gran Turismo",
+ "codes": [
+  "G32"
+ ],
+ "series": "6 Series",
+ "from": 2017,
+ "to": 2023,
+ "bodies": [
+  "Gran Turismo"
+ ],
+ "story": "The 6 Series Gran Turismo, a tall five-door hatchback that replaced the 5 Series GT. It is based on the G30 5 Series and has frameless side windows.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/G32",
+  "caption": "BMW 640d xDrive Gran Turismo (G32)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_640d_GT_xDrive_1X7A0311.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Based on",
+   "v": "5 Series G30, CLAR platform"
+  },
+  {
+   "k": "Weight saved",
+   "v": "Up to 150 kg against the F07"
+  },
+  {
+   "k": "Frontal area",
+   "v": "2.54 m²"
+  }
+ ],
+ "size": {
+  "length_mm": "5091",
+  "width_mm": "1902",
+  "height_mm": "1538",
+  "wheelbase_mm": "3070",
+  "weight_kg": "1795 to 2085",
+  "cd": "0.25 to 0.27"
+ },
+ "body_list": [
+  {
+   "name": "Gran Turismo",
+   "code": "G32",
+   "from": 2017,
+   "to": 2023
+  }
+ ],
+ "models": [
+  {
+   "name": "630i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 190,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.3,
+   "vmax": 250
+  },
+  {
+   "name": "630i xDrive",
+   "engine": "B58B30",
+   "family": "B58",
+   "kw": 192,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.3,
+   "vmax": 250
+  },
+  {
+   "name": "640i",
+   "engine": "B58B30",
+   "family": "B58",
+   "kw": 250,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "640i xDrive",
+   "engine": "B58B30",
+   "family": "B58",
+   "kw": 250,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "620d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.9,
+   "vmax": 220
+  },
+  {
+   "name": "630d",
+   "engine": "B57D30",
+   "family": "B57",
+   "kw": 195,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Diesel",
+   "nm": 620,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "630d xDrive",
+   "engine": "B57D30",
+   "family": "B57",
+   "kw": 195,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Diesel",
+   "nm": 620,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "640d xDrive",
+   "engine": "B57D30",
+   "family": "B57",
+   "kw": 235,
+   "from": 2017,
+   "to": 2023,
+   "fuel": "Diesel",
+   "nm": 680,
+   "t100": 5.3,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All models",
+   "years": "2017 to 2023",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle with self-levelling air springs"
+  },
+  {
+   "k": "Springs",
+   "v": "Two-axle adaptive air suspension optional"
+  },
+  {
+   "k": "Steering",
+   "v": "Rear-wheel steering optional"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs, four-piston fixed calipers"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs, one-piston calipers"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2017-06",
+   "what": "Shown."
+  },
+  {
+   "when": "2017-11",
+   "what": "On sale."
+  },
+  {
+   "when": "2018-08",
+   "what": "Four-cylinder diesel added."
+  },
+  {
+   "when": "2020-05",
+   "what": "Facelift shown; on sale in July with 48-volt mild hybrid."
+  },
+  {
+   "when": "2023-10",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2020-05",
+  "changes": [
+   "48-volt mild hybrid with 8 kW starter-generator on all models"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G32-rear",
+   "kind": "rear",
+   "caption": "BMW 6 Series Gran Turismo M Sport (G32), rear",
+   "author": "BMW USE",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_6-Series_GT_M-Sport%2C_Rear_View.jpg"
+  }
+ ],
+ "doubts": [
+  "Facelift styling changes not listed by the source read."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G32"
+ ]
+}

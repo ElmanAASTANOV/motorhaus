@@ -1,0 +1,212 @@
+{
+ "slug": "E26",
+ "position": 102,
+ "name": "M1",
+ "codes": [
+  "E26"
+ ],
+ "series": "Classic",
+ "from": 1978,
+ "to": 1981,
+ "bodies": [
+  "Coupé"
+ ],
+ "story": "The M1 was BMW's mid-engined sports car, built so that it could go racing. It was the first car developed by BMW M alone. About 460 were made, and its engine later went into the M635CSi and the M5.",
+ "tone": "#682921",
+ "photo": {
+  "image": "car/E26",
+  "caption": "BMW M1",
+  "author": "Mr.choppers",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M1%2C_front_right_%28Brooklyn%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Giorgetto Giugiaro, Italdesign"
+  },
+  {
+   "k": "Built",
+   "v": "453 (German sources say 460)"
+  },
+  {
+   "k": "Road cars",
+   "v": "399"
+  },
+  {
+   "k": "Built at",
+   "v": "Body in Italy, final assembly by Baur in Stuttgart"
+  },
+  {
+   "k": "Frame",
+   "v": "Steel tube space frame by Gianpaolo Dallara"
+  },
+  {
+   "k": "Body",
+   "v": "Fibreglass"
+  },
+  {
+   "k": "Price, 1979",
+   "v": "113,000 DM"
+  }
+ ],
+ "size": {
+  "length_mm": "4361",
+  "width_mm": "1824",
+  "height_mm": "1140",
+  "wheelbase_mm": "2560",
+  "weight_kg": "1300"
+ },
+ "body_list": [
+  {
+   "name": "Coupé",
+   "code": "E26",
+   "from": 1978,
+   "to": 1981,
+   "made": 453
+  }
+ ],
+ "special": [
+  {
+   "name": "M1 Procar",
+   "years": "1979 to 1980",
+   "what": "Racing version. Niki Lauda won in 1979, Nelson Piquet in 1980."
+  },
+  {
+   "name": "Art Car",
+   "years": "1979",
+   "made": 1,
+   "what": "Painted by Andy Warhol; second in class and sixth overall at Le Mans."
+  }
+ ],
+ "models": [
+  {
+   "name": "M1",
+   "engine": "M88",
+   "family": "M88",
+   "kw": 204,
+   "from": 1978,
+   "to": 1981,
+   "fuel": "Petrol",
+   "nm": 330,
+   "t100": 5.6,
+   "vmax": 262
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "code": "ZF",
+   "gears": 5,
+   "models": "M1",
+   "years": "1978 to 1981"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones, adjustable coil springs, Bilstein gas dampers"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Double wishbones, adjustable coil springs, Bilstein gas dampers"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion, no power assistance"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs, 300 mm"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs, 297 mm"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, limited-slip differential"
+  },
+  {
+   "k": "Tyres",
+   "v": "Pirelli P7: 205/55 VR 16 front, 225/50 VR 16 rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1978,
+   "model": "M1",
+   "what": "First car developed by BMW M alone."
+  },
+  {
+   "year": 1978,
+   "model": "M1",
+   "what": "BMW's first mid-engined car built in series; the next was the i8."
+  },
+  {
+   "year": 1979,
+   "model": "M1 Procar",
+   "what": "A one-make series in which Formula One drivers raced identical M1s."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1972",
+   "what": "The BMW Turbo concept shows the idea."
+  },
+  {
+   "when": "1976",
+   "what": "Development of the M1 starts, with Lamborghini."
+  },
+  {
+   "when": "1978-04",
+   "what": "BMW takes the project back from Lamborghini."
+  },
+  {
+   "when": "1978",
+   "what": "The M1 is shown and production starts."
+  },
+  {
+   "when": "1979",
+   "what": "The Procar race series starts, alongside Formula One."
+  },
+  {
+   "when": "1981",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E26-rear",
+   "kind": "rear",
+   "caption": "BMW M1, rear three-quarter",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E26_Solitude_Revival_2022_1X7A0127.jpg"
+  },
+  {
+   "image": "photo/E26-inside",
+   "kind": "inside",
+   "caption": "BMW M1 interior",
+   "author": "Arnaud 25",
+   "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_BMW_164.jpg"
+  },
+  {
+   "image": "photo/E26-engine",
+   "kind": "engine",
+   "caption": "M88 engine from an M1, shown outside the car",
+   "author": "Buschtrommler",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Engine_M88_from_a_M1.JPG"
+  }
+ ],
+ "doubts": [
+  "Production: 453 (English) against 460 (German).",
+  "Wheelbase: 2560 mm (German) against 2600 mm (English).",
+  "Tyre rim size 16 in comes from the wheel size in the English text, which prints the tyres as VR15."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M1",
+  "https://de.wikipedia.org/wiki/BMW_M1"
+ ]
+}

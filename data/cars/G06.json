@@ -1,0 +1,259 @@
+{
+ "slug": "G06",
+ "position": 66,
+ "name": "X6",
+ "codes": [
+  "G06",
+  "F96"
+ ],
+ "series": "X6",
+ "from": 2019,
+ "bodies": [
+  "SUV coupe"
+ ],
+ "story": "The third X6, BMW's coupe-shaped SUV, built on the same base as the X5. It could be had with a grille that lights up.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/G06",
+  "caption": "BMW X6 (G06)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_G06_IMG_3142.jpg"
+ },
+ "facts": [
+  {
+   "k": "Platform",
+   "v": "CLAR"
+  },
+  {
+   "k": "Related to",
+   "v": "X5 G05 and X7 G07"
+  },
+  {
+   "k": "Gearbox",
+   "v": "ZF 8-speed on every model"
+  }
+ ],
+ "size": {
+  "boot_l": "580 (1530 with seats folded)",
+  "tank_l": "83 (diesel 80)"
+ },
+ "body_list": [
+  {
+   "name": "SUV coupe",
+   "code": "G06",
+   "from": 2019
+  }
+ ],
+ "special": [
+  {
+   "name": "X6 M Competition",
+   "years": "2020 on",
+   "what": "460 kW V8 (F96)."
+  }
+ ],
+ "models": [
+  {
+   "name": "xDrive40i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 250,
+   "from": 2019,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.5,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive40i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 280,
+   "from": 2023,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M50i",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 390,
+   "from": 2019,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 4.3,
+   "vmax": 250
+  },
+  {
+   "name": "M60i",
+   "engine": "S68",
+   "family": "S68",
+   "kw": 390,
+   "from": 2023,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 4.3,
+   "vmax": 250
+  },
+  {
+   "name": "X6 M",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 441,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "X6 M Competition",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 460,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 3.8,
+   "vmax": 250
+  },
+  {
+   "name": "X6 M Competition",
+   "engine": "S68",
+   "family": "S68",
+   "kw": 460,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 3.8,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 195,
+   "from": 2019,
+   "to": 2023,
+   "fuel": "Diesel",
+   "nm": 620,
+   "t100": 6.5,
+   "vmax": 230
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 219,
+   "from": 2023,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive40d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 250,
+   "from": 2019,
+   "fuel": "Diesel",
+   "nm": 700,
+   "t100": 5.5,
+   "vmax": 248
+  },
+  {
+   "name": "M50d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 294,
+   "from": 2019,
+   "to": 2020,
+   "fuel": "Diesel",
+   "nm": 760,
+   "t100": 5.2,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All models",
+   "years": "2019 on",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Springs",
+   "v": "Air suspension optional, height adjustable by 80 mm"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive); rear drive sDrive40i in the USA"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2019,
+   "model": "all",
+   "what": "First BMW that could be ordered with an illuminated kidney grille."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2019-07",
+   "what": "Shown."
+  },
+  {
+   "when": "2019-11",
+   "what": "Production starts."
+  },
+  {
+   "when": "2020-04",
+   "what": "X6 M Competition production starts."
+  },
+  {
+   "when": "2020-12",
+   "what": "Engine updates."
+  },
+  {
+   "when": "2023-04",
+   "what": "Facelifted models start."
+  }
+ ],
+ "facelift": {
+  "when": "2023-04",
+  "changes": [
+   "New grille, bumper and headlights",
+   "Revised tail lights",
+   "BMW Curved Display",
+   "Toggle switch in place of the gear lever",
+   "Updated engines"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G06-rear",
+   "kind": "rear",
+   "caption": "2020 BMW X6 xDrive30d (G06), rear",
+   "author": "Chanokchon",
+   "source": "https://commons.wikimedia.org/wiki/File:2020_BMW_X6_xDrive_30d_M_Sport_%28Rear%29.jpg"
+  }
+ ],
+ "doubts": [
+  "We have no length, width or height.",
+  "The facelift went into production in April 2023; we don't know when BMW showed it."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G06",
+  "https://en.wikipedia.org/wiki/BMW_X6"
+ ]
+}

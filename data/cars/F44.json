@@ -1,0 +1,261 @@
+{
+ "slug": "F44",
+ "position": 30,
+ "name": "2 Series Gran Coupe",
+ "codes": [
+  "F44"
+ ],
+ "series": "2 Series",
+ "from": 2019,
+ "to": 2024,
+ "bodies": [
+  "Gran Coupe"
+ ],
+ "story": "The first 2 Series Gran Coupe, a small four-door sedan with front wheel drive. It shares much with the F40 1 Series and nothing mechanical with the rear drive 2 Series coupe.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/F44",
+  "caption": "BMW 2 Series Gran Coupé (F44)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_F44_1X7A6109.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Nicolas Guille"
+  },
+  {
+   "k": "Built at",
+   "v": "Leipzig; also assembled in Rayong, Kulim and Jakarta"
+  },
+  {
+   "k": "Shown",
+   "v": "16 October 2019"
+  }
+ ],
+ "size": {
+  "length_mm": "4526",
+  "width_mm": "1800",
+  "height_mm": "1420",
+  "wheelbase_mm": "2670",
+  "weight_kg": "1425 to 1645",
+  "boot_l": "430",
+  "tank_l": "42 to 50"
+ },
+ "body_list": [
+  {
+   "name": "Gran Coupe",
+   "code": "F44",
+   "from": 2020,
+   "to": 2024
+  }
+ ],
+ "special": [
+  {
+   "name": "M235i xDrive",
+   "years": "2020 to 2024",
+   "what": "Top version with 225 kW and all wheel drive."
+  }
+ ],
+ "models": [
+  {
+   "name": "216i",
+   "engine": "B38A15",
+   "family": "B38",
+   "kw": 81,
+   "from": 2022,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 10.8,
+   "vmax": 200
+  },
+  {
+   "name": "218i",
+   "engine": "B38A15",
+   "family": "B38",
+   "kw": 103,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "220i",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 131,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.1,
+   "vmax": 238
+  },
+  {
+   "name": "220i xDrive",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 131,
+   "from": 2021,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.1,
+   "vmax": 238
+  },
+  {
+   "name": "228i",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 170,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 6.5,
+   "vmax": 245
+  },
+  {
+   "name": "228i xDrive",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 170,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 6.5,
+   "vmax": 245
+  },
+  {
+   "name": "M235i xDrive",
+   "engine": "B48A20",
+   "family": "B48",
+   "kw": 225,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 4.9,
+   "vmax": 250
+  },
+  {
+   "name": "216d",
+   "engine": "B37C15",
+   "family": "B37",
+   "kw": 85,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 270,
+   "t100": 10.3,
+   "vmax": 200
+  },
+  {
+   "name": "218d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 110,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 8.6,
+   "vmax": 222
+  },
+  {
+   "name": "220d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.5,
+   "vmax": 235
+  },
+  {
+   "name": "220d xDrive",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.5,
+   "vmax": 235
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "216i, 218i, 218d"
+  },
+  {
+   "name": "7-speed automatic",
+   "gears": 7,
+   "models": "220i, 216d"
+  },
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "220i xDrive, 228i, M235i, 220d"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link axle"
+  },
+  {
+   "k": "Drive",
+   "v": "Front; all wheels on xDrive versions"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2019,
+   "model": "all",
+   "what": "First BMW 2 Series Gran Coupe."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2019-10",
+   "what": "Revealed."
+  },
+  {
+   "when": "2019-11",
+   "what": "Shown at the Los Angeles show."
+  },
+  {
+   "when": "2020-03",
+   "what": "On sale."
+  },
+  {
+   "when": "2021-03",
+   "what": "220i xDrive added."
+  },
+  {
+   "when": "2022-05",
+   "what": "216i added."
+  },
+  {
+   "when": "2024-10",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "doubts": [
+  "English source gives 1350 to 1570 kg; German EU weights used."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_2_Series_Gran_Coup%C3%A9",
+  "https://de.wikipedia.org/wiki/BMW_F44"
+ ]
+}

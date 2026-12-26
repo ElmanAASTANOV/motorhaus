@@ -1,0 +1,344 @@
+{
+ "slug": "E70",
+ "position": 60,
+ "name": "X5",
+ "codes": [
+  "E70"
+ ],
+ "series": "X5",
+ "from": 2006,
+ "to": 2013,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "The second X5, larger than the first and offered with up to seven seats. It brought much electronic chassis control to the model and was the basis of the first X5 M.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/E70",
+  "caption": "BMW X5 (E70)",
+  "author": "Bikingshaun Shaun Cupp",
+  "source": "https://commons.wikimedia.org/wiki/File:Wiki_edit_x5.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Spartanburg (Greer), South Carolina; also Toluca, Mexico"
+  },
+  {
+   "k": "Production",
+   "v": "August 2006 to August 2013"
+  },
+  {
+   "k": "Seats",
+   "v": "Five, or seven with the optional third row"
+  },
+  {
+   "k": "Compared with E53",
+   "v": "165 mm longer, 60 mm wider"
+  }
+ ],
+ "size": {
+  "length_mm": "4854",
+  "width_mm": "1933",
+  "height_mm": "1739",
+  "wheelbase_mm": "2933",
+  "weight_kg": "2125 to 2380"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "E70",
+   "from": 2006,
+   "to": 2013
+  }
+ ],
+ "special": [
+  {
+   "name": "X5 M",
+   "years": "2009 to 2013",
+   "what": "4.4 twin-turbo V8 with 408 kW."
+  },
+  {
+   "name": "10 Years X5",
+   "years": "2009",
+   "made": 500,
+   "what": "Limited edition."
+  }
+ ],
+ "models": [
+  {
+   "name": "3.0si",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 200,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "4.8i",
+   "engine": "N62B48TÜ",
+   "family": "N62",
+   "kw": 261,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "X5 M",
+   "engine": "S63B44",
+   "family": "S63",
+   "kw": 408,
+   "from": 2009,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 680,
+   "t100": 4.7,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive30i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 200,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 315,
+   "t100": 8.1,
+   "vmax": 210
+  },
+  {
+   "name": "xDrive35i",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 225,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.8,
+   "vmax": 240
+  },
+  {
+   "name": "xDrive48i",
+   "engine": "N62B48TÜ",
+   "family": "N62",
+   "kw": 261,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 475,
+   "t100": 6.5
+  },
+  {
+   "name": "xDrive50i",
+   "engine": "N63B44",
+   "family": "N63",
+   "kw": 300,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 5.5,
+   "vmax": 250
+  },
+  {
+   "name": "3.0d",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 173,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 520,
+   "t100": 8.1,
+   "vmax": 210
+  },
+  {
+   "name": "3.0sd",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 210,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "M50d",
+   "engine": "N57D30S1",
+   "family": "N57",
+   "kw": 280,
+   "from": 2012,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 740,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 173,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "N57D30OL",
+   "family": "N57",
+   "kw": 180,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 540,
+   "t100": 7.6,
+   "vmax": 222
+  },
+  {
+   "name": "xDrive35d",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 210,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 580,
+   "t100": 7.0,
+   "vmax": 235
+  },
+  {
+   "name": "xDrive40d",
+   "engine": "N57D30TOP",
+   "family": "N57",
+   "kw": 225,
+   "from": 2010,
+   "to": 2013,
+   "fuel": "Diesel",
+   "nm": 600,
+   "t100": 6.6,
+   "vmax": 236
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed automatic",
+   "code": "ZF 6HP26",
+   "gears": 6,
+   "models": "All models before the facelift; X5 M throughout",
+   "years": "2006 to 2013",
+   "gearbox": "ZF-6HP26"
+  },
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP45 / 8HP70",
+   "gears": 8,
+   "models": "xDrive35i, xDrive50i and others after the facelift",
+   "years": "2010 to 2013",
+   "gearbox": "ZF-8HP45"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones"
+  },
+  {
+   "k": "Steering",
+   "v": "Power steering; Active Steering as an option"
+  },
+  {
+   "k": "Front brakes",
+   "v": "X5 M: 395 x 36 mm discs, four-piston calipers"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "X5 M: 385 x 24 mm discs"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2006,
+   "model": "all",
+   "what": "First production car with the FlexRay data bus."
+  },
+  {
+   "year": 2006,
+   "model": "all",
+   "what": "First BMW with an optional third row of seats."
+  },
+  {
+   "year": 2009,
+   "model": "X5 M",
+   "what": "First turbocharged M engine."
+  },
+  {
+   "year": 2009,
+   "model": "X5 M",
+   "what": "With the X6 M, the first M model with xDrive."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2006-08",
+   "what": "Shown to the public."
+  },
+  {
+   "when": "2006-11",
+   "what": "Sales start in the United States."
+  },
+  {
+   "when": "2007-03",
+   "what": "Sales start in Germany."
+  },
+  {
+   "when": "2009-04",
+   "what": "X5 M shown."
+  },
+  {
+   "when": "2010-06",
+   "what": "Facelift with new engines and eight-speed automatic."
+  },
+  {
+   "when": "2012-07",
+   "what": "M50d arrives."
+  },
+  {
+   "when": "2013-08",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2010-06",
+  "changes": [
+   "New bumpers and air intakes, fog lights set higher",
+   "LED-style headlights and light rings",
+   "All engines new and turbocharged in the petrol range",
+   "Eight-speed ZF automatic",
+   "New driver aids such as Speed Limit Info and Sideview"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E70-rear",
+   "kind": "rear",
+   "caption": "BMW X5 3.0sd E70, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X5_3.0sd_%28E70%29_%E2%80%93_Heckansicht%2C_16._April_2011%2C_D%C3%BCsseldorf.jpg"
+  }
+ ],
+ "doubts": [
+  "Top speed of the X5 M can be raised to 275 km/h with the M Driver's Package."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E70",
+  "https://en.wikipedia.org/wiki/BMW_X5_(E70)"
+ ]
+}

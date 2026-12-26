@@ -1,0 +1,332 @@
+{
+ "slug": "G60",
+ "position": 15,
+ "name": "5 Series and i5",
+ "codes": [
+  "G60",
+  "G61",
+  "G68",
+  "G90",
+  "G99"
+ ],
+ "series": "5 Series",
+ "from": 2023,
+ "bodies": [
+  "Sedan",
+  "Touring",
+  "Long sedan"
+ ],
+ "story": "The G60 is the eighth 5 Series, sold as a sedan, a Touring (G61) and a long sedan for China (G68). It was offered with petrol, diesel, plug-in hybrid and fully electric drive (i5) in one body, and the new M5 became a plug-in hybrid.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/G60",
+  "caption": "BMW 520i (G60)",
+  "author": "Alexander-93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Dingolfing; long version in Shenyang"
+  },
+  {
+   "k": "Platform",
+   "v": "CLAR II"
+  },
+  {
+   "k": "Battery (i5)",
+   "v": "81.2 kWh"
+  },
+  {
+   "k": "Long version",
+   "v": "Wheelbase 11 cm longer, China only"
+  }
+ ],
+ "size": {
+  "length_mm": "5060 to 5096",
+  "width_mm": "1900 to 1970",
+  "height_mm": "1505 to 1516",
+  "wheelbase_mm": "2995 to 3006",
+  "weight_kg": "1680 to 2555",
+  "boot_l": "520 sedan, 570 Touring",
+  "tank_l": "60"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "code": "G60",
+   "from": 2023
+  },
+  {
+   "name": "Touring",
+   "code": "G61",
+   "from": 2024
+  },
+  {
+   "name": "Long sedan (China)",
+   "code": "G68",
+   "from": 2023
+  }
+ ],
+ "special": [
+  {
+   "name": "M5",
+   "years": "from 2024",
+   "what": "V8 plug-in hybrid with 535 kW, as sedan (G90) and Touring (G99)."
+  },
+  {
+   "name": "i5 Art Car",
+   "years": "2024",
+   "what": "Flow Nostokana by Esther Mahlangu, with colour-changing film."
+  }
+ ],
+ "models": [
+  {
+   "name": "520i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 153,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 330,
+   "t100": 7.5,
+   "vmax": 230
+  },
+  {
+   "name": "530i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 190,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.2,
+   "vmax": 250
+  },
+  {
+   "name": "530i xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 190,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.2,
+   "vmax": 250
+  },
+  {
+   "name": "540i xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 280,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 540,
+   "t100": 4.7,
+   "vmax": 250
+  },
+  {
+   "name": "530e",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 220,
+   "from": 2024,
+   "fuel": "Hybrid",
+   "nm": 450,
+   "t100": 6.3,
+   "vmax": 230
+  },
+  {
+   "name": "530e xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 220,
+   "from": 2024,
+   "fuel": "Hybrid",
+   "nm": 450,
+   "t100": 6.3,
+   "vmax": 230
+  },
+  {
+   "name": "550e xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 365,
+   "from": 2024,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "M5",
+   "engine": "S68",
+   "family": "S68",
+   "kw": 535,
+   "from": 2024,
+   "fuel": "Hybrid",
+   "nm": 1000,
+   "t100": 3.5,
+   "vmax": 250
+  },
+  {
+   "name": "520d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 145,
+   "from": 2024,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.3,
+   "vmax": 233
+  },
+  {
+   "name": "520d xDrive",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 145,
+   "from": 2024,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.3,
+   "vmax": 233
+  },
+  {
+   "name": "540d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 224,
+   "from": 2024,
+   "fuel": "Diesel",
+   "nm": 670,
+   "t100": 5.2,
+   "vmax": 250
+  },
+  {
+   "name": "i5 eDrive40",
+   "kw": 250,
+   "from": 2023,
+   "fuel": "Electric",
+   "nm": 400,
+   "t100": 6.0,
+   "vmax": 193
+  },
+  {
+   "name": "i5 xDrive40",
+   "kw": 290,
+   "from": 2024,
+   "fuel": "Electric",
+   "nm": 590,
+   "t100": 5.4,
+   "vmax": 215
+  },
+  {
+   "name": "i5 M60 xDrive",
+   "kw": 442,
+   "from": 2023,
+   "fuel": "Electric",
+   "nm": 820,
+   "t100": 3.8,
+   "vmax": 230
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed Steptronic automatic",
+   "gears": 8,
+   "models": "all with a combustion engine",
+   "years": "from 2023"
+  },
+  {
+   "name": "Single-speed reduction gear",
+   "gears": 1,
+   "models": "i5",
+   "years": "from 2023"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Suspension options",
+   "v": "Sport setup, adaptive dampers, anti-roll control, rear air suspension"
+  },
+  {
+   "k": "Steering",
+   "v": "Rear-wheel steering optional"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2024,
+   "model": "M5",
+   "what": "First M5 driven by a plug-in hybrid."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2023-05",
+   "what": "5 Series and i5 sedan shown."
+  },
+  {
+   "when": "2023-08",
+   "what": "Long version for China shown."
+  },
+  {
+   "when": "2023-10",
+   "what": "Sales start."
+  },
+  {
+   "when": "2023-11",
+   "what": "Plug-in hybrids 530e and 550e added."
+  },
+  {
+   "when": "2024-02",
+   "what": "Touring shown."
+  },
+  {
+   "when": "2024-05",
+   "what": "Touring on sale."
+  },
+  {
+   "when": "2024-06",
+   "what": "M5 sedan shown."
+  },
+  {
+   "when": "2024-08",
+   "what": "M5 Touring shown."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G60-rear",
+   "kind": "rear",
+   "caption": "BMW 520d sedan (G60), 2023",
+   "author": "Alexander-93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G60_520d_IAA_2023_1X7A0761.jpg"
+  },
+  {
+   "image": "photo/G60-inside",
+   "kind": "inside",
+   "caption": "BMW i5 cockpit, 2023",
+   "author": "Alexander-93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_i5_IAA_2023_1X7A0106.jpg"
+  },
+  {
+   "image": "photo/G60-body",
+   "kind": "body",
+   "caption": "BMW i5 eDrive40 Touring (G61)",
+   "author": "Alexander-93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G61_520d_Ditzingen_Mobil_IMG_9765.jpg"
+  }
+ ],
+ "doubts": [
+  "Torque and performance are sedan figures with system torque.",
+  "540i xDrive and 530i are not sold in Europe."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G60"
+ ]
+}

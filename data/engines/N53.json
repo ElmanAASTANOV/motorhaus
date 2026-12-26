@@ -1,0 +1,510 @@
+{
+ "key": "N53",
+ "code": "N53",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2006 to 2013",
+ "year": 2006,
+ "size": "2.5 to 3.0 L",
+ "story": "A direct injection development of the N52 that could burn a lean mixture at part load. It was sold mainly in Europe because it needs low sulphur fuel.",
+ "m": false,
+ "photo": {
+  "image": "engine/N53",
+  "caption": "N53B30 in the engine bay of a facelift 530i Touring",
+  "author": "///Marco.it (CC BY-SA 3.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:530i_Touring_Msport_LCI_59.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Magnesium and aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS, no Valvetronic"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection with piezo injectors, stratified lean running"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "12.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "7000 rpm"
+  }
+ ],
+ "known_for": [
+  "High pressure fuel pump failures",
+  "Needs a NOx storage catalyst and low sulphur petrol"
+ ],
+ "before": "N52",
+ "after": "N20",
+ "doubts": [
+  "Rod length and firing order not found.",
+  "N53B25: 82 x 78.8.",
+  "Start: 2006 (English) or 2007 (German).",
+  "German table gives 6500 rpm maximum and 6300 rpm peak power for the 2.5.",
+  "Thermostat temperature not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Chain type (sleeve) and tensioner side worked out, not read.",
+  "Worked out from the N52, same family.",
+  "Iron coat on the piston worked out from the Alusil bores.",
+  "Exhaust: The manifolds are drawn like those of the N52.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the N55."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_N53",
+  "https://en.wikipedia.org/wiki/BMW_N53",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e90/325i_n53_sal/3_technical_data/17__cooling_system_(n53)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e90_e91_e92_e93___n53/",
+  "https://workshop-manuals.com/bmw/5_series_e60/523i_n53_sal/3_technical_data/17__cooling_system_(n53)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e60_e61_e63_e64___n53/",
+  "https://workshop-manuals.com/bmw/3_series_e90/325i_n53_sal/3_technical_data/17__cooling_system_(n53)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e87_e90_e91_e92_e93___n52_n52k_n51_n54_n53/",
+  "https://workshop-manuals.com/bmw/3_series_e90/325i_n53_sal/3_technical_data/11__engine_(n53)/40__oil_supply/1_td__oil_supply_n53___b25/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology%20%28Archive%201%29/04_N52%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 85.0,
+   "stroke": 88.0,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "jets": true,
+    "made": "cast",
+    "coat": "iron"
+   },
+   "block": "magnesium",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "cat": {
+     "at": "near",
+     "bricks": 2,
+     "stuff": "metal"
+    },
+    "probes": "both",
+    "axis": [
+     1.056,
+     -0.616,
+     0.26
+    ],
+    "start": [
+     20,
+     -80,
+     46
+    ]
+   },
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 8,
+    "runs": [
+     {
+      "ribs": 6,
+      "double": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        102,
+        58,
+        32
+       ],
+       [
+        "alt",
+        231,
+        52,
+        28
+       ],
+       [
+        "roller",
+        178,
+        -10,
+        26
+       ],
+       [
+        "ac",
+        281,
+        -94,
+        54
+       ],
+       [
+        "steer",
+        175,
+        -158,
+        45
+       ],
+       [
+        "roller",
+        80,
+        -108,
+        25
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 7000,
+  "red_line": 7000,
+  "built": "Built from the measures of the N53B30: bore 85 mm, stroke 88 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Magnesium and aluminium",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "85 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "12.0 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "88 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,000 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 21 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "85 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "88 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "20.5 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "bowl for direct injection"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Double VANOS, no Valvetronic"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "One single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and a short upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Guides",
+     "v": "long rail and clip on upper rail"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the alternator, air conditioning and steering pump. The belt has ribs on both sides, so its back can turn a wheel too. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection with piezo injectors, stratified lean running"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds with catalysts",
+   "text": "The lean mixture leaves nitrogen oxides behind. A storage catalyst further back holds them and is cleaned from time to time; it sits behind the end of the drawn pipes.",
+   "shows": "exhaust"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N53B25",
+   "cc": 2497,
+   "bore": 82,
+   "stroke": 78.8,
+   "kw": 140,
+   "rpm": 6100,
+   "nm": 235,
+   "cars": "523i E60",
+   "years": "2006 to 2010"
+  },
+  {
+   "code": "N53B30",
+   "cc": 2996,
+   "bore": 85,
+   "stroke": 88,
+   "kw": 150,
+   "rpm": 6100,
+   "nm": 270,
+   "cars": "523i F10",
+   "years": "2009 to 2011"
+  },
+  {
+   "code": "N53B30",
+   "cc": 2996,
+   "bore": 85,
+   "stroke": 88,
+   "kw": 160,
+   "rpm": 6100,
+   "nm": 270,
+   "cars": "325i E90, 525i E60",
+   "years": "2007 to 2013"
+  },
+  {
+   "code": "N53B30",
+   "cc": 2996,
+   "bore": 85,
+   "stroke": 88,
+   "kw": 190,
+   "rpm": 6600,
+   "nm": 310,
+   "cars": "528i F10",
+   "years": "2009 to 2011"
+  },
+  {
+   "code": "N53B30",
+   "cc": 2996,
+   "bore": 85,
+   "stroke": 88,
+   "kw": 200,
+   "rpm": 6700,
+   "nm": 320,
+   "cars": "330i E90, 530i E60, 630i, 530i F10",
+   "years": "2007 to 2013"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "6.5 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "8.2 to 8.4 litres in the E90",
+   "note": "Manual to automatic. E60: 10.0 to 10.4. Cap opens at 1.4 bar."
+  }
+ ]
+}

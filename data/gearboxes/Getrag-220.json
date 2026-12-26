@@ -1,0 +1,55 @@
+{
+ "key": "Getrag-220",
+ "code": "Getrag 220",
+ "match": [
+  "GETRAG 220"
+ ],
+ "maker": "Getrag",
+ "kind": "Manual",
+ "gears": 5,
+ "story": "A Getrag five-speed listed for the BMW 1 Series.",
+ "cars": [
+  {
+   "car": "E87",
+   "models": "Early cars",
+   "years": "2004 to 2006"
+  }
+ ],
+ "doubts": [
+  "No ratios, torque limit or weight found.",
+  "Only the Getrag list ties this box to the E87."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Getrag"
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 3.83,
+   "2": 2.2,
+   "3": 1.4,
+   "4": 1.0,
+   "5": 0.81,
+   "R": 3.46
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    ""
+   ]
+  ]
+ },
+ "built": "We have not found the ratios of this gearbox, so the picture uses the usual ones. The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

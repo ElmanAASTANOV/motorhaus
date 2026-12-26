@@ -1,0 +1,451 @@
+{
+ "key": "M106",
+ "code": "M106",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "1982 to 1986",
+ "year": 1982,
+ "size": "3.4 L",
+ "story": "The second turbo engine for the 745i. It was bigger than the M102, ran less boost and gave its torque much lower down, helped by Motronic digital engine control.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron, seven-bearing crankshaft (M30 base); oil jets under the pistons"
+  },
+  {
+   "k": "Turbo",
+   "v": "One turbo, lower boost than the M102"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Bosch Motronic digital injection and ignition"
+  },
+  {
+   "k": "Compression",
+   "v": "8.0:1"
+  },
+  {
+   "k": "Weight",
+   "v": "225 kg"
+  }
+ ],
+ "known_for": [
+  "Peak torque at 2200 rpm, against 4000 rpm for the M102"
+ ],
+ "before": "M102",
+ "after": "N54",
+ "doubts": [
+  "Rod length not taken for the turbo version.",
+  "Firing order not listed for M106 by name.",
+  "German page dates this version 1983 to 1986",
+  "The N54 of 2006 is BMW's next turbo petrol engine, not a direct successor",
+  "Coolant amount not found.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Worked out from the M30 it is built on.",
+  "Dish crown worked out from the low compression.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M30",
+  "https://de.wikipedia.org/wiki/BMW_M30",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-BMW-M10-M30-11311262273.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 92.0,
+   "stroke": 86.0,
+   "bore_spacing": 100,
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "timing_drive": "chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "turbo": {
+    "after": "none",
+    "count": 1,
+    "scrolls": 1,
+    "cooler": "air",
+    "drive": "pressure",
+    "bar": 0.4,
+    "lag": 1.3,
+    "size": 1.04,
+    "top": 4900,
+    "about": {
+     "lead": "The follower of the M102: more displacement, less boost, the same 252 hp. Motronic now watches the flap and listens for knocking.",
+     "answer": "More displacement and higher compression, so the engine leans less on the turbo at low revs.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with one inlet"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Boost",
+       "v": "0.4 bar"
+      },
+      {
+       "k": "Flap",
+       "v": "Motronic decides when it opens"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air; takes out up to 55 degrees"
+      }
+     ],
+     "built": "We found no drawing of the turbo of this engine. The number is right; its place, size and pipes follow other BMW engines of the same kind.",
+     "doubts": [
+      "The 0.4 bar come from one website; BMW papers from the time were not to be found."
+     ],
+     "sources": [
+      "https://ateupwithmotor.com/model-histories/luxury-personal-luxury/1980-1986-bmw-745i-e23/",
+      "https://paultan.org/2008/01/24/the-m102-m106-in-the-bmw-745i-turbo/"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "spring",
+    "guides": 1
+   },
+   "piston": {
+    "crown": "dish",
+    "pockets": 0,
+    "made": "cast",
+    "jets": true
+   },
+   "block": "iron",
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "water",
+        0,
+        146,
+        58
+       ],
+       [
+        "alt",
+        184,
+        96,
+        36
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "steer",
+        176,
+        -66,
+        54
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "ac",
+        -198,
+        -22,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 4900,
+  "red_line": null,
+  "built": "Built from the measures of the M30B35MAE (745i turbo): bore 92 mm, stroke 86 mm. Not known, so worked out: rod length, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron, seven-bearing crankshaft (M30 base); oil jets under the pistons",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "92 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "572 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "8 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "86 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons with a hollow crown to lower the compression for the turbo.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "92 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "86 mm"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Crown",
+     "v": "hollow, for low compression"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One overhead camshaft",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A double chain runs from the crankshaft to the single camshaft. A sprung plunger presses a tensioning rail, with a plain guide rail on the other side.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one, in the head"
+    },
+    {
+     "k": "Tensioner",
+     "v": "sprung plunger"
+    },
+    {
+     "k": "Rails",
+     "v": "one guide, one tensioning"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Three V-belts run round the crank pulley. The first turns the water pump and alternator, the second the steering pump, the third the air conditioning. The alternator sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft, together with the vibration damper: a heavy ring on a layer of rubber that calms the twisting of the crankshaft.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Bosch Motronic digital injection and ignition"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One turbo, lower boost than the M102"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M106 (M30B34MAE)",
+   "cc": 3430,
+   "bore": 92.0,
+   "stroke": 86.0,
+   "kw": 185,
+   "rpm": 4900,
+   "nm": 380,
+   "cars": "745i E23",
+   "years": "1982 to 1986"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "note": "Blue is the coolant sold today for BMWs built before 2018; the factory fill of the time may differ."
+  }
+ ]
+}

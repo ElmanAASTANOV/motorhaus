@@ -1,0 +1,119 @@
+{
+ "key": "Getrag-250G",
+ "code": "Getrag 250G",
+ "aka": [
+  "S5D 250G"
+ ],
+ "match": [
+  "250G",
+  "GETRAG 250"
+ ],
+ "maker": "Getrag",
+ "kind": "Manual",
+ "gears": 5,
+ "years": "1992 to 2006",
+ "story": "The Getrag five-speed for engines up to 2.5 litres. It ran from the E36 to the first Z4.",
+ "cars": [
+  {
+   "car": "E39",
+   "models": "six-cylinder petrol, 535i"
+  },
+  {
+   "car": "E46"
+  },
+  {
+   "car": "Z3",
+   "models": "1.8 to 2.5",
+   "years": "1995 to 2002"
+  },
+  {
+   "car": "Z4-E85",
+   "models": "2.2i, 2.5i",
+   "years": "2002 to 2005"
+  },
+  {
+   "car": "E36",
+   "models": "up to 2.5 litres",
+   "years": "1992 to 1999"
+  },
+  {
+   "car": "E34",
+   "models": "M50 engines",
+   "years": "1992 to 1995"
+  }
+ ],
+ "doubts": [
+  "Sources give the ratios by car, not by gearbox name.",
+  "Oil fill is the E46 manual figure from one page.",
+  "Torque limit and weight not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Getrag",
+  "https://www.auto-motor-und-sport.de/oldtimer/bmw-3er-e36-youngtimer-kaufen-staerken-schwaechen/technische-daten/",
+  "https://www.bmwman.ru/en/3er/E46/transmission/gearbox/specifikacii-mehanicheskoy-korobki-i-transmissionnoy-linii"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.23
+  },
+  {
+   "gear": "2",
+   "ratio": 2.52
+  },
+  {
+   "gear": "3",
+   "ratio": 1.66
+  },
+  {
+   "gear": "4",
+   "ratio": 1.22
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "R",
+   "ratio": 4.04
+  }
+ ],
+ "ratios_for": "E36 318i to 325i, E46 316i to 328i petrol",
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "amount": "1.1 litres, about",
+   "note": "E46 cars"
+  }
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 4.23,
+   "2": 2.52,
+   "3": 1.66,
+   "4": 1.22,
+   "5": 1.0,
+   "R": 4.04
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    ""
+   ]
+  ]
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

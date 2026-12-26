@@ -1,0 +1,520 @@
+{
+ "slug": "E34",
+ "position": 9,
+ "name": "5 Series",
+ "codes": [
+  "E34"
+ ],
+ "series": "5 Series",
+ "from": 1987,
+ "to": 1996,
+ "bodies": [
+  "Sedan",
+  "Touring"
+ ],
+ "story": "The third 5 Series, built from 1987 to 1996 as a sedan and, for the first time, as a factory Touring. It brought V8 engines and all-wheel drive to the range and was known for its build and aerodynamics.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/E34",
+  "caption": "1989 BMW 525i sedan (E34)",
+  "author": "OSX",
+  "source": "https://commons.wikimedia.org/wiki/File:1989_BMW_525i_%28E34%29_sedan_%282015-11-13%29_01.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Ercole Spada (first proposal), finished by J Mays under Claus Luthe"
+  },
+  {
+   "k": "Built",
+   "v": "1,331,056"
+  },
+  {
+   "k": "Development",
+   "v": "July 1981 to early 1987"
+  },
+  {
+   "k": "Replaced",
+   "v": "E28"
+  },
+  {
+   "k": "Followed by",
+   "v": "E39"
+  }
+ ],
+ "size": {
+  "length_mm": "4720",
+  "width_mm": "1751",
+  "height_mm": "1412 to 1421",
+  "wheelbase_mm": "2761",
+  "weight_kg": "1360 to 1685",
+  "cd": "0.30",
+  "boot_l": "460",
+  "tank_l": "80"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "from": 1988,
+   "to": 1995
+  },
+  {
+   "name": "Touring",
+   "from": 1991,
+   "to": 1996
+  }
+ ],
+ "special": [
+  {
+   "name": "M5",
+   "years": "1988 to 1995",
+   "what": "Hand-built S38 straight six, up to 250 kW."
+  },
+  {
+   "name": "M5 Touring",
+   "years": "1992 to 1995",
+   "made": 891,
+   "what": "The estate version of the M5."
+  },
+  {
+   "name": "540i M-Sport",
+   "years": "1995",
+   "made": 205,
+   "what": "North American model with M5 suspension and brakes."
+  },
+  {
+   "name": "540i LE",
+   "made": 70,
+   "what": "Australian edition with the M5 interior."
+  },
+  {
+   "name": "518g",
+   "years": "1995",
+   "made": 298,
+   "what": "Ran on petrol or natural gas."
+  }
+ ],
+ "models": [
+  {
+   "name": "518i",
+   "engine": "M40B18",
+   "family": "M40",
+   "kw": 83,
+   "from": 1989,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 162,
+   "t100": 12.8,
+   "vmax": 192
+  },
+  {
+   "name": "518i",
+   "engine": "M43B18",
+   "family": "M43",
+   "kw": 85,
+   "from": 1994,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 162,
+   "t100": 12.8,
+   "vmax": 192
+  },
+  {
+   "name": "520i",
+   "engine": "M20B20",
+   "family": "M20",
+   "kw": 95,
+   "from": 1988,
+   "to": 1990,
+   "fuel": "Petrol",
+   "nm": 164,
+   "t100": 11.9,
+   "vmax": 203
+  },
+  {
+   "name": "520i",
+   "engine": "M50B20",
+   "family": "M50",
+   "kw": 110,
+   "from": 1989,
+   "to": 1992,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 10.6,
+   "vmax": 211
+  },
+  {
+   "name": "520i",
+   "engine": "M50B20TÜ",
+   "family": "M50",
+   "kw": 110,
+   "from": 1992,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 10.6,
+   "vmax": 211
+  },
+  {
+   "name": "525i",
+   "engine": "M20B25",
+   "family": "M20",
+   "kw": 125,
+   "from": 1988,
+   "to": 1991,
+   "fuel": "Petrol",
+   "nm": 222,
+   "t100": 9.5,
+   "vmax": 221
+  },
+  {
+   "name": "525iX",
+   "engine": "M20B25",
+   "family": "M20",
+   "kw": 125,
+   "from": 1988,
+   "to": 1991,
+   "fuel": "Petrol",
+   "nm": 222,
+   "t100": 9.5,
+   "vmax": 221
+  },
+  {
+   "name": "525i",
+   "engine": "M50B25",
+   "family": "M50",
+   "kw": 141,
+   "from": 1991,
+   "to": 1992,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 8.6,
+   "vmax": 230
+  },
+  {
+   "name": "525iX",
+   "engine": "M50B25",
+   "family": "M50",
+   "kw": 141,
+   "from": 1991,
+   "to": 1992,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 8.6,
+   "vmax": 230
+  },
+  {
+   "name": "525i",
+   "engine": "M50B25TÜ",
+   "family": "M50",
+   "kw": 141,
+   "from": 1992,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 8.6,
+   "vmax": 230
+  },
+  {
+   "name": "525iX",
+   "engine": "M50B25TÜ",
+   "family": "M50",
+   "kw": 141,
+   "from": 1992,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 8.6,
+   "vmax": 230
+  },
+  {
+   "name": "530i",
+   "engine": "M30B30",
+   "family": "M30",
+   "kw": 138,
+   "from": 1988,
+   "to": 1991,
+   "fuel": "Petrol",
+   "nm": 260,
+   "t100": 8.5,
+   "vmax": 227
+  },
+  {
+   "name": "530i",
+   "engine": "M60B30",
+   "family": "M60",
+   "kw": 160,
+   "from": 1992,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 290,
+   "t100": 7.7,
+   "vmax": 235
+  },
+  {
+   "name": "535i",
+   "engine": "M30B35",
+   "family": "M30",
+   "kw": 155,
+   "from": 1987,
+   "to": 1992,
+   "fuel": "Petrol",
+   "nm": 305,
+   "t100": 7.7,
+   "vmax": 235
+  },
+  {
+   "name": "540i",
+   "engine": "M60B40",
+   "family": "M60",
+   "kw": 210,
+   "from": 1992,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.3,
+   "vmax": 250
+  },
+  {
+   "name": "M5",
+   "engine": "S38B36",
+   "family": "S38",
+   "kw": 232,
+   "from": 1988,
+   "to": 1992,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M5",
+   "engine": "S38B38",
+   "family": "S38",
+   "kw": 250,
+   "from": 1992,
+   "to": 1996,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "524td",
+   "engine": "M21D24",
+   "family": "M21",
+   "kw": 85,
+   "from": 1988,
+   "to": 1991,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "525td",
+   "engine": "M51D25",
+   "family": "M51",
+   "kw": 85,
+   "from": 1993,
+   "to": 1996,
+   "fuel": "Diesel",
+   "nm": 222,
+   "t100": 12.9,
+   "vmax": 194
+  },
+  {
+   "name": "525tds",
+   "engine": "M51D25",
+   "family": "M51",
+   "kw": 105,
+   "from": 1991,
+   "to": 1996,
+   "fuel": "Diesel",
+   "nm": 280,
+   "t100": 11.0,
+   "vmax": 207
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 260",
+   "gears": 5,
+   "gearbox": "Getrag-260"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "ZF S5D 310",
+   "gears": 5,
+   "models": "M50 engines",
+   "gearbox": "ZF-S5-31"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 280",
+   "gears": 5,
+   "models": "M5 3.6",
+   "gearbox": "Getrag-280"
+  },
+  {
+   "name": "6-speed manual",
+   "code": "Getrag 420G",
+   "gears": 6,
+   "models": "540i; M5 in its last year",
+   "years": "1993 to 1996",
+   "gearbox": "Getrag-420G"
+  },
+  {
+   "name": "4-speed automatic",
+   "code": "ZF 4HP22",
+   "gears": 4,
+   "models": "M20 and M30 engines",
+   "gearbox": "ZF-4HP22"
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP18",
+   "gears": 5,
+   "models": "M50, M51, 530i V8",
+   "gearbox": "ZF-5HP18"
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP30",
+   "gears": 5,
+   "models": "540i",
+   "gearbox": "ZF-5HP30"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double-pivot MacPherson struts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms with coil springs"
+  },
+  {
+   "k": "Steering",
+   "v": "Recirculating ball; rack and pinion on the 525iX"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear; all wheels on the 525iX"
+  },
+  {
+   "k": "Tyres",
+   "v": "195/65 R15 to 225/60 R15"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1988,
+   "model": "all",
+   "what": "First 5 Series with traction control and adjustable dampers (EDC) in the range."
+  },
+  {
+   "year": 1990,
+   "model": "525iX",
+   "what": "First 5 Series with all-wheel drive."
+  },
+  {
+   "year": 1991,
+   "model": "Touring",
+   "what": "First factory 5 Series estate."
+  },
+  {
+   "year": 1992,
+   "model": "M5 Touring",
+   "what": "First M5 sold as an estate."
+  },
+  {
+   "year": 1992,
+   "model": "530i, 540i",
+   "what": "First V8 engines in a 5 Series."
+  },
+  {
+   "year": 1995,
+   "model": "518g",
+   "what": "BMW says this made it the first European maker to build a petrol and natural gas car in series."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1987-11",
+   "what": "Series production starts."
+  },
+  {
+   "when": "1988-01",
+   "what": "Sedan goes on sale."
+  },
+  {
+   "when": "1988-09",
+   "what": "M5 is introduced."
+  },
+  {
+   "when": "1990",
+   "what": "525iX all-wheel drive and new twin-cam sixes."
+  },
+  {
+   "when": "1991",
+   "what": "Touring arrives."
+  },
+  {
+   "when": "1992-09",
+   "what": "V8 engines in the 530i and 540i."
+  },
+  {
+   "when": "1995-12",
+   "what": "E39 takes over from the sedan."
+  },
+  {
+   "when": "1996-06",
+   "what": "Last Touring."
+  }
+ ],
+ "facelift": {
+  "when": "1992-09",
+  "changes": [
+   "V8 cars got a wider kidney grille (all models could have it from 1994)",
+   "Mirrors from the E36",
+   "New wheel covers and seats",
+   "VANOS added to the six-cylinder engines"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E34-rear",
+   "kind": "rear",
+   "caption": "E34 sedan, rear three-quarter",
+   "author": "Rudolf Stricker",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E34_rear_20071129.jpg"
+  },
+  {
+   "image": "photo/E34-inside",
+   "kind": "inside",
+   "caption": "E34 M5 cockpit",
+   "author": "M536",
+   "source": "https://commons.wikimedia.org/wiki/File:CockpitE34M5.jpg"
+  },
+  {
+   "image": "photo/E34-engine",
+   "kind": "engine",
+   "caption": "Six-cylinder engine of a 1993 E34 Touring",
+   "author": "Pierre Scheidegger",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E34_Touring_Lazurblau_1993_4.jpg"
+  },
+  {
+   "image": "photo/E34-body",
+   "kind": "body",
+   "caption": "1993 E34 Touring, front three-quarter",
+   "author": "Pierre Scheidegger",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E34_Touring_Lazurblau_1993_1.jpg"
+  }
+ ],
+ "doubts": [
+  "Dates of first ASC and EDC not given; 1988 is the launch year.",
+  "Touring start: the English text says September 1992 in one place and 1991 in another; we use 1991.",
+  "Minor updates came every September; English Wikipedia says there was no true facelift.",
+  "Power in kW converted from metric hp (auto-data)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E34",
+  "https://en.wikipedia.org/wiki/BMW_5_Series_(E34)",
+  "https://www.auto-data.net/en/bmw-5-series-model-944"
+ ]
+}

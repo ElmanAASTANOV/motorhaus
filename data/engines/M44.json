@@ -1,0 +1,440 @@
+{
+ "key": "M44",
+ "code": "M44",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1996 to 2000",
+ "year": 1996,
+ "size": "1.9 L",
+ "story": "The last iron-block 16-valve four, grown from the M42 to 1.9 litres. Roller rockers cut friction and gave more pull in the middle of the rev range. It served the E36 and the Z3.",
+ "m": false,
+ "photo": {
+  "image": "engine/M44",
+  "caption": "M44 four in a 1998 318ti, engine bay",
+  "author": "Jcranston79",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_1998_318ti_engine_bay.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts, 4 valves per cylinder, roller rockers, double roller chain"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection, Bosch Motronic 5.2, DISA intake, hot-wire air meter"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "10.0 to 1"
+  },
+  {
+   "k": "Built at",
+   "v": "Steyr"
+  }
+ ],
+ "known_for": [
+  "Quieter and thriftier than the M42",
+  "Rear plastic coolant outlet can leak with age"
+ ],
+ "before": "M42",
+ "after": "N42",
+ "doubts": [
+  "Rod 140 mm from a CP-Carrillo M42/M44 set.",
+  "Coolant change interval: no BMW figure found.",
+  "Worked out from the M42; chain rows from our engine data.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The kind of honeycomb and the place of the probe are drawn the usual way.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M44",
+  "https://de.wikipedia.org/wiki/BMW_M44",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR5147.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e36/318i_m44_sal/3_technical_data/17__cooling_system_(m44)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e36_m42_m44/",
+  "https://workshop-manuals.com/bmw/3_series_e36/318i_m44_sal/3_technical_data/11__engine_(m44)/53__thermostat_and_connections/1_td__thermostat_and_connections_m44_b_19/",
+  "https://workshop-manuals.com/bmw/3_series_e36/318i_m44_sal/3_technical_data/17__cooling_system_(m44)/0__coolant_checking_cooling_system/4_td__radiator_and_mounting_parts_e36_m42_m44/",
+  "https://workshop-manuals.com/bmw/3_series_e36/318i_m44_sal/3_technical_data/11__engine_(m44)/40__oil_supply/2_td__oil_supply_m44_b_19/",
+  "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-M42-E30-318is-E36-318i-is-thru-1995.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 85.0,
+   "stroke": 83.5,
+   "rod": 140,
+   "firing_order": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "before",
+    "axis": [
+     0.25,
+     -0.96,
+     0.1
+    ],
+    "start": [
+     -10,
+     -78,
+     60
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 6000,
+  "red_line": null,
+  "built": "Built from the measures of the M44B19: bore 85 mm, stroke 83.5 mm, rod 140 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "85 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "474 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two camshafts, 4 valves per cylinder, roller rockers, double roller chain",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.0 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "83.5 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "140 mm"
+    },
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons with four valve pockets.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "85 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "83.5 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A double row chain runs from the crankshaft round both cam sprockets. Plastic rails guide it and a hydraulic tensioner keeps it tight.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection, Bosch Motronic 5.2, DISA intake, hot-wire air meter"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "M44B19",
+   "cc": 1895,
+   "bore": 85.0,
+   "stroke": 83.5,
+   "kw": 103,
+   "rpm": 6000,
+   "nm": 180,
+   "cars": "318is and 318ti E36, Z3 1.9",
+   "years": "1996 to 2000"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "5.0 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "6.5 litres in the E36",
+   "note": "6.7 litres with air conditioning. Thermostat starts to open at 95 degrees C. Cap opens at 2 bar. The plastic coolant outlet at the rear can leak with age."
+  }
+ ]
+}

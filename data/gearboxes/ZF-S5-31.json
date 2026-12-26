@@ -1,0 +1,165 @@
+{
+ "key": "ZF-S5-31",
+ "code": "ZF S5-31 (S5D 310Z / 320Z)",
+ "aka": [
+  "S5D 310Z",
+  "S5D 320Z"
+ ],
+ "match": [
+  "S5D 310",
+  "S5D 320",
+  "S5-31",
+  "S5-32"
+ ],
+ "maker": "ZF",
+ "kind": "Manual",
+ "gears": 5,
+ "years": "from 1990",
+ "story": "A ZF five-speed used behind many BMW engines. From September 1995 it was made stronger and renamed S5D 320Z.",
+ "max_nm": 320,
+ "weight_kg": 39,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.21
+  },
+  {
+   "gear": "2",
+   "ratio": 2.49
+  },
+  {
+   "gear": "3",
+   "ratio": 1.67
+  },
+  {
+   "gear": "4",
+   "ratio": 1.24
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "R",
+   "ratio": 3.85
+  }
+ ],
+ "specs": [
+  {
+   "k": "Torque limit",
+   "v": "310 Nm, later 320 Nm"
+  }
+ ],
+ "cars": [
+  {
+   "car": "E34",
+   "models": "M50 engines"
+  },
+  {
+   "car": "E36",
+   "models": "M3 3.0",
+   "years": "1994 to 1995"
+  },
+  {
+   "car": "E39",
+   "models": "six-cylinder petrol, 535i"
+  },
+  {
+   "car": "E46"
+  },
+  {
+   "car": "Z3",
+   "models": "2.8, 3.0i, M",
+   "years": "1996 to 2002"
+  },
+  {
+   "car": "E38",
+   "models": "730i, 735i",
+   "years": "1994 to 2001"
+  },
+  {
+   "car": "E32",
+   "models": "730i",
+   "years": "1992 to 1994"
+  }
+ ],
+ "doubts": [
+  "BMW training says E46 325xi and 330xi use another unit (S5D 280Z).",
+  "E39 data says S5-32; taken as this family.",
+  "310 Nm before September 1995, 320 Nm after."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_S5-31_transmission",
+  "https://www.bmwman.ru/en/3er/E46/transmission/gearbox/specifikacii-mehanicheskoy-korobki-i-transmissionnoy-linii",
+  "https://www.auto-motor-und-sport.de/oldtimer/bmw-3er-e36-youngtimer-kaufen-staerken-schwaechen/technische-daten/"
+ ],
+ "ratios_for": "E46 330i and the usual S5D 310Z / 320Z set",
+ "other_ratios": [
+  {
+   "for": "E36 328i Cabrio",
+   "ratios": [
+    {
+     "gear": "1",
+     "ratio": 4.2
+    },
+    {
+     "gear": "2",
+     "ratio": 2.49
+    },
+    {
+     "gear": "3",
+     "ratio": 1.65
+    },
+    {
+     "gear": "4",
+     "ratio": 1.24
+    },
+    {
+     "gear": "5",
+     "ratio": 1.0
+    },
+    {
+     "gear": "R",
+     "ratio": 3.89
+    }
+   ]
+  }
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "amount": "1.3 litres"
+  }
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 4.21,
+   "2": 2.49,
+   "3": 1.67,
+   "4": 1.24,
+   "5": 1.0,
+   "R": 3.85
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    ""
+   ]
+  ],
+  "max_nm": 320
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

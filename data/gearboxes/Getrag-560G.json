@@ -1,0 +1,90 @@
+{
+ "key": "Getrag-560G",
+ "code": "Getrag 560G",
+ "match": [
+  "560G"
+ ],
+ "maker": "Getrag",
+ "kind": "Manual",
+ "gears": 6,
+ "years": "1990 to 1999",
+ "story": "A Getrag six-speed for the V12 coupés. BMW fitted it to the 850i, 850Ci and 850CSi.",
+ "cars": [
+  {
+   "car": "E31",
+   "models": "850i, 850Ci, 850CSi"
+  }
+ ],
+ "doubts": [
+  "Reverse from one source.",
+  "Torque limit, weight, oil, synchronisers and case not found.",
+  "Gate assumed to be the usual BMW six-speed pattern."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Getrag",
+  "https://www.auto-motor-und-sport.de/oldtimer/kauftipp-bmw-850i-ab-6000-euro-hightech-gran-turismo-mit-300-ps-v12/technische-daten/",
+  "https://www.supercars.net/blog/1994-bmw-850-csi"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.25
+  },
+  {
+   "gear": "2",
+   "ratio": 2.53
+  },
+  {
+   "gear": "3",
+   "ratio": 1.68
+  },
+  {
+   "gear": "4",
+   "ratio": 1.24
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "6",
+   "ratio": 0.83
+  },
+  {
+   "gear": "R",
+   "ratio": 3.89
+  }
+ ],
+ "ratios_for": "E31 850i (850CSi forward gears match)",
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 4.25,
+   "2": 2.53,
+   "3": 1.68,
+   "4": 1.24,
+   "5": 1.0,
+   "6": 0.83,
+   "R": 3.89
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    "6"
+   ]
+  ]
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

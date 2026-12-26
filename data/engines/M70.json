@@ -1,0 +1,708 @@
+{
+ "key": "M70",
+ "code": "M70",
+ "layout": "V12",
+ "kind": "V12",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1987 to 1994",
+ "year": 1987,
+ "size": "5.0 L",
+ "story": "BMW's first production V12, launched in the E32 750i. It is close to two 2.5 litre M20 sixes joined at 60 degrees, with an aluminium block. Each bank had its own electronics, so one could keep running if the other failed.",
+ "m": false,
+ "photo": {
+  "image": "engine/M70",
+  "caption": "M70 V12 in an 850i or 850Ci E31, engine bay",
+  "author": "Beemwej",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_850_V12.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium and silicon alloy, 60 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, one camshaft per bank, 2 valves per cylinder, chain driven, hydraulic lifters"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection, two Bosch Motronic units, electronic throttle"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "8.8 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "6,000 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "240 kg"
+  }
+ ],
+ "known_for": [
+  "Bore and stroke are the same as the M20B25 six.",
+  "The engine can run on one bank if the other's electronics fail.",
+  "Very smooth running",
+  "Two of nearly every part: fuel pumps, control units, exhaust lines"
+ ],
+ "firsts": [
+  {
+   "year": 1987,
+   "what": "BMW's first production V12"
+  },
+  {
+   "year": 1987,
+   "what": "First German 12 cylinder car engine after the war"
+  }
+ ],
+ "after": "M73",
+ "doubts": [
+  "Rod length 135 mm is from one aftermarket rod maker.",
+  "Valve angle 14 degrees is read from the German article's wording.",
+  "Crank end float and rocker type from BMW data and German Wikipedia; cam lift and durations not found.",
+  "End year: German and English data tables say 1994; family list and English text say 1996.",
+  "Motronic version: German says 1.2 then 1.7, English says 1.3.",
+  "Coolant change interval: no BMW figure found.",
+  "Guide count worked out.",
+  "Pocket count worked out from the two valve head.",
+  "Guide count and pocket count worked out.",
+  "Exhaust: Which three cylinders share a pipe is drawn the usual way.",
+  "Exhaust: The catalysts sit behind the end of the drawn pipes.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M70",
+  "https://de.wikipedia.org/wiki/BMW_M70",
+  "https://workshop-manuals.com/bmw/8_series_e31/850ci_m70_coupe/fullindex/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://fcp-engineering.com/435-m60-m62-n62-m62-m70",
+  "http://www.unixnerd.demon.co.uk/m70.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/8_series_e31/850ci_m70_coupe/3_technical_data/17__cooling_system_(m70)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e31_m70/",
+  "https://workshop-manuals.com/bmw/7_series_e32/750il_m70_sal/3_technical_data/17__cooling_system_(m70)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e32_m70_since_09_90/",
+  "https://workshop-manuals.com/bmw/7_series_e32/750il_m70_sal/3_technical_data/11__engine_(m70)/53__thermostat_and_connections/1_td__thermostat_and_connections_m70_b_50/",
+  "https://workshop-manuals.com/bmw/8_series_e31/850ci_m70_coupe/3_technical_data/17__cooling_system_(m70)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e31_m70/",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 12,
+   "bank_angle": 60,
+   "bore": 84.0,
+   "stroke": 75.0,
+   "rod": 135.0,
+   "bore_spacing": 91.0,
+   "main_journal": 75,
+   "rod_journal": 45,
+   "firing_order": [
+    1,
+    7,
+    5,
+    11,
+    3,
+    9,
+    6,
+    12,
+    2,
+    8,
+    4,
+    10
+   ],
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "valve_angle": 14,
+   "intake_valve": 42.0,
+   "exhaust_valve": 36.0,
+   "timing_drive": "single chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "vee-one",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 2,
+    "skirt": "slipper",
+    "coated": false,
+    "coat": "iron",
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      7,
+      8,
+      9
+     ],
+     [
+      10,
+      11,
+      12
+     ]
+    ],
+    "bolts": 2,
+    "axis": [
+     0.62,
+     -0.76,
+     -0.235
+    ],
+    "start": [
+     34,
+     -105,
+     -48.5
+    ],
+    "out_front": 22
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "tension": "hydraulic",
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "ac",
+        -236,
+        14,
+        56
+       ],
+       [
+        "water",
+        0,
+        168,
+        58
+       ],
+       [
+        "tens",
+        82,
+        84,
+        32
+       ]
+      ]
+     },
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "tens",
+        126,
+        2,
+        32
+       ],
+       [
+        "alt",
+        262,
+        44,
+        32
+       ],
+       [
+        "steer",
+        176,
+        -124,
+        52
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   7,
+   5,
+   11,
+   3,
+   9,
+   6,
+   12,
+   2,
+   8,
+   4,
+   10
+  ],
+  "order_known": true,
+  "top_rpm": 6000,
+  "red_line": 6000,
+  "built": "Built from the measures of the M70B50: bore 84 mm, stroke 75 mm, rod 135 mm. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Aluminium-silicon alloy",
+   "text": "A 60 degree aluminium V12 with 17 percent silicon; etching the bores leaves silicon crystals as the running surface.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "Bore spacing",
+     "v": "91 mm"
+    },
+    {
+     "k": "Cylinders",
+     "v": "12"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "60 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "416 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium",
+   "text": "Each head is like the four-cylinder M40 head design repeated: two valves per cylinder, one camshaft.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "8.8 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "material": "C45E forged steel",
+   "text": "Forged steel with seven main bearings and 12 counterweights.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "75 mm"
+    },
+    {
+     "k": "Main journals",
+     "v": "75 mm"
+    },
+    {
+     "k": "Rod journals",
+     "v": "45 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,000 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Three-layer shells.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Crank end float",
+     "v": "0.085 to 0.174 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Two rods share each crank pin.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "135 mm (rod maker)"
+    },
+    {
+     "k": "Big end bore",
+     "v": "48 mm"
+    },
+    {
+     "k": "Pin",
+     "v": "22 mm"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "material": "Aluminium, iron coated",
+   "text": "Light aluminium pistons with an iron coat. They differ between the banks because the pin sits off centre.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "83.98 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "75 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "15.0 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "bowl towards the spark plug"
+    },
+    {
+     "k": "Coat",
+     "v": "iron"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Chrome-coated rings, needed with the silicon bores.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "One overhead camshaft per bank",
+   "text": "One per bank on seven bearings. Left and right camshafts differ in length.",
+   "shows": "cams"
+  },
+  {
+   "id": "followers",
+   "name": "Rockers",
+   "text": "Finger rockers with hydraulic lifters.",
+   "shows": "cams"
+  },
+  {
+   "id": "valves",
+   "name": "Valves",
+   "text": "The intake head is much larger than the exhaust. Exhaust valves are sodium filled from 4/90.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Intake",
+     "v": "42 mm"
+    },
+    {
+     "k": "Exhaust",
+     "v": "36 mm (35 mm before 4/90)"
+    },
+    {
+     "k": "Stem",
+     "v": "7 mm"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing chain",
+   "text": "One single row chain runs from the crankshaft round the one cam in each head. Plastic guide tubes and tensioning rails hold it, and a hydraulic tensioner keeps it tight.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row, one for both banks"
+    },
+    {
+     "k": "Cams",
+     "v": "one in each head"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the air conditioning and water pump, the second the alternator and steering pump. A roller on an arm presses on each belt; a spring with an oil damper pushes the arm.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "throttles",
+   "name": "Throttles",
+   "text": "Two electrically driven throttles kept in step by the throttle control unit.",
+   "shows": "valves"
+  },
+  {
+   "id": "injectors",
+   "name": "Fuel injection",
+   "text": "Group injection in the intake ports, with fuel pumps and pressure control doubled.",
+   "shows": "ignition"
+  },
+  {
+   "id": "ignition",
+   "name": "Ignition",
+   "text": "A distributor for each bank, driven off a camshaft end.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Plug",
+     "v": "Bosch F8 LCR"
+    },
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection, two Bosch Motronic units, electronic throttle"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust pipes",
+   "text": "Two separate systems, each with its own catalyst and oxygen sensor. Four pipes lead down from the manifolds, two on each bank, held by ball joints with springs.",
+   "shows": "exhaust",
+   "material": "Stainless steel",
+   "facts": [
+    {
+     "k": "Downpipes",
+     "v": "4, 63 mm"
+    },
+    {
+     "k": "Catalysts",
+     "v": "2"
+    }
+   ]
+  },
+  {
+   "id": "oilpump",
+   "name": "Oil pump",
+   "text": "Pressure-regulated pump.",
+   "shows": "oil",
+   "facts": [
+    {
+     "k": "Regulated pressure",
+     "v": "4.3 bar"
+    }
+   ]
+  },
+  {
+   "id": "thermostat",
+   "name": "Thermostat",
+   "text": "Wax thermostat.",
+   "shows": "water",
+   "facts": [
+    {
+     "k": "Opens at",
+     "v": "85 C"
+    }
+   ]
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computers",
+   "text": "Two Bosch Motronic units (1.2, later 1.7), one per bank, watched by a throttle control unit. One bank can limp on without the other."
+  }
+ ],
+ "versions": [
+  {
+   "code": "M70B50",
+   "kw": 220,
+   "nm": 450,
+   "compression": "8.8 to 1",
+   "redline": 6000,
+   "cars": "750i and 750iL E32; 850i and 850Ci E31",
+   "years": "1987 to 1994",
+   "differs": "Only version"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "7.5 litres at an oil change with filter"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "13.0 litres in the 850i E31",
+   "note": "750i E32: 15.0 litres until September 1990, 13.0 after. Thermostat starts to open at 85 degrees C. Cap opens at 2 bar."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "91 RON unleaded"
+  }
+ ],
+ "service": [
+  {
+   "what": "Valve clearance",
+   "every": "never",
+   "note": "Hydraulic lifters"
+  },
+  {
+   "what": "Distributor caps and rotors",
+   "every": "check at about 130,000 km"
+  }
+ ],
+ "torques": [
+  {
+   "what": "Cylinder head bolts (new)",
+   "nm": "30 Nm, then 60 degrees, then 60 degrees"
+  },
+  {
+   "what": "Connecting rod bolts",
+   "nm": "5 Nm, then 20 Nm, then 70 degrees"
+  },
+  {
+   "what": "Vibration damper hub to crankshaft (new bolt)",
+   "nm": "100 Nm, then 60 and 60 degrees"
+  },
+  {
+   "what": "Flywheel to crankshaft (new bolts)",
+   "nm": "120 Nm"
+  },
+  {
+   "what": "Main bearing side screws (new)",
+   "nm": "20 Nm, then 45 degrees"
+  },
+  {
+   "what": "Oil drain plug",
+   "nm": "M12: 25 Nm, M18: 35 Nm, M22: 60 Nm"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Distributor caps and rotor arms wear",
+   "sign": "Down on power, high fuel use",
+   "fix": "Replace; check at about 130,000 km"
+  },
+  {
+   "what": "Intake rubber couplers perish",
+   "sign": "Air leak, rough running",
+   "fix": "Replace the couplers between manifolds and heads"
+  },
+  {
+   "what": "Throttle control (EML) faults",
+   "sign": "EML warning",
+   "fix": "Clean or replace the throttle motors"
+  },
+  {
+   "what": "Loose oil spray bar bolts",
+   "sign": "Top end oiling problems",
+   "fix": "Refit and secure the banjo bolts"
+  },
+  {
+   "what": "Upper timing cover oil leak",
+   "sign": "Oil leak at the front",
+   "fix": "Reseal"
+  }
+ ]
+}

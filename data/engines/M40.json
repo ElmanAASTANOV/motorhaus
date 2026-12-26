@@ -1,0 +1,463 @@
+{
+ "key": "M40",
+ "code": "M40",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1987 to 1994",
+ "year": 1987,
+ "size": "1.6 to 1.8 L",
+ "story": "The simple two-valve four that took over from the M10. It has an iron block, a belt-driven single camshaft and fuel injection. It served the E30, E36 and E34 base models.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, one belt-driven camshaft, 2 valves per cylinder, hydraulic lash adjusters"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection, Bosch Motronic 1.3 or 1.7"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "1.6: 9.0 to 1; 1.8: 8.8 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "6,200 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "About 132 to 134 kg"
+  }
+ ],
+ "known_for": [
+  "The camshaft can wear because the rocker arms slide on it",
+  "Timing belt instead of the M10 chain"
+ ],
+ "before": "M10",
+ "after": "M43",
+ "doubts": [
+  "The rod length of 140 mm comes from one parts seller.",
+  "Firing order not listed for this engine by name in the sources read.",
+  "M40B16: 84 x 72, compression 9.0.",
+  "1.8 size: German 1,795 cc, English 1,796 cc.",
+  "Coolant change interval: no BMW figure found.",
+  "Water pump drive, tensioner and crown worked out.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The kind of honeycomb and the place of the probe are drawn the usual way.",
+  "Exhaust: Drawn as a cast part.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M40",
+  "https://de.wikipedia.org/wiki/BMW_M40",
+  "https://fcp-engineering.com/en/132-bmw",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e36/316i_m40_sal/3_technical_data/17__cooling_system_(m40)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e36_m40_m43/",
+  "https://workshop-manuals.com/bmw/5_series_e34/518i_m40_sal/3_technical_data/17__cooling_system_(m40)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e34_m40/",
+  "https://workshop-manuals.com/bmw/3_series_e30/316i_m40_sal/3_technical_data/11__engine_(m40)/53__thermostat_and_connections/1_td__thermostat_and_connections_m40_b_18/",
+  "https://workshop-manuals.com/bmw/3_series_e36/316i_m40_sal/3_technical_data/17__cooling_system_(m40)/0__coolant_checking_cooling_system/4_td__radiator_and_mounting_parts_e36_m40_m43/",
+  "https://workshop-manuals.com/bmw/3_series_e30/316i_m40_sal/3_technical_data/11__engine_(m40)/40__oil_supply/1_td__oil_supply_m40_b_18/",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments",
+  "https://www.e30zone.net/e30wiki/index.php?title=Exhaust"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 81.0,
+   "rod": 140,
+   "bore_spacing": 91,
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "timing_drive": "toothed belt",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "belt",
+    "path": "both",
+    "links": "tooth",
+    "tensioner": "roller"
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 2,
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "cast",
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "before",
+    "probe_at": "cat",
+    "axis": [
+     0.25,
+     -0.96,
+     0.1
+    ],
+    "start": [
+     -2.3,
+     -71.4,
+     43.5
+    ]
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "water",
+        0,
+        140,
+        56
+       ],
+       [
+        "alt",
+        176,
+        92,
+        36
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "steer",
+        168,
+        -62,
+        52
+       ]
+      ]
+     }
+    ],
+    "damp": false
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 6200,
+  "red_line": 6200,
+  "built": "Built from the measures of the M40B18: bore 84 mm, stroke 81 mm, rod 140 mm. Not known, so worked out: valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing belt"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "449 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, one belt-driven camshaft, 2 valves per cylinder, hydraulic lash adjusters",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "8, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "8.8 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "81 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,200 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "140 mm"
+    },
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 17 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "81 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "16.7 m/s"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One overhead camshaft",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing belt",
+   "text": "A toothed belt runs from the crankshaft to the one camshaft and turns the water pump. A sprung roller sets the tension.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "What wears",
+     "v": "The belt must be changed on time; if it breaks, valves hit pistons."
+    },
+    {
+     "k": "Drive",
+     "v": "toothed belt"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one"
+    },
+    {
+     "k": "Also drives",
+     "v": "water pump"
+    },
+    {
+     "k": "Tensioner",
+     "v": "sprung roller"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two V-belts run round the crank pulley. The first turns the water pump and alternator, the second the steering pump. The alternator sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft and turns with it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection, Bosch Motronic 1.3 or 1.7"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifold",
+   "text": "Four short branches join into one outlet.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "4 into 1"
+    }
+   ],
+   "shows": "exhaust"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M40B16",
+   "cc": 1596,
+   "bore": 84.0,
+   "stroke": 72.0,
+   "kw": 73,
+   "rpm": 5500,
+   "nm": 141,
+   "cars": "316i E30",
+   "years": "1988 to 1991"
+  },
+  {
+   "code": "M40B16",
+   "cc": 1596,
+   "bore": 84.0,
+   "stroke": 72.0,
+   "kw": 75,
+   "rpm": 5500,
+   "nm": 143,
+   "cars": "316i E36",
+   "years": "1990 to 1994"
+  },
+  {
+   "code": "M40B18",
+   "cc": 1796,
+   "bore": 84.0,
+   "stroke": 81.0,
+   "kw": 83,
+   "rpm": 5500,
+   "nm": 162,
+   "cars": "318i E30",
+   "years": "1987 to 1991"
+  },
+  {
+   "code": "M40B18",
+   "cc": 1796,
+   "bore": 84.0,
+   "stroke": 81.0,
+   "kw": 85,
+   "rpm": 5500,
+   "nm": 165,
+   "cars": "318i E36, 518i E34",
+   "years": "1989 to 1994"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "4.0 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "6.1 to 6.5 litres",
+   "note": "E36: 6.1 litres, 6.3 with air conditioning. E34 518i: 6.1, or 6.5 with air conditioning. Thermostat starts to open at 92 degrees C. Cap opens at 2 bar."
+  }
+ ]
+}

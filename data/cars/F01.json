@@ -1,0 +1,460 @@
+{
+ "slug": "F01",
+ "position": 20,
+ "name": "7 Series",
+ "codes": [
+  "F01",
+  "F02",
+  "F04"
+ ],
+ "series": "7 Series",
+ "from": 2008,
+ "to": 2015,
+ "bodies": [
+  "Sedan",
+  "Long saloon"
+ ],
+ "story": "The fifth 7 Series, calmer in style than the one before it. It was BMW's first hybrid and first car with an eight-speed automatic.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/F01",
+  "caption": "BMW 740d (F01)",
+  "author": "M 93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_740d_(F01)_front_20100724.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Karim Habib (exterior)"
+  }
+ ],
+ "size": {
+  "length_mm": "5072",
+  "width_mm": "1902",
+  "height_mm": "1479",
+  "wheelbase_mm": "3070",
+  "weight_kg": "1765 to 2250",
+  "cd": "0.28 (long version)",
+  "boot_l": "500",
+  "tank_l": "82"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "code": "F01",
+   "from": 2008,
+   "to": 2015
+  },
+  {
+   "name": "Long sedan",
+   "code": "F02",
+   "from": 2008,
+   "to": 2015
+  },
+  {
+   "name": "ActiveHybrid 7",
+   "code": "F04",
+   "from": 2009,
+   "to": 2015
+  }
+ ],
+ "special": [
+  {
+   "name": "High Security 750Li and 760Li",
+   "what": "Armoured cars, rated VR7 under BRV 2009."
+  },
+  {
+   "name": "V-12 25th Anniversary Edition",
+   "what": "US-only run of 15 cars.",
+   "made": 15
+  },
+  {
+   "name": "Alpina B7",
+   "what": "Faster Alpina version of the 750i."
+  }
+ ],
+ "models": [
+  {
+   "name": "730Li",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2009,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "730i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2009,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 7.4,
+   "vmax": 250
+  },
+  {
+   "name": "740Li",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 240,
+   "from": 2008,
+   "to": 2012,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "740Li",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 235,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "740i",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 240,
+   "from": 2008,
+   "to": 2012,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.9,
+   "vmax": 250
+  },
+  {
+   "name": "740i",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 235,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "750Li",
+   "engine": "N63B44",
+   "family": "N63",
+   "kw": 300,
+   "from": 2008,
+   "to": 2012,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "750Li",
+   "engine": "N63B44TÜ",
+   "family": "N63",
+   "kw": 330,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "750i",
+   "engine": "N63B44",
+   "family": "N63",
+   "kw": 300,
+   "from": 2008,
+   "to": 2012,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 5.1,
+   "vmax": 250
+  },
+  {
+   "name": "750i",
+   "engine": "N63B44TÜ",
+   "family": "N63",
+   "kw": 330,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "760Li",
+   "engine": "N74B60",
+   "family": "N74",
+   "kw": 400,
+   "from": 2009,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 4.6,
+   "vmax": 250
+  },
+  {
+   "name": "760i",
+   "engine": "N74B60",
+   "family": "N74",
+   "kw": 400,
+   "from": 2009,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 4.6,
+   "vmax": 250
+  },
+  {
+   "name": "730Ld",
+   "engine": "N57D30OL",
+   "family": "N57",
+   "kw": 180,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Diesel",
+   "nm": 540,
+   "t100": 7.3,
+   "vmax": 245
+  },
+  {
+   "name": "730Ld",
+   "engine": "N57D30OL",
+   "family": "N57",
+   "kw": 190,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "730d",
+   "engine": "N57D30OL",
+   "family": "N57",
+   "kw": 180,
+   "from": 2008,
+   "to": 2012,
+   "fuel": "Diesel",
+   "nm": 540,
+   "t100": 7.2,
+   "vmax": 245
+  },
+  {
+   "name": "730d",
+   "engine": "N57D30OL",
+   "family": "N57",
+   "kw": 190,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "730d xDrive",
+   "engine": "N57D30OL",
+   "family": "N57",
+   "kw": 190,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "740d",
+   "engine": "N57D30TOP",
+   "family": "N57",
+   "kw": 225,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Diesel",
+   "nm": 600,
+   "t100": 6,
+   "vmax": 250
+  },
+  {
+   "name": "740d",
+   "engine": "N57D30TOP",
+   "family": "N57",
+   "kw": 230,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "740d xDrive",
+   "engine": "N57D30TOP",
+   "family": "N57",
+   "kw": 225,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Diesel",
+   "nm": 600,
+   "t100": 6,
+   "vmax": 250
+  },
+  {
+   "name": "740d xDrive",
+   "engine": "N57D30TOP",
+   "family": "N57",
+   "kw": 230,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "750d xDrive",
+   "engine": "N57D30S1",
+   "family": "N57",
+   "kw": 280,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "ActiveHybrid 7",
+   "engine": "N63B44",
+   "family": "N63",
+   "kw": 342,
+   "from": 2010,
+   "to": 2012,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "ActiveHybrid 7",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 260,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Hybrid"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed automatic (ZF 6HP)",
+   "gears": 6,
+   "models": "Most models before the facelift",
+   "years": "2008 to 2012"
+  },
+  {
+   "name": "8-speed automatic (ZF 8HP)",
+   "gears": 8,
+   "models": "760i and hybrid first; all models after the facelift",
+   "years": "2009 to 2015",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link; air springs that level the car (standard from 2012)"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion; rear-wheel steering optional"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "245/55 R17"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2009,
+   "model": "ActiveHybrid 7",
+   "what": "First BMW with a hybrid drivetrain."
+  },
+  {
+   "year": 2009,
+   "model": "all",
+   "what": "First BMW with an eight-speed automatic."
+  },
+  {
+   "year": 2009,
+   "model": "760i",
+   "what": "First BMW with a turbocharged V12."
+  },
+  {
+   "year": 2009,
+   "model": "750i xDrive",
+   "what": "First 7 Series with all-wheel drive."
+  },
+  {
+   "year": 2012,
+   "model": "750d xDrive",
+   "what": "BMW diesel with three turbochargers, new with the facelift."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2008-07",
+   "what": "Shown to the press in Munich."
+  },
+  {
+   "when": "2008-10",
+   "what": "Public debut in Paris."
+  },
+  {
+   "when": "2008-11",
+   "what": "Sales start."
+  },
+  {
+   "when": "2009-09",
+   "what": "ActiveHybrid 7 shown in Frankfurt."
+  },
+  {
+   "when": "2012-07",
+   "what": "Facelift goes on sale."
+  },
+  {
+   "when": "2015",
+   "what": "Replaced by the G11."
+  }
+ ],
+ "facelift": {
+  "when": "2012-07",
+  "changes": [
+   "Full LED headlights",
+   "Revised grille and front spoiler",
+   "Eight-speed automatic on all models",
+   "New 750d xDrive with three turbos",
+   "Fully digital needles on the instrument display"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/F01-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a BMW 740i (F01)",
+   "author": "TTTNIS",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_740i_interior.jpg"
+  },
+  {
+   "image": "photo/F01-rear",
+   "kind": "rear",
+   "caption": "BMW 740d (F01), rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_740d_%28F01%29_rear_20100724.jpg"
+  }
+ ],
+ "doubts": [
+  "760i gearbox: auto-data lists 8 gears from launch.",
+  "Length and wheelbase are the short sedan (5072 / 3070 mm); auto-data long version is 5219 / 3210 mm.",
+  "Height 1479 mm is the commonly listed short sedan figure.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_F01",
+  "https://en.wikipedia.org/wiki/BMW_7_Series_(F01)",
+  "https://www.auto-data.net/en/bmw-7-series-long-f02-lci-facelift-2012-730li-258hp-steptronic-17759",
+  "https://www.auto-data.net/en/bmw-7-series-f01-lci-facelift-2012-730i-258hp-steptronic-17758",
+  "https://www.auto-data.net/en/bmw-7-series-long-f02-740li-326hp-steptronic-9704",
+  "https://www.auto-data.net/en/bmw-7-series-long-f02-lci-facelift-2012-740li-320hp-xdrive-steptronic-17762"
+ ]
+}

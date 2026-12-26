@@ -1,0 +1,481 @@
+{
+ "key": "M21",
+ "code": "M21",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Diesel",
+ "years": "1983 to 1992",
+ "year": 1983,
+ "size": "2.4 L",
+ "story": "BMW's first diesel engine, developed from the M20 petrol six and built at Steyr. In 1983 it made the 524td the fastest series diesel saloon of its day.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron, seven-bearing crankshaft"
+  },
+  {
+   "k": "Head and valves",
+   "v": "One overhead camshaft driven by a belt, two valves per cylinder"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Swirl chamber injection with a distributor pump; electronic control from 1987"
+  },
+  {
+   "k": "Turbo",
+   "v": "Garrett T03 on td versions, no intercooler; none on d versions"
+  },
+  {
+   "k": "Compression",
+   "v": "22:1"
+  },
+  {
+   "k": "Red line",
+   "v": "5350 rpm turbo, 5150 rpm without turbo"
+  },
+  {
+   "k": "Built at",
+   "v": "Steyr, Austria"
+  }
+ ],
+ "known_for": [
+  "Sold to Lincoln for the Continental and Mark VII"
+ ],
+ "firsts": [
+  {
+   "year": 1983,
+   "what": "524td E28 shown as the fastest series production diesel saloon in the world, 180 km/h"
+  },
+  {
+   "year": 1986,
+   "what": "In the 324td, the first diesel with Bosch electronic diesel control"
+  }
+ ],
+ "after": "M51",
+ "doubts": [
+  "Rod length and firing order not found.",
+  "Turbo and non-turbo versions exist.",
+  "End of production: German page gives 17 December 1992, English page 1991",
+  "Coolant change interval: no BMW figure found.",
+  "Tensioner and piston worked out.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M21",
+  "https://de.wikipedia.org/wiki/BMW_M21",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/5_series_e34/524td_m21_sal/3_technical_data/17__cooling_system_(m21)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e34_m21/",
+  "https://cararac.com/coolant/bmw/3-series.html",
+  "https://workshop-manuals.com/bmw/3_series_e30/324d_m21_sal/3_technical_data/11__engine_(m21)/53__thermostat_and_connections/1_td__thermostat_and_connections_m21_d24/",
+  "https://workshop-manuals.com/bmw/5_series_e34/524td_m21_sal/3_technical_data/17__cooling_system_(m21)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e34_m21/",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 80.0,
+   "stroke": 81.0,
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "timing_drive": "toothed belt",
+   "timing_side": "front",
+   "injection": "indirect (swirl chamber)",
+   "fuel": "Diesel",
+   "turbo": {
+    "after": "none",
+    "count": 1,
+    "scrolls": 1,
+    "cooler": "none",
+    "drive": "pressure",
+    "lag": 1.4,
+    "size": 0.86,
+    "top": 5400,
+    "about": {
+     "lead": "The first BMW diesel for cars had a turbo from the start (524td). The warm air goes straight to the cylinders: there is no cooler. The plain 324d has no turbo at all.",
+     "answer": "A small turbo. A diesel has no flap in its air pipe, so the wheels keep turning when you lift the pedal.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with one inlet; none on the d versions"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "None"
+      },
+      {
+       "k": "Held back by",
+       "v": "A flap beside the turbine"
+      },
+      {
+       "k": "Maker",
+       "v": "Garrett, type T03"
+      }
+     ],
+     "built": "We found no drawing of the turbo of this engine. The number is right; its place, size and pipes follow other BMW engines of the same kind.",
+     "doubts": [
+      "No figure for the boost pressure found.",
+      "We found no source on what opens the flap; we draw a pressure box, usual at the time."
+     ],
+     "sources": [
+      "https://de.wikipedia.org/wiki/BMW_M21",
+      "https://en.wikipedia.org/wiki/BMW_M21"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "belt",
+    "path": "both",
+    "links": "tooth",
+    "tensioner": "roller"
+   },
+   "piston": {
+    "crown": "swirl",
+    "pockets": 0,
+    "made": "cast"
+   },
+   "block": "iron",
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "water",
+        0,
+        146,
+        58
+       ],
+       [
+        "alt",
+        184,
+        96,
+        36
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "steer",
+        176,
+        -66,
+        54
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "ac",
+        -198,
+        -22,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 5400,
+  "red_line": 5350,
+  "built": "Built from the measures of the M21D24: bore 80 mm, stroke 81 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing belt"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "ignition",
+    "name": "Injectors"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron, seven-bearing crankshaft",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "80 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "407 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "One overhead camshaft driven by a belt, two valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "12, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "22 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "81 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "5,350 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 14 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "80 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "81 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "14.4 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "swirl chamber recess"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One overhead camshaft",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing belt",
+   "text": "A toothed belt runs from the crankshaft to the camshaft and drives the injection pump. A sprung roller keeps it tight.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "What wears",
+     "v": "The belt must be changed on time; if it breaks, valves hit pistons."
+    },
+    {
+     "k": "Drive",
+     "v": "toothed belt"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one"
+    },
+    {
+     "k": "Also drives",
+     "v": "injection pump"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Three V-belts run round the crank pulley. The first turns the water pump and alternator, the second the steering pump, the third the air conditioning. The alternator sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft, together with the vibration damper: a heavy ring on a layer of rubber that calms the twisting of the crankshaft.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel injection",
+   "text": "Fuel goes into hot, tightly pressed air and lights by itself.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Swirl chamber injection with a distributor pump; electronic control from 1987"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Garrett T03 on td versions, no intercooler; none on d versions"
+    }
+   ],
+   "shows": "turbo"
+  }
+ ],
+ "versions": [
+  {
+   "code": "M21D24",
+   "cc": 2443,
+   "bore": 80.0,
+   "stroke": 81.0,
+   "kw": 63,
+   "rpm": 4600,
+   "nm": 152,
+   "cars": "324d E30, 524d E28",
+   "years": "1985 to 1992"
+  },
+  {
+   "code": "M21D24",
+   "cc": 2443,
+   "bore": 80.0,
+   "stroke": 81.0,
+   "kw": 85,
+   "rpm": 4800,
+   "nm": 210,
+   "cars": "524td E28",
+   "years": "1983 to 1987"
+  },
+  {
+   "code": "M21D24",
+   "cc": 2443,
+   "bore": 80.0,
+   "stroke": 81.0,
+   "kw": 85,
+   "rpm": 4800,
+   "nm": 220,
+   "cars": "324td E30, 524td E34",
+   "years": "1987 to 1992"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "12.0 litres in the 524td E34",
+   "note": "Also 12 litres in the 324d and 324td E30 (CarAraC, a third-party list). Thermostat starts to open at 80 degrees C. Cap opens at 1.4 bar."
+  }
+ ]
+}

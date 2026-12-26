@@ -1,0 +1,364 @@
+{
+ "slug": "G22",
+ "position": 35,
+ "name": "4 Series",
+ "codes": [
+  "G22",
+  "G23",
+  "G82",
+  "G83"
+ ],
+ "series": "4 Series",
+ "from": 2020,
+ "bodies": [
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "The second 4 Series: coupe and convertible with a tall upright kidney grille. It shares its base with the G20 3 Series but sits lower.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/G22",
+  "caption": "2020 BMW 420i Sport (G22)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2020_BMW_420i_Sport_Automatic_2.0.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Seungmo Lim"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Previewed by",
+   "v": "Concept 4, Frankfurt 2019"
+  },
+  {
+   "k": "Centre of gravity",
+   "v": "About 2 cm lower than the 3 Series sedan"
+  },
+  {
+   "k": "Roof",
+   "v": "Convertible has a cloth roof"
+  }
+ ],
+ "size": {
+  "length_mm": "4768",
+  "width_mm": "1852",
+  "height_mm": "1384",
+  "wheelbase_mm": "2851",
+  "cd": "from 0.22",
+  "boot_l": "440",
+  "tank_l": "59"
+ },
+ "body_list": [
+  {
+   "name": "Coupe",
+   "code": "G22",
+   "from": 2020
+  },
+  {
+   "name": "Convertible",
+   "code": "G23",
+   "from": 2021
+  }
+ ],
+ "special": [
+  {
+   "name": "M4",
+   "years": "2021 on",
+   "what": "S58 straight-six; shares only doors and boot lid with the G22."
+  },
+  {
+   "name": "M4 CSL",
+   "years": "2022",
+   "what": "405 kW, lighter and limited.",
+   "made": 1000
+  },
+  {
+   "name": "3.0 CSL",
+   "years": "2022",
+   "what": "Homage model using M4 CSL technology.",
+   "made": 50
+  },
+  {
+   "name": "M4 Competition x KITH",
+   "years": "2020",
+   "what": "Limited edition with the KITH label.",
+   "made": 150
+  }
+ ],
+ "models": [
+  {
+   "name": "420i",
+   "engine": "B48B20M0",
+   "family": "B48",
+   "kw": 135,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 7.5,
+   "vmax": 240
+  },
+  {
+   "name": "420i xDrive",
+   "engine": "B48B20M0",
+   "family": "B48",
+   "kw": 135,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 7.5,
+   "vmax": 240
+  },
+  {
+   "name": "430i",
+   "engine": "B48B20O1",
+   "family": "B48",
+   "kw": 190,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.8,
+   "vmax": 250
+  },
+  {
+   "name": "430i xDrive",
+   "engine": "B48B20O1",
+   "family": "B48",
+   "kw": 190,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.8,
+   "vmax": 250
+  },
+  {
+   "name": "M440i",
+   "engine": "B58B30",
+   "family": "B58",
+   "kw": 275,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 4.5,
+   "vmax": 250
+  },
+  {
+   "name": "M440i xDrive",
+   "engine": "B58B30",
+   "family": "B58",
+   "kw": 275,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 4.5,
+   "vmax": 250
+  },
+  {
+   "name": "M4",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 353,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 550,
+   "t100": 4.2,
+   "vmax": 250
+  },
+  {
+   "name": "M4 Competition",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 375,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.9,
+   "vmax": 250
+  },
+  {
+   "name": "M4 Competition xDrive",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 375,
+   "from": 2021,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.5,
+   "vmax": 250
+  },
+  {
+   "name": "M4 CS",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 405,
+   "from": 2025,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.4,
+   "vmax": 302
+  },
+  {
+   "name": "M4 CSL",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 405,
+   "from": 2022,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.7,
+   "vmax": 307
+  },
+  {
+   "name": "3.0 CSL",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 412,
+   "from": 2022,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "420d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2021,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.1,
+   "vmax": 240
+  },
+  {
+   "name": "420d xDrive",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2021,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.1,
+   "vmax": 240
+  },
+  {
+   "name": "430d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 210,
+   "from": 2021,
+   "fuel": "Diesel",
+   "nm": 650
+  },
+  {
+   "name": "M440d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 250,
+   "from": 2021,
+   "fuel": "Diesel",
+   "nm": 700,
+   "t100": 4.6,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "M4",
+   "years": "2021 on"
+  },
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All other models",
+   "years": "2020 on",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with separate lower links"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Stiffening",
+   "v": "Extra braces compared with the 3 Series sedan"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2019-09",
+   "what": "Concept 4 shown in Frankfurt."
+  },
+  {
+   "when": "2020-06",
+   "what": "Coupe (G22) shown."
+  },
+  {
+   "when": "2020-09",
+   "what": "Convertible (G23) and M4 coupe shown."
+  },
+  {
+   "when": "2020-10",
+   "what": "First coupes delivered."
+  },
+  {
+   "when": "2021-05",
+   "what": "M4 Convertible shown."
+  },
+  {
+   "when": "2022-05",
+   "what": "M4 CSL shown."
+  },
+  {
+   "when": "2024-01",
+   "what": "Facelift shown; on sale in March."
+  }
+ ],
+ "facelift": {
+  "when": "2024-01",
+  "changes": [
+   "Daytime running lights with upright elements",
+   "Optional laser tail lights from the M4 CSL",
+   "Larger 10 cm tailpipes with the M Sport package",
+   "New air vents and interior materials"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G22-rear",
+   "kind": "rear",
+   "caption": "BMW 4 Series Coupe (G22), rear",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G22_1X7A5812.jpg"
+  },
+  {
+   "image": "photo/G22-body",
+   "kind": "body",
+   "caption": "BMW 430i Convertible (G23), rear",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G23_IMG_4429.jpg"
+  }
+ ],
+ "doubts": [
+  "M4 CSL weight and drag figures not checked.",
+  "The 0.22 drag figure is the German page's best value."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G22",
+  "https://en.wikipedia.org/wiki/BMW_4_Series_(G22)"
+ ]
+}

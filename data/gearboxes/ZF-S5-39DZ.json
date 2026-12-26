@@ -1,0 +1,90 @@
+{
+ "key": "ZF-S5-39DZ",
+ "code": "ZF S5-39DZ",
+ "aka": [
+  "GS5-39DZ"
+ ],
+ "match": [
+  "S5-39"
+ ],
+ "maker": "ZF",
+ "kind": "Manual",
+ "gears": 5,
+ "story": "A ZF five-speed for diesel cars. It served the M57 cars and the E46 320d.",
+ "cars": [
+  {
+   "car": "E39",
+   "models": "diesels with the M57"
+  },
+  {
+   "car": "E46",
+   "models": "320d"
+  }
+ ],
+ "doubts": [
+  "No clean photo found.",
+  "One source, and it does not name the gearbox.",
+  "Torque limit, weight, oil, synchronisers and case not found."
+ ],
+ "sources": [
+  "https://globalparts.co.uk/manual-transmission/7510061/bmw-3-series-e46-320d-diesel-m47n-manual-gearbox-5-speed-gs5-39dz-warranty",
+  "https://www.bmwman.ru/en/3er/E46/transmission/gearbox/specifikacii-mehanicheskoy-korobki-i-transmissionnoy-linii"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 5.09
+  },
+  {
+   "gear": "2",
+   "ratio": 2.8
+  },
+  {
+   "gear": "3",
+   "ratio": 1.76
+  },
+  {
+   "gear": "4",
+   "ratio": 1.25
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "R",
+   "ratio": 4.71
+  }
+ ],
+ "ratios_for": "E46 320d",
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 5.09,
+   "2": 2.8,
+   "3": 1.76,
+   "4": 1.25,
+   "5": 1.0,
+   "R": 4.71
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    ""
+   ]
+  ]
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

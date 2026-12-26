@@ -1,0 +1,208 @@
+{
+ "key": "ZF-3HP22",
+ "code": "ZF 3HP22",
+ "match": [
+  "3HP22",
+  "3HP 22"
+ ],
+ "maker": "ZF",
+ "kind": "Automatic",
+ "gears": 3,
+ "years": "1973 to 1990",
+ "story": "A three-speed automatic built from 1973 to 1990. It served most BMW lines of its time.",
+ "max_nm": 320,
+ "weight_kg": 45,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 2.479
+  },
+  {
+   "gear": "2",
+   "ratio": 1.479
+  },
+  {
+   "gear": "3",
+   "ratio": 1.0
+  },
+  {
+   "gear": "R",
+   "ratio": 2.086
+  }
+ ],
+ "cars": [
+  {
+   "car": "E21",
+   "models": "318 and 320"
+  },
+  {
+   "car": "E23",
+   "models": "745i with M102"
+  },
+  {
+   "car": "E24",
+   "years": "1976 to 1983"
+  },
+  {
+   "car": "E28",
+   "models": "US market"
+  },
+  {
+   "car": "E30",
+   "years": "to 1985"
+  }
+ ],
+ "doubts": [
+  "ZF made several ratio sets; this is one of them.",
+  "Weight includes the converter.",
+  "The letters D and E are swapped against Wikipedia's notes so that the published ratios come out.",
+  "Which gears the one-way clutch carries in is read from the shift table.",
+  "Oil amount not found.",
+  "Tooth counts are for the large-engine version."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_3HP_transmission",
+  "https://vs-protech-portal.mmm.azure.zf.com/lubricants/de/te-ml_11-de.pdf"
+ ],
+ "how": [
+  "Two simple gear sets share one long sun gear (Simpson set).",
+  "The ring of set 1 and the carrier of set 2 turn together and drive the output.",
+  "Three gears and reverse."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "None"
+  }
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "spec": "Automatic transmission fluid of ZF class 11A or 11B, the Dexron II or III type"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Brake A",
+   "v": "Holds the shared sun"
+  },
+  {
+   "k": "One-way clutch B",
+   "v": "Stops the shared sun turning backwards"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the carrier of set 1"
+  },
+  {
+   "k": "Clutch D",
+   "v": "Joins the input shaft to the ring of set 2"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the input shaft to the shared sun"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "3hp22",
+  "ratios": {
+   "1": 2.479,
+   "2": 1.479,
+   "3": 1.0,
+   "R": 2.086
+  },
+  "max_nm": 320,
+  "lockup": "none",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 35,
+     "ring": 73
+    },
+    {
+     "id": "2",
+     "sun": 35,
+     "ring": 73
+    }
+   ],
+   "joins": [
+    [
+     "S1",
+     "S2"
+    ],
+    [
+     "C2",
+     "R1"
+    ],
+    [
+     "C2",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "brake",
+     "between": [
+      "S1",
+      "case"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "freewheel",
+     "between": [
+      "S1",
+      "case"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "C1",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "R2"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S1"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "C",
+     "D"
+    ],
+    "2": [
+     "A",
+     "B",
+     "D"
+    ],
+    "3": [
+     "D",
+     "E"
+    ],
+    "R": [
+     "C",
+     "E"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out."
+}

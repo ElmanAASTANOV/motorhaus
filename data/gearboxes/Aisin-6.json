@@ -1,0 +1,227 @@
+{
+ "key": "Aisin-6",
+ "code": "6-speed front-drive automatic",
+ "aka": [
+  "GA6F21WA"
+ ],
+ "match": [
+  "GA6F21"
+ ],
+ "maker": "Aisin",
+ "kind": "Automatic",
+ "gears": 6,
+ "story": "The six-speed automatic of early front-drive BMW models and Minis.",
+ "cars": [
+  {
+   "car": "F45",
+   "models": "225xe and before 2018"
+  },
+  {
+   "car": "F52"
+  }
+ ],
+ "doubts": [
+  "Aisin as maker is not confirmed by a source I read.",
+  "Ratios are those listed for the Aisin TF-72SC (BMW code GA6F21AW); the project names GA6F21WA, which may have 4.044, 2.371, 1.556, 1.159, 0.852, 0.672.",
+  "The ratios come from one site, read through a search summary.",
+  "Tooth counts were worked out from the ratios.",
+  "Torque limit, weight and oil not found."
+ ],
+ "sources": [
+  "https://globalparts.co.uk/automatic-transmission/",
+  "https://gearboxlist.com/aisin/tf-72sc/",
+  "https://en.avtotachki.com/avtomaticheskaya-korobka-aisin-tf-72sc/"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.459
+  },
+  {
+   "gear": "2",
+   "ratio": 2.508
+  },
+  {
+   "gear": "3",
+   "ratio": 1.556
+  },
+  {
+   "gear": "4",
+   "ratio": 1.142
+  },
+  {
+   "gear": "5",
+   "ratio": 0.851
+  },
+  {
+   "gear": "6",
+   "ratio": 0.672
+  },
+  {
+   "gear": "R",
+   "ratio": 3.185
+  }
+ ],
+ "how": [
+  "A front gear set with its sun held turns one shaft slower than the engine side.",
+  "A rear pair of sets with a shared carrier and ring mixes that slow speed with input speed to give six gears and reverse.",
+  "The ring of the rear pair drives the output."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In most gears"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Clutch A",
+   "v": "Joins the front carrier to the small rear sun"
+  },
+  {
+   "k": "Clutch B",
+   "v": "Joins the front carrier to the large rear sun"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the large rear sun"
+  },
+  {
+   "k": "Brake D",
+   "v": "Holds the rear carrier"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the input shaft to the rear carrier"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "lepelletier",
+  "ratios": {
+   "1": 4.459,
+   "2": 2.508,
+   "3": 1.556,
+   "4": 1.142,
+   "5": 0.851,
+   "6": 0.672,
+   "R": 3.185
+  },
+  "lockup": "most",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 40,
+     "ring": 72
+    },
+    {
+     "id": "2",
+     "sun": 42,
+     "ring": 86
+    },
+    {
+     "id": "3",
+     "sun": 30,
+     "ring": 86,
+     "pinions": 2
+    }
+   ],
+   "joins": [
+    [
+     "in",
+     "R1"
+    ],
+    [
+     "S1",
+     "case"
+    ],
+    [
+     "C2",
+     "C3"
+    ],
+    [
+     "R2",
+     "R3"
+    ],
+    [
+     "R2",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "clutch",
+     "between": [
+      "C1",
+      "S3"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "clutch",
+     "between": [
+      "C1",
+      "S2"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "C2"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "S2",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "brake",
+     "between": [
+      "C2",
+      "case"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "A",
+     "D"
+    ],
+    "2": [
+     "A",
+     "C"
+    ],
+    "3": [
+     "A",
+     "B"
+    ],
+    "4": [
+     "A",
+     "E"
+    ],
+    "5": [
+     "B",
+     "E"
+    ],
+    "6": [
+     "C",
+     "E"
+    ],
+    "R": [
+     "B",
+     "D"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out. We worked out the tooth counts from the ratios."
+}

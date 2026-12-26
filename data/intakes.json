@@ -1,0 +1,4550 @@
+{
+ "kinds": [
+  {
+   "kind": "carb-1",
+   "name": "Carburettor",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "plenum",
+     "name": "The narrow throat",
+     "text": "The pipe narrows and the air must run faster there. Fast air has less pressure, so it sucks fuel out of a small pipe. This is how a carburettor mixes air and fuel, without any electrics."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "Below the throat sits the plate that the right foot turns. The wider it opens, the more air and fuel pass."
+    },
+    {
+     "focus": "runner",
+     "name": "Pipes to the cylinders",
+     "text": "The mixture runs through a short pipe to the cylinders that draw."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head, where a short bent port leads to the single intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valve",
+     "text": "The intake valve opens and the piston goes down. Air rushes past the edge of the valve into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "charged",
+   "name": "Short pipes, air under pressure",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The turbo has pressed the air together. That made it hot, so a cooler has taken the heat out again."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "A round plate turns in the pipe. The right foot decides how far it opens. Nearly shut, it holds the air back and the pressure behind it drops."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "A box spreads the air to the cylinders. The turbo must fill it before the engine pulls, so it is better not too big."
+    },
+    {
+     "focus": "runner",
+     "name": "Short pipes",
+     "text": "The turbo pushes the air in, so the engine needs no long pipes to help it. Short ones fill faster."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "charged-lift",
+   "name": "Short pipes, air under pressure",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The turbo has pressed the air together. That made it hot, so a cooler has taken the heat out again."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle stays open",
+     "text": "The plate is there, but at most speeds it stands open. The engine meters its air at the valves instead: Valvetronic opens them only as far as needed. So the engine does not have to suck against a shut plate."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "A box spreads the air to the cylinders. The turbo must fill it before the engine pulls, so it is better not too big."
+    },
+    {
+     "focus": "runner",
+     "name": "Short pipes",
+     "text": "The turbo pushes the air in, so the engine needs no long pipes to help it. Short ones fill faster."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "chargedcool-lift",
+   "name": "Short pipes, the cooler inside the box",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The turbo has pressed the air together. That made it hot."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle stays open",
+     "text": "The plate is there, but at most speeds it stands open. The engine meters its air at the valves instead: Valvetronic opens them only as far as needed. So the engine does not have to suck against a shut plate."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box holds the cooler",
+     "text": "The cooler sits inside the box, right before the short pipes. Water runs through it and carries the heat away. The way for the air is short, so the pressure builds up fast."
+    },
+    {
+     "focus": "runner",
+     "name": "Short pipes",
+     "text": "The turbo pushes the air in, so the engine needs no long pipes to help it. Short ones fill faster."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "chargedfar",
+   "name": "Short pipes, air under pressure",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "Two turbos have pressed the air together. The throttles sit right behind them, before the coolers on top of the engine."
+    },
+    {
+     "focus": "plenum",
+     "name": "Two boxes in the middle",
+     "text": "Each row of cylinders has its own box. Both lie in the middle of the V."
+    },
+    {
+     "focus": "runner",
+     "name": "Short pipes",
+     "text": "The turbo pushes the air in, so the engine needs no long pipes to help it. Short ones fill faster."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "chargedplain-1",
+   "name": "Air under pressure",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The turbo has pressed the air together."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "A round plate turns in the pipe. The right foot decides how far it opens. Nearly shut, it holds the air back and the pressure behind it drops."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "A box spreads the air to the cylinders. The turbo must fill it before the engine pulls, so it is better not too big."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "From the box a pipe of its own leads to every cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head, where a short bent port leads to the single intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valve",
+     "text": "The intake valve opens and the piston goes down. Air rushes past the edge of the valve into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "chargedtwo",
+   "name": "Short pipes, air under pressure",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "Two turbos sit between the rows of cylinders and press the air together. That made it hot, so coolers have taken the heat out again."
+    },
+    {
+     "focus": "throttle",
+     "name": "Two throttles",
+     "text": "Each row of cylinders has its own throttle. It is wide open at full power."
+    },
+    {
+     "focus": "plenum",
+     "name": "Two boxes on the outside",
+     "text": "The turbos fill the space in the middle of the V. So the two boxes sit on the outside of the engine, one along each row."
+    },
+    {
+     "focus": "runner",
+     "name": "Short pipes",
+     "text": "The turbo pushes the air in, so the engine needs no long pipes to help it. Short ones fill faster."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "diesel",
+   "name": "Diesel: the fuel sets the power",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The turbo has pressed the air together. That made it hot, so a cooler has taken the heat out again."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "A box spreads the air to the cylinders. A diesel takes in as much air as it can. The driver sets the power with the fuel."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "A short way leads from the box to each cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "dieselboth-1",
+   "name": "Diesel: the fuel sets the power",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The turbo has pressed the air together. That made it hot. The stronger versions send it through a cooler first, the weaker ones do without."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "A box spreads the air to the cylinders. A diesel takes in as much air as it can. The driver sets the power with the fuel."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "A short way leads from the box to each cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head, where a short bent port leads to the single intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valve",
+     "text": "The intake valve opens and the piston goes down. Air rushes past the edge of the valve into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "dieselwarm-1",
+   "name": "Diesel: the fuel sets the power",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The turbo has pressed the air together. This engine has no cooler for it, so the air arrives warm."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "A box spreads the air to the cylinders. A diesel takes in as much air as it can. The driver sets the power with the fuel."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "A short way leads from the box to each cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head, where a short bent port leads to the single intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valve",
+     "text": "The intake valve opens and the piston goes down. Air rushes past the edge of the valve into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "disa",
+   "name": "Two lengths, one flap (DISA)",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "A round plate turns in the pipe. The right foot decides how far it opens. Nearly shut, it holds the air back and the pressure behind it drops."
+    },
+    {
+     "focus": "plenum",
+     "name": "The air parts in two",
+     "text": "Behind the throttle the air reaches a small box. From there two large pipes lead up to the main pipe: one for cylinders 1 to 3, one for cylinders 4 to 6."
+    },
+    {
+     "focus": "flap",
+     "name": "The flap",
+     "text": "A flap sits in the middle of the main pipe. Shut, it keeps the two groups of three apart. Open, it joins them. BMW calls this DISA."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "From the box a pipe of its own leads to every cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "With the flap shut, the air that swings reaches from the valve all the way back to the small box: a long column, right for low revs. With the flap open, the wave turns round sooner: a short column, right for high revs."
+    }
+   ]
+  },
+  {
+   "kind": "disa3-lift",
+   "name": "Three stages, two flaps (DISA)",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle stays open",
+     "text": "The plate is there, but at most speeds it stands open. The engine meters its air at the valves instead: Valvetronic opens them only as far as needed. So the engine does not have to suck against a shut plate."
+    },
+    {
+     "focus": "plenum",
+     "name": "The air parts in two",
+     "text": "Behind the throttle the air reaches a small box. From there two large pipes lead to the main pipe: one for cylinders 1 to 3, one for cylinders 4 to 6."
+    },
+    {
+     "focus": "flap",
+     "name": "Two flaps",
+     "text": "One flap sits between the two halves of the main pipe, the other in a pipe that joins the two large pipes further out. Electric motors turn them. Both shut is stage one, one open is stage two, both open is stage three."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "From the box a pipe of its own leads to every cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Three lengths",
+     "text": "Each stage gives the wave a shorter way. So the pull has three humps, one after the other, in place of one."
+    }
+   ]
+  },
+  {
+   "kind": "disa4",
+   "name": "Two lengths, one flap (DISA)",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "A round plate turns in the pipe. The right foot decides how far it opens. Nearly shut, it holds the air back and the pressure behind it drops."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "Behind the throttle lies a box. Two long pipes leave it, one for each pair of cylinders."
+    },
+    {
+     "focus": "flap",
+     "name": "The flap",
+     "text": "The two pairs meet at a flap. Shut, it keeps them apart. Open, it joins them. BMW calls this DISA."
+    },
+    {
+     "focus": "runner",
+     "name": "Four short pipes",
+     "text": "Each long pipe parts again into one short pipe for each cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "With the flap shut, the air that swings reaches from the valve back to the box: a long column, right for low revs. With the flap open, the wave turns round at the flap: a short column, right for high revs."
+    }
+   ]
+  },
+  {
+   "kind": "disa4-1",
+   "name": "Two lengths, one flap (DISA)",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "A round plate turns in the pipe. The right foot decides how far it opens. Nearly shut, it holds the air back and the pressure behind it drops."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "Behind the throttle lies a box. Two long pipes leave it, one for each pair of cylinders."
+    },
+    {
+     "focus": "flap",
+     "name": "The flap",
+     "text": "The two pairs meet at a flap. Shut, it keeps them apart. Open, it joins them. BMW calls this DISA."
+    },
+    {
+     "focus": "runner",
+     "name": "Four short pipes",
+     "text": "Each long pipe parts again into one short pipe for each cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head, where a short bent port leads to the single intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valve",
+     "text": "The intake valve opens and the piston goes down. Air rushes past the edge of the valve into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "With the flap shut, the air that swings reaches from the valve back to the box: a long column, right for low revs. With the flap open, the wave turns round at the flap: a short column, right for high revs."
+    }
+   ]
+  },
+  {
+   "kind": "itb",
+   "name": "One throttle for each cylinder",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter and flows into one large box."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box and its funnels",
+     "text": "The box holds far more air than one cylinder takes. A funnel for each cylinder stands in it. Its wide, round mouth leads the air in smoothly."
+    },
+    {
+     "focus": "throttle",
+     "name": "A plate for each cylinder",
+     "text": "Right before the head each cylinder has a throttle plate of its own. All plates turn together. With one single throttle, the whole box behind it must fill before the engine answers. Here only a few centimetres of pipe must fill, so the engine answers at once."
+    },
+    {
+     "focus": "runner",
+     "name": "A short pipe",
+     "text": "The way from the funnel to the valve is short. That suits high revs."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  },
+  {
+   "kind": "itbflap",
+   "name": "One throttle for each cylinder, and a flap in the box",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter and flows into one long box."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box and its funnels",
+     "text": "The box feeds all six cylinders. A funnel for each cylinder stands in it."
+    },
+    {
+     "focus": "flap",
+     "name": "The flap in the box",
+     "text": "A flap can part the box in two halves. Shut or open, it changes how the air in the box swings. Vacuum from a small tank shuts it. It is open unless the engine runs at full throttle below 4,120 or above 6,720 rpm."
+    },
+    {
+     "focus": "throttle",
+     "name": "A plate for each cylinder",
+     "text": "Right before the head each cylinder has a throttle plate of its own. All plates turn together. With one single throttle, the whole box behind it must fill before the engine answers. Here only a few centimetres of pipe must fill, so the engine answers at once."
+    },
+    {
+     "focus": "runner",
+     "name": "A short pipe",
+     "text": "The way from the funnel to the valve is short. That suits high revs."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  },
+  {
+   "kind": "itbtwo",
+   "name": "One throttle for each cylinder",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filters and flows into two large boxes, one for each row of cylinders."
+    },
+    {
+     "focus": "plenum",
+     "name": "The boxes and their funnels",
+     "text": "Each box holds far more air than one cylinder takes. A funnel for each cylinder stands in it. Its wide, round mouth leads the air in smoothly."
+    },
+    {
+     "focus": "throttle",
+     "name": "A plate for each cylinder",
+     "text": "Right before the head each cylinder has a throttle plate of its own. All plates turn together. With one single throttle, the whole box behind it must fill before the engine answers. Here only a few centimetres of pipe must fill, so the engine answers at once."
+    },
+    {
+     "focus": "runner",
+     "name": "A short pipe",
+     "text": "The way from the funnel to the valve is short. That suits high revs."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  },
+  {
+   "kind": "loop",
+   "name": "One throttle, fixed pipes in loops",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "A round plate turns in the pipe. The right foot decides how far it opens. Nearly shut, it holds the air back and the pressure behind it drops."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "The box lies in the middle, and the pipes wind round it. So a long pipe fits into little space."
+    },
+    {
+     "focus": "runner",
+     "name": "A pipe that winds round",
+     "text": "Each cylinder has its own pipe, bent into a loop round the box."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  },
+  {
+   "kind": "loop-lift",
+   "name": "One throttle, fixed pipes in loops",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle stays open",
+     "text": "The plate is there, but at most speeds it stands open. The engine meters its air at the valves instead: Valvetronic opens them only as far as needed. So the engine does not have to suck against a shut plate."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "The box lies in the middle, and the pipes wind round it. So a long pipe fits into little space."
+    },
+    {
+     "focus": "runner",
+     "name": "A pipe that winds round",
+     "text": "Each cylinder has its own pipe, bent into a loop round the box."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  },
+  {
+   "kind": "plain",
+   "name": "One throttle, fixed pipes",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "A round plate turns in the pipe. The right foot decides how far it opens. Nearly shut, it holds the air back and the pressure behind it drops."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "Behind the throttle lies a wide box. It is a store: whichever cylinder draws, there is calm air waiting for it."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "From the box a pipe of its own leads to every cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  },
+  {
+   "kind": "plain-1",
+   "name": "One throttle, fixed pipes",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "A round plate turns in the pipe. The right foot decides how far it opens. Nearly shut, it holds the air back and the pressure behind it drops."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "Behind the throttle lies a wide box. It is a store: whichever cylinder draws, there is calm air waiting for it."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "From the box a pipe of its own leads to every cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head, where a short bent port leads to the single intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valve",
+     "text": "The intake valve opens and the piston goes down. Air rushes past the edge of the valve into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  },
+  {
+   "kind": "plain-lift",
+   "name": "One throttle, fixed pipes",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle stays open",
+     "text": "The plate is there, but at most speeds it stands open. The engine meters its air at the valves instead: Valvetronic opens them only as far as needed. So the engine does not have to suck against a shut plate."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "Behind the throttle lies a wide box. It is a store: whichever cylinder draws, there is calm air waiting for it."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "From the box a pipe of its own leads to every cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  },
+  {
+   "kind": "ring-lift",
+   "name": "Pipes that change their length without steps",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle stays open",
+     "text": "The plate is there, but at most speeds it stands open. The engine meters its air at the valves instead: Valvetronic opens them only as far as needed. So the engine does not have to suck against a shut plate."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "The box lies inside a drum in the middle of the V. Round it, in the wall of the drum, runs one pipe for each cylinder."
+    },
+    {
+     "focus": "flap",
+     "name": "The ring turns",
+     "text": "Inside the drum sit rings, one for each cylinder. Each has an opening that lets the air into the pipe. An electric motor turns the rings, and the opening travels along the pipe."
+    },
+    {
+     "focus": "runner",
+     "name": "The pipe in the drum",
+     "text": "Only the part of the pipe between the opening and the head is in use. The lip of the ring shuts off the rest."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Always the right length",
+     "text": "At low revs the opening stands far away: the pipe is long. As the engine speeds up, the opening moves closer to the head. So the wave is back in time over a wide range, not at one speed only."
+    }
+   ]
+  },
+  {
+   "kind": "sleeve",
+   "name": "Two lengths, sliding sleeves",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle",
+     "text": "A round plate turns in the pipe. The right foot decides how far it opens. Nearly shut, it holds the air back and the pressure behind it drops."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "The box lies in the middle, and the pipes wind round it. So a long pipe fits into little space."
+    },
+    {
+     "focus": "runner",
+     "name": "A pipe that winds round",
+     "text": "Each cylinder has its own pipe, bent into a loop round the box."
+    },
+    {
+     "focus": "flap",
+     "name": "The sleeve",
+     "text": "Half way along, each pipe has a gap with a sleeve over it. An electric drive slides the sleeves. Shut, the air goes the whole way round. Open, it enters at the gap."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "The whole loop is the long way, for low revs. From the gap on it is much shorter, for high revs."
+    }
+   ]
+  },
+  {
+   "kind": "sleeve-lift",
+   "name": "Two lengths, sliding sleeves",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The throttle stays open",
+     "text": "The plate is there, but at most speeds it stands open. The engine meters its air at the valves instead: Valvetronic opens them only as far as needed. So the engine does not have to suck against a shut plate."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "The box lies in the middle, and the pipes wind round it. So a long pipe fits into little space."
+    },
+    {
+     "focus": "runner",
+     "name": "A pipe that winds round",
+     "text": "Each cylinder has its own pipe, bent into a loop round the box."
+    },
+    {
+     "focus": "flap",
+     "name": "The sleeve",
+     "text": "Half way along, each pipe has a gap with a sleeve over it. An electric drive slides the sleeves. Shut, the air goes the whole way round. Open, it enters at the gap."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "The whole loop is the long way, for low revs. From the gap on it is much shorter, for high revs."
+    }
+   ]
+  },
+  {
+   "kind": "slide-1",
+   "name": "Carburettor with a slide",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "The slide",
+     "text": "A round slide moves up and down across the pipe. The right foot lifts it. The higher it stands, the more air passes."
+    },
+    {
+     "focus": "plenum",
+     "name": "The fuel",
+     "text": "Air runs fast through the gap under the slide and sucks fuel out of a small pipe there."
+    },
+    {
+     "focus": "runner",
+     "name": "A short pipe",
+     "text": "The mixture has only a few centimetres to go."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head, where a short bent port leads to the single intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valve",
+     "text": "The intake valve opens and the piston goes down. Air rushes past the edge of the valve into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "swirl",
+   "name": "Diesel with swirl flaps",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The turbo has pressed the air together. That made it hot, so a cooler has taken the heat out again."
+    },
+    {
+     "focus": "plenum",
+     "name": "The box",
+     "text": "A box spreads the air to the cylinders. A diesel takes in as much air as it can. The driver sets the power with the fuel."
+    },
+    {
+     "focus": "runner",
+     "name": "Two ways to each cylinder",
+     "text": "The air reaches each cylinder by two ways, one for each intake valve. One of them makes the air spin."
+    },
+    {
+     "focus": "flap",
+     "name": "The swirl flap",
+     "text": "A small flap sits in one of the two ways. At low revs it shuts, and all the air must take the way that makes it spin. Fuel and air then mix better. At high revs the flap opens, so that enough air gets in."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    }
+   ]
+  },
+  {
+   "kind": "twin",
+   "name": "Two throttles, two boxes",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "Two throttles",
+     "text": "The engine is built like two sixes on one crankshaft. Each row of cylinders has its own throttle, turned by its own electric motor."
+    },
+    {
+     "focus": "plenum",
+     "name": "Two boxes",
+     "text": "Each row has its own long box. It lies above the cover, and its pipes run to the middle of the engine."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "From the box a pipe of its own leads to every cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head. Inside the head the way parts in two, one for each intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valves",
+     "text": "The intake valves open and the piston goes down. Air rushes past the edge of the valves into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  },
+  {
+   "kind": "twin-1",
+   "name": "Two throttles, two boxes",
+   "steps": [
+    {
+     "focus": "filter",
+     "name": "The air comes in",
+     "text": "The air has passed the filter, which holds back dust. Cool air is denser than warm air, so more of it fits into a cylinder."
+    },
+    {
+     "focus": "throttle",
+     "name": "Two throttles",
+     "text": "The engine is built like two sixes on one crankshaft. Each row of cylinders has its own throttle, turned by its own electric motor."
+    },
+    {
+     "focus": "plenum",
+     "name": "Two boxes",
+     "text": "Each row has its own long box. It lies above the cover, and its pipes run to the middle of the engine."
+    },
+    {
+     "focus": "runner",
+     "name": "One pipe for each cylinder",
+     "text": "From the box a pipe of its own leads to every cylinder."
+    },
+    {
+     "focus": "port",
+     "name": "Into the head",
+     "text": "The pipe ends at the cylinder head, where a short bent port leads to the single intake valve."
+    },
+    {
+     "focus": "valve",
+     "name": "Through the open valve",
+     "text": "The intake valve opens and the piston goes down. Air rushes past the edge of the valve into the cylinder. Only the cylinder whose turn it is draws air."
+    },
+    {
+     "focus": "wave",
+     "name": "Why the pipe has a length",
+     "text": "Air has weight. When the valve shuts, the moving column in the pipe bumps into it and piles up. That bump runs back up the pipe as a wave, turns round at the open end and comes back. If it arrives just as the valve opens again, it pushes extra air into the cylinder. The engine then pulls harder."
+    },
+    {
+     "focus": "length",
+     "name": "Long or short",
+     "text": "A long pipe keeps the wave busy for longer, so it fits low revs. At high revs the valve opens again sooner, so the wave needs a short way. One fixed length can only be right for one range of speeds."
+    }
+   ]
+  }
+ ],
+ "engines": [
+  {
+   "engine": "M54",
+   "units": [
+    {
+     "name": "M54",
+     "how": "disa",
+     "years": "2000 to 2006",
+     "model": {
+      "form": "disa",
+      "flaps": [
+       [
+        3750,
+        4100
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, turned by an electric motor"
+      },
+      {
+       "k": "Lengths",
+       "v": "two, with one flap"
+      },
+      {
+       "k": "Flap shut",
+       "v": "below 3,750 rpm"
+      },
+      {
+       "k": "Flap open",
+       "v": "above 4,100 rpm"
+      },
+      {
+       "k": "What moves it",
+       "v": "vacuum from a small store shuts it, a spring opens it"
+      },
+      {
+       "k": "Material",
+       "v": "plastic"
+      },
+      {
+       "k": "Pipes against the M52TU",
+       "v": "20 mm shorter on the 3.0, 10 mm on the 2.5, and a little wider"
+      }
+     ]
+    }
+   ],
+   "feel": "Strong pull from low revs and no flat spot in the middle. The flap changes over near 4,000 rpm.",
+   "wear": [
+    {
+     "what": "Pin of the flap",
+     "sign": "The pin can work loose. The flap rattles at idle, and in the worst case the pin drops into the engine.",
+     "fix": "a new flap unit or a repair kit with a metal pin"
+    },
+    {
+     "what": "Vacuum hose or seal",
+     "sign": "The flap no longer shuts. The car pulls weakly at low revs.",
+     "fix": "new hose or seal"
+    }
+   ],
+   "first": "The same principle came with the later four-cylinder M42. The straight six got it with the revised M52 of 1998, and the M54 took it over with shorter, wider pipes.",
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: when the M54 has a 3.0 or 2.5, its pipes differ in length; the picture shows one length."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/03_M54%20Engine.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf"
+   ]
+  },
+  {
+   "engine": "S54",
+   "units": [
+    {
+     "name": "S54",
+     "how": "itb",
+     "years": "2000 to 2008",
+     "model": {
+      "form": "itb",
+      "plate": "load"
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "six, one for each cylinder"
+      },
+      {
+       "k": "What moves them",
+       "v": "one electric motor turns the common shaft"
+      },
+      {
+       "k": "Box",
+       "v": "one large plastic box with a funnel for each cylinder"
+      },
+      {
+       "k": "Air at idle",
+       "v": "a separate valve feeds all six behind the plates, up to 80 kg an hour"
+      },
+      {
+       "k": "CSL",
+       "v": "the box is made of carbon fibre"
+      }
+     ]
+    }
+   ],
+   "feel": "The engine answers the right foot at once, and you hear it breathe. The CSL’s box makes that sound far louder.",
+   "wear": [],
+   "first": "BMW used one throttle for each cylinder on its M engines from the M88 of the M1 on.",
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/3%20EngineElectronics%20%28Part%201%29.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST505%20E60%20M5%20Complete%20Vehicle/03_M%20Engines.pdf"
+   ]
+  },
+  {
+   "engine": "Isetta-single",
+   "units": [
+    {
+     "name": "Isetta",
+     "how": "slide-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "slide": true,
+      "tr": 13
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one Bing, with a slide in place of a plate"
+      },
+      {
+       "k": "Way of the air",
+       "v": "straight from the side"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the size of the slide is our guess."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isetta"
+   ]
+  },
+  {
+   "engine": "600-flat-twin",
+   "units": [
+    {
+     "name": "600",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 15
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one in the picture"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: how many carburettors the 600 had, and where they sat: not found yet. The picture shows one in the middle."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "700-flat-twin",
+   "units": [
+    {
+     "name": "One carburettor",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 16
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one Solex"
+      }
+     ]
+    },
+    {
+     "name": "Sport",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 16,
+      "carbs": [
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Carburettors",
+       "v": "two, one for each cylinder"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: where the single carburettor of the 700 sat is our guess."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M10",
+   "units": [
+    {
+     "name": "M10",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 19
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one Solex on the first engines, two on the sportier ones"
+      },
+      {
+       "k": "Later",
+       "v": "injection by Kugelfischer or Bosch"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the picture shows the simplest M10, with one carburettor."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_M10"
+   ]
+  },
+  {
+   "engine": "M68",
+   "units": [
+    {
+     "name": "M68",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 13
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one in the picture"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: how many carburettors the M68 had: not found yet. The picture shows one."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M78",
+   "units": [
+    {
+     "name": "M78",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 13,
+      "carbs": [
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        4,
+        5,
+        6
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Carburettors",
+       "v": "one to three, by model"
+      },
+      {
+       "k": "In the 326",
+       "v": "two Solex of 26 mm"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the picture shows two carburettors, as in the 326. Where their pipes run is our guess."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_326"
+   ]
+  },
+  {
+   "engine": "M328",
+   "units": [
+    {
+     "name": "M328",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "port": "top",
+      "tr": 15,
+      "carbs": [
+       [
+        1,
+        2
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Carburettors",
+       "v": "three Solex, on top of the head"
+      },
+      {
+       "k": "Way of the air",
+       "v": "straight down between the valves"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: which cylinders share a carburettor: we drew the pairs that sit next to each other."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M335",
+   "units": [
+    {
+     "name": "M335",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 17
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one Solex"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the run of the pipes in the M335 is our guess."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M337",
+   "units": [
+    {
+     "name": "M337",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 15
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one in the picture"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the kind and number of the M337's carburettors: not found yet. The picture shows one."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "OHV-V8",
+   "units": [
+    {
+     "name": "One carburettor",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 18
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one with two barrels, by Solex or Zenith"
+      }
+     ]
+    },
+    {
+     "name": "Two carburettors",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 17,
+      "carbs": [
+       [
+        1,
+        2,
+        5,
+        6
+       ],
+       [
+        3,
+        4,
+        7,
+        8
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Carburettors",
+       "v": "two Zenith, each with two barrels"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: which cylinders each carburettor of the V8 feeds is our guess. We draw a carburettor with two barrels as one."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M502",
+   "units": [
+    {
+     "name": "M502",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 17
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one Solex with two barrels; Zenith 32 NDIX from 1961"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: we draw the two barrels of the carburettor as one."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_501"
+   ]
+  },
+  {
+   "engine": "M506",
+   "units": [
+    {
+     "name": "M506",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 18
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one Zenith 32 NDIX; 36 NDIX from 1961"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: we draw the two barrels of the carburettor as one."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M503",
+   "units": [
+    {
+     "name": "M503",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 17,
+      "carbs": [
+       [
+        1,
+        2,
+        5,
+        6
+       ],
+       [
+        3,
+        4,
+        7,
+        8
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Carburettors",
+       "v": "two Zenith 32 NDIX; 36 NDIX from 1961"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: which cylinders each carburettor feeds is our guess. We draw its two barrels as one."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M507",
+   "units": [
+    {
+     "name": "M507",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 17,
+      "carbs": [
+       [
+        1,
+        2,
+        5,
+        6
+       ],
+       [
+        3,
+        4,
+        7,
+        8
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Carburettors",
+       "v": "two Zenith 32 NDIX with two barrels each"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: which cylinders each carburettor feeds is our guess. We draw its two barrels as one."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "Glas-V8",
+   "units": [
+    {
+     "name": "Glas V8",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 17,
+      "carbs": [
+       [
+        1,
+        2,
+        5
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        4,
+        7,
+        8
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Carburettors",
+       "v": "three Solex 35 DDIS with two barrels each"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: which cylinders each of the three carburettors feeds: not found yet. The picture spreads them evenly."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M20",
+   "units": [
+    {
+     "name": "With injection",
+     "how": "plain-1",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "long",
+      "fan": 0.5,
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "Pipes",
+       "v": "six, three from each end of a box in the middle"
+      },
+      {
+       "k": "Material",
+       "v": "light alloy"
+      }
+     ]
+    },
+    {
+     "name": "With carburettor",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 20
+     },
+     "facts": [
+      {
+       "k": "Carburettor",
+       "v": "one Solex 4A1 with four barrels"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: where the throttle of the M20 sits is our guess. We drew the layout from photos of the engine."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_M20"
+   ]
+  },
+  {
+   "engine": "M30",
+   "units": [
+    {
+     "name": "With injection",
+     "how": "plain-1",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "long",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      }
+     ]
+    },
+    {
+     "name": "With carburettors",
+     "how": "carb-1",
+     "years": null,
+     "model": {
+      "form": "carb",
+      "tr": 18,
+      "carbs": [
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        4,
+        5,
+        6
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Carburettors",
+       "v": "two Solex Zenith 35/40 INAT; later one Solex 4A1"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: no BMW paper on the M30's injected intake found yet. We drew the usual layout: one throttle, one box, six pipes."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_M30"
+   ]
+  },
+  {
+   "engine": "M40",
+   "units": [
+    {
+     "name": "M40",
+     "how": "plain-1",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "long",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "Lengths",
+       "v": "one; two came with the M43 after it"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: no paper on the shape of the M40's intake found yet. The bends are our guess."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_M43"
+   ]
+  },
+  {
+   "engine": "M50",
+   "units": [
+    {
+     "name": "M50",
+     "how": "plain",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "long",
+      "at": "rear",
+      "best": 5000
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "Pipes",
+       "v": "short and equally long"
+      },
+      {
+       "k": "Works best at",
+       "v": "4,000 to 6,000 rpm"
+      },
+      {
+       "k": "Material",
+       "v": "plastic, in one piece"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://www.e30zone.net/"
+   ]
+  },
+  {
+   "engine": "S52",
+   "units": [
+    {
+     "name": "S52",
+     "how": "plain",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "long"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "Pipes",
+       "v": "fixed length"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: We drew the layout from photos of the engine."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M60",
+   "units": [
+    {
+     "name": "M60",
+     "how": "plain",
+     "years": null,
+     "model": {
+      "form": "plain"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, at the front"
+      },
+      {
+       "k": "Box",
+       "v": "between the two rows of cylinders"
+      },
+      {
+       "k": "Material",
+       "v": "nylon plastic, smooth inside"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: how the eight pipes run inside the M60's plastic shell is our guess."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M62",
+   "units": [
+    {
+     "name": "M62",
+     "how": "plain",
+     "years": null,
+     "model": {
+      "form": "plain"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, at the front. Electric on the later engines, where it also controls idle"
+      },
+      {
+       "k": "Box",
+       "v": "between the two rows of cylinders"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: how the eight pipes run inside the M62's plastic shell is our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/04_M62%20Engine.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST035%201999%20System%20Diagnosis/M62%20TU%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "W20",
+   "units": [
+    {
+     "name": "W20",
+     "how": "plain",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "mid"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, electric"
+      },
+      {
+       "k": "Intake",
+       "v": "two pieces; the fuel is sprayed into its neck"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the W20's two pipes are our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1403a%20I1%20Complete%20Vehicle/12_W20%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "N40",
+   "units": [
+    {
+     "name": "N40",
+     "how": "loop",
+     "years": null,
+     "model": {
+      "form": "sleeve"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, at the front"
+      },
+      {
+       "k": "Pipes",
+       "v": "four, bent over the top of the engine"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: We drew the layout from photos of the engine. Whether the N40's pipes change their length: not found yet. The picture shows one length."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M70",
+   "units": [
+    {
+     "name": "M70",
+     "how": "twin-1",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "boxes": "outer",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "two, each with its own electric motor"
+      },
+      {
+       "k": "Boxes",
+       "v": "two, with six pipes of equal length each"
+      },
+      {
+       "k": "Where they join",
+       "v": "rubber couplers between the pipes and the heads"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Rubber couplers",
+     "sign": "The couplers between the pipes and the heads harden and let false air in. The engine runs rough.",
+     "fix": "new couplers"
+    },
+    {
+     "what": "Throttle control",
+     "sign": "A fault in the electric throttles cuts the power.",
+     "fix": "clean or replace the throttle motors"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://www.shiftbmw.com/"
+   ]
+  },
+  {
+   "engine": "M73",
+   "units": [
+    {
+     "name": "M73",
+     "how": "twin-1",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "boxes": "outer",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "two, electric"
+      },
+      {
+       "k": "Boxes",
+       "v": "two, with six pipes each"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Rubber couplers",
+     "sign": "The couplers between the pipes and the heads harden and let false air in. The engine runs rough.",
+     "fix": "new couplers"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: We drew the layout from photos of the engine."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "S70",
+   "units": [
+    {
+     "name": "S70",
+     "how": "twin-1",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "boxes": "outer",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "two"
+      },
+      {
+       "k": "S70/2 of the McLaren F1",
+       "v": "one throttle for each cylinder"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Rubber couplers",
+     "sign": "The couplers between the pipes and the heads harden and let false air in. The engine runs rough.",
+     "fix": "new couplers"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the picture shows the S70 of the 850CSi. We drew the layout from photos of the engine."
+   ],
+   "sources": [
+    "https://hpacademy.com/blog/the-complete-list-of-factory-fitted-itb-engines"
+   ]
+  },
+  {
+   "engine": "N73",
+   "units": [
+    {
+     "name": "N73",
+     "how": "twin",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "boxes": "outer",
+      "metal": true,
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "two, one for each row"
+      },
+      {
+       "k": "What they do",
+       "v": "open nearly always; they keep a slight vacuum of 50 mbar"
+      },
+      {
+       "k": "Material",
+       "v": "magnesium shell"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: how high the N73's boxes stand over the covers is our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST047%202003%20System%20Diagnosis/1%20N73%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "M42",
+   "units": [
+    {
+     "name": "Two lengths",
+     "how": "disa4",
+     "years": null,
+     "model": {
+      "form": "disa",
+      "switch": [
+       4760,
+       4840
+      ],
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Flap shut",
+       "v": "below 4,760 rpm"
+      },
+      {
+       "k": "Flap open",
+       "v": "above 4,840 rpm"
+      },
+      {
+       "k": "What moves it",
+       "v": "vacuum shuts it; at rest it is open"
+      },
+      {
+       "k": "Pipes",
+       "v": "two large ones from the box, then four short ones"
+      }
+     ]
+    },
+    {
+     "name": "First engines",
+     "how": "plain",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "long",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Pipes",
+       "v": "one fixed length"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Pin of the flap",
+     "sign": "The pin can work loose. The flap rattles, and in the worst case parts drop into the engine.",
+     "fix": "a new flap unit or a repair kit"
+    }
+   ],
+   "first": "The M42 was the first BMW engine with this flap. The straight sixes took the idea over in 1998.",
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: which cylinders form a pair in the M42: not found. The picture pairs 1 with 4 and 2 with 3, the ones that do not draw one after the other.",
+    "Intake: which cars got the two-length intake first: sources only say later engines."
+   ],
+   "sources": [
+    "https://manuals.autorepairshq.com/"
+   ]
+  },
+  {
+   "engine": "M43",
+   "units": [
+    {
+     "name": "Two lengths",
+     "how": "disa4-1",
+     "years": null,
+     "model": {
+      "form": "disa",
+      "switch": [
+       4150,
+       4250
+      ],
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Lengths",
+       "v": "two, with one flap"
+      },
+      {
+       "k": "Without the flap",
+       "v": "the 77 kW versions"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Pin of the flap",
+     "sign": "The pin can work loose. The flap rattles, and in the worst case parts drop into the engine.",
+     "fix": "a new flap unit or a repair kit"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: at what speed the M43's flap changes over: not found yet. The picture uses the 4,200 rpm of the M44.",
+    "Intake: which cylinders form a pair: not found. The picture pairs 1 with 4 and 2 with 3."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_M43"
+   ]
+  },
+  {
+   "engine": "M44",
+   "units": [
+    {
+     "name": "M44",
+     "how": "disa4",
+     "years": null,
+     "model": {
+      "form": "disa",
+      "switch": [
+       4150,
+       4250
+      ],
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Flap opens",
+       "v": "at 4,200 rpm; another page says 3,300 to 4,520 rpm, by load"
+      },
+      {
+       "k": "Flap unit",
+       "v": "flap, vacuum can, valve and store in one housing"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Pin of the flap",
+     "sign": "The pin can work loose. The flap rattles, and in the worst case parts drop into the engine.",
+     "fix": "a new flap unit or a repair kit"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: sources differ on the speed at which the M44's flap opens.",
+    "Intake: which cylinders form a pair: not found. The picture pairs 1 with 4 and 2 with 3."
+   ],
+   "sources": [
+    "https://manuals.autorepairshq.com/"
+   ]
+  },
+  {
+   "engine": "M52",
+   "units": [
+    {
+     "name": "From 1998",
+     "how": "disa",
+     "years": null,
+     "model": {
+      "form": "disa",
+      "flaps": [
+       [
+        3750,
+        4100
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, turned by a cable and an electric motor"
+      },
+      {
+       "k": "Lengths",
+       "v": "two, with one flap"
+      },
+      {
+       "k": "Flap shut",
+       "v": "below 3,750 rpm"
+      },
+      {
+       "k": "Flap open",
+       "v": "at high revs"
+      },
+      {
+       "k": "Material",
+       "v": "plastic"
+      }
+     ]
+    },
+    {
+     "name": "1994 to 1998",
+     "how": "plain",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "long",
+      "at": "rear"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, with a cable"
+      },
+      {
+       "k": "Pipes",
+       "v": "one fixed length, narrower than on the M50"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Pin of the flap",
+     "sign": "The pin can work loose. The flap rattles, and in the worst case parts drop into the engine.",
+     "fix": "a new flap unit or a repair kit"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the exact speed at which the M52's flap opens again: the picture uses the 4,100 rpm of the M54."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics/",
+    "https://www.e30zone.net/"
+   ]
+  },
+  {
+   "engine": "M56",
+   "units": [
+    {
+     "name": "M56",
+     "how": "disa",
+     "years": null,
+     "model": {
+      "form": "disa",
+      "flaps": [
+       [
+        3750,
+        4100
+       ]
+      ]
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, electric"
+      },
+      {
+       "k": "Lengths",
+       "v": "two, with one flap"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Pin of the flap",
+     "sign": "The pin can work loose. The flap rattles, and in the worst case parts drop into the engine.",
+     "fix": "a new flap unit or a repair kit"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: we found the flap unit in the M56's parts list, but no paper on it. The change-over speeds are those of the M54, on which it is based."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_M56"
+   ]
+  },
+  {
+   "engine": "N51",
+   "units": [
+    {
+     "name": "N51",
+     "how": "disa3-lift",
+     "years": null,
+     "model": {
+      "form": "disa",
+      "flaps": [
+       [
+        2600,
+        2700
+       ],
+       [
+        4550,
+        4650
+       ]
+      ],
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Stages",
+       "v": "three, with two flaps"
+      },
+      {
+       "k": "What moves them",
+       "v": "electric motors"
+      },
+      {
+       "k": "At idle",
+       "v": "both flaps are shut"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the N51's change-over speeds are read from BMW's chart for the N52, so they are only about right."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics/03_Air%20Management.pdf",
+    "https://en.wikipedia.org/wiki/BMW_N52"
+   ]
+  },
+  {
+   "engine": "N52",
+   "units": [
+    {
+     "name": "Three stages",
+     "how": "disa3-lift",
+     "years": null,
+     "model": {
+      "form": "disa",
+      "flaps": [
+       [
+        2600,
+        2700
+       ],
+       [
+        4550,
+        4650
+       ]
+      ],
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Stage one",
+       "v": "both flaps shut, up to about 2,650 rpm"
+      },
+      {
+       "k": "Stage two",
+       "v": "one flap open"
+      },
+      {
+       "k": "Stage three",
+       "v": "both open, from about 4,600 rpm"
+      },
+      {
+       "k": "What moves them",
+       "v": "electric motors"
+      },
+      {
+       "k": "Material",
+       "v": "plastic"
+      }
+     ]
+    },
+    {
+     "name": "Weaker versions",
+     "how": "plain-lift",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "mid",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Pipes",
+       "v": "one fixed length, no flaps"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Flap units",
+     "sign": "A worn unit rattles, and the engine loses power at some speeds.",
+     "fix": "a new unit"
+    }
+   ],
+   "first": "BMW gave the N52 three stages because it revs to 7,000 rpm. With the two stages of the M54, its pull would have sagged in the middle.",
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the N52's change-over speeds are read from BMW's own chart, so they are only about right."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology%20%28Archive%201%29/04_N52%20Engine.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics/03_Air%20Management.pdf"
+   ]
+  },
+  {
+   "engine": "N53",
+   "units": [],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": null,
+   "note": "How the N53 brings in its air: not found yet. Photos show six curved pipes beside the engine cover, but no paper tells whether their length can change.",
+   "doubts": [],
+   "sources": []
+  },
+  {
+   "engine": "N43",
+   "units": [],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": null,
+   "note": "How the N43 brings in its air: not found yet. Photos show four curved pipes, but no paper tells whether their length can change.",
+   "doubts": [],
+   "sources": []
+  },
+  {
+   "engine": "N42",
+   "units": [
+    {
+     "name": "2.0",
+     "how": "sleeve-lift",
+     "years": null,
+     "model": {
+      "form": "sleeve",
+      "switch": [
+       4400,
+       4500
+      ],
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Lengths",
+       "v": "two, with a sliding sleeve in each pipe"
+      },
+      {
+       "k": "Sleeves shut",
+       "v": "below 4,400 rpm"
+      },
+      {
+       "k": "Sleeves open",
+       "v": "above 4,500 rpm"
+      },
+      {
+       "k": "What moves them",
+       "v": "one electric drive"
+      },
+      {
+       "k": "If it fails",
+       "v": "the sleeves stay where they are"
+      }
+     ]
+    },
+    {
+     "name": "1.8",
+     "how": "loop-lift",
+     "years": null,
+     "model": {
+      "form": "sleeve",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Lengths",
+       "v": "one"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: that the 1.8 has pipes of one length follows from our own data, which names the change of length for the 2.0 only."
+   ],
+   "sources": [
+    "https://workshop-manuals.com/"
+   ]
+  },
+  {
+   "engine": "N45",
+   "units": [
+    {
+     "name": "N45",
+     "how": "sleeve",
+     "years": null,
+     "model": {
+      "form": "sleeve",
+      "switch": [
+       4400,
+       4500
+      ]
+     },
+     "facts": [
+      {
+       "k": "Lengths",
+       "v": "two, with a sliding sleeve in each pipe"
+      },
+      {
+       "k": "Sleeves shut",
+       "v": "below 4,400 rpm"
+      },
+      {
+       "k": "Sleeves open",
+       "v": "above 4,500 rpm"
+      },
+      {
+       "k": "If the drive fails",
+       "v": "the sleeves stay where they are"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: a repair manual for the 316i with the N45 describes the sleeves. Whether every N45 has them: not found yet."
+   ],
+   "sources": [
+    "https://workshop-manuals.com/"
+   ]
+  },
+  {
+   "engine": "N46",
+   "units": [
+    {
+     "name": "2.0",
+     "how": "sleeve-lift",
+     "years": null,
+     "model": {
+      "form": "sleeve",
+      "switch": [
+       4400,
+       4500
+      ],
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Lengths",
+       "v": "two, with a sliding sleeve in each pipe"
+      },
+      {
+       "k": "Sleeves shut",
+       "v": "below 4,400 rpm"
+      },
+      {
+       "k": "Sleeves open",
+       "v": "above 4,500 rpm"
+      },
+      {
+       "k": "If the drive fails",
+       "v": "the sleeves stay where they are"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: whether the N46 with 1.8 litres has the sleeves: not found yet."
+   ],
+   "sources": [
+    "https://workshop-manuals.com/"
+   ]
+  },
+  {
+   "engine": "N62",
+   "units": [
+    {
+     "name": "Stepless",
+     "how": "ring-lift",
+     "years": "2001 to 2005",
+     "model": {
+      "form": "ring",
+      "ring": [
+       3500,
+       6200
+      ],
+      "plate": "lift",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Long pipe",
+       "v": "below 3,500 rpm"
+      },
+      {
+       "k": "Shorter and shorter",
+       "v": "from 3,500 to 6,200 rpm"
+      },
+      {
+       "k": "What moves it",
+       "v": "one electric motor at the rear; gears turn the two shafts opposite ways"
+      },
+      {
+       "k": "Throttle",
+       "v": "open nearly always; it keeps a slight vacuum of 50 mbar"
+      },
+      {
+       "k": "Housing",
+       "v": "magnesium"
+      },
+      {
+       "k": "If the drive fails",
+       "v": "the ring stays where it is"
+      }
+     ]
+    },
+    {
+     "name": "Two lengths",
+     "how": "sleeve-lift",
+     "years": "from 2005",
+     "model": {
+      "form": "sleeve",
+      "switch": [
+       4650,
+       4750
+      ],
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Long pipe",
+       "v": "up to 4,700 rpm"
+      },
+      {
+       "k": "Short pipe",
+       "v": "from 4,700 rpm"
+      },
+      {
+       "k": "What moves it",
+       "v": "two electric motors slide a sleeve in each pipe"
+      },
+      {
+       "k": "Housing",
+       "v": "plastic"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Drive of the ring",
+     "sign": "Owners report fault codes for the intake drive. They put it down to oil sludge inside the housing.",
+     "fix": "clean the housing or replace the unit"
+    }
+   ],
+   "first": "The N62 was the first car engine whose intake pipes changed their length without steps.",
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: how far the N62's ring turns: not found yet. The picture turns it by about half a circle."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST042%20E65%20Complete%20Vehicle%20%28Part%202%29/01%20N62%20Engine.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology%20%28Archive%201%29/03_N62%20Engine%20Update.pdf"
+   ]
+  },
+  {
+   "engine": "S14",
+   "units": [
+    {
+     "name": "S14",
+     "how": "itb",
+     "years": null,
+     "model": {
+      "form": "itb"
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "four, in two housings with two plates each"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the shape of the S14's air box is our guess."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_S14"
+   ]
+  },
+  {
+   "engine": "M88",
+   "units": [
+    {
+     "name": "M88",
+     "how": "itb",
+     "years": null,
+     "model": {
+      "form": "itb"
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "six, one for each cylinder"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the shape of the M88's air box is our guess."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_M88"
+   ]
+  },
+  {
+   "engine": "S38",
+   "units": [
+    {
+     "name": "3.6",
+     "how": "itbflap",
+     "years": null,
+     "model": {
+      "form": "itb",
+      "resflap": [
+       4120,
+       6720
+      ]
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "six, one for each cylinder"
+      },
+      {
+       "k": "Flap in the box",
+       "v": "open at rest"
+      },
+      {
+       "k": "When it shuts",
+       "v": "at full throttle below 4,120 rpm and above 6,720 rpm"
+      },
+      {
+       "k": "What moves it",
+       "v": "vacuum from a small tank"
+      }
+     ]
+    },
+    {
+     "name": "3.5",
+     "how": "itb",
+     "years": null,
+     "model": {
+      "form": "itb"
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "six, one for each cylinder"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: whether the later 3.8 kept the flap of the 3.6: not found yet.",
+    "Intake: the shape of the S38's box is our guess."
+   ],
+   "sources": [
+    "https://manuals.autorepairshq.com/",
+    "https://hpacademy.com/blog/the-complete-list-of-factory-fitted-itb-engines"
+   ]
+  },
+  {
+   "engine": "S50",
+   "units": [
+    {
+     "name": "Europe",
+     "how": "itb",
+     "years": null,
+     "model": {
+      "form": "itb"
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "six, one for each cylinder"
+      },
+      {
+       "k": "Box",
+       "v": "one large box beside the engine"
+      }
+     ]
+    },
+    {
+     "name": "United States",
+     "how": "plain",
+     "years": null,
+     "model": {
+      "form": "plain",
+      "shape": "long",
+      "at": "rear"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "Pipes",
+       "v": "fixed length, as on the M50"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: We drew the layout from photos of the engine."
+   ],
+   "sources": [
+    "https://hpacademy.com/blog/the-complete-list-of-factory-fitted-itb-engines"
+   ]
+  },
+  {
+   "engine": "S62",
+   "units": [
+    {
+     "name": "S62",
+     "how": "itb",
+     "years": null,
+     "model": {
+      "form": "itb",
+      "back": true
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "eight, bolted to the heads"
+      },
+      {
+       "k": "Box",
+       "v": "one large box over the V, with a funnel for each cylinder"
+      },
+      {
+       "k": "Funnels of cylinders 1 and 5",
+       "v": "turned to the rear to fit"
+      },
+      {
+       "k": "Air at idle",
+       "v": "one valve feeds both rows behind the plates"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Throttle motor",
+     "sign": "The motor fails and the car goes into limp mode.",
+     "fix": "a rebuilt motor, then teach the throttles in again"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: BMW's paper speaks of two throttle motors in one place and of one in another."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST037%20M5%20Complete%20Vehicle/2%20M5%20Engine%20S62B50.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics/"
+   ]
+  },
+  {
+   "engine": "S65",
+   "units": [
+    {
+     "name": "S65",
+     "how": "itb",
+     "years": null,
+     "model": {
+      "form": "itb",
+      "mouths": 1
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "eight, one electric motor for each row"
+      },
+      {
+       "k": "Box",
+       "v": "one piece, with eight pipes; one round filter feeds it"
+      },
+      {
+       "k": "Air meter",
+       "v": "none; the computer works the air out"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Throttle drives",
+     "sign": "The small gears in the electric drives wear out. The car goes into limp mode.",
+     "fix": "rebuilt or new drives"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/03_S65B40%2520Engine.pdf"
+   ]
+  },
+  {
+   "engine": "S85",
+   "units": [
+    {
+     "name": "S85",
+     "how": "itbtwo",
+     "years": null,
+     "model": {
+      "form": "itb",
+      "boxes": 2
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "ten, one electric motor for each row"
+      },
+      {
+       "k": "Boxes",
+       "v": "two, one for each row"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Throttle drives",
+     "sign": "The small gears in the electric drives wear out. The car goes into limp mode.",
+     "fix": "rebuilt or new drives"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST505%20E60%20M5%20Complete%20Vehicle/03_M%20Engines.pdf",
+    "https://beisansystems.com/"
+   ]
+  },
+  {
+   "engine": "P60",
+   "units": [],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": null,
+   "note": "How the P60 throttles its air: not found yet. The photo shows one large carbon box over the V with two round mouths at the front. In racing, two plates with holes of 30.4 mm limited its air.",
+   "doubts": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_P60B40"
+   ]
+  },
+  {
+   "engine": "P66",
+   "units": [],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": null,
+   "note": "How the intake of the P66 is built: not found yet.",
+   "doubts": [],
+   "sources": []
+  },
+  {
+   "engine": "P48",
+   "units": [],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": null,
+   "note": "How the intake of the P48 is built: not found yet.",
+   "doubts": [],
+   "sources": []
+  },
+  {
+   "engine": "M102",
+   "units": [
+    {
+     "name": "M102",
+     "how": "chargedplain-1",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "shape": "long",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Air",
+       "v": "pressed by one turbo, then cooled by an air cooler"
+      },
+      {
+       "k": "Fuel",
+       "v": "sprayed into the pipes right before the valves"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: no paper on the shape of the M102's intake found yet. We drew that of the M30, on which it is based."
+   ],
+   "sources": [
+    "https://ateupwithmotor.com/model-histories/luxury-personal-luxury/1980-1986-bmw-745i-e23/"
+   ]
+  },
+  {
+   "engine": "M106",
+   "units": [
+    {
+     "name": "M106",
+     "how": "chargedplain-1",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "shape": "long",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Air",
+       "v": "pressed by one turbo, then cooled"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: no paper on the shape of the M106's intake found yet. We drew that of the M30, on which it is based."
+   ],
+   "sources": [
+    "https://ateupwithmotor.com/model-histories/luxury-personal-luxury/1980-1986-bmw-745i-e23/"
+   ]
+  },
+  {
+   "engine": "N54",
+   "units": [
+    {
+     "name": "N54",
+     "how": "charged",
+     "years": null,
+     "model": {
+      "form": "charged"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one; it meters the air"
+      },
+      {
+       "k": "Pressure at full load",
+       "v": "up to 0.8 bar above the air outside"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Carbon on the intake valves",
+     "sign": "This engine sprays its fuel straight into the cylinder, so no fuel washes the back of the intake valves. Oil mist bakes on there and narrows the way.",
+     "fix": "clean the valves, often by blasting them with ground walnut shell"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the N54's pipes are our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/05_NG%20Engine%20Technology.pdf",
+    "https://www.bmwblog.com/2014/04/24/clean-n54-intake-valves/",
+    "https://www.fcpeuro.com/blog/bmw-e90-x5-335i-n54-n55-intake-valve-walnut-blasting-attachment"
+   ]
+  },
+  {
+   "engine": "N55",
+   "units": [
+    {
+     "name": "N55",
+     "how": "charged-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, open nearly always"
+      },
+      {
+       "k": "Engine computer",
+       "v": "bolted to the intake and cooled by its air"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Carbon on the intake valves",
+     "sign": "This engine sprays its fuel straight into the cylinder, so no fuel washes the back of the intake valves. Oil mist bakes on there and narrows the way.",
+     "fix": "clean the valves, often by blasting them with ground walnut shell"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the N55's pipes are our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/05_NG%20Engine%20Technology.pdf",
+    "https://www.bmwblog.com/2014/04/24/clean-n54-intake-valves/",
+    "https://www.fcpeuro.com/blog/bmw-e90-x5-335i-n54-n55-intake-valve-walnut-blasting-attachment"
+   ]
+  },
+  {
+   "engine": "N13",
+   "units": [
+    {
+     "name": "N13",
+     "how": "charged-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, open nearly always"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: no paper on the N13's intake found yet. We drew the usual layout of a small turbo engine with Valvetronic."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "N20",
+   "units": [
+    {
+     "name": "N20",
+     "how": "charged-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, right at the entrance to the box"
+      },
+      {
+       "k": "Engine computer",
+       "v": "sits on the intake and is cooled by its air"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the N20's pipes are our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1111%20N20%20Engine/N20%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "N26",
+   "units": [
+    {
+     "name": "N26",
+     "how": "charged-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "Built like",
+       "v": "the N20"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the N26's intake is drawn after the N20, on which it is based."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1111%20N20%20Engine/N20%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "B38",
+   "units": [
+    {
+     "name": "B38",
+     "how": "charged-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "What it does",
+       "v": "stands open and only keeps a very slight vacuum"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the B38's pipes are our guess.",
+    "Intake: sources give Valvetronic for the 1.5 litre B38 only; the smaller one meters its air with the throttle."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "B48",
+   "units": [
+    {
+     "name": "B48",
+     "how": "charged-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "What it does",
+       "v": "stands open and only keeps a very slight vacuum"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the B48's pipes are our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "B46",
+   "units": [
+    {
+     "name": "B46",
+     "how": "charged-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "What it does",
+       "v": "stands open and only keeps a very slight vacuum"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the B46's pipes are our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "B58",
+   "units": [
+    {
+     "name": "B58",
+     "how": "chargedcool-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift",
+      "cooler": true
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one, before the box"
+      },
+      {
+       "k": "What it does",
+       "v": "stands open and only keeps a very slight vacuum"
+      },
+      {
+       "k": "Cooler",
+       "v": "inside the box, cooled by water"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the B58's pipes and the shape of the cooler in the box are our sketch."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1505%20B58%20Engine/B58%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "S55",
+   "units": [
+    {
+     "name": "S55",
+     "how": "charged-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      },
+      {
+       "k": "M4 GTS",
+       "v": "three nozzles spray water into the box to cool the air"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the S55's pipes are our guess."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_S55"
+   ]
+  },
+  {
+   "engine": "S58",
+   "units": [
+    {
+     "name": "S58",
+     "how": "charged-lift",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "plate": "lift"
+     },
+     "facts": [
+      {
+       "k": "Throttle",
+       "v": "one"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: no paper on the S58's intake found yet. We drew the usual layout of a turbo six with Valvetronic."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_S58"
+   ]
+  },
+  {
+   "engine": "N63",
+   "units": [
+    {
+     "name": "N63",
+     "how": "chargedtwo",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "boxes": 2
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "two, one for each row"
+      },
+      {
+       "k": "Boxes",
+       "v": "two, on the outside of the V"
+      },
+      {
+       "k": "Pressure at full load",
+       "v": "up to 0.8 bar above the air outside"
+      },
+      {
+       "k": "Valvetronic",
+       "v": "from 2012; since then the throttles stay open most of the time"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the N63's pipes are our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/05_NG%20Engine%20Technology.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1511%20N63TU2%20Engine/N63TU2%20Engine.pdf",
+    "https://en.wikipedia.org/wiki/BMW_S63"
+   ]
+  },
+  {
+   "engine": "S63",
+   "units": [
+    {
+     "name": "S63",
+     "how": "chargedtwo",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "boxes": 2
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "two, one for each row"
+      },
+      {
+       "k": "Boxes",
+       "v": "two, on the outside of the V"
+      },
+      {
+       "k": "Valvetronic",
+       "v": "from the F10 M5 on; since then the throttles stay open most of the time"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the S63's pipes are our guess."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_S63"
+   ]
+  },
+  {
+   "engine": "S68",
+   "units": [
+    {
+     "name": "S68",
+     "how": "chargedtwo",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "boxes": 2
+     },
+     "facts": [
+      {
+       "k": "Boxes",
+       "v": "two, on the outside of the V"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: no paper on the S68's intake found yet. We drew that of the N63 and S63, the V8s before it."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "N74",
+   "units": [
+    {
+     "name": "N74",
+     "how": "chargedfar",
+     "years": null,
+     "model": {
+      "form": "charged",
+      "boxes": 2,
+      "deep": true,
+      "inside": true,
+      "plate": "none"
+     },
+     "facts": [
+      {
+       "k": "Throttles",
+       "v": "two, right behind the turbos and before the coolers"
+      },
+      {
+       "k": "Boxes",
+       "v": "two, in the middle of the V"
+      },
+      {
+       "k": "Coolers",
+       "v": "on top of the engine, cooled by water"
+      },
+      {
+       "k": "Material",
+       "v": "plastic"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: the bends of the N74's pipes are our guess."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST915%20N74%20Engine/N74_Engine_web.pdf"
+   ]
+  },
+  {
+   "engine": "M21",
+   "units": [
+    {
+     "name": "M21",
+     "how": "dieselwarm-1",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "shape": "mid",
+      "plate": "none",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Power",
+       "v": "set by the fuel, not by a throttle"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: no paper on the shape of the M21's intake found yet. The bends are our guess."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M41",
+   "units": [
+    {
+     "name": "M41",
+     "how": "diesel",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "shape": "mid",
+      "plate": "none",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Power",
+       "v": "set by the fuel, not by a throttle"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: no paper on the shape of the M41's intake found yet. We drew that of the M51, from which it comes."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M51",
+   "units": [
+    {
+     "name": "M51",
+     "how": "dieselboth-1",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "shape": "mid",
+      "plate": "none",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Pipes",
+       "v": "six, from a box beside the engine"
+      },
+      {
+       "k": "Power",
+       "v": "set by the fuel, not by a throttle"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: We drew the layout from photos of the engine."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M47",
+   "units": [
+    {
+     "name": "From 2001",
+     "how": "swirl",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "plate": "open",
+      "swirl": true
+     },
+     "facts": [
+      {
+       "k": "Swirl flaps",
+       "v": "one for each cylinder"
+      },
+      {
+       "k": "Shut",
+       "v": "at low revs and little load"
+      }
+     ]
+    },
+    {
+     "name": "First engines",
+     "how": "diesel",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "plate": "none"
+     },
+     "facts": [
+      {
+       "k": "Swirl flaps",
+       "v": "none in the picture"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Swirl flaps",
+     "sign": "The small screws or the flaps come loose and fall into the engine. They can wreck a cylinder or the turbo.",
+     "fix": "better flaps, or blanks in their place"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: at what speed the M47's flaps open: not found yet. The picture opens them from 1,800 to 2,600 rpm.",
+    "Intake: whether the first M47 had swirl flaps: not found yet."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "M57",
+   "units": [
+    {
+     "name": "M57",
+     "how": "swirl",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "plate": "open",
+      "swirl": true
+     },
+     "facts": [
+      {
+       "k": "Swirl flaps",
+       "v": "one for each cylinder"
+      },
+      {
+       "k": "Shut",
+       "v": "at low revs and little load"
+      },
+      {
+       "k": "What moves them",
+       "v": "vacuum; an electric motor on the later American version"
+      },
+      {
+       "k": "Throttle",
+       "v": "one; it stands open in normal driving"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Swirl flaps",
+     "sign": "Early metal flaps can break off and fall into the engine.",
+     "fix": "later plastic flaps, or blanks in their place"
+    },
+    {
+     "what": "Carbon in the intake",
+     "sign": "Soot from the exhaust gas that goes back in, mixed with oil, narrows the pipes. The warning light comes on and the engine runs rough.",
+     "fix": "BMW has the intake taken off and the ports and valves cleaned"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: at what speed the M57's flaps open: not found yet. The picture opens them from 1,800 to 2,600 rpm."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST603%20Introduction%20to%20Diesel%20Technology%20Workbook/Introduction%20to%20Diesel%20Technology_WB_web.pdf",
+    "https://static.nhtsa.gov/odi/tsbs/2014/MC-10148290-9999.pdf"
+   ]
+  },
+  {
+   "engine": "N47",
+   "units": [
+    {
+     "name": "N47",
+     "how": "swirl",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "plate": "open",
+      "swirl": true
+     },
+     "facts": [
+      {
+       "k": "Swirl flaps",
+       "v": "one for each cylinder, moved by an electric motor"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [
+    {
+     "what": "Carbon in the intake",
+     "sign": "Soot covers the flaps, narrows the way and can make them fail.",
+     "fix": "clean or replace the intake"
+    }
+   ],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: at what speed the N47's flaps open: not found yet. The picture opens them from 1,800 to 2,600 rpm."
+   ],
+   "sources": [
+    "https://www.instructables.com/BMW-N47-Intake-Inlet-Manifold-Swirl-Flap-Removal-D-1/"
+   ]
+  },
+  {
+   "engine": "N57",
+   "units": [
+    {
+     "name": "N57",
+     "how": "swirl",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "plate": "open",
+      "swirl": true
+     },
+     "facts": [
+      {
+       "k": "Swirl flaps",
+       "v": "one for each cylinder, moved by an electric motor"
+      },
+      {
+       "k": "Shut",
+       "v": "at low revs and with little fuel"
+      },
+      {
+       "k": "Then",
+       "v": "they open further as the engine speeds up"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: at what speed the N57's flaps open: not found yet. The picture opens them from 1,800 to 2,600 rpm."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1306%20N57TU%20Engine/N57TU%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "M67",
+   "units": [
+    {
+     "name": "M67",
+     "how": "diesel",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "boxes": 2,
+      "inside": true,
+      "plate": "none",
+      "metal": true
+     },
+     "facts": [
+      {
+       "k": "Box",
+       "v": "thin cast metal, in the middle of the V"
+      },
+      {
+       "k": "Power",
+       "v": "set by the fuel, not by a throttle"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: whether the M67 has one box or two, and whether it has swirl flaps: not found yet."
+   ],
+   "sources": [
+    "https://manualzz.com/doc/24725258/bmw-m57-service-training"
+   ]
+  },
+  {
+   "engine": "B37",
+   "units": [
+    {
+     "name": "B37",
+     "how": "diesel",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "plate": "open"
+     },
+     "facts": [
+      {
+       "k": "Power",
+       "v": "set by the fuel"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: whether the B37 has swirl flaps: not found yet. The picture shows none. The bends are our guess."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "B47",
+   "units": [
+    {
+     "name": "B47",
+     "how": "diesel",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "plate": "open"
+     },
+     "facts": [
+      {
+       "k": "Power",
+       "v": "set by the fuel"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: whether the B47 has swirl flaps: not found yet. The picture shows none. The bends are our guess."
+   ],
+   "sources": []
+  },
+  {
+   "engine": "B57",
+   "units": [
+    {
+     "name": "B57",
+     "how": "diesel",
+     "years": null,
+     "model": {
+      "form": "diesel",
+      "plate": "open"
+     },
+     "facts": [
+      {
+       "k": "Power",
+       "v": "set by the fuel"
+      }
+     ]
+    }
+   ],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": "The kind of intake, the number of pipes and what the flaps do are real. The bends, the widths and the lengths are our own drawing, set by the size of the engine.",
+   "note": null,
+   "doubts": [
+    "Intake: whether the B57 has swirl flaps: not found yet. The picture shows none. The bends are our guess."
+   ],
+   "sources": []
+  }
+ ]
+}

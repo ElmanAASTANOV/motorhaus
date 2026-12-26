@@ -1,0 +1,613 @@
+{
+ "key": "N62",
+ "code": "N62",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2001 to 2010",
+ "year": 2001,
+ "size": "3.6 to 4.8 L",
+ "story": "The V8 that replaced the M62, designed from scratch. It added Valvetronic, which controls power by changing how far the intake valves open, and timing control on both camshafts. The 4.4 had an intake whose length changes smoothly.",
+ "m": false,
+ "photo": {
+  "image": "engine/N62",
+  "caption": "N62 V8 in a 2005 645Ci cabriolet, engine bay",
+  "author": "The Car Spy",
+  "source": "https://commons.wikimedia.org/wiki/File:2005_BMW_645Ci_Cabriolet_-_Flickr_-_The_Car_Spy_(7).jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium and silicon alloy (Alusil), 90 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Port injection; DIVA variable intake on early 4.4 and X5 4.8is"
+  },
+  {
+   "k": "Turbo",
+   "v": "None (Alpina added a supercharger)"
+  },
+  {
+   "k": "Compression",
+   "v": "3.6: 10.5 to 1; 4.4: 10.0 or 10.5 to 1; 4.8: 10.5 or 11.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "6,500 rpm"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich"
+  }
+ ],
+ "known_for": [
+  "No M version was made",
+  "Stayed in small-scale use at Morgan after BMW dropped it"
+ ],
+ "firsts": [
+  {
+   "year": 2001,
+   "what": "First engine with a continuously variable length intake manifold"
+  },
+  {
+   "year": 2002,
+   "what": "International Engine of the Year, plus Best New Engine and Above 4 litres"
+  }
+ ],
+ "before": "M62",
+ "after": "N63",
+ "doubts": [
+  "Which side of the car holds bank 1 is not stated in the sources read.",
+  "N62B48: 93 x 88.3, compression 10.5 (BMW) or 11.0 (de.wikipedia).",
+  "Rod 138.7 mm is from one aftermarket set (FCP) for N62B44; weak.",
+  "Coolant amount in the X5 E53 4.4i: BMW data pages give 12.5 and 14.4 litres.",
+  "Thermostat temperature not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Iron coat worked out from the Alusil bores.",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them.",
+  "Exhaust: The picture in the BMW paper is small: the pipes are drawn as one shell, not as four into two into one."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N62",
+  "https://de.wikipedia.org/wiki/BMW_N62",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST042%20E65%20Complete%20Vehicle%20(Part%202)/01%20N62%20Engine.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/03_BMW%20Engines%20Introduction.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://fcp-engineering.com/en/m60-m62-n62-m62-m70/1922-bmw-v8-n62b44-fcp-steel-connecting-rods-1387mm.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/7_series_e65/735i_n62_sal/3_technical_data/17__cooling_system_(n62)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e65___n62___b44/",
+  "https://workshop-manuals.com/bmw/5_series_e60/545i_n62_sal/3_technical_data/17__cooling_system_(n62)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e60_e61_e63_e64___n62/",
+  "https://workshop-manuals.com/bmw/x_series_e53/x5_4.4i_m62_offrd/3_technical_data/17__cooling_system_(m62)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e53___m62/",
+  "https://workshop-manuals.com/bmw/x_series_e70/x5_4.8i_n62tu_offrd/3_technical_data/17__cooling_system_(n62tu)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e70___n62tu/",
+  "https://workshop-manuals.com/bmw/7_series_e65/735i_n62_sal/3_technical_data/17__cooling_system_(n62)/0__coolant_checking_cooling_system/4_td__radiator_and_mounting_parts_e65_e70___n62_n62tu_n52_n52k/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST042%20E65%20Complete%20Vehicle%20%28Part%202%29/01%20N62%20Engine.pdf",
+  "https://www.bimmerworld.com/Cooling/Hoses/BMW-N62-Collapsible-Water-Transfer-Pipe-Kit.html",
+  "https://workshop-manuals.com/bmw/5_series_e60/545i_n62_sal/3_technical_data/11__engine_(n62)/40__oil_supply/1_td__oil_supply_n62/"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 92.0,
+   "stroke": 82.7,
+   "rod": 138.7,
+   "bore_spacing": 98,
+   "main_journal": 70,
+   "rod_journal": 54,
+   "firing_order": [
+    1,
+    5,
+    4,
+    8,
+    6,
+    3,
+    7,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_valve": 35,
+   "exhaust_valve": 29,
+   "intake_lift": 9.85,
+   "exhaust_lift": 9.7,
+   "intake_duration": 282,
+   "exhaust_duration": 254,
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "vee-each",
+    "rows": 1,
+    "links": "tooth",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "coat": "iron",
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "log",
+    "cat": {
+     "at": "near",
+     "bricks": 2,
+     "stuff": "ceramic"
+    },
+    "probes": "both",
+    "axis": [
+     0.66,
+     -0.66,
+     -0.36
+    ],
+    "drop": 1.4,
+    "out": 16
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        125,
+        34,
+        38
+       ],
+       [
+        "water",
+        46,
+        146,
+        62
+       ],
+       [
+        "alt",
+        262,
+        -14,
+        31
+       ],
+       [
+        "roller",
+        250,
+        -78,
+        24
+       ],
+       [
+        "steer",
+        190,
+        -146,
+        56
+       ]
+      ]
+     },
+     {
+      "ribs": 4,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        -131,
+        -71,
+        36
+       ],
+       [
+        "ac",
+        -208,
+        0,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   4,
+   8,
+   6,
+   3,
+   7,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the N62B44: bore 92 mm, stroke 82.7 mm, rod 138.7 mm. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium and silicon alloy (Alusil), 90 degree V",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Bore",
+     "v": "92 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "550 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium, two camshafts per bank, 4 valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "32, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "82.7 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "138.7 mm"
+    },
+    {
+     "k": "How many",
+     "v": "8"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 18 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "92 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "82.7 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "17.9 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "valve reliefs"
+    },
+    {
+     "k": "Rings",
+     "v": "three"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts per bank",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Each bank has its own toothed chain from the crankshaft to both VANOS sprockets. Each has a tensioning rail, a guide rail and a short upper guide that sprays oil. A hydraulic tensioner presses each tensioning rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "toothed, one per bank"
+    },
+    {
+     "k": "Guides",
+     "v": "guide rail and upper guide per bank"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic"
+    },
+    {
+     "k": "Oil pump",
+     "v": "separate roller chain"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt",
+   "facts": [
+    {
+     "k": "Ribs",
+     "v": "6 on the long belt, 4 on the belt for the air conditioning"
+    }
+   ]
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Port injection; DIVA variable intake on early 4.4 and X5 4.8is"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds with catalysts",
+   "material": "Steel, ceramic honeycomb",
+   "text": "On each bank four pipes join into two and two into one. Manifold and catalyst housing are one part, with a first and a main catalyst one behind the other.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "4 into 2 into 1 on each bank"
+    },
+    {
+     "k": "Catalysts",
+     "v": "2 in each housing, ceramic"
+    },
+    {
+     "k": "Probes",
+     "v": "In front of and behind the housing"
+    }
+   ],
+   "shows": "exhaust"
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "None (Alpina added a supercharger)"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "N62B36",
+   "cc": 3600,
+   "bore": 84.0,
+   "stroke": 81.2,
+   "kw": 200,
+   "rpm": 6200,
+   "nm": 360,
+   "cars": "735i E65",
+   "years": "2001 to 2005"
+  },
+  {
+   "code": "N62B40",
+   "cc": 4000,
+   "bore": 87.0,
+   "stroke": 84.1,
+   "kw": 225,
+   "rpm": 6300,
+   "nm": 390,
+   "cars": "540i E60, 740i E65",
+   "years": "2005 to 2010"
+  },
+  {
+   "code": "N62B44",
+   "cc": 4398,
+   "bore": 92.0,
+   "stroke": 82.7,
+   "kw": 235,
+   "rpm": 6100,
+   "nm": 440,
+   "cars": "X5 4.4i E53",
+   "years": "2003 to 2006"
+  },
+  {
+   "code": "N62B44",
+   "cc": 4398,
+   "bore": 92.0,
+   "stroke": 82.7,
+   "kw": 245,
+   "rpm": 6100,
+   "nm": 450,
+   "cars": "745i E65, 545i E60, 645Ci E63",
+   "years": "2001 to 2005"
+  },
+  {
+   "code": "N62B48",
+   "cc": 4799,
+   "bore": 93.0,
+   "stroke": 88.3,
+   "kw": 265,
+   "rpm": 6200,
+   "nm": 500,
+   "cars": "X5 4.8is E53",
+   "years": "2004 to 2006"
+  },
+  {
+   "code": "N62B48",
+   "cc": 4799,
+   "bore": 93.0,
+   "stroke": 88.3,
+   "kw": 261,
+   "rpm": 6300,
+   "nm": 475,
+   "cars": "X5 4.8i E70",
+   "years": "2007 to 2010"
+  },
+  {
+   "code": "N62B48",
+   "cc": 4799,
+   "bore": 93.0,
+   "stroke": 88.3,
+   "kw": 270,
+   "rpm": 6300,
+   "nm": 490,
+   "cars": "550i E60, 650i E63, 750i E65",
+   "years": "2005 to 2010"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "8.0 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "14.0 to 14.5 litres in the E65",
+   "note": "E60 545i: 13.8 (manual) to 14.2 (automatic). X5 E70: 14.6. X5 E53: 12.5 or 14.4 on two BMW data pages. Cap opens at 2 bar. The coolant transfer pipe in the valley between the banks leaks at its front seal."
+  }
+ ]
+}

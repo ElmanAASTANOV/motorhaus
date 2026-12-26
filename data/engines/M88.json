@@ -1,0 +1,484 @@
+{
+ "key": "M88",
+ "code": "M88",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1978 to 1989",
+ "year": 1978,
+ "size": "3.5 to 3.8 L",
+ "story": "A racing-bred six with two camshafts and four valves per cylinder, made first for the M1 mid-engined sports car. A road version with electronic injection later powered the M635 CSi and the first M5.",
+ "m": false,
+ "photo": {
+  "image": "engine/M88",
+  "caption": "M88/3 engine on a museum stand, exhaust side",
+  "author": "Micham6 (CC BY-SA 3.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M88_3_Auspuffseite.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Chain driven camshafts, one throttle per cylinder"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Kugelfischer mechanical injection (M88); Bosch Motronic (M88/3)"
+  },
+  {
+   "k": "Turbo",
+   "v": "None on road cars; two on the M88/2 racer"
+  },
+  {
+   "k": "Compression",
+   "v": "9.0 to 1 (M88), 10.5 to 1 (M88/3)"
+  },
+  {
+   "k": "Weight",
+   "v": "238 kg (M88)"
+  }
+ ],
+ "known_for": [
+  "Six separate throttle bodies",
+  "Dry sump oil system in the M1"
+ ],
+ "firsts": [
+  {
+   "year": 1978,
+   "what": "First BMW production engine with two overhead camshafts"
+  }
+ ],
+ "after": "S38",
+ "doubts": [
+  "The rod length of 144 mm comes from one seller, whose text also names the S38B35.",
+  "Firing order not listed for M88 by name in the sources read.",
+  "M1 M88: compression 9.0.",
+  "German page gives a duplex chain in its summary, the English page a single row chain.",
+  "M88/3 start: 1983 (English) or April 1984 (German).",
+  "M88/2 power is quoted from 625 kW to about 1000 PS depending on boost.",
+  "Coolant amount not found.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Sources disagree: English Wikipedia says single row, German says duplex.",
+  "Guide count, tensioner type and piston details worked out.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: No catalyst is drawn; the engine is older than BMW's catalysts.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_M88",
+  "https://en.wikipedia.org/wiki/BMW_M88",
+  "https://www.unixnerd.co.uk/s38.html",
+  "https://au.maxpeedingrods.com/product/BMW-European-Spec-5-Series-E28-M5-3-5L-M88-3-144mm-Connecting-Rod-High-Performance-4340-EN24-H-Beam-Conrod.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 93.4,
+   "stroke": 84.0,
+   "rod": 144,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_drive": "single chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "dome",
+    "pockets": 4
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "axis": [
+     0.66,
+     -1,
+     0.2
+    ],
+    "start": [
+     25,
+     -98,
+     46
+    ]
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "water",
+        0,
+        146,
+        58
+       ],
+       [
+        "alt",
+        184,
+        96,
+        36
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "steer",
+        176,
+        -66,
+        54
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "ac",
+        -198,
+        -22,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 9000,
+  "red_line": null,
+  "built": "Built from the measures of the M88/3: bore 93.4 mm, stroke 84 mm, rod 144 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "93.4 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "576 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "84 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "144 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Pistons with a raised crown and four valve pockets for high compression.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "93.4 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "84 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "raised, four valve pockets"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Chain driven camshafts, one throttle per cylinder"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A single row chain runs from the crankshaft round both cam sprockets. Guide rails hold its runs and a tensioner presses one rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic piston"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Three V-belts run round the crank pulley. The first turns the water pump and alternator, the second the steering pump, the third the air conditioning. The alternator sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft, together with the vibration damper: a heavy ring on a layer of rubber that calms the twisting of the crankshaft.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Kugelfischer mechanical injection (M88); Bosch Motronic (M88/3)"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "None on road cars; two on the M88/2 racer"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "M88",
+   "cc": 3453,
+   "bore": 93.4,
+   "stroke": 84,
+   "kw": 204,
+   "rpm": 6500,
+   "nm": 330,
+   "cars": "M1",
+   "years": "1978 to 1981"
+  },
+  {
+   "code": "M88/1",
+   "cc": 3498,
+   "bore": 94,
+   "stroke": 84,
+   "kw": 345,
+   "rpm": 9000,
+   "nm": 390,
+   "cars": "M1 Procar and Group 4 racing",
+   "years": "1979 to 1980"
+  },
+  {
+   "code": "M88/2",
+   "cc": 3191,
+   "bore": 92,
+   "stroke": 80,
+   "kw": 625,
+   "rpm": 9000,
+   "cars": "M1 Group 5 racing, turbocharged",
+   "years": "1979 to 1981"
+  },
+  {
+   "code": "M88/3",
+   "cc": 3453,
+   "bore": 93.4,
+   "stroke": 84,
+   "kw": 210,
+   "rpm": 6500,
+   "nm": 340,
+   "cars": "M635 CSi E24, M5 E28, 745i E23 (South Africa)",
+   "years": "1983 to 1989"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "note": "Blue is the coolant sold today for BMWs built before 2018; the factory fill of the time may differ."
+  }
+ ]
+}

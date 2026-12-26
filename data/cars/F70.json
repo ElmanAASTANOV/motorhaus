@@ -1,0 +1,212 @@
+{
+ "slug": "F70",
+ "position": 27,
+ "name": "1 Series",
+ "codes": [
+  "F70"
+ ],
+ "series": "1 Series",
+ "from": 2024,
+ "bodies": [
+  "Hatchback"
+ ],
+ "story": "The fourth 1 Series, a thorough rework of the F40 on the same front drive platform. Petrol models lose the letter i and there is no manual gearbox.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/F70",
+  "caption": "BMW 120 (F70)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_120_%28F70%29_DSC_8216.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "José Casas, Jae-heon Lee and Ted Lee (exterior), Julius Laurien (interior)"
+  },
+  {
+   "k": "Built at",
+   "v": "Leipzig"
+  },
+  {
+   "k": "Shown",
+   "v": "June 2024"
+  },
+  {
+   "k": "Followed",
+   "v": "F40"
+  }
+ ],
+ "size": {
+  "length_mm": "4361",
+  "width_mm": "1800",
+  "height_mm": "1459",
+  "wheelbase_mm": "2670",
+  "weight_kg": "1465 to 1625",
+  "boot_l": "380"
+ },
+ "body_list": [
+  {
+   "name": "Hatchback",
+   "code": "F70",
+   "from": 2024
+  }
+ ],
+ "models": [
+  {
+   "name": "116",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 91,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 9.8,
+   "vmax": 210
+  },
+  {
+   "name": "118",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 115,
+   "from": 2024,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "120",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 125,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.8,
+   "vmax": 226
+  },
+  {
+   "name": "120",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 150,
+   "from": 2024,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "123 xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 160,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 360,
+   "t100": 6.3,
+   "vmax": 246
+  },
+  {
+   "name": "M135 xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 221,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 4.9,
+   "vmax": 250
+  },
+  {
+   "name": "118d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2024,
+   "fuel": "Diesel",
+   "nm": 360,
+   "t100": 8.3,
+   "vmax": 222
+  },
+  {
+   "name": "120d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 120,
+   "from": 2024,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.9,
+   "vmax": 222
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "7-speed dual clutch (Steptronic)",
+   "code": "Getrag/Magna 7DCT300",
+   "gears": 7,
+   "models": "All models",
+   "years": "2024 on",
+   "gearbox": "Getrag-7DCT300"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Aluminium and steel axle"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Three-link axle in steel"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs; ventilated on M135, compound discs optional"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Front, or all wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2024,
+   "model": "all",
+   "what": "First BMW to drop the letter i from petrol model names."
+  },
+  {
+   "year": 2024,
+   "model": "all",
+   "what": "First 1 Series with no manual gearbox."
+  },
+  {
+   "year": 2024,
+   "model": "all",
+   "what": "First BMW offered with a contrast colour roof option, as the English source puts it."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2024-06",
+   "what": "Shown."
+  },
+  {
+   "when": "2024-07",
+   "what": "Production starts in Leipzig."
+  },
+  {
+   "when": "2024-10",
+   "what": "On sale."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "doubts": [
+  "Boot is 300 to 305 l on 120 and 120d because of the 48 V battery.",
+  "The contrast roof claim is from one source."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_1_Series_(F70)",
+  "https://de.wikipedia.org/wiki/BMW_F70"
+ ]
+}

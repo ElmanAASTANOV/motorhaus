@@ -1,0 +1,338 @@
+{
+ "slug": "E83",
+ "position": 53,
+ "name": "X3",
+ "codes": [
+  "E83"
+ ],
+ "series": "X3",
+ "from": 2003,
+ "to": 2010,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "The first X3, a smaller sister of the X5 with all-wheel drive as standard, designed with and built by Magna Steyr in Austria.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/E83",
+  "caption": "2010 BMW X3 xDrive20d SE (E83) in Montego Blue",
+  "author": "Harvey Bold",
+  "source": "https://commons.wikimedia.org/wiki/File:2010_BMW_X3_SE_xDrive20d_-_1995cc_2.0_(176PS)_Diesel_-_Montego_Blue_-_05-2024,_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "BMW with Magna Steyr"
+  },
+  {
+   "k": "Built",
+   "v": "614,824"
+  },
+  {
+   "k": "Built at",
+   "v": "Magna Steyr, Graz"
+  },
+  {
+   "k": "Torque split",
+   "v": "40:60 front to rear by default"
+  },
+  {
+   "k": "Boot",
+   "v": "480 litres, 20 more than the first X5"
+  }
+ ],
+ "size": {
+  "length_mm": "4565",
+  "width_mm": "1853",
+  "height_mm": "1674",
+  "wheelbase_mm": "2795",
+  "weight_kg": "1730 to 1950",
+  "boot_l": "480"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "E83",
+   "from": 2003,
+   "to": 2010,
+   "made": 614824
+  }
+ ],
+ "models": [
+  {
+   "name": "2.0i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 110,
+   "from": 2005,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 200,
+   "t100": 11.5,
+   "vmax": 198
+  },
+  {
+   "name": "2.5i",
+   "engine": "M54B25",
+   "family": "M54",
+   "kw": 141,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 8.9,
+   "vmax": 208
+  },
+  {
+   "name": "2.5si",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 160,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 8.5,
+   "vmax": 210
+  },
+  {
+   "name": "3.0i",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 7.8,
+   "vmax": 210
+  },
+  {
+   "name": "3.0si",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 200,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 315,
+   "t100": 7.2,
+   "vmax": 210
+  },
+  {
+   "name": "xDrive20i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 110,
+   "from": 2005,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive25i",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 160,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive30i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 200,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "2.0d",
+   "engine": "M47D20",
+   "family": "M47",
+   "kw": 110,
+   "from": 2004,
+   "to": 2007,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "2.0d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 130,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 8.9,
+   "vmax": 206
+  },
+  {
+   "name": "3.0d",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 150,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "3.0d",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 160,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 500,
+   "t100": 7.4,
+   "vmax": 210
+  },
+  {
+   "name": "3.0sd",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 210,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 580,
+   "t100": 6.6,
+   "vmax": 240
+  },
+  {
+   "name": "xDrive18d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 105,
+   "from": 2009,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 10.3,
+   "vmax": 195
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 130,
+   "from": 2007,
+   "to": 2010,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 160,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive35d",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 210,
+   "from": 2006,
+   "to": 2010,
+   "fuel": "Diesel"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Most models",
+   "years": "2003 to 2010"
+  },
+  {
+   "name": "5-speed automatic",
+   "gears": 5,
+   "models": "Petrol sixes and 3.0d, early cars",
+   "years": "2003 to 2005"
+  },
+  {
+   "name": "6-speed automatic",
+   "gears": 6,
+   "models": "Optional; standard on 3.0sd",
+   "years": "2005 to 2010"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "From the E46 330xi"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive), standard on every model"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2003,
+   "model": "all",
+   "what": "First BMW to carry the xDrive name officially."
+  },
+  {
+   "year": 2003,
+   "model": "all",
+   "what": "The first premium SUV of its size on the market, per English Wikipedia."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2003-09",
+   "what": "Shown at the Frankfurt show."
+  },
+  {
+   "when": "2004-01",
+   "what": "On sale."
+  },
+  {
+   "when": "2005-09",
+   "what": "2.0i added."
+  },
+  {
+   "when": "2006-09",
+   "what": "Facelift and new six-cylinder engines."
+  },
+  {
+   "when": "2008-06",
+   "what": "500,000th car built in Graz."
+  },
+  {
+   "when": "2010-08",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2006-09",
+  "changes": [
+   "New headlights, kidney grille and front bumper",
+   "New tail lights and rear bumper",
+   "Much improved interior",
+   "New engines, including the biturbo 3.0sd"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E83-rear",
+   "kind": "rear",
+   "caption": "BMW X3 E83 after the facelift, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X3_%28E83%29_Facelift_rear_20100926.jpg"
+  }
+ ],
+ "doubts": [
+  "Top speeds are without the M Sport or V-rated tyre options, which raise some.",
+  "German says on sale January 2004; the X3 was shown in 2003."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E83",
+  "https://en.wikipedia.org/wiki/BMW_X3"
+ ]
+}

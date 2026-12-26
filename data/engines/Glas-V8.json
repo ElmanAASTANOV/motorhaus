@@ -1,0 +1,357 @@
+{
+ "key": "Glas-V8",
+ "code": "Glas V8",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1966 to 1968",
+ "year": 1966,
+ "story": "A V8 designed by the small maker Glas for its luxury coupé, on the idea of joining two of its 1.3 litre fours. BMW took over Glas in 1966 and sold the 3 litre version under its own badge.",
+ "m": false,
+ "photo": {
+  "image": "engine/Glas-V8",
+  "caption": "Glas V8 on an engine test bench",
+  "author": "Thomas Vogt",
+  "source": "https://commons.wikimedia.org/wiki/File:Glas_V8_Motorenpr%C3%BCfstand_(55564109161).jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Grey cast iron, 90 degrees, five-bearing crankshaft"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Light alloy, one overhead camshaft per bank, rocker arms"
+  },
+  {
+   "k": "Valve control",
+   "v": "Toothed belts drive the camshafts"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Three Solex 35 DDIS twin carburettors"
+  },
+  {
+   "k": "Compression",
+   "v": "9.2:1"
+  }
+ ],
+ "known_for": [
+  "418 BMW Glas 3000 V8 coupés were built"
+ ],
+ "doubts": [
+  "Rod length and firing order not found.",
+  "Glas 3000: 78 x 78.",
+  "Coolant data not found: type, amount, thermostat and cap.",
+  "One belt per cam bank from a 1965 magazine note. Tensioner and pistons not known.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: No catalyst is drawn; the engine is older than BMW's catalysts.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/Glas_V8",
+  "https://www.zwischengas.com/en/articles/cars/Glas-2600-V8-von-1965-Mit-Mut-Leistung-und-Komfort-zum-Traumwagen-.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 75.0,
+   "stroke": 73.0,
+   "cams": "sohc",
+   "valves_per_cylinder": 2,
+   "timing_drive": "belt",
+   "timing_side": "front",
+   "injection": "carburettor",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "belt",
+    "path": "vee-each",
+    "links": "tooth"
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 2,
+    "made": "cast"
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "log",
+    "iron": true,
+    "axis": [
+     0.9,
+     -0.34,
+     -0.27
+    ],
+    "drop": 4.4
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "dynamo": true,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "water",
+        0,
+        152,
+        60
+       ],
+       [
+        "alt",
+        112,
+        262,
+        40
+       ]
+      ]
+     }
+    ],
+    "damp": false
+   }
+  },
+  "order": [
+   1,
+   5,
+   4,
+   8,
+   6,
+   3,
+   7,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 5600,
+  "red_line": null,
+  "built": "Built from the measures of the Glas 2600 V8: bore 75 mm, stroke 73 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing belt"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Grey cast iron, 90 degrees, five-bearing crankshaft",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Bore",
+     "v": "75 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "323 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Light alloy, one overhead camshaft per bank, rocker arms",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "9.2 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "73 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "8"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "75 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "73 mm"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "One overhead camshaft per bank",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Toothed belts drive the camshafts"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing belt",
+   "text": "Each bank has its own toothed belt from the crankshaft to the one camshaft in that head.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Drive",
+     "v": "two toothed belts"
+    },
+    {
+     "k": "Cams",
+     "v": "one in each head"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One V-belt runs round the crank pulley and turns the water pump and dynamo. The dynamo sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft and turns with it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Three Solex 35 DDIS twin carburettors"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "2600",
+   "cc": 2580,
+   "bore": 75.0,
+   "stroke": 73.0,
+   "kw": 110,
+   "rpm": 5600,
+   "nm": 203,
+   "cars": "Glas 2600 V8",
+   "years": "1966 to 1968"
+  },
+  {
+   "code": "3000",
+   "cc": 2982,
+   "bore": 78.0,
+   "stroke": 78.0,
+   "kw": 118,
+   "rpm": 5100,
+   "nm": 236,
+   "cars": "BMW Glas 3000 V8",
+   "years": "1967 to 1968"
+  }
+ ]
+}

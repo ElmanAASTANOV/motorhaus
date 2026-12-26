@@ -1,0 +1,172 @@
+{
+ "slug": "326",
+ "position": 85,
+ "name": "326",
+ "series": "Classic",
+ "from": 1936,
+ "to": 1941,
+ "bodies": [
+  "Sedan",
+  "Convertible"
+ ],
+ "story": "The 326 was BMW's first four-door saloon, a streamlined two-litre six. It sold well despite its price and was the base for the 320, 321, 327 and 335.",
+ "tone": "#682921",
+ "photo": {
+  "image": "car/326",
+  "caption": "1938 BMW 326 saloon",
+  "author": "BMW_326_Limousine_1938.jpg: Lars-Göran Lindgren Sweden\nderiv",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_326_limousine_1938_as_before_but_slightly_cropped.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Fritz Fiedler and Alfred Böning (engineering), Peter Szymanowski (styling)"
+  },
+  {
+   "k": "Built",
+   "v": "15,949"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach, bodies from Ambi-Budd in Berlin"
+  },
+  {
+   "k": "Price",
+   "v": "6,650 Reichsmarks (small cabriolet)"
+  }
+ ],
+ "size": {
+  "length_mm": "4600",
+  "width_mm": "1600",
+  "height_mm": "1540",
+  "wheelbase_mm": "2870",
+  "weight_kg": "1100"
+ },
+ "body_list": [
+  {
+   "name": "Four-door saloon",
+   "from": 1936,
+   "to": 1941
+  },
+  {
+   "name": "Two-door and four-door cabriolet",
+   "from": 1936,
+   "to": 1941
+  }
+ ],
+ "models": [
+  {
+   "name": "326",
+   "engine": "M78",
+   "family": "M78",
+   "kw": 37,
+   "from": 1936,
+   "to": 1941,
+   "fuel": "Petrol",
+   "vmax": 115
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, synchromesh on top two, freewheel on lower two",
+   "gears": 4,
+   "models": "326",
+   "years": "1936 to 1941"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones above, a leaf spring across the car below"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on two lengthwise torsion bars"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, hydraulic"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, hydraulic"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1936,
+   "model": "326",
+   "what": "First BMW with four doors."
+  },
+  {
+   "year": 1936,
+   "model": "326",
+   "what": "First BMW with hydraulic brakes."
+  },
+  {
+   "year": 1936,
+   "model": "326",
+   "what": "Rear axle sprung by torsion bars, a new layout for the maker."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1936-02",
+   "what": "Shown at the Berlin motor show."
+  },
+  {
+   "when": "1936-05",
+   "what": "Goes on sale."
+  },
+  {
+   "when": "1941",
+   "what": "Production stops."
+  },
+  {
+   "when": "1945",
+   "what": "A few more cars are put together from leftover parts."
+  },
+  {
+   "when": "1949",
+   "what": "Eisenach builds an updated version as the EMW 340."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/326-rear",
+   "kind": "rear",
+   "caption": "326 saloon from the rear, 1937",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_326_1937_02.JPG"
+  },
+  {
+   "image": "photo/326-inside",
+   "kind": "inside",
+   "caption": "326 dashboard",
+   "author": "Sergey Rodovnichenko from Moscow, Russia",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_1938_%284608289069%29.jpg"
+  },
+  {
+   "image": "photo/326-body",
+   "kind": "body",
+   "caption": "326 cabriolet",
+   "author": "nakhon100",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_326_Cabriolet_%285455993456%29.jpg"
+  }
+ ],
+ "doubts": [
+  "Sales start May 1936 is uncited on en.wikipedia.",
+  "The yearly table columns are ambiguous; only the total is safe."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_326",
+  "https://en.wikipedia.org/wiki/BMW_326"
+ ]
+}

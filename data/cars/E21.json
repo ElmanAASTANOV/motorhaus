@@ -1,0 +1,362 @@
+{
+ "slug": "E21",
+ "position": 0,
+ "name": "3 Series",
+ "codes": [
+  "E21"
+ ],
+ "series": "3 Series",
+ "from": 1975,
+ "to": 1983,
+ "bodies": [
+  "Sedan",
+  "Convertible"
+ ],
+ "story": "The first 3 Series, built from 1975 to 1983 as the successor to the 02. A small two-door with a dashboard angled to the driver, it founded BMW's best selling line.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/E21",
+  "caption": "BMW 316 (E21)",
+  "author": "Jeroen Coebergh",
+  "source": "https://commons.wikimedia.org/wiki/File:E21_BMW_316.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Paul Bracq"
+  },
+  {
+   "k": "Built",
+   "v": "1,364,039 (with 4,595 Baur convertibles)"
+  },
+  {
+   "k": "Replaced",
+   "v": "02 Series"
+  },
+  {
+   "k": "Followed by",
+   "v": "E30"
+  },
+  {
+   "k": "Honour",
+   "v": "Listed by the Design Museum London among fifty cars that changed the world"
+  }
+ ],
+ "size": {
+  "length_mm": "4355 (US cars about 4500)",
+  "width_mm": "1610",
+  "height_mm": "1380",
+  "wheelbase_mm": "2565",
+  "weight_kg": "1010 to 1180",
+  "boot_l": "404",
+  "tank_l": "58"
+ },
+ "body_list": [
+  {
+   "name": "Two-door sedan",
+   "from": 1975,
+   "to": 1983
+  },
+  {
+   "name": "Baur TopCabriolet",
+   "from": 1978,
+   "to": 1981,
+   "made": 4595
+  }
+ ],
+ "special": [
+  {
+   "name": "323i",
+   "years": "1977 to 1982",
+   "what": "Top model with 105 kW and disc brakes all round."
+  },
+  {
+   "name": "Baur TopCabriolet",
+   "years": "1978 to 1981",
+   "made": 4595,
+   "what": "Targa roof and folding rear hood, sold by BMW dealers."
+  },
+  {
+   "name": "320iS (USA)",
+   "years": "from 1981",
+   "made": 2500,
+   "what": "Sport package with Recaro seats and limited-slip differential."
+  }
+ ],
+ "models": [
+  {
+   "name": "315",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 55,
+   "from": 1981,
+   "to": 1983,
+   "fuel": "Petrol",
+   "nm": 110,
+   "t100": 14.8,
+   "vmax": 154
+  },
+  {
+   "name": "316",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 66,
+   "from": 1975,
+   "to": 1980,
+   "fuel": "Petrol",
+   "t100": 12.5,
+   "vmax": 167
+  },
+  {
+   "name": "316",
+   "engine": "M10B18",
+   "family": "M10",
+   "kw": 66,
+   "from": 1980,
+   "to": 1982,
+   "fuel": "Petrol",
+   "t100": 12.5,
+   "vmax": 167
+  },
+  {
+   "name": "318",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 72,
+   "from": 1975,
+   "to": 1980,
+   "fuel": "Petrol",
+   "t100": 11.9,
+   "vmax": 165
+  },
+  {
+   "name": "318i",
+   "engine": "M10B18",
+   "family": "M10",
+   "kw": 77,
+   "from": 1980,
+   "to": 1982,
+   "fuel": "Petrol",
+   "nm": 145,
+   "t100": 11.5,
+   "vmax": 173
+  },
+  {
+   "name": "320",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 80,
+   "from": 1975,
+   "to": 1977,
+   "fuel": "Petrol",
+   "nm": 160,
+   "t100": 11.2,
+   "vmax": 170
+  },
+  {
+   "name": "320/6",
+   "engine": "M20B20",
+   "family": "M20",
+   "kw": 90,
+   "from": 1977,
+   "to": 1982,
+   "fuel": "Petrol",
+   "nm": 160,
+   "t100": 10.0,
+   "vmax": 181
+  },
+  {
+   "name": "320i",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 92,
+   "from": 1975,
+   "to": 1977,
+   "fuel": "Petrol",
+   "nm": 170,
+   "t100": 9.9,
+   "vmax": 182
+  },
+  {
+   "name": "320i (US)",
+   "engine": "M10B20",
+   "family": "M10",
+   "kw": 82,
+   "from": 1977,
+   "to": 1979,
+   "fuel": "Petrol",
+   "nm": 160,
+   "t100": 11.2,
+   "vmax": 170
+  },
+  {
+   "name": "320i (US)",
+   "engine": "M10B18",
+   "family": "M10",
+   "kw": 75,
+   "from": 1980,
+   "to": 1983,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "323i",
+   "engine": "M20B23",
+   "family": "M20",
+   "kw": 105,
+   "from": 1978,
+   "to": 1982,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 9.5,
+   "vmax": 190
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "code": "Getrag 242",
+   "gears": 4,
+   "gearbox": "Getrag-242"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 245",
+   "gears": 5,
+   "years": "close ratio from 1976",
+   "gearbox": "Getrag-245"
+  },
+  {
+   "name": "3-speed automatic",
+   "code": "ZF 3HP22",
+   "gears": 3,
+   "models": "318 and 320",
+   "gearbox": "ZF-3HP22"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs, power assisted"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums; discs on the 323i"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "165/80 R13 to 185/70 R13"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1975,
+   "model": "all",
+   "what": "The first BMW 3 Series."
+  },
+  {
+   "year": 1975,
+   "model": "all",
+   "what": "Introduced BMW's cockpit with the centre console angled to the driver (also credited to the E12)."
+  },
+  {
+   "year": 1977,
+   "model": "320, 323i",
+   "what": "First six-cylinder engines in the 3 Series."
+  },
+  {
+   "year": 1978,
+   "model": "323i",
+   "what": "First fuel-injected six in a 3 Series."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1975-06",
+   "what": "Production starts."
+  },
+  {
+   "when": "1975-07",
+   "what": "Shown at the Munich Olympic Stadium."
+  },
+  {
+   "when": "1975",
+   "what": "320i with fuel injection."
+  },
+  {
+   "when": "1977",
+   "what": "Six-cylinder 320 and 323i shown in Frankfurt."
+  },
+  {
+   "when": "1979-08",
+   "what": "Facelift."
+  },
+  {
+   "when": "1981",
+   "what": "Economy 315."
+  },
+  {
+   "when": "1983-12",
+   "what": "Last E21 built."
+  }
+ ],
+ "facelift": {
+  "when": "1979-08",
+  "changes": [
+   "New split tail lights, some with rear fog lamps",
+   "Rotary knobs for heating instead of sliders",
+   "Better room for air conditioning in the centre stack",
+   "Digital clock below the instruments"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E21-rear",
+   "kind": "rear",
+   "caption": "E21 316, rear three-quarter",
+   "author": "Rudolf Stricker",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E21_rear_20080331.jpg"
+  },
+  {
+   "image": "photo/E21-inside",
+   "kind": "inside",
+   "caption": "Dashboard of an E21 316",
+   "author": "flyz1",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E21_%28316%29_-_wn%C4%99trze_-_Muzeum_Motoryzacji_Topacz_%28crop%29.jpg"
+  },
+  {
+   "image": "photo/E21-body",
+   "kind": "body",
+   "caption": "E21 Baur TopCabriolet, front three-quarter",
+   "author": "AlfvanBeem",
+   "source": "https://commons.wikimedia.org/wiki/File:1979_BMW_320_Baur.JPG"
+  }
+ ],
+ "doubts": [
+  "The angled console: German E24 text credits the E12 (1972) with the driver-facing cockpit and the E21 with the console controls.",
+  "323i dated 1977 (shown) and 1978 (on sale).",
+  "320/6 figures: auto-data 90 kW, 180 km/h.",
+  "Some acceleration figures differ between auto-data and English Wikipedia."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E21",
+  "https://en.wikipedia.org/wiki/BMW_3_Series_(E21)",
+  "https://www.auto-data.net/en/bmw-3-series-model-953"
+ ]
+}

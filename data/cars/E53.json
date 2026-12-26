@@ -1,0 +1,246 @@
+{
+ "slug": "E53",
+ "position": 59,
+ "name": "X5",
+ "codes": [
+  "E53"
+ ],
+ "series": "X5",
+ "from": 1999,
+ "to": 2006,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "BMW's first SUV, which the company called a Sports Activity Vehicle. It drove more like a saloon than an off-roader and shared much with the E39 5 Series and the Range Rover of the time.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/E53",
+  "caption": "2002 BMW X5 4.4 Sport (E53)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2002_BMW_X5_Sport_Automatic_4.4_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Frank Stephenson; Chris Chapman worked on the early models"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg, South Carolina; Toluca, Mexico"
+  },
+  {
+   "k": "Production",
+   "v": "September 1999 to September 2006"
+  },
+  {
+   "k": "Torque split",
+   "v": "62% to the rear at launch"
+  }
+ ],
+ "size": {
+  "length_mm": "4667",
+  "width_mm": "1872",
+  "height_mm": "1707",
+  "wheelbase_mm": "2820",
+  "weight_kg": "2070 to 2275"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "E53",
+   "from": 1999,
+   "to": 2006
+  }
+ ],
+ "special": [
+  {
+   "name": "4.6is",
+   "years": "2002 to 2003",
+   "what": "Sport model with 20 inch wheels and flared arches."
+  },
+  {
+   "name": "4.8is",
+   "years": "2004 to 2006",
+   "what": "Top model with 265 kW and 246 km/h."
+  },
+  {
+   "name": "X5 Le Mans",
+   "years": "2000",
+   "made": 1,
+   "what": "Show car with a V12 of about 515 kW."
+  }
+ ],
+ "models": [
+  {
+   "name": "3.0i",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 2000,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 8.5,
+   "vmax": 202
+  },
+  {
+   "name": "4.4i",
+   "engine": "M62B44TÜ",
+   "family": "M62",
+   "kw": 210,
+   "from": 2000,
+   "to": 2003,
+   "fuel": "Petrol",
+   "nm": 440,
+   "t100": 7.5,
+   "vmax": 206
+  },
+  {
+   "name": "4.4i",
+   "engine": "N62B44",
+   "family": "N62",
+   "kw": 235,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 440,
+   "t100": 7.0,
+   "vmax": 210
+  },
+  {
+   "name": "4.6is",
+   "engine": "M62B46",
+   "family": "M62",
+   "kw": 255,
+   "from": 2002,
+   "to": 2003,
+   "fuel": "Petrol",
+   "nm": 480,
+   "t100": 6.5,
+   "vmax": 240
+  },
+  {
+   "name": "4.8is",
+   "engine": "N62B48",
+   "family": "N62",
+   "kw": 265,
+   "from": 2004,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 6.1,
+   "vmax": 246
+  },
+  {
+   "name": "3.0d",
+   "engine": "M57D30",
+   "family": "M57",
+   "kw": 135,
+   "from": 2001,
+   "to": 2003,
+   "fuel": "Diesel",
+   "nm": 410,
+   "t100": 10.1,
+   "vmax": 200
+  },
+  {
+   "name": "3.0d",
+   "engine": "M57D30TÜ",
+   "family": "M57",
+   "kw": 160,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Diesel",
+   "nm": 500,
+   "t100": 8.3,
+   "vmax": 210
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Independent"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Independent"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels; xDrive from 2003; no low range"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1999,
+   "model": "all",
+   "what": "BMW's first SUV."
+  },
+  {
+   "year": 2003,
+   "model": "facelift",
+   "what": "xDrive all-wheel drive arrives with the facelift."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1999-01",
+   "what": "Shown at the Detroit show."
+  },
+  {
+   "when": "1999-09",
+   "what": "Production starts in the United States."
+  },
+  {
+   "when": "2000-05",
+   "what": "Sales start in Germany."
+  },
+  {
+   "when": "2001-04",
+   "what": "3.0d diesel arrives."
+  },
+  {
+   "when": "2002-02",
+   "what": "4.6is arrives."
+  },
+  {
+   "when": "2003-09",
+   "what": "Facelift with xDrive and the N62 V8."
+  },
+  {
+   "when": "2004-04",
+   "what": "4.8is replaces the 4.6is."
+  },
+  {
+   "when": "2006-09",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2003-09",
+  "changes": [
+   "New headlights with light rings, bonnet, grille and tail lights",
+   "xDrive replaces the fixed all-wheel drive",
+   "New 4.4 V8 (N62) and stronger 3.0d",
+   "Adaptive headlights and soft-close upper tailgate"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E53-rear",
+   "kind": "rear",
+   "caption": "BMW X5 E53 after the facelift, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X5_%28E53%2C_Facelift%29_%E2%80%93_Heckansicht%2C_12._Juni_2011%2C_D%C3%BCsseldorf.jpg"
+  }
+ ],
+ "doubts": [
+  "Top speeds of 3.0i and 4.4i are without the sport package (215 and 230 km/h with it).",
+  "We have no total build count and no gearbox table."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E53",
+  "https://en.wikipedia.org/wiki/BMW_X5_(E53)"
+ ]
+}

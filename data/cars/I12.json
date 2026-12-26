@@ -1,0 +1,227 @@
+{
+ "slug": "I12",
+ "position": 70,
+ "name": "i8",
+ "codes": [
+  "I12",
+  "I15"
+ ],
+ "series": "i",
+ "from": 2014,
+ "to": 2020,
+ "bodies": [
+  "Coupé",
+  "Roadster"
+ ],
+ "story": "The i8 was BMW's mid-engined plug-in hybrid sports car, with a carbon fibre cabin and doors that swing up. It turned the 2009 Vision EfficientDynamics concept into a road car and was built in Leipzig until 2020.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/I12",
+  "caption": "2016 BMW i8",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2016_BMW_i8.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Benoit Jacob (production car)"
+  },
+  {
+   "k": "Built",
+   "v": "20,465 (16,581 coupes, 3,884 roadsters)"
+  },
+  {
+   "k": "Built at",
+   "v": "Leipzig"
+  },
+  {
+   "k": "Electric range",
+   "v": "37 km, from 2018 about 55 km"
+  },
+  {
+   "k": "Battery",
+   "v": "7.1 kWh, from 2018 11.7 kWh"
+  }
+ ],
+ "size": {
+  "length_mm": "4689",
+  "width_mm": "1942",
+  "height_mm": "1289 to 1291",
+  "wheelbase_mm": "2800",
+  "weight_kg": "1485 to 1670",
+  "cd": "0.26",
+  "tank_l": "30, optional 42"
+ },
+ "body_list": [
+  {
+   "name": "Coupe",
+   "code": "I12",
+   "from": 2014,
+   "to": 2020,
+   "made": 16581
+  },
+  {
+   "name": "Roadster",
+   "code": "I15",
+   "from": 2018,
+   "to": 2020,
+   "made": 3884
+  }
+ ],
+ "special": [
+  {
+   "name": "Protonic Red Edition",
+   "years": "2016",
+   "what": "Red paint with grey accents, shown in Geneva."
+  },
+  {
+   "name": "Ultimate Sophisto Edition",
+   "years": "2019 to 2020",
+   "what": "Run-out edition.",
+   "made": 200
+  }
+ ],
+ "models": [
+  {
+   "name": "i8",
+   "engine": "B38K15T0",
+   "family": "B38",
+   "kw": 266,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Hybrid",
+   "nm": 570,
+   "t100": 4.4,
+   "vmax": 250
+  },
+  {
+   "name": "i8",
+   "engine": "B38K15T0",
+   "family": "B38",
+   "kw": 275,
+   "from": 2018,
+   "to": 2020,
+   "fuel": "Hybrid",
+   "nm": 570,
+   "t100": 4.4,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed automatic (petrol engine, rear wheels)",
+   "gears": 6,
+   "models": "i8",
+   "years": "2014 to 2020"
+  },
+  {
+   "name": "2-speed automatic (electric motor, front wheels)",
+   "gears": 2,
+   "models": "i8",
+   "years": "2014 to 2020"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle with aluminium parts"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels: petrol engine at the rear, electric motor at the front"
+  },
+  {
+   "k": "Body",
+   "v": "Carbon fibre cabin on an aluminium frame"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2014,
+   "model": "i8",
+   "what": "First production car offered with laser headlights (option)."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2009-09",
+   "what": "Vision EfficientDynamics concept shown in Frankfurt."
+  },
+  {
+   "when": "2011-09",
+   "what": "i8 Concept shown in Frankfurt."
+  },
+  {
+   "when": "2013-09",
+   "what": "Production coupe unveiled in Frankfurt."
+  },
+  {
+   "when": "2014-04",
+   "what": "Series production starts."
+  },
+  {
+   "when": "2014-06",
+   "what": "First cars handed over in Munich."
+  },
+  {
+   "when": "2017-11",
+   "what": "Roadster and facelift shown in Los Angeles."
+  },
+  {
+   "when": "2018-05",
+   "what": "Roadster on sale, larger battery and more electric power."
+  },
+  {
+   "when": "2019-09",
+   "what": "Ultimate Sophisto Edition of 200 cars shown."
+  },
+  {
+   "when": "2020-06",
+   "what": "Last i8 built."
+  }
+ ],
+ "facelift": {
+  "when": "2018-05",
+  "changes": [
+   "Larger battery, 11.7 kWh",
+   "Electric motor up from 96 to 105 kW",
+   "Petrol particulate filter",
+   "New paint colours"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/I12-rear",
+   "kind": "rear",
+   "caption": "BMW i8 Coupe, rear three-quarter, 2015",
+   "author": "Sir James",
+   "source": "https://commons.wikimedia.org/wiki/File:2015-11-05_BMW_i8_hinten_rechts.JPG"
+  },
+  {
+   "image": "photo/I12-inside",
+   "kind": "inside",
+   "caption": "BMW i8 dashboard, 2018",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_i8_Interior.jpg"
+  },
+  {
+   "image": "photo/I12-body",
+   "kind": "body",
+   "caption": "BMW i8 Roadster",
+   "author": "Cjp24",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_i8_Roadster_%281%29.jpg"
+  }
+ ],
+ "doubts": [
+  "Built total: 20,465 (English Wikipedia) against 20,448 (German)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_i8",
+  "https://en.wikipedia.org/wiki/BMW_i8"
+ ]
+}

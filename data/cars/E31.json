@@ -1,0 +1,3420 @@
+{
+ "slug": "E31",
+ "position": 40,
+ "name": "8 Series",
+ "codes": [
+  "E31"
+ ],
+ "series": "8 Series",
+ "from": 1990,
+ "to": 1999,
+ "bodies": [
+  "Coupé"
+ ],
+ "story": "BMW's big V8 and V12 grand tourer, sold from 1990 to 1999 as a coupe with no centre pillar. It was a showcase for new technology and sat above the old 6 Series in price and speed.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/E31",
+  "caption": "BMW 840Ci (E31)",
+  "author": "nakhon100",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_840_Ci_%287724204324%29_%28cropped%29.jpg"
+ },
+ "hero": {
+  "image": "hall/E31-850CSi",
+  "edge": "hall/E31-850CSi-edge",
+  "caption": "1994 BMW 850CSi (E31) in Orient Blue Metallic"
+ },
+ "hero_tone": "#2b4a7c",
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Klaus Kapitza, design done in 1986"
+  },
+  {
+   "k": "Built",
+   "v": "30,621"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Also assembled",
+   "v": "24 cars by hand in Rosslyn, South Africa"
+  },
+  {
+   "k": "Development cost",
+   "v": "Over 1.5 billion Deutsche Mark"
+  },
+  {
+   "k": "Drag coefficient",
+   "v": "0.29, against 0.39 for the 635CSi before it"
+  },
+  {
+   "k": "Body",
+   "v": "No centre pillar, pop-up headlights"
+  },
+  {
+   "k": "Twelve cylinders",
+   "v": "More than two thirds of all cars"
+  },
+  {
+   "k": "Manual gearbox",
+   "v": "About one car in six"
+  },
+  {
+   "k": "Sold in North America",
+   "v": "6,920"
+  },
+  {
+   "k": "Batteries",
+   "v": "Two of 65 Ah"
+  },
+  {
+   "k": "Art Car",
+   "v": "David Hockney painted an 850CSi in 1995"
+  }
+ ],
+ "size": {
+  "length_mm": "4780",
+  "width_mm": "1855",
+  "height_mm": "1330 to 1340",
+  "wheelbase_mm": "2684",
+  "weight_kg": "1790 to 1865",
+  "cd": "0.29 to 0.31",
+  "boot_l": "320",
+  "tank_l": "90"
+ },
+ "body_list": [
+  {
+   "name": "Coupe",
+   "code": "E31",
+   "from": 1990,
+   "to": 1999,
+   "made": 30621
+  }
+ ],
+ "special": [
+  {
+   "name": "850CSi",
+   "years": "1992 to 1996",
+   "what": "5.6 litre V12 from BMW M with 280 kW and 550 Nm, 6-speed manual only, lower and stiffer, own bumpers and mirrors.",
+   "made": 1510
+  },
+  {
+   "name": "840Ci Sport",
+   "years": "late 1990s",
+   "what": "M aerodynamics package with new bumper parts and side sills, M mirrors, M steering wheel and firmer suspension."
+  },
+  {
+   "name": "Alpina B12 5.0",
+   "years": "1990 to 1994",
+   "what": "Alpina's 850i with 257 kW and 470 Nm, automatic, 280 km/h.",
+   "made": 97
+  },
+  {
+   "name": "Alpina B12 5.7",
+   "years": "1992 to 1996",
+   "what": "Alpina's version of the 850CSi with 306 kW and 570 Nm, 6-speed manual, carbon bonnet with vents, 300 km/h.",
+   "made": 57
+  },
+  {
+   "name": "M8",
+   "years": "1990 to 1991",
+   "what": "One prototype by BMW M with a 6.1 litre 48-valve V12 of about 405 kW, fixed headlights and under 1,450 kg. Never sold; shown in 2010.",
+   "made": 1
+  },
+  {
+   "name": "850i Cabriolet",
+   "years": "1990",
+   "what": "Convertible developed almost to production and then dropped for cost. A red one is in the BMW Museum.",
+   "made": 3
+  },
+  {
+   "name": "830i",
+   "years": "1992",
+   "what": "Test cars with a 3.0 litre V8 of 160 kW, planned as an entry model and never sold.",
+   "made": 18
+  },
+  {
+   "name": "850CSi Art Car",
+   "years": "1995",
+   "what": "David Hockney's painting shows parts under the skin, such as the intake pipes and the driver.",
+   "made": 1
+  },
+  {
+   "name": "Color Line",
+   "years": "1993",
+   "what": "Interior option: black leather with trim panels in Barbados Green, Tobago Blue or Calypso Red to match the paint."
+  },
+  {
+   "name": "BMW Individual",
+   "years": "1990s",
+   "what": "Cars built to the buyer's wishes with special paint, leather and wood."
+  }
+ ],
+ "models": [
+  {
+   "name": "840Ci",
+   "engine": "M60B40",
+   "family": "M60",
+   "kw": 210,
+   "from": 1993,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 7.0,
+   "vmax": 250
+  },
+  {
+   "name": "840Ci",
+   "engine": "M62B44",
+   "family": "M62",
+   "kw": 210,
+   "from": 1995,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 7.0,
+   "vmax": 250
+  },
+  {
+   "name": "850i",
+   "engine": "M70B50",
+   "family": "M70",
+   "kw": 220,
+   "from": 1990,
+   "to": 1994,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 6.8,
+   "vmax": 250
+  },
+  {
+   "name": "850Ci",
+   "engine": "M70B50",
+   "family": "M70",
+   "kw": 220,
+   "from": 1990,
+   "to": 1994,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "850Ci",
+   "engine": "M73B54",
+   "family": "M73",
+   "kw": 240,
+   "from": 1994,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 490,
+   "t100": 6.3,
+   "vmax": 250
+  },
+  {
+   "name": "850CSi",
+   "engine": "S70B56",
+   "family": "S70",
+   "kw": 280,
+   "from": 1992,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 550,
+   "t100": 6.0,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "code": "Getrag 420G",
+   "gears": 6,
+   "models": "840Ci (Europe)",
+   "years": "1993 to 1999",
+   "gearbox": "Getrag-420G",
+   "image": "gearbox/Getrag-420G",
+   "cutout": true
+  },
+  {
+   "name": "6-speed manual",
+   "code": "Getrag 560G",
+   "gears": 6,
+   "models": "850i, 850Ci, 850CSi",
+   "years": "1990 to 1999",
+   "gearbox": "Getrag-560G"
+  },
+  {
+   "name": "4-speed automatic",
+   "code": "ZF 4HP24",
+   "gears": 4,
+   "models": "850i, 850Ci",
+   "years": "1990 to 1994",
+   "gearbox": "ZF-4HP24"
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP30",
+   "gears": 5,
+   "models": "840Ci, 850Ci",
+   "years": "1993 to 1997",
+   "gearbox": "ZF-5HP30",
+   "image": "gearbox/E31-5HP30",
+   "cutout": true
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP24",
+   "gears": 5,
+   "models": "840Ci",
+   "years": "1996 to 1999",
+   "gearbox": "ZF-5HP24",
+   "image": "gearbox/E31-5HP24",
+   "cutout": true
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double-joint spring strut with anti-roll bar"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Integral axle with five links per wheel and anti-roll bar"
+  },
+  {
+   "k": "Rear wheel steering",
+   "v": "Standard on the European 850CSi, extra on 840Ci and 850Ci"
+  },
+  {
+   "k": "Steering",
+   "v": "Recirculating ball, power assisted; Servotronic with a quicker ratio on the 850CSi"
+  },
+  {
+   "k": "Brakes",
+   "v": "Discs all round with ABS, ventilated at the front; larger on the 850CSi"
+  },
+  {
+   "k": "Dampers",
+   "v": "Twin-tube gas; Electronic Damper Control as an option"
+  },
+  {
+   "k": "Stability",
+   "v": "ASC+T standard, DSC optional on V12 cars"
+  },
+  {
+   "k": "Track front and rear",
+   "v": "1554 and 1562 mm; 1564 and 1554 mm on the 850CSi"
+  },
+  {
+   "k": "Wheels",
+   "v": "16 inch; 17 inch forged on the 850CSi"
+  },
+  {
+   "k": "Drive",
+   "v": "Front engine, rear-wheel drive"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1990,
+   "model": "850i",
+   "what": "First road car to pair a V12 with a 6-speed manual gearbox."
+  },
+  {
+   "year": 1990,
+   "model": "850i",
+   "what": "First BMW with the integral rear axle with five links per wheel."
+  },
+  {
+   "year": 1990,
+   "model": "850i",
+   "what": "One of the first cars with an electronic throttle (drive by wire)."
+  },
+  {
+   "year": 1990,
+   "model": "850i",
+   "what": "BMW's first multiplex wiring: several systems share one data line, which saves wire and weight."
+  },
+  {
+   "year": 1990,
+   "model": "850i",
+   "what": "Seat belts built into the front seats."
+  },
+  {
+   "year": 1990,
+   "model": "850i",
+   "what": "Front side windows that drop a little when a door opens and rise when it shuts, to seal without a centre pillar."
+  },
+  {
+   "year": 1990,
+   "model": "850i",
+   "what": "Electric steering column with memory."
+  },
+  {
+   "year": 1992,
+   "model": "850CSi",
+   "what": "Electro-hydraulic rear wheel steering, the forerunner of BMW's later Integral Active Steering."
+  },
+  {
+   "year": 1992,
+   "model": "850CSi",
+   "what": "First BMW M product to carry the CSi badge."
+  },
+  {
+   "year": 1994,
+   "model": "850Ci",
+   "what": "BMW's first car with Steptronic, which lets the driver shift an automatic by hand."
+  },
+  {
+   "year": 1993,
+   "model": "840Ci",
+   "what": "BMW's first V8 coupe since the 3200 CS of the 1960s."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1981-07",
+   "what": "Development starts."
+  },
+  {
+   "when": "1986",
+   "what": "Design is finished."
+  },
+  {
+   "when": "1989-05",
+   "what": "Production starts at Dingolfing."
+  },
+  {
+   "when": "1989-09",
+   "what": "The 850i is shown at the Frankfurt Motor Show."
+  },
+  {
+   "when": "1990",
+   "what": "Sales start with the 850i V12; Electronic Damper Control follows in spring."
+  },
+  {
+   "when": "1991",
+   "what": "The M8 prototype is finished and the 850CSi is shown."
+  },
+  {
+   "when": "1992-08",
+   "what": "850CSi production starts."
+  },
+  {
+   "when": "1993",
+   "what": "The 840Ci V8 joins and the 850i becomes the 850Ci."
+  },
+  {
+   "when": "1993-10",
+   "what": "US version of the 850CSi goes into production."
+  },
+  {
+   "when": "1994",
+   "what": "5.4 litre V12 and 5-speed automatic for the 850Ci."
+  },
+  {
+   "when": "1995",
+   "what": "4.4 litre V8 replaces the 4.0 in the 840Ci."
+  },
+  {
+   "when": "1995",
+   "what": "David Hockney's 850CSi Art Car."
+  },
+  {
+   "when": "1996-10",
+   "what": "850CSi production ends."
+  },
+  {
+   "when": "1997",
+   "what": "BMW stops selling the 8 Series in North America."
+  },
+  {
+   "when": "1999-05",
+   "what": "Last E31 built."
+  }
+ ],
+ "facelift": {
+  "known": true,
+  "pairs": [
+   {
+    "title": "850CSi against 850i, front",
+    "before": "850i",
+    "after": "850CSi",
+    "image_before": "facelift/E31-csi-front-pre",
+    "image_after": "facelift/E31-csi-front-post"
+   },
+   {
+    "title": "850CSi against 850i, rear",
+    "before": "850i",
+    "after": "850CSi",
+    "image_before": "facelift/E31-csi-rear-pre",
+    "image_after": "facelift/E31-csi-rear-post"
+   }
+  ],
+  "changes": [
+   "Suspension: 1990, Electronic Damper Control offered from spring.",
+   "Models: 1992, the 850CSi arrives with rear wheel steering and lower suspension.",
+   "Models: 1993, the V12 850i is renamed 850Ci and the 840Ci V8 joins.",
+   "Safety: 1993, airbags for driver and front passenger standard.",
+   "Equipment: 1993, infrared remote control and folding rear backrests.",
+   "Stability: DSC offered as an option on the V12.",
+   "Gearbox: 1993, the automatic learns the driver's style (adaptive control).",
+   "Steering wheel: 1993, the 850CSi changes to a three-spoke and then to a four-spoke M wheel.",
+   "Engine: 1994, the 5.4 litre M73 V12 with 240 kW replaces the 5.0 litre.",
+   "Gearbox: 1994, a 5-speed automatic for the V12.",
+   "Gearbox: October 1994, Steptronic manual shifting on the 850Ci; January 1996 on the 840Ci.",
+   "Engine: 1995, the 4.4 litre M62 V8 replaces the 4.0 litre.",
+   "Wheels: 1995, 18 inch M Parallel spoke wheels offered for the 850CSi.",
+   "Electronics: 1995, small changes to brakes, alarm, audio and on-board computer.",
+   "Models: 1996, the 850CSi ends."
+  ],
+  "note": "The E31 had no facelift. These are the running changes."
+ },
+ "photos": [
+  {
+   "image": "photo/E31-rear",
+   "kind": "rear",
+   "caption": "850i coupe, 1990 to 1992, rear three-quarter",
+   "author": "OSX",
+   "source": "https://commons.wikimedia.org/wiki/File:1990-1992_BMW_850i_%28E31%29_coupe_01.jpg"
+  },
+  {
+   "image": "photo/E31-inside",
+   "kind": "inside",
+   "caption": "8 Series cockpit with manual gearbox (850)",
+   "author": "Beemwej",
+   "source": "https://commons.wikimedia.org/wiki/File:850_manual_PL.JPG"
+  },
+  {
+   "image": "photo/E31-engine",
+   "kind": "engine",
+   "caption": "5.0 litre M70 V12 of an 850",
+   "author": "Beemwej",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_850_V12.JPG"
+  }
+ ],
+ "doubts": [
+  "Total built: German Wikipedia 30,603, English 30,609.",
+  "Start of 850i build is May 1989 in the German table, February 1990 in English.",
+  "Some sources say there were three M8 cars; we list one.",
+  "The 850CSi pairs compare two separate cars (850i of 1991 in front, 850i of 1990 at the rear, 850CSi of 1994), not a before and after of one facelift.",
+  "Mirrors of US 850CSi cars: sources do not agree whether they differ from the 850i.",
+  "Interior pictures and leather list come from the 1993 brochure; later leather colours may be missing.",
+  "Fjord Grey: the 1993 brochure gives code 310, bimmertips gives 210; we use 310.",
+  "Paint colour values come from scanned brochure chips or from the same code on another car in this app, so they are approximate.",
+  "The 1993 price list marks the 17 inch two-piece wheel (299) as standard on the 850CSi; the 1993 brochure shows M wheels as standard. We follow the brochure.",
+  "The 1993 list has no 840Ci or M70 850Ci prices and the 1997 list has no 850i or 850CSi, so prices per car come from different years.",
+  "Total built: BMW says 30,621, German Wikipedia 30,603, English 30,609. We use BMW's figure.",
+  "850CSi ride height: the 1993 brochure says about 15 mm lower, Supercar Nostalgia 10 mm. We use the brochure.",
+  "850CSi brake sizes come from one specialist article; some parts catalogues list smaller discs.",
+  "The 4.4 litre V8 is dated January 1995, mid-1995 or 1996 by different sources.",
+  "The 5.4 litre V12 is dated spring 1994 or autumn 1994 by different sources.",
+  "The 1.8 degree rear wheel angle comes from one specialist article.",
+  "Curb weight is given for standard cars; German Wikipedia gives up to 1955 kg.",
+  "The M parallel wheel on the 850CSi comes from one source (bimmertips); no German price list we have shows it.",
+  "The M System II picture is cut from a warm lit brochure photo and its colour is toned to grey.",
+  "850CSi front discs: Supercar Nostalgia says 345 mm floating, Brembo lists 324 x 30 mm. We use 345 mm.",
+  "The Getrag 420G picture shows the SMG II version, with extra pipes and a rear actuator.",
+  "Paints 309, 218, 308, 086, 280, 266 and 287: colour values are the paintscratch chips, not measured. Arctic Silver looks warmer there than the value used for other cars in this app. Paintscratch spells 266 Laguna Green.",
+  "No source we opened names a car with sport seats (481), so they have no picture.",
+  "Interior photos from auction cars show cars as sold, not new; a wheel or trim may have been changed by an owner.",
+  "AHK: BMW M and auto motor und sport give 1.8 degrees as the largest angle, the E31 wiki 2, others 2.5."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E31",
+  "https://en.wikipedia.org/wiki/BMW_8_Series_(E31)",
+  "https://rmsothebys.com/auctions/pa27/lots/r0013-1990-bmw-850i/",
+  "https://rmsothebys.com/auctions/am19/lots/r0022-1994-bmw-850csi/",
+  "https://rmsothebys.com/en/auctions/es19/essen/lots/r0024-1991-bmw-850i/733417/",
+  "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-213-1.bmw-850csi.html",
+  "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20",
+  "https://bimmertips.com/?p=18121",
+  "https://www.e31.net/preislisten.html",
+  "https://www.e38registry.org/wp-content/uploads/2021/08/1997-E31-and-E38-Price-List.pdf",
+  "https://www.press.bmwgroup.com/global/article/detail/T0182402EN/timelessly-alluring%3A-25-years-of-the-bmw-8-series",
+  "https://supercarnostalgia.com/blog/bmw-e31-850-csi",
+  "https://supercarnostalgia.com/blog/bmw-e31-m8",
+  "https://www.hagerty.co.uk/articles/buyers-guide-bmw-8-series/",
+  "https://www.meeknet.co.uk/E31/1997_E31_840i_Sport.htm",
+  "https://en.wikipedia.org/wiki/Alpina_B12",
+  "https://en.wikipedia.org/wiki/ZF_5HP_transmission",
+  "https://en.wikipedia.org/wiki/Getrag",
+  "https://bimmertips.com/bmw-e31-wheel-style-specs-8-series",
+  "https://bmwoemwheelstyles.com/bmw-oem-wheel-style-8/",
+  "https://bmwoemwheelstyles.com/bmw-oem-wheel-style-9/",
+  "https://bmwoemwheelstyles.com/bmw-oem-wheel-style-21/",
+  "https://www.zimmermann-bremsentechnik.eu/advanced_search_result.php?keywords=150.1271",
+  "https://www.winparts.eu/brake-system/brake-discs/c632/brake-disc-sport-brake-disc-coat-z-150-1281-52-zimmermann/p846584.html",
+  "https://www.bremboparts.com/europe/en/catalogue/bmw-8-e31-850-csi/000003843-1",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments",
+  "https://www.paintscratch.com/colors/bmw/",
+  "https://rmsothebys.com/auctions/mu24/lots/r0011-1995-bmw-850ci/",
+  "https://rmsothebys.com/auctions/0120/lots/r0141-1995-bmw-850csi/",
+  "https://rmsothebys.com/auctions/lf19/lots/r0010-1994-bmw-850csi/",
+  "https://rmsothebys.com/auctions/mu26/lots/r0030-1995-bmw-850csi/",
+  "https://rmsothebys.com/auctions/mu22/lots/c0011-1990-bmw-850csi-code-916-prototype/",
+  "https://rmsothebys.com/auctions/0125/lots/r0032-1993-bmw-850-csi/",
+  "https://e31wiki.org/wiki/Active_Rear_Axle_Kinematics"
+ ],
+ "views": [
+  {
+   "body": "coupe",
+   "version": "pre",
+   "side": "fq",
+   "image": "view/E31-coupe-pre-fq",
+   "caption": "850i coupe, 1990",
+   "author": "Adhil Bin Shahir, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/pa27/lots/r0013-1990-bmw-850i/"
+  },
+  {
+   "body": "coupe",
+   "version": "pre",
+   "side": "f",
+   "image": "view/E31-coupe-pre-f",
+   "caption": "850i coupe, 1990",
+   "author": "Adhil Bin Shahir, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/pa27/lots/r0013-1990-bmw-850i/"
+  },
+  {
+   "body": "coupe",
+   "version": "pre",
+   "side": "s",
+   "image": "view/E31-coupe-pre-s",
+   "caption": "850i coupe, 1990",
+   "author": "Adhil Bin Shahir, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/pa27/lots/r0013-1990-bmw-850i/"
+  },
+  {
+   "body": "coupe",
+   "version": "pre",
+   "side": "rq",
+   "image": "view/E31-coupe-pre-rq",
+   "caption": "850i coupe, 1990",
+   "author": "Adhil Bin Shahir, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/pa27/lots/r0013-1990-bmw-850i/"
+  },
+  {
+   "body": "coupe",
+   "version": "pre",
+   "side": "r",
+   "image": "view/E31-coupe-pre-r",
+   "caption": "850i coupe, 1990",
+   "author": "Adhil Bin Shahir, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/pa27/lots/r0013-1990-bmw-850i/"
+  },
+  {
+   "body": "csi",
+   "version": "pre",
+   "side": "fq",
+   "image": "view/E31-csi-pre-fq",
+   "caption": "850CSi, 1994",
+   "author": "Tim Scott, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/am19/lots/r0022-1994-bmw-850csi/"
+  },
+  {
+   "body": "csi",
+   "version": "pre",
+   "side": "f",
+   "image": "view/E31-csi-pre-f",
+   "caption": "850CSi, 1994",
+   "author": "Tim Scott, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/am19/lots/r0022-1994-bmw-850csi/"
+  },
+  {
+   "body": "csi",
+   "version": "pre",
+   "side": "s",
+   "image": "view/E31-csi-pre-s",
+   "caption": "850CSi, 1994",
+   "author": "Tim Scott, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/am19/lots/r0022-1994-bmw-850csi/"
+  },
+  {
+   "body": "csi",
+   "version": "pre",
+   "side": "rq",
+   "image": "view/E31-csi-pre-rq",
+   "caption": "850CSi, 1994",
+   "author": "Tim Scott, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/am19/lots/r0022-1994-bmw-850csi/"
+  },
+  {
+   "body": "csi",
+   "version": "pre",
+   "side": "r",
+   "image": "view/E31-csi-pre-r",
+   "caption": "850CSi, 1994",
+   "author": "Tim Scott, courtesy of RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/am19/lots/r0022-1994-bmw-850csi/"
+  }
+ ],
+ "paints": [
+  {
+   "code": "317",
+   "name": "Orient Blue Metallic",
+   "hex": "#1d2b47"
+  },
+  {
+   "code": "668",
+   "name": "Jet Black",
+   "hex": "#0b0b0c"
+  },
+  {
+   "code": "314",
+   "name": "Bright Red",
+   "hex": "#c4161c"
+  },
+  {
+   "code": "300",
+   "name": "Alpine White III",
+   "hex": "#eceeec"
+  },
+  {
+   "code": "303",
+   "name": "Cosmos Black Metallic",
+   "hex": "#292b2e"
+  },
+  {
+   "code": "181",
+   "name": "Diamond Black Metallic",
+   "hex": "#161313"
+  },
+  {
+   "code": "244",
+   "name": "Sterling Silver Metallic",
+   "hex": "#898984"
+  },
+  {
+   "code": "252",
+   "name": "Calypso Red Metallic",
+   "hex": "#6e1f25"
+  },
+  {
+   "code": "324",
+   "name": "Oxford Green Metallic",
+   "hex": "#1c3a31"
+  },
+  {
+   "code": "237",
+   "name": "Granite Silver Metallic",
+   "hex": "#282524"
+  },
+  {
+   "code": "310",
+   "name": "Fjord Grey Metallic",
+   "hex": "#264650"
+  },
+  {
+   "code": "290",
+   "name": "Maldives Blue Metallic",
+   "hex": "#2b3d4b"
+  },
+  {
+   "code": "301",
+   "name": "Cashmere Beige Metallic",
+   "hex": "#b5ab92"
+  },
+  {
+   "code": "259",
+   "name": "Brocade Red Metallic",
+   "hex": "#231314"
+  },
+  {
+   "code": "247",
+   "name": "Barbados Green Metallic",
+   "hex": "#566766"
+  },
+  {
+   "code": "256",
+   "name": "Tobago Blue Metallic",
+   "hex": "#211839"
+  },
+  {
+   "code": "309",
+   "name": "Arctic Silver Metallic",
+   "hex": "#9d9d93"
+  },
+  {
+   "code": "218",
+   "name": "Alpine White II",
+   "hex": "#fff9f1"
+  },
+  {
+   "code": "308",
+   "name": "Brilliant Red",
+   "hex": "#c32316"
+  },
+  {
+   "code": "086",
+   "name": "Black",
+   "hex": "#0d0a10"
+  },
+  {
+   "code": "280",
+   "name": "Glacier Blue Metallic",
+   "hex": "#778194"
+  },
+  {
+   "code": "266",
+   "name": "Lagoon Green Metallic",
+   "hex": "#14302c"
+  },
+  {
+   "code": "287",
+   "name": "Mauritius Blue Metallic",
+   "hex": "#181428"
+  }
+ ],
+ "interior": [
+  {
+   "kind": "dash",
+   "name": "850CSi cockpit, black with wood",
+   "what": "Black leather dashboard, wood on the centre console, red instrument needles and a six-speed lever.",
+   "models": "850CSi",
+   "years": "1993",
+   "image": "inside/E31-dash-csi",
+   "caption": "Cockpit of the 850CSi",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "dash",
+   "name": "850Ci, black and blue",
+   "what": "Black dashboard with blue leather on seats, door panels and carpet, automatic lever.",
+   "models": "850Ci",
+   "years": "1993",
+   "image": "inside/E31-dash-blue",
+   "caption": "850Ci with black and blue interior",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "dash",
+   "name": "Black cockpit, manual gearbox",
+   "what": "The standard cockpit with its arched dashboard, four-spoke airbag wheel and no wood.",
+   "years": "1993",
+   "image": "inside/E31-dash-black",
+   "caption": "Driver's cockpit of the 8 Series",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "dash",
+   "name": "BMW Individual, wood and two colours",
+   "what": "Special order interior with wood on the console and telephone, red and dark leather, M wheel.",
+   "models": "850Ci",
+   "years": "1993",
+   "image": "inside/E31-dash-individual",
+   "caption": "BMW Individual interior of an 850Ci",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "dash",
+   "name": "850Ci, blue leather",
+   "what": "Blue leather and dark dashboard without wood, automatic lever.",
+   "models": "850Ci",
+   "years": "1995",
+   "image": "inside/E31-dash-850ci-blue",
+   "caption": "850Ci with blue leather, 1995",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/mu24/lots/r0011-1995-bmw-850ci/"
+  },
+  {
+   "kind": "dash",
+   "name": "850CSi, silver grey leather and wood",
+   "what": "Two tone silver grey leather with red brown wood on console and doors.",
+   "models": "850CSi",
+   "years": "1995",
+   "image": "inside/E31-dash-csi-grey",
+   "caption": "850CSi with silver leather, 1995",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/0120/lots/r0141-1995-bmw-850csi/"
+  },
+  {
+   "kind": "dash",
+   "name": "850CSi, black and grey with maple",
+   "what": "Black and grey leather with high gloss maple trim and six-speed lever.",
+   "models": "850CSi",
+   "years": "1994",
+   "image": "inside/E31-dash-csi-maple",
+   "caption": "850CSi with two tone leather, 1994",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/lf19/lots/r0010-1994-bmw-850csi/"
+  },
+  {
+   "kind": "dash",
+   "name": "850CSi, anthracite buffalo leather",
+   "what": "Anthracite buffalo leather with myrtle burl wood.",
+   "models": "850CSi",
+   "years": "1995",
+   "image": "inside/E31-dash-csi-buffalo",
+   "caption": "850CSi with anthracite buffalo leather, 1995",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/mu26/lots/r0030-1995-bmw-850csi/"
+  },
+  {
+   "kind": "dash",
+   "name": "850CSi, black Nappa leather",
+   "what": "Black Nappa leather with red brown wood.",
+   "models": "850CSi",
+   "years": "1994",
+   "image": "inside/E31-dash-csi-black",
+   "caption": "850CSi with black Nappa leather, 1994",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/am19/lots/r0022-1994-bmw-850csi/"
+  },
+  {
+   "kind": "dash",
+   "name": "850CSi prototype, sand beige and black",
+   "what": "Special sand beige and black leather of a 1990 development car, not a catalogue choice.",
+   "models": "850CSi",
+   "years": "1990",
+   "image": "inside/E31-dash-csi-sand",
+   "caption": "Pre-production 850CSi, 1990",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/mu22/lots/c0011-1990-bmw-850csi-code-916-prototype/"
+  },
+  {
+   "kind": "seats",
+   "name": "Front seats with built-in belts",
+   "what": "Electric leather seats with the belt and head restraint mounted on the seat itself, standard.",
+   "years": "1993",
+   "image": "inside/E31-seat-front",
+   "caption": "Front and rear seats seen from above",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "seats",
+   "name": "Front seat, blue leather",
+   "what": "Standard shape front seat with the belt and head restraint on the seat.",
+   "models": "850Ci",
+   "years": "1995",
+   "image": "inside/E31-seat-850ci-blue",
+   "caption": "Front seat of an 850Ci, 1995",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/mu24/lots/r0011-1995-bmw-850ci/"
+  },
+  {
+   "kind": "seats",
+   "name": "850CSi front seat, silver grey",
+   "what": "Light centre panels with darker grey sides.",
+   "models": "850CSi",
+   "years": "1995",
+   "image": "inside/E31-seat-csi-grey",
+   "caption": "Front seat of an 850CSi, 1995",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/0120/lots/r0141-1995-bmw-850csi/"
+  },
+  {
+   "kind": "seats",
+   "name": "850CSi front seat, buffalo leather",
+   "what": "Front seat in anthracite buffalo leather.",
+   "models": "850CSi",
+   "years": "1995",
+   "image": "inside/E31-seat-csi-buffalo",
+   "caption": "Front seat of an 850CSi, 1995",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/mu26/lots/r0030-1995-bmw-850csi/"
+  },
+  {
+   "kind": "seats",
+   "name": "Rear seats",
+   "what": "Two shaped rear seats with a centre armrest between them.",
+   "years": "1995",
+   "image": "inside/E31-seat-rear-blue",
+   "caption": "Rear seats of an 850Ci, 1995",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/mu24/lots/r0011-1995-bmw-850ci/"
+  },
+  {
+   "kind": "wheels",
+   "name": "Four-spoke airbag steering wheel",
+   "what": "Leather rim with a four-spoke airbag centre, shown in the 850CSi brochure picture.",
+   "years": "1993",
+   "image": "inside/E31-wheel-four-spoke",
+   "caption": "Four-spoke airbag wheel",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "wheels",
+   "name": "M leather steering wheel with airbag",
+   "what": "Four-spoke airbag wheel with M colour stitching on the leather rim.",
+   "code": "710",
+   "models": "850CSi",
+   "years": "1993 to 1997",
+   "image": "inside/E31-wheel-m",
+   "caption": "M stitched wheel in an 850CSi",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/0120/lots/r0141-1995-bmw-850csi/"
+  },
+  {
+   "kind": "wheels",
+   "name": "Three-spoke airbag steering wheel",
+   "what": "Three-spoke wheel seen in an 850CSi; our sources do not say which option it is.",
+   "models": "850CSi",
+   "years": "1995",
+   "image": "inside/E31-wheel-three-spoke",
+   "caption": "Three-spoke wheel in an 850CSi, 1995",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/mu26/lots/r0030-1995-bmw-850csi/"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Black nappa leather",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0525",
+   "hex": "#1f1d23",
+   "models": "840Ci, 850Ci",
+   "years": "1993",
+   "image": "inside/E31-uph-0525",
+   "caption": "Black nappa leather, sample 0525",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Black nappa leather, 850CSi",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0495",
+   "hex": "#1f1d23",
+   "models": "850CSi",
+   "years": "1993",
+   "image": "inside/E31-uph-0495",
+   "caption": "Black nappa leather, 850CSi, sample 0495",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Light silver grey nappa leather",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0353",
+   "hex": "#a7a8a5",
+   "models": "840Ci, 850Ci",
+   "years": "1993",
+   "image": "inside/E31-uph-0353",
+   "caption": "Light silver grey nappa leather, sample 0353",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Silver grey nappa leather",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0351",
+   "hex": "#74787b",
+   "models": "840Ci, 850Ci",
+   "years": "1993",
+   "image": "inside/E31-uph-0351",
+   "caption": "Silver grey nappa leather, sample 0351",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Ultramarine nappa leather",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0355",
+   "hex": "#1d1d2d",
+   "models": "840Ci, 850Ci",
+   "years": "1993",
+   "image": "inside/E31-uph-0355",
+   "caption": "Ultramarine nappa leather, sample 0355",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Parchment nappa leather",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0356",
+   "hex": "#998259",
+   "models": "840Ci, 850Ci",
+   "years": "1993",
+   "image": "inside/E31-uph-0356",
+   "caption": "Parchment nappa leather, sample 0356",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Light parchment nappa leather",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0358",
+   "hex": "#c5b789",
+   "models": "840Ci, 850Ci",
+   "years": "1993",
+   "image": "inside/E31-uph-0358",
+   "caption": "Light parchment nappa leather, sample 0358",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Dark silver grey and black nappa leather",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0496",
+   "hex": "#737679",
+   "models": "850CSi",
+   "years": "1993",
+   "image": "inside/E31-uph-0496",
+   "caption": "Dark silver grey and black nappa leather, sample 0496",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Light and dark silver grey nappa leather",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0497",
+   "hex": "#a6a7a6",
+   "models": "850CSi",
+   "years": "1993",
+   "image": "inside/E31-uph-0497",
+   "caption": "Light and dark silver grey nappa leather, sample 0497",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Lotus white and black nappa leather",
+   "what": "Leather sample from the colour chart; the dark strip shows the instrument panel colour.",
+   "code": "0498",
+   "hex": "#d7ca9d",
+   "models": "850CSi",
+   "years": "1993",
+   "image": "inside/E31-uph-0498",
+   "caption": "Lotus white and black nappa leather, sample 0498",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Barbados green Color Line nappa leather",
+   "what": "Colour Line leather with black or dark grey seat sides, colour tied to the paint.",
+   "code": "0488",
+   "hex": "#485d54",
+   "models": "840Ci, 850Ci, 850CSi",
+   "years": "1993",
+   "image": "inside/E31-uph-0488",
+   "caption": "Barbados green Color Line nappa leather, sample 0488",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Tobago blue Color Line nappa leather",
+   "what": "Colour Line leather with black or dark grey seat sides, colour tied to the paint.",
+   "code": "0489",
+   "hex": "#27213e",
+   "models": "840Ci, 850Ci, 850CSi",
+   "years": "1993",
+   "image": "inside/E31-uph-0489",
+   "caption": "Tobago blue Color Line nappa leather, sample 0489",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Calypso red Color Line nappa leather",
+   "what": "Colour Line leather with black or dark grey seat sides, colour tied to the paint.",
+   "code": "0490",
+   "hex": "#751d17",
+   "models": "840Ci, 850Ci, 850CSi",
+   "years": "1993",
+   "image": "inside/E31-uph-0490",
+   "caption": "Calypso red Color Line nappa leather, sample 0490",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Anthracite buffalo leather",
+   "what": "Thick natural buffalo hide in one dark colour.",
+   "code": "0180",
+   "hex": "#212221",
+   "models": "840Ci, 850Ci",
+   "years": "1993",
+   "image": "inside/E31-uph-0180",
+   "caption": "Anthracite buffalo leather, sample 0180",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Anthracite buffalo leather, 850CSi",
+   "what": "Thick natural buffalo hide in one dark colour.",
+   "code": "0499",
+   "hex": "#212221",
+   "models": "850CSi",
+   "years": "1993",
+   "image": "inside/E31-uph-0499",
+   "caption": "Anthracite buffalo leather, 850CSi, sample 0499",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Anthracite velour cloth",
+   "what": "Velour cloth with a checked weave, sold with a matching dashboard colour.",
+   "code": "0346",
+   "hex": "#231f1d",
+   "models": "840Ci, 850Ci",
+   "years": "1993",
+   "image": "inside/E31-uph-0346",
+   "caption": "Anthracite velour cloth, sample 0346",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "upholstery",
+   "name": "Silver grey velour cloth",
+   "what": "Velour cloth with a checked weave, sold with a matching dashboard colour.",
+   "code": "0347",
+   "hex": "#5b5955",
+   "models": "840Ci, 850Ci",
+   "years": "1993",
+   "image": "inside/E31-uph-0347",
+   "caption": "Silver grey velour cloth, sample 0347",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "trims",
+   "name": "Bird's eye maple",
+   "what": "High gloss light brown wood, option code 438.",
+   "code": "438",
+   "hex": "#8a6a4c",
+   "years": "1993 to 1997",
+   "image": "inside/E31-trim-maple",
+   "caption": "Bird's eye maple on the centre console",
+   "author": "BMW 8 Series brochure, 1993",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20"
+  },
+  {
+   "kind": "trims",
+   "name": "Myrtle burl wood",
+   "what": "Light brown burl wood around the console.",
+   "hex": "#a8825a",
+   "models": "850CSi",
+   "years": "1995",
+   "image": "inside/E31-trim-myrtle",
+   "caption": "Myrtle burl wood in an 850CSi",
+   "author": "RM Sotheby's",
+   "source": "https://rmsothebys.com/auctions/mu26/lots/r0030-1995-bmw-850csi/"
+  }
+ ],
+ "options": {
+  "cars": [
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "840Ci"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "850i"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "850Ci"
+   },
+   {
+    "body": "coupe",
+    "body_name": "Coupé",
+    "model": "850CSi"
+   }
+  ],
+  "items": [
+   {
+    "name": "Cross spoke wheels, 16 inch",
+    "what": "BMW cross spoke light alloy wheels, the standard wheel of the 840Ci and 850Ci",
+    "group": "Wheels",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1993 to 1997",
+    "image": "rim/8",
+    "shape": "round"
+   },
+   {
+    "name": "Forged turbine wheels, 16 inch",
+    "what": "Forged 7.5J x 16 wheels with slanted openings, 235/50 tyres",
+    "group": "Wheels",
+    "code": "298",
+    "fits": [
+     0,
+     1,
+     2
+    ],
+    "price": [
+     800,
+     800
+    ],
+    "years": "1993 to 1997",
+    "image": "rim/9",
+    "shape": "round"
+   },
+   {
+    "name": "Two-piece cross spoke wheels, 17 inch",
+    "what": "8J front and 9J rear with 235/45 and 265/40 tyres",
+    "group": "Wheels",
+    "code": "299",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     1521,
+     1521
+    ],
+    "needs": "No snow chains; the 1993 list marks it as standard on the 850CSi, see doubts",
+    "years": "1993 to 1997",
+    "image": "rim/5",
+    "shape": "round"
+   },
+   {
+    "name": "M System II wheels, 17 inch",
+    "what": "Forged M wheels with removable five blade faces",
+    "group": "Wheels",
+    "fits": [
+     3
+    ],
+    "standard": [
+     3
+    ],
+    "years": "1993",
+    "image": "rim/21",
+    "shape": "round"
+   },
+   {
+    "group": "Wheels",
+    "name": "M parallel spoke wheels, 18 inch",
+    "what": "8J front and 9.5J rear, offered on the 850CSi in some markets from 1995",
+    "years": "1995 to 1996",
+    "fits": [
+     3
+    ],
+    "image": "rim/37",
+    "shape": "round"
+   },
+   {
+    "name": "Metallic paint",
+    "what": "Metallic colour from the chart",
+    "group": "Outside",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     1,
+     2,
+     3
+    ],
+    "price": [
+     867,
+     867
+    ],
+    "years": "1993 to 1997",
+    "price_note": "Priced on the 840Ci only"
+   },
+   {
+    "name": "Electric sliding and tilting sunroof",
+    "what": "Electric roof panel that slides back or tilts up",
+    "group": "Outside",
+    "code": "401",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     1319,
+     1319
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-sunroof"
+   },
+   {
+    "name": "Green tint band on front and rear screen",
+    "what": "Darker strip along the top of the glass",
+    "group": "Outside",
+    "code": "353",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     98,
+     98
+    ],
+    "prices": [
+     {
+      "car": 0,
+      "price": [
+       107,
+       107
+      ]
+     },
+     {
+      "car": 2,
+      "price": [
+       107,
+       107
+      ]
+     }
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Model badge delete",
+    "what": "No model name on the boot lid",
+    "group": "Outside",
+    "code": "320",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Green heat insulating glass",
+    "what": "Tinted glass all round",
+    "group": "Outside",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Bumpers and mirrors in body colour",
+    "what": "Painted to match the car",
+    "group": "Outside",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Laminated rear window",
+    "what": "Bonded two layer glass",
+    "group": "Outside",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "M front spoiler, mirrors and rear diffuser",
+    "what": "Body parts that set the 850CSi apart",
+    "group": "Outside",
+    "fits": [
+     3
+    ],
+    "standard": [
+     3
+    ],
+    "years": "1993",
+    "image": "inside/E31-opt-m-mirror"
+   },
+   {
+    "name": "Bavaria C III cassette radio",
+    "what": "Stereo cassette radio, medium wave band",
+    "group": "Sound and navigation",
+    "code": "654",
+    "fits": [
+     1
+    ],
+    "price": [
+     366,
+     366
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Bavaria C Reverse III cassette radio",
+    "what": "Cassette radio with auto reverse",
+    "group": "Sound and navigation",
+    "code": "657",
+    "fits": [
+     1
+    ],
+    "price": [
+     445,
+     445
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Bavaria C Reverse RDS radio",
+    "what": "Cassette radio with station names",
+    "group": "Sound and navigation",
+    "code": "660",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     506,
+     506
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Bavaria C Business RDS radio",
+    "what": "Cassette radio ready for a CD changer",
+    "group": "Sound and navigation",
+    "code": "661",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     690,
+     690
+    ],
+    "years": "1993",
+    "image": "inside/E31-opt-radio"
+   },
+   {
+    "name": "Bavaria C Professional RDS radio",
+    "what": "Top cassette radio, ready for a CD changer",
+    "group": "Sound and navigation",
+    "code": "662",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     1104,
+     1104
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Bavaria Electronic CD II radio",
+    "what": "Radio with CD player and HiFi speakers",
+    "group": "Sound and navigation",
+    "code": "659",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     1107,
+     1107
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Business RDS radio with six speakers",
+    "what": "Standard radio with a rear window aerial",
+    "group": "Sound and navigation",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1997"
+   },
+   {
+    "name": "BMW Professional RDS radio",
+    "what": "Cassette radio with aerial diversity",
+    "group": "Sound and navigation",
+    "code": "670",
+    "fits": [
+     0,
+     2
+    ],
+    "price": [
+     429,
+     429
+    ],
+    "years": "1997"
+   },
+   {
+    "name": "BMW Business CD RDS radio",
+    "what": "CD radio with aerial diversity",
+    "group": "Sound and navigation",
+    "code": "658",
+    "fits": [
+     0,
+     2
+    ],
+    "price": [
+     107,
+     107
+    ],
+    "needs": "Not with the cassette holder",
+    "years": "1997"
+   },
+   {
+    "name": "Six CD changer",
+    "what": "Changer for six discs",
+    "group": "Sound and navigation",
+    "code": "672",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     491,
+     491
+    ],
+    "prices": [
+     {
+      "car": 0,
+      "price": [
+       936,
+       936
+      ]
+     },
+     {
+      "car": 2,
+      "price": [
+       936,
+       936
+      ]
+     }
+    ],
+    "needs": "1993: needs radio 661 or 662 and HiFi speakers. 1997: includes HiFi speakers",
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-cd-changer"
+   },
+   {
+    "name": "HiFi speaker system",
+    "what": "Twelve speakers in 1993",
+    "group": "Sound and navigation",
+    "code": "676",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     406,
+     406
+    ],
+    "prices": [
+     {
+      "car": 0,
+      "price": [
+       501,
+       501
+      ]
+     },
+     {
+      "car": 2,
+      "price": [
+       501,
+       501
+      ]
+     }
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Cassette holder",
+    "what": "Lit holder that shows how many tapes are left",
+    "group": "Sound and navigation",
+    "code": "690",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     51,
+     51
+    ],
+    "prices": [
+     {
+      "car": 1,
+      "price": [
+       52,
+       52
+      ]
+     },
+     {
+      "car": 3,
+      "price": [
+       52,
+       52
+      ]
+     }
+    ],
+    "needs": "Only with a cassette radio",
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "BMW car phone, C network",
+    "what": "Car phone with hands free kit",
+    "group": "Sound and navigation",
+    "code": "621",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     2528,
+     2528
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Siemens C3 car phone",
+    "what": "Car phone with hands free kit, C network",
+    "group": "Sound and navigation",
+    "code": "627",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     3042,
+     3042
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Preparation for BMW C network phone",
+    "what": "Wiring to fit the BMW phone later",
+    "group": "Sound and navigation",
+    "code": "634",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     721,
+     721
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Preparation for Siemens C3 phone",
+    "what": "Wiring to fit the Siemens phone later",
+    "group": "Sound and navigation",
+    "code": "637",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     721,
+     721
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "BMW car phone, D network (GSM)",
+    "what": "Digital car phone with hands free kit",
+    "group": "Sound and navigation",
+    "code": "623",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     946,
+     946
+    ],
+    "prices": [
+     {
+      "car": 1,
+      "price": [
+       1012,
+       1012
+      ]
+     },
+     {
+      "car": 3,
+      "price": [
+       1012,
+       1012
+      ]
+     }
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-phone"
+   },
+   {
+    "name": "Preparation for D network phone",
+    "what": "Wiring to fit the digital phone later",
+    "group": "Sound and navigation",
+    "code": "635",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     412,
+     412
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Automatic air conditioning",
+    "what": "Separate left and right settings with a micro filter",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-climate"
+   },
+   {
+    "name": "Automatic recirculation control",
+    "what": "Closes the fresh air flap when it senses exhaust fumes",
+    "group": "Comfort",
+    "code": "528",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "price": [
+     191,
+     191
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Auxiliary heater",
+    "what": "Heats the cabin with the engine off; 1993 version with ventilation and second generator",
+    "group": "Comfort",
+    "code": "536",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     1145,
+     1145
+    ],
+    "prices": [
+     {
+      "car": 0,
+      "price": [
+       1227,
+       1227
+      ]
+     },
+     {
+      "car": 2,
+      "price": [
+       1227,
+       1227
+      ]
+     }
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Auxiliary ventilation",
+    "what": "Blows air through the parked car",
+    "group": "Comfort",
+    "code": "537",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "price": [
+     82,
+     82
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Electric roller blind, rear window",
+    "what": "Shade that rises by switch",
+    "group": "Comfort",
+    "code": "416",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     284,
+     284
+    ],
+    "needs": "Comes with buffalo leather",
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-blind"
+   },
+   {
+    "name": "Cruise control",
+    "what": "Holds the set speed",
+    "group": "Comfort",
+    "code": "540",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     2,
+     3
+    ],
+    "price": [
+     322,
+     322
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Electric windows front and rear",
+    "what": "With one touch and comfort closing",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Central locking with remote and alarm",
+    "what": "Remote control for locks and alarm",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Lit vanity mirrors",
+    "what": "For driver and passenger",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1997"
+   },
+   {
+    "name": "Cup holder",
+    "what": "Holder for drink cans",
+    "group": "Comfort",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1997",
+    "image": "inside/E31-opt-cup-holder"
+   },
+   {
+    "name": "Velour floor mats",
+    "what": "Fitted mats",
+    "group": "Comfort",
+    "code": "423",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "price": [
+     129,
+     129
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-mats"
+   },
+   {
+    "name": "Ski bag",
+    "what": "Carries skis through the rear seat",
+    "group": "Practical things",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-ski-bag"
+   },
+   {
+    "name": "Folding rear backrests",
+    "what": "Backrests fold one at a time for more load space",
+    "group": "Practical things",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993",
+    "image": "inside/E31-seat-rear"
+   },
+   {
+    "name": "Tool kit, first aid kit and warning triangle",
+    "what": "Stored in the boot and between the rear seats",
+    "group": "Practical things",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-tool-kit"
+   },
+   {
+    "name": "Smoker's package",
+    "what": "Ashtray and lighter fittings",
+    "group": "Practical things",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1997",
+    "image": "inside/E31-opt-ashtray"
+   },
+   {
+    "name": "Electric front seats with driver memory",
+    "what": "Power adjustment with stored positions for the driver",
+    "group": "Seats",
+    "code": "459",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "price": [
+     460,
+     460
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-seat-memory"
+   },
+   {
+    "name": "Sport seats, front",
+    "what": "Deeper side support for driver and passenger",
+    "group": "Seats",
+    "code": "481",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     437,
+     437
+    ],
+    "prices": [
+     {
+      "car": 0,
+      "price": [
+       460,
+       460
+      ]
+     },
+     {
+      "car": 2,
+      "price": [
+       460,
+       460
+      ]
+     }
+    ],
+    "needs": "Not with lumbar support",
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Sport seats with memory",
+    "what": "Sport seats that also store the cushion length; price includes memory seats",
+    "group": "Seats",
+    "code": "459/481",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     933,
+     933
+    ],
+    "needs": "Not with lumbar support",
+    "years": "1993"
+   },
+   {
+    "name": "Lumbar support, driver",
+    "what": "Electric lower back support",
+    "group": "Seats",
+    "code": "488",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     191,
+     191
+    ],
+    "needs": "Not with sport seats",
+    "years": "1993"
+   },
+   {
+    "name": "Lumbar support, both front seats",
+    "what": "Electric lower back support for both",
+    "group": "Seats",
+    "code": "488/489",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     245,
+     245
+    ],
+    "prices": [
+     {
+      "car": 1,
+      "price": [
+       381,
+       381
+      ]
+     },
+     {
+      "car": 3,
+      "price": [
+       381,
+       381
+      ]
+     }
+    ],
+    "needs": "Not with sport seats",
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Seat heating, front",
+    "what": "Heated driver and passenger seats",
+    "group": "Seats",
+    "code": "494",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "price": [
+     325,
+     325
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Nappa leather on seat contact faces",
+    "what": "Natural grain nappa leather",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "price": [
+     1641,
+     1641
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-uph-0525"
+   },
+   {
+    "name": "Buffalo natural leather",
+    "what": "Thick natural hide, with electric rear blind",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     1023,
+     1023
+    ],
+    "prices": [
+     {
+      "car": 1,
+      "price": [
+       2728,
+       2728
+      ]
+     },
+     {
+      "car": 3,
+      "price": [
+       974,
+       974
+      ]
+     }
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-uph-0180"
+   },
+   {
+    "name": "Color Line nappa leather",
+    "what": "Coloured nappa leather matched to the paint",
+    "group": "Seats",
+    "fits": [
+     1,
+     3
+    ],
+    "price": [
+     568,
+     568
+    ],
+    "prices": [
+     {
+      "car": 1,
+      "price": [
+       2321,
+       2321
+      ]
+     }
+    ],
+    "years": "1993",
+    "image": "inside/E31-uph-0490"
+   },
+   {
+    "name": "Full leather trim",
+    "what": "Leather on far more of the cabin",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     4857,
+     4857
+    ],
+    "prices": [
+     {
+      "car": 1,
+      "price": [
+       7478,
+       7478
+      ]
+     },
+     {
+      "car": 3,
+      "price": [
+       5724,
+       5724
+      ]
+     }
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Complete leather trim",
+    "what": "The widest leather package",
+    "group": "Seats",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     9459,
+     9459
+    ],
+    "prices": [
+     {
+      "car": 1,
+      "price": [
+       12251,
+       12251
+      ]
+     },
+     {
+      "car": 3,
+      "price": [
+       10497,
+       10497
+      ]
+     }
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-dash-individual"
+   },
+   {
+    "name": "Velour cloth upholstery",
+    "what": "Carre flock velour, listed as standard in the 1993 brochure",
+    "group": "Seats",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1993",
+    "image": "inside/E31-uph-0346"
+   },
+   {
+    "name": "Leather steering wheel with airbag",
+    "what": "Standard wheel",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-wheel-four-spoke"
+   },
+   {
+    "name": "Sport leather steering wheel III with airbag",
+    "what": "Sport design, no charge",
+    "group": "Steering wheel and controls",
+    "code": "255",
+    "fits": [
+     0,
+     2
+    ],
+    "years": "1997"
+   },
+   {
+    "name": "M leather steering wheel with airbag",
+    "what": "M wheel with M gear knob or leather selector grip",
+    "group": "Steering wheel and controls",
+    "code": "710",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     3
+    ],
+    "price": [
+     123,
+     123
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-wheel-m"
+   },
+   {
+    "name": "Electric steering column adjustment",
+    "what": "Moves the wheel by switch and lifts it for getting in and out",
+    "group": "Steering wheel and controls",
+    "code": "245",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     3
+    ],
+    "price": [
+     491,
+     491
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "On board computer with information display",
+    "what": "Trip data and Check Control warnings",
+    "group": "Steering wheel and controls",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-computer"
+   },
+   {
+    "name": "Speed related power steering (Servotronic)",
+    "what": "Light at parking speed, firmer when fast",
+    "group": "Steering wheel and controls",
+    "code": "216",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "price": [
+     232,
+     232
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Headlamp washers with intensive screen cleaning",
+    "what": "Jets for the headlamps",
+    "group": "Light and sight",
+    "code": "500",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     325,
+     325
+    ],
+    "prices": [
+     {
+      "car": 0,
+      "price": [
+       358,
+       358
+      ]
+     },
+     {
+      "car": 2,
+      "price": [
+       358,
+       358
+      ]
+     }
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Automatic dimming rear view mirror",
+    "what": "Cuts glare from behind",
+    "group": "Light and sight",
+    "code": "431",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "price": [
+     134,
+     134
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Pop-up headlights with fog lamps",
+    "what": "Low beam, high beam and fog lamps in the pods",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-opt-popup"
+   },
+   {
+    "name": "Headlamp range control",
+    "what": "Sets the beam height",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Heated, electric aspheric door mirrors",
+    "what": "Set from inside",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Front reading lamps and entry lights",
+    "what": "Lamps inside and at the doors",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1997"
+   },
+   {
+    "name": "Third brake light",
+    "what": "High mounted stop lamp",
+    "group": "Light and sight",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1997"
+   },
+   {
+    "name": "Airbags, driver and passenger",
+    "what": "The 1997 list adds passenger seat detection",
+    "group": "Safety",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Anti-lock brakes (ABS)",
+    "what": "Keeps the wheels from locking",
+    "group": "Safety",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Alarm with remote control",
+    "what": "Guards doors, cabin and tilt",
+    "group": "Safety",
+    "code": "302/303",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "price": [
+     460,
+     460
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Coded engine immobiliser",
+    "what": "Rolling code lock against theft",
+    "group": "Safety",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     0,
+     2
+    ],
+    "years": "1997"
+   },
+   {
+    "name": "Crash sensor",
+    "what": "Unlocks the doors and turns on lights after a crash",
+    "group": "Safety",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Seat belts built into the front seats",
+    "what": "Belt height follows the seat",
+    "group": "Safety",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-seat-front"
+   },
+   {
+    "name": "Automatic stability and traction control (ASC+T)",
+    "what": "Stops the rear wheels from spinning",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     2,
+     3
+    ],
+    "standard": [
+     0,
+     2,
+     3
+    ],
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Dynamic Stability Control (DSC)",
+    "what": "Helps keep the car on line in bends",
+    "group": "Suspension and drive",
+    "code": "211",
+    "fits": [
+     1,
+     2
+    ],
+    "standard": [
+     2
+    ],
+    "price": [
+     859,
+     859
+    ],
+    "needs": "Not with the AHK driving system (237)",
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Electronic Damper Control (EDC)",
+    "what": "Dampers that adjust themselves; on the 850Ci automatic it includes the electric column",
+    "group": "Suspension and drive",
+    "code": "223",
+    "fits": [
+     0,
+     1,
+     2
+    ],
+    "price": [
+     1380,
+     1380
+    ],
+    "prices": [
+     {
+      "car": 1,
+      "price": [
+       1383,
+       1383
+      ]
+     },
+     {
+      "car": 2,
+      "price": [
+       1871,
+       1871
+      ]
+     }
+    ],
+    "needs": "Not with M sport suspension",
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Driving dynamics system with rear wheel steering (AHK)",
+    "what": "Active rear axle, Servotronic and electric column; on the 850i also EDC",
+    "group": "Suspension and drive",
+    "code": "237",
+    "fits": [
+     1,
+     3
+    ],
+    "standard": [
+     3
+    ],
+    "price": [
+     5982,
+     5982
+    ],
+    "needs": "Not with M sport suspension or DSC",
+    "years": "1993"
+   },
+   {
+    "name": "M sport suspension",
+    "what": "Firmer sport set-up",
+    "group": "Suspension and drive",
+    "code": "704",
+    "fits": [
+     0,
+     1,
+     2
+    ],
+    "price": [
+     424,
+     424
+    ],
+    "needs": "Not with EDC",
+    "years": "1993 to 1997"
+   },
+   {
+    "name": "Limited slip differential, 25 per cent",
+    "what": "Sends drive to the wheel with grip",
+    "group": "Suspension and drive",
+    "fits": [
+     3
+    ],
+    "standard": [
+     3
+    ],
+    "years": "1993"
+   },
+   {
+    "name": "Five speed automatic with Steptronic",
+    "what": "Automatic with manual shift gate",
+    "group": "Suspension and drive",
+    "fits": [
+     0,
+     2
+    ],
+    "standard": [
+     2
+    ],
+    "years": "1997",
+    "price_note": "840Ci automatic costs 4,700 DM (2403 euro) more than the manual",
+    "price": [
+     2403,
+     2403
+    ],
+    "prices": [
+     {
+      "car": 2,
+      "price": [
+       0,
+       0
+      ]
+     }
+    ],
+    "image": "inside/E31-opt-automatic"
+   },
+   {
+    "name": "Bird's eye maple wood trim",
+    "what": "High gloss wood",
+    "group": "Comfort",
+    "code": "438",
+    "fits": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "price": [
+     872,
+     872
+    ],
+    "years": "1993 to 1997",
+    "image": "inside/E31-trim-maple"
+   },
+   {
+    "name": "Yew Club wood trim, extended",
+    "what": "BMW Individual wood package",
+    "group": "Comfort",
+    "code": "773",
+    "fits": [
+     0,
+     2
+    ],
+    "price": [
+     2301,
+     2301
+    ],
+    "years": "1997"
+   }
+  ],
+  "note": "Codes and prices come from two German price lists with 15 per cent tax: 1993 for the 850i and 850CSi, 3 March 1997 for the 840Ci and 850Ci. Prices were in Deutsche Mark and are turned into euro at 1.95583, rounded to whole euro. Standard equipment also follows the 1993 brochure."
+ },
+ "chassis_parts": [
+  {
+   "id": "front-suspension",
+   "name": "Front suspension",
+   "intro": "Each front wheel sits on a spring strut with two lower joints. This layout lets BMW set the steering geometry finely under a long, heavy nose with a V8 or V12.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Double-joint spring strut"
+    },
+    {
+     "k": "Front track, 840Ci and 850Ci",
+     "v": "1554 mm"
+    },
+    {
+     "k": "Front track, 850CSi",
+     "v": "1564 mm"
+    },
+    {
+     "k": "Anti-roll bar",
+     "v": "Front and rear"
+    },
+    {
+     "k": "Dampers",
+     "v": "Twin-tube gas pressure"
+    },
+    {
+     "k": "Permitted axle load",
+     "v": "1115 kg; 1150 kg on the 850CSi"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "1990 to 1999",
+     "what": "Strut, coil spring and anti-roll bar."
+    },
+    {
+     "name": "850CSi",
+     "years": "1992 to 1996",
+     "what": "About 15 mm lower, firmer dampers, its own anti-roll bars and reinforced front hubs."
+    }
+   ],
+   "image": "chassis/E31-front-suspension",
+   "caption": "Front upper control arm, E31",
+   "author": "UroTuning",
+   "source": "https://www.urotuning.com/products/control-arm-with-bushing-bmw-genuine-31121130089",
+   "cutout": true
+  },
+  {
+   "id": "rear-suspension",
+   "name": "Rear suspension",
+   "intro": "BMW calls this the integral rear axle and used it here first. Five arms guide each wheel and let it steer a little by itself in bends, which adds stability.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Integral axle with five links per wheel"
+    },
+    {
+     "k": "Links per wheel",
+     "v": "5"
+    },
+    {
+     "k": "Rear track, 840Ci and 850Ci",
+     "v": "1562 mm"
+    },
+    {
+     "k": "Rear track, 850CSi",
+     "v": "1554 mm"
+    },
+    {
+     "k": "Anti-roll bar",
+     "v": "Yes"
+    },
+    {
+     "k": "Final drive mounts",
+     "v": "Two sets of rubber mounts in series"
+    },
+    {
+     "k": "Fuel tank",
+     "v": "In front of the rear axle, about 90 litres"
+    },
+    {
+     "k": "Permitted axle load",
+     "v": "1150 kg; 1200 kg on the 850CSi"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "1990 to 1999",
+     "what": "Five-link integral axle with coil springs."
+    },
+    {
+     "name": "850CSi",
+     "years": "1992 to 1996",
+     "what": "Stiffer setting, lower ride height, rear wheel steering on European cars."
+    }
+   ],
+   "image": "chassis/E31-rear-suspension",
+   "caption": "E31 integral rear axle, BMW training drawing",
+   "author": "BMW",
+   "source": "https://archive.org/details/BMWTechnicalTrainingDocuments",
+   "cutout": true
+  },
+  {
+   "id": "steering",
+   "name": "Steering",
+   "intro": "A steering box with recirculating balls turns the front wheels, with power help that changes with engine or road speed. The column adjusts for reach, and by electric motor with memory on many cars.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Recirculating ball, power assisted"
+    },
+    {
+     "k": "Assistance",
+     "v": "Changes with engine speed"
+    },
+    {
+     "k": "Servotronic",
+     "v": "Assistance changes with road speed"
+    },
+    {
+     "k": "850CSi ratio",
+     "v": "About 15% quicker"
+    },
+    {
+     "k": "Column",
+     "v": "Safety column, adjustable"
+    },
+    {
+     "k": "Electric adjustment",
+     "v": "Height and reach with memory"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "1990 to 1999",
+     "what": "Power steering with speed-related help."
+    },
+    {
+     "name": "850CSi",
+     "years": "1992 to 1996",
+     "what": "ZF Servotronic with a quicker ratio."
+    }
+   ],
+   "image": "chassis/E31-steering",
+   "caption": "Steering tie rod for the E31",
+   "author": "Clickable Automotive",
+   "source": "https://clickableautomotive.com.au/products/bmw-e28-e34-e24-e32-e31-tie-rod-assembly-32211135666-32211124231-32211135668",
+   "cutout": true
+  },
+  {
+   "id": "brakes",
+   "name": "Brakes",
+   "intro": "Disc brakes work on all four wheels with anti-lock control as standard. The front discs are ventilated, and the 850CSi has a much larger system for its higher power.",
+   "facts": [
+    {
+     "k": "Front, 850i",
+     "v": "324 mm x 30 mm ventilated disc"
+    },
+    {
+     "k": "Rear, 850i",
+     "v": "324 mm x 12 mm solid disc"
+    },
+    {
+     "k": "Front, European 850CSi",
+     "v": "345 mm floating disc"
+    },
+    {
+     "k": "Rear, European 850CSi",
+     "v": "328 mm x 20 mm ventilated disc"
+    },
+    {
+     "k": "Circuits",
+     "v": "Two"
+    },
+    {
+     "k": "Calipers",
+     "v": "Sliding calipers"
+    },
+    {
+     "k": "Anti-lock",
+     "v": "ABS standard"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "1990 to 1999",
+     "what": "Ventilated front discs, servo and ABS."
+    },
+    {
+     "name": "850CSi, Europe",
+     "years": "1992 to 1996",
+     "what": "Larger floating discs front and rear."
+    },
+    {
+     "name": "850CSi, USA",
+     "years": "1993 to 1995",
+     "what": "Kept the 850i brakes."
+    }
+   ],
+   "image": "chassis/E31-brakes",
+   "caption": "Zimmermann front brake discs for the E31",
+   "author": "Clickable Automotive",
+   "source": "https://clickableautomotive.com.au/products/bmw-e39-e32-e38-e31-front-brake-disc-rotor-set-34116757746-34116756087",
+   "cutout": true
+  },
+  {
+   "id": "differential",
+   "name": "Differential",
+   "intro": "The engine sits in front and drives the rear wheels. The 850CSi adds a limited slip differential so that one spinning wheel does not waste the power.",
+   "facts": [
+    {
+     "k": "Drive",
+     "v": "Rear wheels"
+    },
+    {
+     "k": "Final drive, 840Ci automatic",
+     "v": "2.93"
+    },
+    {
+     "k": "Final drive, 850Ci manual",
+     "v": "2.93"
+    },
+    {
+     "k": "Final drive, 850Ci four-speed automatic",
+     "v": "3.15"
+    },
+    {
+     "k": "Final drive, 850CSi",
+     "v": "2.93"
+    },
+    {
+     "k": "850CSi locking action",
+     "v": "25%"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Standard",
+     "years": "1990 to 1999",
+     "what": "Open differential with traction control."
+    },
+    {
+     "name": "850CSi",
+     "years": "1992 to 1996",
+     "what": "Limited slip with 25% locking; European cars also have an oil cooler for it."
+    }
+   ]
+  },
+  {
+   "id": "adaptive-suspension",
+   "name": "Electronic Damper Control (EDC)",
+   "intro": "EDC changes how firm the dampers are while the car drives. BMW offered it from spring 1990 as an extra to add comfort without giving up control.",
+   "facts": [
+    {
+     "k": "Offered from",
+     "v": "Spring 1990"
+    },
+    {
+     "k": "Acts on",
+     "v": "The dampers"
+    },
+    {
+     "k": "Models",
+     "v": "840Ci and 850Ci, 850i"
+    },
+    {
+     "k": "850CSi",
+     "v": "Not fitted; firm fixed dampers instead"
+    },
+    {
+     "k": "Switch",
+     "v": "In the cockpit"
+    },
+    {
+     "k": "Availability",
+     "v": "Extra cost option"
+    }
+   ],
+   "versions": [
+    {
+     "name": "EDC",
+     "years": "1990 to 1999",
+     "what": "Electronically controlled dampers."
+    }
+   ],
+   "image": "chassis/E31-adaptive-suspension",
+   "caption": "EDC rear damper with two outside solenoid valves (E31 and E32), BMW training drawing",
+   "author": "BMW",
+   "source": "https://archive.org/details/BMWTechnicalTrainingDocuments",
+   "cutout": true
+  },
+  {
+   "id": "four-wheel-steering",
+   "name": "Rear wheel steering (AHK)",
+   "intro": "Two sensors on the steering column and the wheel speeds tell a control unit what the driver wants. Oil under pressure then turns the rear wheels a little, the same way as the front ones. The tail follows at once in fast bends and sudden swerves instead of swinging out.",
+   "facts": [
+    {
+     "k": "German name",
+     "v": "Aktive Hinterachs-Kinematik (AHK)"
+    },
+    {
+     "k": "Name in English brochures",
+     "v": "Active rear axle kinematics (ARAK)"
+    },
+    {
+     "k": "Operation",
+     "v": "Electro-hydraulic"
+    },
+    {
+     "k": "Largest rear wheel angle",
+     "v": "1.8 degrees"
+    },
+    {
+     "k": "Inputs",
+     "v": "Road speed and steering wheel movement"
+    },
+    {
+     "k": "Direction",
+     "v": "Same as the front wheels"
+    },
+    {
+     "k": "Standard on",
+     "v": "European 850CSi"
+    },
+    {
+     "k": "Extra cost on",
+     "v": "840Ci and 850Ci"
+    },
+    {
+     "k": "Works from",
+     "v": "40 km/h"
+    },
+    {
+     "k": "Developed with",
+     "v": "Bosch Rexroth"
+    },
+    {
+     "k": "If it fails",
+     "v": "A hydraulic and a mechanical lock hold the rear wheels"
+    },
+    {
+     "k": "Cars built with it",
+     "v": "1,732"
+    }
+   ],
+   "versions": [
+    {
+     "name": "850CSi",
+     "years": "1992 to 1996",
+     "what": "Standard in Europe, not fitted for the USA."
+    },
+    {
+     "name": "840Ci and 850Ci",
+     "years": "1993 to 1999",
+     "what": "Option."
+    }
+   ]
+  },
+  {
+   "id": "dsc",
+   "name": "ASC+T and DSC",
+   "intro": "ASC+T stops the rear wheels spinning by cutting engine torque and braking a wheel. DSC goes further and also watches steering and speed to stop the car from sliding in bends.",
+   "facts": [
+    {
+     "k": "ASC+T",
+     "v": "Standard"
+    },
+    {
+     "k": "Acts through",
+     "v": "Electronic throttle and brakes"
+    },
+    {
+     "k": "Engine drag control",
+     "v": "Included"
+    },
+    {
+     "k": "DSC",
+     "v": "Extra on the 850Ci"
+    },
+    {
+     "k": "DSC watches",
+     "v": "Wheel speeds, steering wheel movement, road speed"
+    },
+    {
+     "k": "Driver warning",
+     "v": "Shows when the system acts"
+    }
+   ],
+   "versions": [
+    {
+     "name": "ASC+T",
+     "years": "1990 to 1999",
+     "what": "Traction and stability help on every car."
+    },
+    {
+     "name": "DSC",
+     "years": "from 1992",
+     "what": "Optional on V12 cars."
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "name": "Body",
+   "intro": "The body is an all-steel coupe shell without a centre pillar, so all side windows open fully. BMW designed it with computer tools and a wind tunnel.",
+   "facts": [
+    {
+     "k": "Material",
+     "v": "Steel, welded to the floor"
+    },
+    {
+     "k": "Shape",
+     "v": "Two doors, 2+2 seats, no B pillar"
+    },
+    {
+     "k": "Drag coefficient",
+     "v": "0.29; 0.31 on the 850CSi"
+    },
+    {
+     "k": "Bumpers",
+     "v": "Recover from knocks up to 6 km/h"
+    },
+    {
+     "k": "Crumple tubes",
+     "v": "Exchangeable, limit damage up to 15 km/h"
+    },
+    {
+     "k": "Side protection",
+     "v": "Reinforced doors and a roof crossbar"
+    },
+    {
+     "k": "Rust warranty",
+     "v": "Six years against perforation"
+    },
+    {
+     "k": "Weight saved against the 6 Series shell",
+     "v": "3 kg"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Coupe",
+     "years": "1990 to 1999",
+     "what": "The only body sold."
+    },
+    {
+     "name": "850CSi",
+     "years": "1992 to 1996",
+     "what": "New front and rear bumper shapes, side sills and M mirrors."
+    }
+   ],
+   "image": "chassis/E31-body",
+   "caption": "8 Series body with its safety structure, 1993 brochure",
+   "author": "BMW",
+   "source": "https://archive.org/details/1993-bmw-e-31-8-series-coupes-brochure.-2-1993.-3-11-08-05-20",
+   "cutout": false
+  },
+  {
+   "id": "wheels",
+   "name": "Wheels and tyres",
+   "intro": "All cars have light alloy wheels with five-bolt hubs. The 850CSi has forged wheels that are wider at the rear than at the front.",
+   "facts": [
+    {
+     "k": "840Ci and 850Ci wheels",
+     "v": "7.5J x 16"
+    },
+    {
+     "k": "840Ci and 850Ci tyres",
+     "v": "235/50 ZR 16"
+    },
+    {
+     "k": "850CSi front",
+     "v": "8J x 17 with 235/45 ZR 17"
+    },
+    {
+     "k": "850CSi rear",
+     "v": "9J x 17 with 265/40 ZR 17"
+    },
+    {
+     "k": "850CSi material",
+     "v": "Forged light alloy"
+    },
+    {
+     "k": "18 inch option",
+     "v": "M Parallel spoke wheels from 1995, rear tyres 285/35 ZR 18"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Cross spoke 16 inch",
+     "years": "1990 to 1999",
+     "what": "Standard style on the 840Ci."
+    },
+    {
+     "name": "Cross spoke 17 inch",
+     "years": "from 1993",
+     "what": "Two-piece option."
+    },
+    {
+     "name": "850CSi M wheels",
+     "years": "1992 to 1996",
+     "what": "17 inch forged five-spoke."
+    }
+   ],
+   "image": "chassis/E31-wheels",
+   "caption": "16 inch cross-spoke wheel on an 850i, 1989",
+   "author": "BMW",
+   "source": "https://www.press.bmwgroup.com/global/article/detail/T0182402EN/timelessly-alluring%3A-25-years-of-the-bmw-8-series",
+   "cutout": false
+  }
+ ]
+}

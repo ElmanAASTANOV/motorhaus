@@ -1,0 +1,177 @@
+{
+ "slug": "600",
+ "position": 96,
+ "name": "600",
+ "series": "Classic",
+ "from": 1957,
+ "to": 1959,
+ "bodies": [
+  "Small saloon"
+ ],
+ "story": "A stretched Isetta with four seats: the front door stayed and a side door was added on the right. It cost almost as much as a Volkswagen, so few bought it. The 700 replaced it.",
+ "tone": "#682129",
+ "photo": {
+  "image": "car/600",
+  "caption": "1958 BMW 600",
+  "author": "Mr.choppers",
+  "source": "https://commons.wikimedia.org/wiki/File:1958_BMW_600_in_White_over_Red%2C_front_left_%28Greenwich_2023%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built",
+   "v": "34,813"
+  },
+  {
+   "k": "Price",
+   "v": "3,985 DM"
+  },
+  {
+   "k": "Engine",
+   "v": "585 cc flat-twin from the motorcycles, at the back"
+  },
+  {
+   "k": "Replaced by",
+   "v": "700"
+  }
+ ],
+ "size": {
+  "length_mm": "2900",
+  "width_mm": "1400",
+  "height_mm": "1375",
+  "wheelbase_mm": "1700",
+  "weight_kg": "550 to 560"
+ },
+ "body_list": [
+  {
+   "name": "Small saloon with front door and right rear door",
+   "from": 1957,
+   "to": 1959,
+   "made": 34813
+  }
+ ],
+ "models": [
+  {
+   "name": "600",
+   "kw": 14,
+   "from": 1957,
+   "to": 1959,
+   "fuel": "Petrol",
+   "nm": 38,
+   "vmax": 103
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, synchronised",
+   "gears": 4,
+   "models": "600",
+   "years": "1957 to 1959"
+  },
+  {
+   "name": "Saxomat automatic clutch (option)",
+   "gears": 4,
+   "models": "600"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Frame",
+   "v": "Square steel tube frame"
+  },
+  {
+   "k": "Front suspension",
+   "v": "Pushed swinging arms, coil springs, telescopic dampers"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing triangular arms, coil springs and rubber elements"
+  },
+  {
+   "k": "Steering",
+   "v": "Spindle steering"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Hydraulic drums, 180 mm"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Hydraulic drums, 180 mm"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "5.20-10"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1957,
+   "model": "600",
+   "what": "The first small German car with a fully synchronised gearbox."
+  },
+  {
+   "year": 1957,
+   "model": "600",
+   "what": "The first small German car with asymmetric dipped headlights."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1956",
+   "what": "Prototypes built on the Isetta."
+  },
+  {
+   "when": "1957-08",
+   "what": "Shown to the press at Feldafing."
+  },
+  {
+   "when": "1957-12",
+   "what": "Production starts."
+  },
+  {
+   "when": "1959-08",
+   "what": "Production of its successor, the 700, starts."
+  },
+  {
+   "when": "1959-11",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/600-rear",
+   "kind": "rear",
+   "caption": "1958 BMW 600, rear three-quarter",
+   "author": "Mr.choppers",
+   "source": "https://commons.wikimedia.org/wiki/File:1958_BMW_600_in_White_over_Red,_rear_right_(Greenwich_2023).jpg"
+  },
+  {
+   "image": "photo/600-inside",
+   "kind": "inside",
+   "caption": "1960 BMW 600 dashboard and front seat",
+   "author": "Mr.choppers",
+   "source": "https://commons.wikimedia.org/wiki/File:1960_BMW_600_dashboard,_front_seat.jpg"
+  },
+  {
+   "image": "photo/600-engine",
+   "kind": "engine",
+   "caption": "BMW 600 engine",
+   "author": "Mr.choppers",
+   "source": "https://commons.wikimedia.org/wiki/File:1960_BMW_600_engine_rear.jpg"
+  }
+ ],
+ "doubts": [
+  "Built: 34,813 (BMW Classic) against 34,311 summed by year."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_600",
+  "https://de.wikipedia.org/wiki/BMW_600"
+ ]
+}

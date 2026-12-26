@@ -1,0 +1,434 @@
+[
+ {
+  "kind": "manual",
+  "change": "You press the pedal, move the lever and let the pedal up. This is what happens inside, slowed down.",
+  "focus": [
+   {
+    "id": "clutch",
+    "name": "Clutch"
+   },
+   {
+    "id": "input",
+    "name": "Input shaft"
+   },
+   {
+    "id": "lay",
+    "name": "Lower shaft"
+   },
+   {
+    "id": "gears",
+    "name": "Gears"
+   },
+   {
+    "id": "sync",
+    "name": "Sleeves"
+   },
+   {
+    "id": "forks",
+    "name": "Forks and lever"
+   },
+   {
+    "id": "reverse",
+    "name": "Reverse"
+   },
+   {
+    "id": "output",
+    "name": "Output shaft"
+   }
+  ],
+  "parts": [
+   {
+    "focus": "clutch",
+    "name": "Clutch",
+    "material": "Cast iron plates, friction linings on a steel disc",
+    "text": "A disc sits between the flywheel and a sprung plate. With your foot off the pedal the springs squeeze the three together, and the disc turns with the engine. Press the pedal, and a bearing pushes the spring fingers in: the plate backs off and the disc turns free."
+   },
+   {
+    "focus": "input",
+    "name": "Input shaft",
+    "material": "Hardened steel",
+    "text": "It carries the clutch disc at the front and one gear at the back. That gear always drives the shaft below, so when the clutch is closed the whole lower shaft turns."
+   },
+   {
+    "focus": "lay",
+    "name": "Lower shaft",
+    "material": "Hardened steel",
+    "text": "One solid piece with a gear for every speed. Each of its gears is always in mesh with its partner above."
+   },
+   {
+    "focus": "gears",
+    "name": "Loose gears",
+    "material": "Hardened steel, teeth cut at a slant so they run quietly",
+    "text": "They turn freely on the output shaft until a sleeve locks one of them. A small gear driving a large one gives a low gear: more pull, less speed."
+   },
+   {
+    "focus": "sync",
+    "name": "Sleeves and brass rings",
+    "material": "Steel sleeves, brass rings",
+    "text": "Before the teeth can meet, both sides must turn at the same speed. The sleeve pushes a ring against a cone on the gear, and the rubbing brings the two speeds together. Then the sleeve slides over the teeth and locks the gear to the shaft."
+   },
+   {
+    "focus": "forks",
+    "name": "Forks, rods and lever",
+    "material": "Steel rods, light alloy forks",
+    "text": "The lever slides one rod at a time. A fork on the rod sits in the groove of a sleeve and moves it to the left or right gear."
+   },
+   {
+    "focus": "reverse",
+    "name": "Reverse gear",
+    "material": "Steel",
+    "text": "A third gear sits between the two shafts. One gear more in the row turns the output shaft the other way."
+   },
+   {
+    "focus": "output",
+    "name": "Output shaft",
+    "material": "Hardened steel",
+    "text": "It runs in line with the input shaft and carries the loose gears. The flange at its end drives the propshaft to the rear axle."
+   }
+  ],
+  "steps": [
+   {
+    "k": "The clutch opens",
+    "v": "The disc comes away from the flywheel, so the engine no longer drives the gearbox."
+   },
+   {
+    "k": "The old gear comes out",
+    "v": "The fork pulls the sleeve back to the middle, and the gear turns free on its shaft."
+   },
+   {
+    "k": "The brass ring matches the speeds",
+    "v": "The sleeve presses the ring on to the cone of the new gear until both turn at the same speed."
+   },
+   {
+    "k": "The sleeve locks the new gear",
+    "v": "The teeth line up, and the sleeve slides over them."
+   },
+   {
+    "k": "The clutch closes",
+    "v": "The disc grips again, and engine and gearbox come to the same speed."
+   }
+  ]
+ },
+ {
+  "kind": "smg",
+  "change": "There is no pedal. A computer does the same five steps as a driver, with oil pressure, and faster.",
+  "focus": [
+   {
+    "id": "clutch",
+    "name": "Clutch"
+   },
+   {
+    "id": "hydraulic",
+    "name": "Hydraulics"
+   },
+   {
+    "id": "input",
+    "name": "Input shaft"
+   },
+   {
+    "id": "lay",
+    "name": "Lower shaft"
+   },
+   {
+    "id": "gears",
+    "name": "Gears"
+   },
+   {
+    "id": "sync",
+    "name": "Sleeves"
+   },
+   {
+    "id": "forks",
+    "name": "Forks and rods"
+   },
+   {
+    "id": "reverse",
+    "name": "Reverse"
+   },
+   {
+    "id": "output",
+    "name": "Output shaft"
+   }
+  ],
+  "parts": [
+   {
+    "focus": "clutch",
+    "name": "Clutch",
+    "material": "Cast iron plates, friction linings on a steel disc",
+    "text": "A disc sits between the flywheel and a sprung plate that squeezes it, so the disc turns with the engine. To change gear, a small cylinder pushes the spring fingers in: the plate backs off and the disc turns free."
+   },
+   {
+    "focus": "hydraulic",
+    "name": "Pump, store and cylinders",
+    "material": "Steel and light alloy",
+    "text": "An electric pump puts oil under pressure and keeps some in store. Valves send it to small cylinders that open the clutch and move the rods. A computer decides when."
+   },
+   {
+    "focus": "input",
+    "name": "Input shaft",
+    "material": "Hardened steel",
+    "text": "It carries the clutch disc at the front and one gear at the back. That gear always drives the shaft below, so when the clutch is closed the whole lower shaft turns."
+   },
+   {
+    "focus": "lay",
+    "name": "Lower shaft",
+    "material": "Hardened steel",
+    "text": "One solid piece with a gear for every speed. Each of its gears is always in mesh with its partner above."
+   },
+   {
+    "focus": "gears",
+    "name": "Loose gears",
+    "material": "Hardened steel, teeth cut at a slant so they run quietly",
+    "text": "They turn freely on the output shaft until a sleeve locks one of them. A small gear driving a large one gives a low gear: more pull, less speed."
+   },
+   {
+    "focus": "sync",
+    "name": "Sleeves and brass rings",
+    "material": "Steel sleeves, brass rings",
+    "text": "Before the teeth can meet, both sides must turn at the same speed. The sleeve pushes a ring against a cone on the gear, and the rubbing brings the two speeds together. Then the sleeve slides over the teeth and locks the gear to the shaft."
+   },
+   {
+    "focus": "forks",
+    "name": "Forks and rods",
+    "material": "Steel rods, light alloy forks",
+    "text": "A cylinder slides one rod at a time. A fork on the rod sits in the groove of a sleeve and moves it to the left or right gear."
+   },
+   {
+    "focus": "reverse",
+    "name": "Reverse gear",
+    "material": "Steel",
+    "text": "A third gear sits between the two shafts. One gear more in the row turns the output shaft the other way."
+   },
+   {
+    "focus": "output",
+    "name": "Output shaft",
+    "material": "Hardened steel",
+    "text": "It runs in line with the input shaft and carries the loose gears. The flange at its end drives the propshaft to the rear axle."
+   }
+  ],
+  "steps": [
+   {
+    "k": "Oil pressure opens the clutch",
+    "v": "A cylinder pushes the spring fingers in, and the disc comes away from the flywheel."
+   },
+   {
+    "k": "Oil pushes the old gear out",
+    "v": "A second cylinder slides the rod, and the sleeve goes back to the middle."
+   },
+   {
+    "k": "The brass ring matches the speeds",
+    "v": "The sleeve presses the ring on to the cone of the new gear until both turn at the same speed."
+   },
+   {
+    "k": "Oil locks the new gear in",
+    "v": "The teeth line up, and the cylinder pushes the sleeve over them."
+   },
+   {
+    "k": "The clutch closes",
+    "v": "The disc grips again, and engine and gearbox come to the same speed."
+   }
+  ]
+ },
+ {
+  "kind": "dct",
+  "change": "The next gear is already in before the change starts. One clutch opens while the other closes, so the engine keeps pulling.",
+  "focus": [
+   {
+    "id": "clutch",
+    "name": "Two clutches"
+   },
+   {
+    "id": "input",
+    "name": "Input shafts"
+   },
+   {
+    "id": "lay",
+    "name": "Lower shafts"
+   },
+   {
+    "id": "gears",
+    "name": "Gears"
+   },
+   {
+    "id": "sync",
+    "name": "Sleeves"
+   },
+   {
+    "id": "forks",
+    "name": "Forks and rods"
+   },
+   {
+    "id": "output",
+    "name": "Output shaft"
+   }
+  ],
+  "parts": [
+   {
+    "focus": "clutch",
+    "name": "Two clutches",
+    "material": "Steel plates and friction plates in oil",
+    "text": "One sits round the other, in oil. One drives the odd gears, the other the even gears. Each is a stack of thin plates that a piston squeezes together."
+   },
+   {
+    "focus": "input",
+    "name": "Two input shafts",
+    "material": "Hardened steel",
+    "text": "One is hollow and the other runs inside it. Each belongs to one clutch, so two gears can be engaged at once while only one carries power."
+   },
+   {
+    "focus": "lay",
+    "name": "Lower shafts",
+    "material": "Hardened steel",
+    "text": "They carry the drive from the input shafts to the gears. In the picture each clutch has its own."
+   },
+   {
+    "focus": "gears",
+    "name": "Loose gears",
+    "material": "Hardened steel, teeth cut at a slant so they run quietly",
+    "text": "They turn freely on the output shaft until a sleeve locks one of them. A small gear driving a large one gives a low gear: more pull, less speed."
+   },
+   {
+    "focus": "sync",
+    "name": "Sleeves and brass rings",
+    "material": "Steel sleeves, brass rings",
+    "text": "Before the teeth can meet, both sides must turn at the same speed. The sleeve pushes a ring against a cone on the gear, and the rubbing brings the two speeds together. Then the sleeve slides over the teeth and locks the gear to the shaft."
+   },
+   {
+    "focus": "forks",
+    "name": "Forks and rods",
+    "material": "Steel rods, light alloy forks",
+    "text": "Oil pressure slides the rods. While one gear pulls, the computer guesses the next one and puts it in."
+   },
+   {
+    "focus": "output",
+    "name": "Output shaft",
+    "material": "Hardened steel",
+    "text": "It runs in line with the input shaft and carries the loose gears. The flange at its end drives the propshaft to the rear axle."
+   }
+  ],
+  "steps": [
+   {
+    "k": "The next gear locks in, still without load",
+    "v": "Its clutch is open, so the sleeve can lock it while the old gear still pulls."
+   },
+   {
+    "k": "One clutch opens while the other closes",
+    "v": "The pull passes from one clutch to the other, so the drive never stops."
+   },
+   {
+    "k": "The engine settles to the new gear",
+    "v": "The engine speed falls or climbs until it fits the new gear."
+   },
+   {
+    "k": "The gear after that gets ready",
+    "v": "The free half of the gearbox puts in the gear the computer expects next."
+   }
+  ]
+ },
+ {
+  "kind": "auto",
+  "change": "No gear ever leaves its place. One clutch or brake lets go while another takes hold, and that alone changes the ratio.",
+  "focus": [
+   {
+    "id": "converter",
+    "name": "Torque converter"
+   },
+   {
+    "id": "pump",
+    "name": "Oil pump"
+   },
+   {
+    "id": "gears",
+    "name": "Gear sets"
+   },
+   {
+    "id": "clutches",
+    "name": "Clutches"
+   },
+   {
+    "id": "brakes",
+    "name": "Brakes"
+   },
+   {
+    "id": "drums",
+    "name": "Drums and shafts"
+   },
+   {
+    "id": "control",
+    "name": "Valve block"
+   },
+   {
+    "id": "output",
+    "name": "Output shaft"
+   }
+  ],
+  "parts": [
+   {
+    "focus": "converter",
+    "name": "Torque converter",
+    "material": "Welded steel shell, filled with oil",
+    "text": "Two wheels with blades face each other in oil. The engine turns one, and the oil it throws turns the other. A small wheel between them turns the oil back and adds pull when the car sets off."
+   },
+   {
+    "focus": "pump",
+    "name": "Oil pump",
+    "material": "Cast iron or light alloy housing, steel gears",
+    "text": "The converter drives it whenever the engine runs. Its pressure works every clutch and brake, and its oil greases and cools the gears."
+   },
+   {
+    "focus": "gears",
+    "name": "Planetary gear sets",
+    "material": "Hardened steel",
+    "text": "In each set, small gears roll between a sun in the middle and a ring outside. Hold one of the three parts and drive another, and the third turns slower, faster or backwards."
+   },
+   {
+    "focus": "clutches",
+    "name": "Clutches",
+    "material": "Steel plates and friction plates in oil",
+    "text": "A clutch ties two turning parts together. It is a stack of thin plates: every second one belongs to the drum, the others to the hub. Oil pushes a piston, and the piston squeezes the stack."
+   },
+   {
+    "focus": "brakes",
+    "name": "Brakes",
+    "material": "Steel plates and friction plates in oil",
+    "text": "A brake works like a clutch, but one half is fixed to the housing. When it closes, the part it holds stands still."
+   },
+   {
+    "focus": "drums",
+    "name": "Drums and shafts",
+    "material": "Pressed steel",
+    "text": "Thin drums run round the gear sets and carry the drive from one set to the next. Hollow shafts turn inside each other."
+   },
+   {
+    "focus": "control",
+    "name": "Valve block",
+    "material": "Light alloy, steel valves",
+    "text": "It sits in the oil at the bottom. Its valves send pressure to the right clutches at the right time."
+   },
+   {
+    "focus": "output",
+    "name": "Output shaft",
+    "material": "Hardened steel",
+    "text": "The last gear set turns it. The flange at its end drives the propshaft to the rear axle."
+   }
+  ],
+  "steps": [
+   {
+    "k": "Oil fills the next clutch",
+    "v": "The valve block sends oil to the next piston, which moves up to its plates."
+   },
+   {
+    "k": "One clutch lets go while the other grips",
+    "v": "The pull passes from one stack of plates to the other, so the drive never stops."
+   },
+   {
+    "k": "The gear sets settle to the new speed",
+    "v": "The engine speed falls or climbs until it fits the new gear."
+   },
+   {
+    "k": "The converter locks again",
+    "v": "A clutch inside the converter ties its two wheels together, so no turn is lost in the oil."
+   }
+  ]
+ }
+]

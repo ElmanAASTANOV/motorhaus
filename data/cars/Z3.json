@@ -1,0 +1,368 @@
+{
+ "slug": "Z3",
+ "position": 43,
+ "name": "Z3",
+ "codes": [
+  "E36/7",
+  "E36/8"
+ ],
+ "series": "Z",
+ "from": 1995,
+ "to": 2002,
+ "bodies": [
+  "Roadster",
+  "Coupé"
+ ],
+ "story": "BMW's first mass-produced Z roadster, built only in the United States. A closed shooting-brake Coupé followed, and the James Bond film GoldenEye made the car famous before it was on sale.",
+ "tone": "#214d68",
+ "photo": {
+  "image": "car/Z3",
+  "caption": "1999 BMW Z3 2.3 roadster",
+  "author": "MercurySable99",
+  "source": "https://commons.wikimedia.org/wiki/File:1999_BMW_Z3_2.3_roadster,_front_right,_08-24-2024.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Joji Nagashima"
+  },
+  {
+   "k": "Built",
+   "v": "197,088 (179,273 roadsters, 17,815 coupés)"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg (Greer), South Carolina"
+  },
+  {
+   "k": "Based on",
+   "v": "E36 Compact platform"
+  }
+ ],
+ "size": {
+  "length_mm": "4025",
+  "width_mm": "1692",
+  "height_mm": "1288",
+  "wheelbase_mm": "2459",
+  "weight_kg": "1150 to 1450"
+ },
+ "body_list": [
+  {
+   "name": "Roadster",
+   "code": "E36/7",
+   "from": 1995,
+   "to": 2002,
+   "made": 179273
+  },
+  {
+   "name": "Coupé",
+   "code": "E36/8",
+   "from": 1998,
+   "to": 2002,
+   "made": 17815
+  }
+ ],
+ "special": [
+  {
+   "name": "M Roadster",
+   "years": "1997 to 2002",
+   "made": 15322,
+   "what": "M3 six in the roadster, wider and with four exhaust tips."
+  },
+  {
+   "name": "M Coupé",
+   "years": "1998 to 2002",
+   "made": 6291,
+   "what": "The M engine in the stiffer closed body."
+  },
+  {
+   "name": "James Bond Edition",
+   "years": "1996",
+   "made": 100,
+   "what": "Atlanta blue 1.9 with beige leather, sold through Neiman Marcus."
+  }
+ ],
+ "models": [
+  {
+   "name": "Z3 1.8",
+   "engine": "M43B18",
+   "family": "M43",
+   "kw": 85,
+   "from": 1996,
+   "to": 1998,
+   "fuel": "Petrol",
+   "nm": 168,
+   "t100": 10.4,
+   "vmax": 196
+  },
+  {
+   "name": "Z3 1.9",
+   "engine": "M44B19",
+   "family": "M44",
+   "kw": 103,
+   "from": 1995,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 180,
+   "t100": 9.5,
+   "vmax": 205
+  },
+  {
+   "name": "Z3 1.9i",
+   "engine": "M43B19",
+   "family": "M43",
+   "kw": 87,
+   "from": 1998,
+   "to": 2002,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "Z3 2.0",
+   "engine": "M52TÜB20",
+   "family": "M52",
+   "kw": 110,
+   "from": 1999,
+   "to": 2000,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "Z3 2.2i",
+   "engine": "M54B22",
+   "family": "M54",
+   "kw": 125,
+   "from": 2000,
+   "to": 2002,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 7.9,
+   "vmax": 224
+  },
+  {
+   "name": "Z3 2.3",
+   "engine": "M52TÜB25",
+   "family": "M52",
+   "kw": 127,
+   "from": 1998,
+   "to": 2000,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "Z3 2.5i",
+   "engine": "M54B25",
+   "family": "M54",
+   "kw": 137,
+   "from": 2000,
+   "to": 2002,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "Z3 2.8",
+   "engine": "M52B28",
+   "family": "M52",
+   "kw": 141,
+   "from": 1997,
+   "to": 1998,
+   "fuel": "Petrol",
+   "nm": 275,
+   "t100": 7.1,
+   "vmax": 218
+  },
+  {
+   "name": "Z3 2.8i",
+   "engine": "M52TÜB28",
+   "family": "M52",
+   "kw": 142,
+   "from": 1998,
+   "to": 2000,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 6.9,
+   "vmax": 225
+  },
+  {
+   "name": "Z3 3.0i",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 2000,
+   "to": 2002,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 6.0,
+   "vmax": 240
+  },
+  {
+   "name": "Z3 M",
+   "engine": "S50B32",
+   "family": "S50",
+   "kw": 236,
+   "from": 1997,
+   "to": 2000,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "Z3 M",
+   "engine": "S54B32",
+   "family": "S54",
+   "kw": 239,
+   "from": 2001,
+   "to": 2002,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 250",
+   "gears": 5,
+   "models": "1.8 to 2.5",
+   "years": "1995 to 2002",
+   "gearbox": "Getrag-250G"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "ZF S5-31",
+   "gears": 5,
+   "models": "2.8, 3.0i, M",
+   "years": "1996 to 2002",
+   "gearbox": "ZF-S5-31"
+  },
+  {
+   "name": "4-speed automatic",
+   "code": "GM 4L30-E",
+   "gears": 4,
+   "models": "1.9, 2.0, 2.5, 2.8",
+   "gearbox": "GM-4L30-E"
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "GM 5L40-E",
+   "gears": 5,
+   "models": "2.2i, 2.5, 3.0i",
+   "gearbox": "GM-5L40-E"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Struts, largely from the E36 3 Series"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms, from the E36 Compact"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear; limited-slip differential from 2.8 litres up"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1995,
+   "model": "all",
+   "what": "First BMW built only outside Germany."
+  },
+  {
+   "year": 1995,
+   "model": "all",
+   "what": "BMW's first mass-produced Z car."
+  },
+  {
+   "year": 1999,
+   "model": "2.0",
+   "what": "The first Z3 with a 2.0 six."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1995-06",
+   "what": "Shown by video release in North America."
+  },
+  {
+   "when": "1995-09",
+   "what": "Production starts."
+  },
+  {
+   "when": "1996",
+   "what": "Six-cylinder 2.8 added."
+  },
+  {
+   "when": "1997",
+   "what": "M Roadster; Coupé shown at the Frankfurt show."
+  },
+  {
+   "when": "1998",
+   "what": "Coupé reaches customers."
+  },
+  {
+   "when": "1999-04",
+   "what": "Facelift and new engines."
+  },
+  {
+   "when": "2000",
+   "what": "M54 engines: 2.2i and 3.0i."
+  },
+  {
+   "when": "2001-06",
+   "what": "M models get the S54 engine."
+  },
+  {
+   "when": "2002-07",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "1999-04",
+  "changes": [
+   "Wider, raised rear wings and L-shaped tail lights",
+   "Chrome rings round the headlights",
+   "Wider rear track",
+   "New centre console and three-spoke steering wheel",
+   "DSC stability control and a lined soft top",
+   "M models kept their old body"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/Z3-rear",
+   "kind": "rear",
+   "caption": "1999 BMW Z3 2.3 roadster, rear three-quarter",
+   "author": "MercurySable99",
+   "source": "https://commons.wikimedia.org/wiki/File:1999_BMW_Z3_2.3_roadster%2C_rear_right%2C_08-24-2024.jpg"
+  },
+  {
+   "image": "photo/Z3-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a 1999 BMW Z3 2.0i",
+   "author": "HLW",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Z3_20i_1999_Innenraum_0907.jpg"
+  },
+  {
+   "image": "photo/Z3-engine",
+   "kind": "engine",
+   "caption": "Engine bay of a 1999 BMW Z3 2.0i",
+   "author": "HLW",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Z3_20i_1999_Motorraum_0913.jpg"
+  },
+  {
+   "image": "photo/Z3-body",
+   "kind": "body",
+   "caption": "BMW Z3 Coupé 2.8i",
+   "author": "Rutger van der Maar",
+   "source": "https://commons.wikimedia.org/wiki/File:1999_BMW_Z3_Coup%C3%A9_2.8i_%28E36_8%29_%2851298099157%29.jpg"
+  }
+ ],
+ "doubts": [
+  "The English page's production table sums to 297,088; the German roadster total of 179,273 is used.",
+  "Height is the middle of the German range 1266 to 1306; length and width are the narrow four-cylinder car.",
+  "German Wikipedia names Greer as the plant."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_Z3",
+  "https://en.wikipedia.org/wiki/BMW_Z3"
+ ]
+}

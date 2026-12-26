@@ -1,0 +1,152 @@
+{
+ "slug": "335",
+ "position": 91,
+ "name": "335",
+ "series": "Classic",
+ "from": 1939,
+ "to": 1943,
+ "bodies": [
+  "Sedan",
+  "Convertible",
+  "Coupé"
+ ],
+ "story": "The 335 was the largest and most powerful BMW before the war, a 3.5-litre six in a stretched 326. The war cut it short, so it is very rare.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/335",
+  "caption": "1939 BMW 335 Cabriolet",
+  "author": "Lothar Spurzem",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_335_Cabriolet%2C_Bj._1939.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Fritz Fiedler"
+  },
+  {
+   "k": "Built",
+   "v": "415"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach"
+  },
+  {
+   "k": "Price",
+   "v": "7,850 Reichsmarks (saloon, 1939)"
+  },
+  {
+   "k": "Fuel tank",
+   "v": "65 litres"
+  }
+ ],
+ "size": {
+  "length_mm": "4840",
+  "width_mm": "1700",
+  "height_mm": "1690",
+  "wheelbase_mm": "2980",
+  "weight_kg": "1300",
+  "tank_l": "65"
+ },
+ "body_list": [
+  {
+   "name": "Four-door saloon",
+   "from": 1939,
+   "to": 1943
+  },
+  {
+   "name": "Two-door and four-door cabriolet",
+   "from": 1939,
+   "to": 1943
+  }
+ ],
+ "models": [
+  {
+   "name": "335",
+   "engine": "M335",
+   "family": "M335",
+   "kw": 66,
+   "from": 1939,
+   "to": 1943,
+   "fuel": "Petrol",
+   "vmax": 145
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, synchromesh on all gears",
+   "gears": 4,
+   "models": "335",
+   "years": "1939 to 1943"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones above, a leaf spring across the car below"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on torsion bars, as on the 326"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, hydraulic, 280 mm"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, hydraulic, 280 mm"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1938",
+   "what": "Prototype shown in London as a Frazer Nash."
+  },
+  {
+   "when": "1939",
+   "what": "Goes on sale."
+  },
+  {
+   "when": "1940",
+   "what": "301 built, its main year."
+  },
+  {
+   "when": "1943",
+   "what": "The last few are built."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/335-rear",
+   "kind": "rear",
+   "caption": "335 saloon from the rear, 1939",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_335_1939_02.jpg"
+  },
+  {
+   "image": "photo/335-body",
+   "kind": "body",
+   "caption": "335 cabriolet, 1939",
+   "author": "Lothar Spurzem",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_335_Cabriolet%2C_Bj._1939.jpg"
+  }
+ ],
+ "doubts": [
+  "415 built (de) or about 420 (en).",
+  "'First car with full synchromesh' is en.wikipedia only and doubtful as a world first.",
+  "Rear suspension taken from the 326 base; not stated for the 335.",
+  "End of production 1941 (en) or 1943 (de)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_335",
+  "https://en.wikipedia.org/wiki/BMW_335"
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "key": "N55",
+ "code": "N55",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2009 to 2021",
+ "year": 2009,
+ "size": "3.0 L",
+ "story": "The successor to the N54 with one twin-scroll turbo instead of two, plus Valvetronic. It was cleaner and thriftier and pulled from even lower revs.",
+ "m": false,
+ "photo": {
+  "image": "engine/N55",
+  "caption": "N55 in the engine bay of a 2013 X5 xDrive35i",
+  "author": "Michael Sheehan (CC BY 2.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Engine_-_2013_BMW_X5_xdrive_35i_(9712367904).jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "One twin-scroll turbocharger with intercooler"
+  },
+  {
+   "k": "Compression",
+   "v": "10.2 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "7000 rpm"
+  }
+ ],
+ "known_for": [
+  "Ward's 10 Best Engines 2011 to 2013"
+ ],
+ "firsts": [
+  {
+   "year": 2009,
+   "what": "First BMW straight six with a twin-scroll turbocharger"
+  }
+ ],
+ "before": "N54",
+ "after": "B58",
+ "doubts": [
+  "de.wikipedia gives top speed 7100 rpm.",
+  "CP-Carrillo lists 144.3 mm.",
+  "The fam list says 2009 to present; the English page says production ended in 2021.",
+  "German page gives a 7100 rpm maximum.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Chain path, links, tensioner side and guide count worked out from N54/N55 family.",
+  "Bowl crown worked out: direct injection.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_N55",
+  "https://en.wikipedia.org/wiki/BMW_N55",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/03_BMW%20Engines%20Introduction.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST916%20N55%20Engine/N55_Engine_web.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR9103.html",
+  "https://www.manualslib.com/manual/1590417/Bmw-N55.html?page=19",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://cararac.com/coolant/bmw/3-series.html",
+  "https://cararac.com/coolant/bmw/x5.html",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/06_N55%20Engine.pdf",
+  "https://kfz-dietrich.com/en/bmw-electric-water-pump-p0128-2e85-replacement-guide/"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 89.6,
+   "rod": 144.35,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "count": 1,
+    "scrolls": 2,
+    "cooler": "air",
+    "drive": "vacuum",
+    "water": true,
+    "lag": 0.8,
+    "top": 7000,
+    "about": {
+     "lead": "The N54 had two small turbos. The N55 does the job with one, but its turbine has two inlets, one for cylinders 1 to 3 and one for cylinders 4 to 6. The exhaust pipes and the turbo are welded into one part.",
+     "answer": "The two channels keep the pushes of the cylinders apart, so even a little gas turns the wheel well. BMW calls this pulse charging, and it works best at low revs. Valvetronic and direct injection help too.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with two inlets (twin-scroll)"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Exhaust pipes",
+       "v": "Six pipes into two channels, double walled"
+      },
+      {
+       "k": "Flap moved by",
+       "v": "Vacuum box and rod"
+      },
+      {
+       "k": "Extra valve",
+       "v": "An electric valve lets pressed air back to the inlet when you lift the pedal"
+      },
+      {
+       "k": "Cooling",
+       "v": "Oil and coolant run through the middle part"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air, in front"
+      },
+      {
+       "k": "Maker",
+       "v": "BorgWarner"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "The BMW paper gives no figure for the boost pressure.",
+      "Later N55 engines have an electric motor on the flap, says a tuning guide; we draw the vacuum box from the BMW paper.",
+      "Only the English Wikipedia names the maker of the turbo."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST916%20N55%20Engine/N55_Engine_web.pdf",
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/05_NG%20Engine%20Technology.pdf",
+      "https://de.wikipedia.org/wiki/BMW_N55",
+      "https://en.wikipedia.org/wiki/BMW_N55"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 8,
+    "runs": [
+     {
+      "ribs": 6,
+      "double": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        102,
+        58,
+        32
+       ],
+       [
+        "alt",
+        231,
+        52,
+        28
+       ],
+       [
+        "roller",
+        178,
+        -10,
+        26
+       ],
+       [
+        "ac",
+        281,
+        -94,
+        54
+       ],
+       [
+        "steer",
+        175,
+        -158,
+        45
+       ],
+       [
+        "roller",
+        80,
+        -108,
+        25
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 7000,
+  "red_line": 7000,
+  "built": "Built from the measures of the N55B30: bore 84 mm, stroke 89.6 mm, rod 144.35 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "497 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.2 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "89.6 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,000 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "144.35 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 21 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "89.6 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "20.9 m/s"
+    },
+    {
+     "k": "Skirt",
+     "v": "slipper, graphite coated"
+    },
+    {
+     "k": "Top ring",
+     "v": "plain, in a steel insert"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "One single row chain runs from the crankshaft to both cam sprockets. Plastic rails guide it and a hydraulic tensioner keeps it tight. A second chain drives the oil pump.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    },
+    {
+     "k": "Oil pump",
+     "v": "own chain"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the alternator, air conditioning and steering pump. The belt has ribs on both sides, so its back can turn a wheel too. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. The belt runs on the heavy ring, which sits on rubber round a deep steel cup. So the rubber keeps the twisting of the crankshaft away from the belt.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One twin-scroll turbocharger with intercooler"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 225,
+   "rpm": 5800,
+   "nm": 400,
+   "cars": "535i F10, 335i, 135i, X3 35i, X5 35i, 435i",
+   "years": "2009 to 2019"
+  },
+  {
+   "code": "N55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 235,
+   "rpm": 5800,
+   "nm": 450,
+   "cars": "640i, M135i, 740i",
+   "years": "2011 to 2018"
+  },
+  {
+   "code": "N55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 240,
+   "rpm": 5800,
+   "nm": 450,
+   "cars": "M235i, M135i",
+   "years": "2013 to 2016"
+  },
+  {
+   "code": "N55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 265,
+   "rpm": 5800,
+   "nm": 465,
+   "cars": "X4 M40i",
+   "years": "2015 to 2018"
+  },
+  {
+   "code": "N55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 272,
+   "rpm": 6500,
+   "nm": 465,
+   "cars": "M2 F87",
+   "years": "2016 to 2018"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "spec": "BMW Longlife-01, Longlife-01 FE, Longlife-04"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "9.0 to 9.3 litres in the 535i F10",
+   "note": "6.7 to 7.2 litres in the F30 335i, 10.3 in the X5 F15 35i. All from a third-party list (CarAraC). Electric coolant pump and map thermostat. The electric water pump is a known weak point."
+  }
+ ]
+}

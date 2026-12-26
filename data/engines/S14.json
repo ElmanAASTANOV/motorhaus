@@ -1,0 +1,467 @@
+{
+ "key": "S14",
+ "code": "S14",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1986 to 1991",
+ "year": 1986,
+ "size": "2.0 to 2.5 L",
+ "story": "The four-cylinder engine of the first M3, made from the M10 block and a shortened version of the M88 six's head. It was built to win touring car races.",
+ "m": true,
+ "photo": {
+  "image": "engine/S14",
+  "caption": "S14 in the engine bay of an E30 M3",
+  "author": "Sbscottw (CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_S14_Engine.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron, from the M10"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Port injection with individual throttle butterflies, digital engine control"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "10.2 to 11.0 to 1"
+  }
+ ],
+ "known_for": [
+  "About 220 to 264 kW in racing form"
+ ],
+ "after": "S50",
+ "doubts": [
+  "Rod 144 mm from aftermarket replacement set.",
+  "S14B20 93.4 x 72.6 (10.8); S14B25 95.0 x 87.0 (10.2).",
+  "Evo II torque: 245 Nm (English) or 240 Nm (German).",
+  "Fam list gives 1986 to 1990; pages give 1991.",
+  "Coolant amount not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Guide count and crown worked out; the E30 M3 manual names upper and lower rails.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The place of the catalyst and the probe is drawn the usual way.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_S14",
+  "https://en.wikipedia.org/wiki/BMW_S14",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR5154.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e30/320is_s14_sal/3_technical_data/11__engine_(s14)/53__thermostat_and_connections/1_td__thermostat_and_connections_s14/",
+  "https://workshop-manuals.com/bmw/3_series_e30/320is_s14_sal/3_technical_data/11__engine_(s14)/40__oil_supply/1_td__oil_supply_s14/",
+  "https://www.autodoc.co.uk/car-parts/timing-chain-10511/bmw/3er-reihe/3-e30/35-m3-2-3"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 93.4,
+   "stroke": 84.0,
+   "rod": 144,
+   "bore_spacing": 100,
+   "firing_order": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "dome",
+    "pockets": 4
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "before",
+    "axis": [
+     0.3,
+     -0.706,
+     0.2
+    ],
+    "start": [
+     25,
+     -160,
+     65.5
+    ]
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "water",
+        0,
+        140,
+        56
+       ],
+       [
+        "alt",
+        176,
+        92,
+        36
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "steer",
+        168,
+        -62,
+        52
+       ]
+      ]
+     }
+    ],
+    "damp": false
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 7000,
+  "red_line": null,
+  "built": "Built from the measures of the S14B23: bore 93.4 mm, stroke 84 mm, rod 144 mm. Not known, so worked out: valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron, from the M10",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "93.4 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "576 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "84 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "144 mm"
+    },
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Pistons with a raised crown and four valve pockets.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "93.4 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "84 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "raised, four valve pockets"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A double row chain runs from the crankshaft round both cam sprockets. Sliding rails and tensioning rails hold it, and a tensioner presses the lower rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic piston"
+    },
+    {
+     "k": "Rails",
+     "v": "upper and lower"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two V-belts run round the crank pulley. The first turns the water pump and alternator, the second the steering pump. The alternator sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft and turns with it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Port injection with individual throttle butterflies, digital engine control"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "S14B20",
+   "cc": 1990,
+   "bore": 93.4,
+   "stroke": 72.6,
+   "kw": 141,
+   "rpm": 6900,
+   "nm": 210,
+   "cars": "320is E30 (Italy, Portugal)",
+   "years": "1987 to 1990"
+  },
+  {
+   "code": "S14B23",
+   "cc": 2302,
+   "bore": 93.4,
+   "stroke": 84,
+   "kw": 143,
+   "rpm": 6750,
+   "nm": 230,
+   "cars": "M3 E30 with catalyst",
+   "years": "1986 to 1989"
+  },
+  {
+   "code": "S14B23",
+   "cc": 2302,
+   "bore": 93.4,
+   "stroke": 84,
+   "kw": 147,
+   "rpm": 6750,
+   "nm": 240,
+   "cars": "M3 E30",
+   "years": "1986 to 1989"
+  },
+  {
+   "code": "S14B23",
+   "cc": 2302,
+   "bore": 93.4,
+   "stroke": 84,
+   "kw": 158,
+   "rpm": 6750,
+   "nm": 230,
+   "cars": "M3 E30",
+   "years": "1989 to 1991"
+  },
+  {
+   "code": "S14B23",
+   "cc": 2302,
+   "bore": 93.4,
+   "stroke": 84,
+   "kw": 162,
+   "rpm": 6750,
+   "nm": 245,
+   "cars": "M3 Evo II",
+   "years": "1988 to 1990"
+  },
+  {
+   "code": "S14B25",
+   "cc": 2467,
+   "bore": 95,
+   "stroke": 87,
+   "kw": 175,
+   "rpm": 7000,
+   "nm": 240,
+   "cars": "M3 Sport Evolution",
+   "years": "1989 to 1990"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "4.4 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "note": "Thermostat starts to open at 80 degrees C."
+  }
+ ]
+}

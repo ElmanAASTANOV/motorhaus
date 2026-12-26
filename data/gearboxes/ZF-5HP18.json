@@ -1,0 +1,262 @@
+{
+ "key": "ZF-5HP18",
+ "code": "ZF 5HP18",
+ "aka": [
+  "A5S 310Z"
+ ],
+ "match": [
+  "5HP18"
+ ],
+ "maker": "ZF",
+ "kind": "Automatic",
+ "gears": 5,
+ "years": "from 1990",
+ "story": "ZF's first five-speed automatic. BMW used it behind sixes and the small V8.",
+ "max_nm": 310,
+ "weight_kg": 75,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 3.665
+  },
+  {
+   "gear": "2",
+   "ratio": 1.995
+  },
+  {
+   "gear": "3",
+   "ratio": 1.407
+  },
+  {
+   "gear": "4",
+   "ratio": 1.0
+  },
+  {
+   "gear": "5",
+   "ratio": 0.742
+  },
+  {
+   "gear": "R",
+   "ratio": 4.096
+  }
+ ],
+ "cars": [
+  {
+   "car": "E32",
+   "models": "730i V8",
+   "years": "1992 to 1994"
+  },
+  {
+   "car": "E34",
+   "models": "M50, M51, 530i V8"
+  },
+  {
+   "car": "E36",
+   "models": "320i, 328i, M3 (US)",
+   "years": "1991 to 1999"
+  },
+  {
+   "car": "E38",
+   "models": "725tds, 728i, 730i",
+   "years": "1994 to 2000"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_5HP_transmission",
+  "https://vs-protech-portal.mmm.azure.zf.com/lubricants/de/te-ml_11-de.pdf"
+ ],
+ "how": [
+  "A front pair of sets with a shared carrier and ring (Ravigneaux) gives four speeds and reverse.",
+  "A simple rear set adds one more step, so there are five gears.",
+  "The carrier of the rear set drives the output."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In most gears"
+  }
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "spec": "Green type plate: ZF LifeguardFluid 5. Black type plate: ATF of ZF class 11B",
+   "amount": "10.5 litres, about"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Brake A",
+   "v": "Holds the outer sun of the front pair"
+  },
+  {
+   "k": "Brake B",
+   "v": "Holds the shared carrier"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the sun of the rear set"
+  },
+  {
+   "k": "Clutch D",
+   "v": "Joins the input shaft to the inner sun"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the input shaft to the outer sun"
+  },
+  {
+   "k": "Clutch F",
+   "v": "Joins the input shaft to the shared carrier"
+  },
+  {
+   "k": "Clutch G",
+   "v": "Locks the rear set so it turns as one"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "5hp19",
+  "ratios": {
+   "1": 3.665,
+   "2": 1.995,
+   "3": 1.407,
+   "4": 1.0,
+   "5": 0.742,
+   "R": 4.096
+  },
+  "max_nm": 310,
+  "lockup": "most",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 38,
+     "ring": 98,
+     "pinions": 2
+    },
+    {
+     "id": "2",
+     "sun": 34,
+     "ring": 98
+    },
+    {
+     "id": "3",
+     "sun": 32,
+     "ring": 76
+    }
+   ],
+   "joins": [
+    [
+     "C1",
+     "C2"
+    ],
+    [
+     "R1",
+     "R2"
+    ],
+    [
+     "R2",
+     "R3"
+    ],
+    [
+     "C3",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "brake",
+     "between": [
+      "S2",
+      "case"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "brake",
+     "between": [
+      "C2",
+      "case"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "S3",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S1"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S2"
+     ]
+    },
+    {
+     "id": "F",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "C2"
+     ]
+    },
+    {
+     "id": "G",
+     "kind": "clutch",
+     "between": [
+      "S3",
+      "R3"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "B",
+     "C",
+     "D"
+    ],
+    "2": [
+     "A",
+     "C",
+     "D"
+    ],
+    "3": [
+     "A",
+     "D",
+     "G"
+    ],
+    "4": [
+     "D",
+     "F",
+     "G"
+    ],
+    "5": [
+     "A",
+     "F",
+     "G"
+    ],
+    "R": [
+     "B",
+     "C",
+     "E"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out.",
+ "doubts": [
+  "Which gears the converter locks in is not confirmed."
+ ]
+}

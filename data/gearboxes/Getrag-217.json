@@ -1,0 +1,107 @@
+{
+ "key": "Getrag-217",
+ "code": "Getrag 217 (GS6-17)",
+ "aka": [
+  "GS6-17BG",
+  "GS6-17DG"
+ ],
+ "match": [
+  "GS6-17",
+  "GETRAG 217"
+ ],
+ "maker": "Getrag",
+ "kind": "Manual",
+ "gears": 6,
+ "story": "A Getrag six-speed for mid-sized engines. It is listed for the 1, 3 and 5 Series and the Z4.",
+ "cars": [
+  {
+   "car": "E60",
+   "models": "Most models",
+   "years": "2004 to 2010"
+  },
+  {
+   "car": "F30",
+   "years": "2012 to 2019",
+   "models": "Smaller engines"
+  },
+  {
+   "car": "E90",
+   "models": "Some models"
+  },
+  {
+   "car": "E87",
+   "models": "Some models"
+  },
+  {
+   "car": "Z4-E89",
+   "models": "sDrive23i"
+  }
+ ],
+ "doubts": [
+  "Z4 pairing comes from seller titles.",
+  "Ratios seen only in a search summary; the BMW page now redirects, so the link may not be the right sheet. No reverse ratio.",
+  "Torque limit, weight, oil, synchronisers and case not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Getrag",
+  "https://globalparts.co.uk/manual-transmission/",
+  "https://www.press.bmwgroup.com/united-kingdom/article/attachment/T0020081EN_GB/38741"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.323
+  },
+  {
+   "gear": "2",
+   "ratio": 2.456
+  },
+  {
+   "gear": "3",
+   "ratio": 1.659
+  },
+  {
+   "gear": "4",
+   "ratio": 1.23
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "6",
+   "ratio": 0.848
+  }
+ ],
+ "ratios_for": "E90 318i and 320i",
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 4.323,
+   "2": 2.456,
+   "3": 1.659,
+   "4": 1.23,
+   "5": 1.0,
+   "6": 0.848
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    "6"
+   ]
+  ]
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios. We have not found the ratio of reverse; the picture uses a usual one."
+}

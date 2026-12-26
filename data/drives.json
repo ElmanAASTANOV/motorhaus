@@ -1,0 +1,750 @@
+[
+ {
+  "car": "E39",
+  "model": "M5",
+  "engine": "S62",
+  "gearbox": "Getrag-420G",
+  "final": 3.15,
+  "diff": "plates",
+  "lock": 25,
+  "tyre": "275/35 R18",
+  "wheelbase": 2830,
+  "track": 1526,
+  "red_line": 7000,
+  "doubts": [
+   "The size and tooth counts of the crown wheel are not confirmed."
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST037%20M5%20Complete%20Vehicle/1%20M5%20Complete%20Vehicle.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/4%20RunningGear.pdf"
+  ],
+  "front_tyre": "245/40 R18",
+  "side": {
+   "image": "view/E39-m5-pre-s",
+   "front": [
+    465,
+    608
+   ],
+   "rear": [
+    1211,
+    587
+   ],
+   "paint": "#1f4a94"
+  }
+ },
+ {
+  "car": "E31",
+  "model": "850CSi",
+  "engine": "S70",
+  "gearbox": "Getrag-560G",
+  "final": 2.93,
+  "diff": "plates",
+  "lock": 25,
+  "tyre": "265/40 R17",
+  "wheelbase": 2684,
+  "track": 1554,
+  "red_line": 6400,
+  "sources": [
+   "https://www.e31.net/models.html",
+   "https://www.e31.net/technical.html",
+   "https://e31wiki.org/wiki/Active_Rear_Axle_Kinematics",
+   "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-850-csi-e31.html.html",
+   "https://www.auto-motor-und-sport.de/oldtimer/bmw-850-csi-e31/",
+   "https://www.bimmerforums.co.uk/threads/1994-e31-850ci-active-rear-axle-kinematics-ahk-fault.17724/"
+  ],
+  "front_tyre": "235/45 R17",
+  "side": {
+   "image": "view/E31-csi-pre-s",
+   "front": [
+    1185,
+    613
+   ],
+   "rear": [
+    432,
+    606
+   ],
+   "paint": "#141d3f"
+  },
+  "rear_steer": {
+   "kind": "hydraulic",
+   "name": "AHK",
+   "max": 1.8,
+   "from": 40,
+   "drawn": 6,
+   "kg": 1865,
+   "length": 4780,
+   "width": 1855,
+   "nose": 1015
+  },
+  "how": [
+   "BMW calls it AHK, Aktive Hinterachs-Kinematik, and developed it with Bosch Rexroth. The European 850CSi had it as standard. On the 850i, 850Ci and 840Ci it was part of option 237. Only 1,732 cars have it.",
+   "In a fast bend the tail of a car swings outward a little. AHK turns the rear wheels the same way as the front ones, by up to 1.8 degrees, so the tail follows the nose at once.",
+   "Two sensors on the steering column and the speed of the wheels tell the control unit where the driver wants to go. It acts before the car starts to lean.",
+   "Below 40 km/h the rear wheels stay straight. Above that they turn more as the car goes faster and the bend gets harder.",
+   "Oil under pressure does the work. Valves let it into one side of a cylinder in the middle of the rear axle. The rod inside moves, and two track rods turn both wheels.",
+   "If anything fails, a hydraulic and a mechanical lock hold the rear wheels where they are. The car then drives like one without AHK.",
+   "In 1994 BMW brought stability control (DSC), which cost far less. The last car with AHK was built in 1996."
+  ],
+  "parts": [
+   {
+    "focus": "rear",
+    "name": "Cylinder, rod and valves",
+    "text": "It sits across the car in the middle of the rear axle. Red oil pushes, green oil flows back. Two sensors measure where the rod stands."
+   },
+   {
+    "focus": "oil",
+    "name": "Pump, tank and store of pressure",
+    "text": "The engine drives the pump. The round steel ball keeps oil under pressure ready, so the wheels can turn at once. The oil is green Pentosin."
+   },
+   {
+    "focus": "brain",
+    "name": "Control unit and sensors",
+    "text": "Two processors do the same sums and compare the results. If they differ, either one can lock the rear wheels."
+   },
+   {
+    "focus": "column",
+    "name": "Steering wheel and front wheels",
+    "text": "The driver turns only the front wheels. Two sensors on the column report how far and how fast."
+   }
+  ],
+  "doubts": [
+   "Sources differ on the largest angle: BMW M and auto motor und sport give 1.8 degrees, the E31 wiki 2, others 2.5.",
+   "We found no drawing of the AHK parts. The E31 wiki and owners describe them; their shapes and the places of the pump, the pressure store, the pipes and the control unit are ours.",
+   "How far the rear wheels turn at each speed follows our own simple rule, not BMW’s table. The steering ratio of 16 to 1 is ours too.",
+   "The arms, springs and dampers of the axles are left out."
+  ]
+ },
+ {
+  "car": "E46",
+  "model": "M3",
+  "engine": "S54",
+  "gearbox": "Getrag-420G",
+  "final": 3.62,
+  "diff": "variable-m",
+  "variant": "Manual",
+  "wheelbase": 2725,
+  "red_line": 8000,
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/4%20RunningGear.pdf",
+   "https://www.andrewnoakes.com/blog/things-you-didn-t-know-about-the-e46-m3.html"
+  ],
+  "front_tyre": "225/45 R18",
+  "tyre": "255/40 R18"
+ },
+ {
+  "car": "E46",
+  "model": "M3",
+  "engine": "S54",
+  "gearbox": "SMG-II",
+  "final": 3.62,
+  "diff": "variable-m",
+  "variant": "SMG II",
+  "wheelbase": 2725,
+  "red_line": 8000,
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/4%20RunningGear.pdf",
+   "https://www.andrewnoakes.com/blog/things-you-didn-t-know-about-the-e46-m3.html"
+  ],
+  "front_tyre": "225/45 R18",
+  "tyre": "255/40 R18"
+ },
+ {
+  "car": "E46",
+  "model": "M3 CSL",
+  "engine": "S54",
+  "gearbox": "SMG-II",
+  "final": 3.62,
+  "diff": "variable-m",
+  "wheelbase": 2725,
+  "red_line": 8000,
+  "doubts": [
+   "No source gives the final drive of the CSL on its own; we took that of the M3."
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/4%20RunningGear.pdf"
+  ],
+  "front_tyre": "235/35 R19",
+  "tyre": "265/30 R19",
+  "side": {
+   "image": "view/E46-csl-pre-s",
+   "front": [
+    1236,
+    600
+   ],
+   "rear": [
+    427,
+    602
+   ],
+   "paint": "#59636c"
+  }
+ },
+ {
+  "car": "E36",
+  "model": "M3",
+  "engine": "S50",
+  "gearbox": "ZF-S5-31",
+  "final": 3.15,
+  "diff": "plates",
+  "code": "S50B30",
+  "lock": 25,
+  "wheelbase": 2700,
+  "red_line": 7280,
+  "sources": [
+   "https://workshop-manuals.com/bmw/3_series_e36/320i_m52_coupe/3_technical_data/33__rear_axle/10__final_drive/6_td__final_drive__ratio_e36_coup/",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/4%20RunningGear.pdf"
+  ]
+ },
+ {
+  "car": "E36",
+  "model": "M3",
+  "engine": "S50",
+  "gearbox": "Getrag-420G",
+  "final": 3.23,
+  "diff": "plates",
+  "code": "S50B32",
+  "lock": 25,
+  "wheelbase": 2700,
+  "red_line": 7280,
+  "doubts": [
+   "The final drive comes from enthusiast sites only."
+  ],
+  "sources": [
+   "http://www.m3forum.net/m3forum/archive/index.php/t-123098.html",
+   "https://thebuildjournal.com/tech-guides/bmw-gear-ratio-final-drive-e30-e36-e46-e90-e92-e93-m3/"
+  ]
+ },
+ {
+  "car": "E30",
+  "model": "M3",
+  "engine": "S14",
+  "gearbox": "Getrag-265",
+  "final": 3.25,
+  "diff": "plates",
+  "lock": 25,
+  "wheelbase": 2565,
+  "doubts": [
+   "Europe. US cars 4.10; Sport Evolution 3.15."
+  ],
+  "sources": [
+   "https://s14.de/en/models/e30-m3/",
+   "https://www.unixnerd.co.uk/e30mcars.html"
+  ]
+ },
+ {
+  "car": "E28",
+  "model": "M5",
+  "engine": "M88",
+  "gearbox": "Getrag-280",
+  "final": 3.73,
+  "diff": "plates",
+  "lock": 25,
+  "wheelbase": 2625,
+  "doubts": [
+   "Some sources give 3.91 (US cars and others)."
+  ],
+  "sources": [
+   "https://www.unixnerd.co.uk/e28mcars.html",
+   "https://www.mye28.com/tech/rods_pages/sitebuildercontent/sitebuilderfiles/perform_diffs.pdf"
+  ]
+ },
+ {
+  "car": "E34",
+  "model": "M5",
+  "engine": "S38",
+  "gearbox": "Getrag-280",
+  "final": 3.91,
+  "diff": "plates",
+  "code": "S38B36",
+  "lock": 25,
+  "wheelbase": 2761,
+  "doubts": [
+   "The lock of 25 percent is the usual M figure of the time, not confirmed for this car."
+  ],
+  "sources": [
+   "https://bmwmregistry.com/model_faq.php?id=12"
+  ]
+ },
+ {
+  "car": "E34",
+  "model": "M5",
+  "engine": "S38",
+  "gearbox": "Getrag-420G",
+  "final": 3.23,
+  "diff": "plates",
+  "code": "S38B38",
+  "lock": 25,
+  "wheelbase": 2761,
+  "doubts": [
+   "The lock of 25 percent is the usual M figure of the time, not confirmed for this car."
+  ],
+  "sources": [
+   "https://bmwmregistry.com/model_faq.php?id=12",
+   "https://drive-my.com/bmw-m5-e34-road-test/"
+  ]
+ },
+ {
+  "car": "E24",
+  "model": "M635CSi",
+  "engine": "M88",
+  "gearbox": "Getrag-280",
+  "final": 3.73,
+  "diff": "plates",
+  "teeth": [
+   41,
+   11
+  ],
+  "lock": 25,
+  "wheelbase": 2625,
+  "sources": [
+   "https://s14.de/en/models/e24/"
+  ]
+ },
+ {
+  "car": "E60",
+  "model": "M5",
+  "engine": "S85",
+  "gearbox": "SMG-III",
+  "final": 3.62,
+  "diff": "variable-m",
+  "teeth": [
+   47,
+   13
+  ],
+  "wheelbase": 2888,
+  "red_line": 8250,
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST505%20E60%20M5%20Complete%20Vehicle/02_M%20Complete%20Vehicles.pdf",
+   "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST1201%20F10%20M5%20Complete%20Vehicle/F10%20M5%20Complete%20Vehicle.pdf"
+  ]
+ },
+ {
+  "car": "E90",
+  "model": "M3",
+  "engine": "S65",
+  "gearbox": "ZF-S6-53",
+  "final": 3.85,
+  "diff": "variable-m",
+  "variant": "Manual",
+  "wheelbase": 2760,
+  "red_line": 8400,
+  "doubts": [
+   "The gearbox type is our best match."
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/05_4th%2520Generation%2520M3%2520Drivetrain.pdf"
+  ]
+ },
+ {
+  "car": "E90",
+  "model": "M3",
+  "engine": "S65",
+  "gearbox": "M-DCT",
+  "final": 3.85,
+  "diff": "variable-m",
+  "variant": "Dual clutch",
+  "wheelbase": 2760,
+  "red_line": 8400,
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/05_4th%2520Generation%2520M3%2520Drivetrain.pdf"
+  ]
+ },
+ {
+  "car": "F10",
+  "model": "M5",
+  "engine": "S63",
+  "gearbox": "M-DCT",
+  "final": 3.154,
+  "diff": "active-m",
+  "wheelbase": 2968,
+  "ratios": {
+   "1": 4.806,
+   "2": 2.593,
+   "3": 1.701,
+   "4": 1.277,
+   "5": 1.0,
+   "6": 0.844,
+   "7": 0.671,
+   "R": 4.172
+  },
+  "red_line": 6800,
+  "sources": [
+   "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST1201%20F10%20M5%20Complete%20Vehicle/F10%20M5%20Complete%20Vehicle.pdf"
+  ],
+  "side": {
+   "image": "view/F10-m5-pre-s",
+   "front": [
+    341,
+    596
+   ],
+   "rear": [
+    1166,
+    606
+   ],
+   "paint": "#2a4a86"
+  }
+ },
+ {
+  "car": "F30",
+  "model": "M3",
+  "engine": "S55",
+  "gearbox": "M-DCT",
+  "final": 3.462,
+  "diff": "active-m",
+  "wheelbase": 2810,
+  "red_line": 7600,
+  "doubts": [
+   "The final drive was read through a search summary."
+  ],
+  "sources": [
+   "https://press.bmwgroup.com/usa/article/attachment/T0262689EN_US/364737"
+  ]
+ },
+ {
+  "car": "G20",
+  "model": "M3 Competition",
+  "engine": "S58",
+  "gearbox": "ZF-8HP",
+  "final": 3.154,
+  "diff": "active-m",
+  "wheelbase": 2851,
+  "red_line": 7200,
+  "doubts": [
+   "The picture uses the gear sets of the 8HP70, as we have no figures for the exact version in this car."
+  ],
+  "sources": [
+   "https://press.bmwgroup.com/global/article/attachment/T0316649EN/476823"
+  ]
+ },
+ {
+  "car": "Z3",
+  "model": "Z3 M",
+  "engine": "S50",
+  "gearbox": "ZF-S5-31",
+  "final": 3.15,
+  "diff": "plates",
+  "lock": 25,
+  "wheelbase": 2459,
+  "red_line": 7280,
+  "doubts": [
+   "US S52 cars use 3.23."
+  ],
+  "sources": [
+   "https://s14.de/en/models/z3/"
+  ]
+ },
+ {
+  "car": "Z3",
+  "model": "Z3 M",
+  "engine": "S54",
+  "gearbox": "ZF-S5-31",
+  "final": 3.15,
+  "diff": "plates",
+  "lock": 25,
+  "wheelbase": 2459,
+  "red_line": 8000,
+  "doubts": [
+   "One source says US cars differ."
+  ],
+  "sources": [
+   "https://s14.de/en/models/z3/",
+   "https://supercarnostalgia.com/blog/bmw-z3-m-roadster-z3-m-coupe"
+  ]
+ },
+ {
+  "car": "Z8",
+  "model": "Z8",
+  "engine": "S62",
+  "gearbox": "Getrag-420G",
+  "final": 3.38,
+  "diff": "open",
+  "tyre": "275/40 R18",
+  "wheelbase": 2505,
+  "red_line": 7000,
+  "doubts": [
+   "No source confirms the open differential."
+  ],
+  "sources": [
+   "https://www.bmwz8.us/pdf/ET_Z8_GE.PDF"
+  ]
+ },
+ {
+  "car": "E38",
+  "model": "750i",
+  "engine": "M73",
+  "gearbox": "ZF-5HP30",
+  "final": 2.81,
+  "diff": "open",
+  "wheelbase": 2930,
+  "red_line": 6000,
+  "sources": [
+   "https://workshop-manuals.com/bmw/7_series_e38/740il_m60-2_sal/3_technical_data/33__rear_axle/10__final_drive/5_td__final_drive__ratio_e38/",
+   "https://www.bimmerworld.com/Driveline-Shifter/Differentials-Accessories/E38-Custom-Performance-Differential.html"
+  ],
+  "front_tyre": "235/60 R16",
+  "tyre": "235/60 R16",
+  "side": {
+   "image": "view/E38-sedan-pre-s",
+   "front": [
+    377,
+    602
+   ],
+   "rear": [
+    1156,
+    615
+   ],
+   "paint": "#2c4a44"
+  },
+  "doubts": [
+   "The tyre size is that of the 740i."
+  ]
+ },
+ {
+  "car": "E38",
+  "model": "740i",
+  "engine": "M62",
+  "gearbox": "ZF-5HP24",
+  "final": 2.93,
+  "diff": "open",
+  "variant": "Automatic",
+  "wheelbase": 2930,
+  "red_line": 6100,
+  "sources": [
+   "https://workshop-manuals.com/bmw/7_series_e38/740il_m60-2_sal/3_technical_data/33__rear_axle/10__final_drive/5_td__final_drive__ratio_e38/",
+   "https://www.carfolio.com/bmw-740i-226083"
+  ],
+  "front_tyre": "235/60 R16",
+  "tyre": "235/60 R16",
+  "side": {
+   "image": "view/E38-sedan-pre-s",
+   "front": [
+    377,
+    602
+   ],
+   "rear": [
+    1156,
+    615
+   ],
+   "paint": "#2c4a44"
+  }
+ },
+ {
+  "car": "E38",
+  "model": "740i",
+  "engine": "M60",
+  "gearbox": "Getrag-420G",
+  "final": 3.15,
+  "diff": "open",
+  "variant": "Manual",
+  "wheelbase": 2930,
+  "red_line": 6500,
+  "sources": [
+   "https://workshop-manuals.com/bmw/7_series_e38/740il_m60-2_sal/3_technical_data/33__rear_axle/10__final_drive/5_td__final_drive__ratio_e38/"
+  ],
+  "front_tyre": "235/60 R16",
+  "tyre": "235/60 R16",
+  "side": {
+   "image": "view/E38-sedan-pre-s",
+   "front": [
+    377,
+    602
+   ],
+   "rear": [
+    1156,
+    615
+   ],
+   "paint": "#2c4a44"
+  }
+ },
+ {
+  "car": "E39",
+  "model": "540i",
+  "engine": "M62",
+  "gearbox": "Getrag-420G",
+  "final": 2.81,
+  "diff": "open",
+  "wheelbase": 2830,
+  "track": 1526,
+  "red_line": 6100,
+  "doubts": [
+   "The final drive was read through a search summary. We have not found that of the automatic."
+  ],
+  "sources": [
+   "https://www.wikiwand.com/en/BMW_5_Series_(E39)"
+  ],
+  "front_tyre": "225/55 R16",
+  "tyre": "225/55 R16"
+ },
+ {
+  "car": "E39",
+  "model": "530i",
+  "engine": "M54",
+  "gearbox": "ZF-S5-31",
+  "final": 2.93,
+  "diff": "open",
+  "wheelbase": 2830,
+  "track": 1526,
+  "red_line": 6500,
+  "sources": [
+   "https://www.wikiwand.com/en/BMW_5_Series_(E39)",
+   "https://www.bimmerfest.com/threads/530i-manualrear-differential-change-from-2-93-to-3-46-or-4-1.634597/"
+  ]
+ },
+ {
+  "car": "E46",
+  "model": "330i",
+  "engine": "M54",
+  "gearbox": "ZF-S6-37",
+  "final": 2.93,
+  "diff": "open",
+  "wheelbase": 2725,
+  "red_line": 6500,
+  "doubts": [
+   "Performance Package cars use 3.07."
+  ],
+  "sources": [
+   "https://mye46.com/gear-ratios/",
+   "https://www.moreheadspeedworks.com/bmw_gear_ratios/"
+  ]
+ },
+ {
+  "car": "E31",
+  "model": "850i",
+  "engine": "M70",
+  "gearbox": "Getrag-560G",
+  "final": 2.93,
+  "diff": "open",
+  "wheelbase": 2684,
+  "track": 1562,
+  "red_line": 6000,
+  "sources": [
+   "https://www.carfolio.com/bmw-850i-33726",
+   "https://www.e31.net/technical.html"
+  ],
+  "front_tyre": "235/50 R16",
+  "tyre": "235/50 R16",
+  "side": {
+   "image": "view/E31-coupe-pre-s",
+   "front": [
+    1187,
+    608
+   ],
+   "rear": [
+    421,
+    608
+   ],
+   "paint": "#5a6672"
+  },
+  "doubts": [
+   "The tyre size is that of the 850Ci."
+  ]
+ },
+ {
+  "car": "E31",
+  "model": "840Ci",
+  "engine": "M60",
+  "gearbox": "Getrag-420G",
+  "final": 2.93,
+  "diff": "open",
+  "tyre": "235/50 R16",
+  "wheelbase": 2684,
+  "track": 1562,
+  "red_line": 6500,
+  "doubts": [
+   "Manual cars were sold in Europe only. One page gives 3.08."
+  ],
+  "sources": [
+   "https://www.carfolio.com/bmw-840ci-182523",
+   "https://www.e31.net/technical.html"
+  ],
+  "front_tyre": "235/50 R16",
+  "side": {
+   "image": "view/E31-coupe-pre-s",
+   "front": [
+    1187,
+    608
+   ],
+   "rear": [
+    421,
+    608
+   ],
+   "paint": "#5a6672"
+  }
+ },
+ {
+  "car": "E30",
+  "model": "325i",
+  "engine": "M20",
+  "gearbox": "Getrag-260",
+  "final": 3.73,
+  "diff": "open",
+  "wheelbase": 2565,
+  "red_line": 6500,
+  "doubts": [
+   "Limited slip was an option."
+  ],
+  "sources": [
+   "https://garagistic.zendesk.com/hc/en-us/articles/360052291974",
+   "https://www.shiftbmw.com/model/e9/bmw-differential-gear-ratios/"
+  ]
+ },
+ {
+  "car": "F10",
+  "model": "535i xDrive",
+  "engine": "N55",
+  "gearbox": "ZF-8HP45",
+  "final": 3.077,
+  "diff": "open",
+  "tyre": "225/55 R17",
+  "front_tyre": "225/55 R17",
+  "side": {
+   "image": "view/F10-sedan-pre-s",
+   "front": [
+    356,
+    611
+   ],
+   "rear": [
+    1161,
+    602
+   ],
+   "paint": "#545d5f"
+  },
+  "wheelbase": 2968,
+  "track": 1600,
+  "red_line": 7000,
+  "xdrive": {
+   "box": "ATC 350",
+   "share": [
+    40,
+    60
+   ]
+  },
+  "how": [
+   "The engine always drives the rear wheels directly. A plate clutch in the transfer box behind the gearbox adds the front wheels. In normal driving 40 percent of the force goes to the front and 60 percent to the rear.",
+   "The tunnel of the 5 Series is too narrow for the chain of the X3. Three spur gears carry the force down and to the left side instead.",
+   "A small electric motor turns a cam. The cam pushes two levers apart, balls run up ramps, and the ramps press the plates together. It takes about a tenth of a second.",
+   "The clutch opens fully in very tight bends with little throttle, above 180 km/h, and when the car pushes straight on over its front wheels.",
+   "When the rear wheels stand on ice, nearly all the force goes to the front."
+  ],
+  "parts": [
+   {
+    "focus": "transfer",
+    "name": "Transfer box",
+    "text": "It sits behind the gearbox. The shaft to the rear axle runs straight through it. The plate clutch and three spur gears take off the drive for the front axle."
+   },
+   {
+    "focus": "front",
+    "name": "Front differential",
+    "text": "It is bolted to the left side of the oil sump and has the same 3.077 to 1 as the rear one. The right front shaft passes through the sump in a tube."
+   }
+  ],
+  "doubts": [
+   "BMW’s drawing shows the transfer box of the earlier 5 Series, the ATC 300. The F10 uses its successor, the ATC 350; the parts are drawn after the earlier one. The tooth counts inside it are ours.",
+   "The rules for opening and closing come from BMW’s paper for the X3 and X5 of 2003.",
+   "The track is that of the front axle; the rear is 27 mm wider.",
+   "The text follows BMW’s training papers “E60/E61 xDrive with DSC8+”, “E83/E53 xDrive with DSC8” and “F25 Powertrain”, and BMW press data of December 2010 for the final drive."
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ]
+ }
+]

@@ -1,0 +1,166 @@
+{
+ "slug": "309",
+ "position": 82,
+ "name": "309",
+ "series": "Classic",
+ "from": 1934,
+ "to": 1936,
+ "bodies": [
+  "Sedan",
+  "Convertible",
+  "Tourer"
+ ],
+ "story": "The 309 put a small four-cylinder engine into the body and frame of the 303, as a cheaper successor to the 3/20. It was BMW's last four-cylinder car until 1962.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/309",
+  "caption": "1934 BMW 309",
+  "author": "Buch-t",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_309_1934.JPG"
+ },
+ "facts": [
+  {
+   "k": "Built",
+   "v": "6,000"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach"
+  },
+  {
+   "k": "Price",
+   "v": "From 3,050 Reichsmarks (saloon)"
+  },
+  {
+   "k": "Engine mounts",
+   "v": "Two rubber mounts, under a Chrysler licence"
+  }
+ ],
+ "size": {
+  "length_mm": "3750",
+  "width_mm": "1440",
+  "height_mm": "1550",
+  "wheelbase_mm": "2400",
+  "weight_kg": "750"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "from": 1934,
+   "to": 1936
+  },
+  {
+   "name": "Cabriolet",
+   "from": 1934,
+   "to": 1936
+  },
+  {
+   "name": "Tourer",
+   "from": 1934,
+   "to": 1936
+  }
+ ],
+ "models": [
+  {
+   "name": "309",
+   "engine": "M68",
+   "kw": 16,
+   "from": 1934,
+   "to": 1936,
+   "fuel": "Petrol",
+   "vmax": 80
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, synchromesh on 3rd and 4th",
+   "gears": 4,
+   "models": "309",
+   "years": "1934 to 1936"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones below, a leaf spring across the car above"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on two lengthwise leaf springs"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, worked by cables"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, worked by cables"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1936,
+   "model": "309",
+   "what": "BMW's last four-cylinder car until the New Class of 1962."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1934",
+   "what": "Goes on sale; 3,658 built that year."
+  },
+  {
+   "when": "1935",
+   "what": "1,880 built."
+  },
+  {
+   "when": "1936",
+   "what": "Last 462 cars; no four-cylinder successor."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/309-rear",
+   "kind": "rear",
+   "caption": "309 from the rear, museum car",
+   "author": "flyz1",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_309_-_ty%C5%82_-_Muzeum_Pojazd%C3%B3w_Zabytkowych_Zabrze.jpg"
+  },
+  {
+   "image": "photo/309-inside",
+   "kind": "inside",
+   "caption": "309 dashboard, 1934",
+   "author": "Anwar2",
+   "source": "https://commons.wikimedia.org/wiki/File:Bmw_309_1934_3.jpg"
+  },
+  {
+   "image": "photo/309-engine",
+   "kind": "engine",
+   "caption": "309 four-cylinder engine",
+   "author": "Anwar2",
+   "source": "https://commons.wikimedia.org/wiki/File:Bmw_309_1934_2.jpg"
+  },
+  {
+   "image": "photo/309-body",
+   "kind": "body",
+   "caption": "309 saloon, 1934",
+   "author": "Charles from Port Chester, New York",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_309_%281934%29_%2853378545601%29.jpg"
+  }
+ ],
+ "doubts": [
+  "Rubber mounting is a feature of the car; no source says it was BMW's first use.",
+  "Top speed 80 km/h."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_309",
+  "https://en.wikipedia.org/wiki/BMW_303"
+ ]
+}

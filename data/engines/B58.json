@@ -1,0 +1,562 @@
+{
+ "key": "B58",
+ "code": "B58",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2015 to now",
+ "year": 2015,
+ "size": "3.0 L",
+ "story": "A modular three-litre turbo six with half a litre per cylinder, sharing its design with BMW's smaller engines. It has a closed-deck block and has been revised twice.",
+ "m": false,
+ "photo": {
+  "image": "engine/B58",
+  "caption": "B58 in the engine bay of a G26 M440i",
+  "author": "M3C30 (CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:G26_M440i_engine_B58.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, closed deck"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection; port injection added in 2022"
+  },
+  {
+   "k": "Turbo",
+   "v": "One twin-scroll turbocharger, air to water intercooler"
+  },
+  {
+   "k": "Compression",
+   "v": "10.2 to 11.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "7000 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "139 kg"
+  },
+  {
+   "k": "Built at",
+   "v": "Steyr is the lead plant"
+  }
+ ],
+ "known_for": [
+  "Ward's 10 Best Engines several times",
+  "Also used in the Toyota GR Supra and Ineos Grenadier"
+ ],
+ "before": "N55",
+ "doubts": [
+  "Rod 148 mm from an aftermarket maker.",
+  "Firing order not listed for B58 by name in the sources read.",
+  "Power rpm is the start of the peak power band.",
+  "Weight of 139 kg is from the English infobox only.",
+  "The B58 has a heat management module, so no single thermostat temperature applies.",
+  "Cap pressure not found.",
+  "Crown, coat and pockets worked out from the Bx8 family.",
+  "The later B58TU uses one long single chain to both cams instead of two chains.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_B58",
+  "https://en.wikipedia.org/wiki/BMW_B58",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1505%20B58%20Engine/B58%20Engine.pdf",
+  "https://fcp-engineering.com/en/b48b20-b58b30/2804-bmw-toyota-supra-b58b30-b58c30-fcp-h-beam-steel-connecting-rods-148mm.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://www.bmwusa.com/content/dam/bmw/marketUS/common/warranty-books/2025/BMW_MY25_Maintenance_with_BEVs.pdf",
+  "https://cararac.com/coolant/bmw/3-series.html",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10224198-9999.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "rod": 148,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "rear",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "count": 1,
+    "scrolls": 2,
+    "cooler": "water",
+    "coolerAt": "intake",
+    "drive": "electric",
+    "water": true,
+    "lag": 0.7,
+    "top": 7000,
+    "about": {
+     "lead": "One turbo with two inlets. The turbine housing and the exhaust pipes of cylinders 3 and 4 are one steel casting; pipes from the other cylinders join it. The cooler for the air sits right in the intake.",
+     "answer": "The two channels keep the pushes of the cylinders apart, so even a little gas turns the wheel well. BMW calls this pulse charging, and it works best at low revs. The cooler sits in the intake, so there is less air between turbo and cylinders to press together first.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with two inlets (twin-scroll)"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Flap moved by",
+       "v": "Electric motor and rod"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to coolant, in the intake, with its own coolant circuit"
+      },
+      {
+       "k": "Cooling",
+       "v": "An electric pump keeps the coolant moving after you switch off"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "The BMW paper gives no figure for the boost pressure.",
+      "The BMW paper says the six pipes run into two, but not which cylinders share one. We take 1, 2 and 3, and 4, 5 and 6, from the firing order."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1505%20B58%20Engine/B58%20Engine.pdf",
+      "https://de.wikipedia.org/wiki/BMW_B58",
+      "https://en.wikipedia.org/wiki/BMW_B58"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "shaft-then-cams",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 4,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        76
+       ],
+       [
+        "water",
+        128,
+        56,
+        47,
+        "back"
+       ],
+       [
+        "tens",
+        221,
+        84,
+        34
+       ],
+       [
+        "alt",
+        263,
+        150,
+        32
+       ],
+       [
+        "ac",
+        246,
+        -70,
+        62
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": false,
+  "top_rpm": 7000,
+  "red_line": 7000,
+  "built": "Built from the measures of the B58B30: bore 82 mm, stroke 94.6 mm, rod 148 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium, closed deck",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "82 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "500 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "11 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "94.6 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,000 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "148 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 22 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "82 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "94.6 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "22.1 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "bowl with valve reliefs"
+    },
+    {
+     "k": "Skirt",
+     "v": "coated"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "The drive sits at the gearbox end. A lower chain runs from the crankshaft to a middle sprocket, and an upper chain runs from there to both cams. Each chain has a guide rail on one side and a sprung hydraulic tensioner on the other.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two single sleeve chains"
+    },
+    {
+     "k": "Position",
+     "v": "rear, gearbox end"
+    },
+    {
+     "k": "Guides",
+     "v": "one plastic rail per chain"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic with spring"
+    },
+    {
+     "k": "Where",
+     "v": "Back of the engine"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the water pump, alternator and air conditioning. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection; port injection added in 2022"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One twin-scroll turbocharger, air to water intercooler"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with water between them. The hot, pressed air from the turbo runs through the tubes, and the water takes the heat away. An electric pump sends the water to a cooler of its own in front.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "B58B30",
+   "cc": 2998,
+   "bore": 82,
+   "stroke": 94.6,
+   "kw": 240,
+   "rpm": 5500,
+   "nm": 450,
+   "cars": "340i F30, 440i, 740i G11",
+   "years": "2015 to 2019"
+  },
+  {
+   "code": "B58B30",
+   "cc": 2998,
+   "bore": 82,
+   "stroke": 94.6,
+   "kw": 250,
+   "rpm": 5500,
+   "nm": 500,
+   "cars": "M140i, M240i, 540i G30",
+   "years": "2016 to present"
+  },
+  {
+   "code": "B58B30",
+   "cc": 2998,
+   "bore": 82,
+   "stroke": 94.6,
+   "kw": 265,
+   "rpm": 5500,
+   "nm": 500,
+   "cars": "340i and 440i with power kit, X3 M40i",
+   "years": "2016 to 2019"
+  },
+  {
+   "code": "B58B30",
+   "cc": 2998,
+   "bore": 82,
+   "stroke": 94.6,
+   "kw": 250,
+   "rpm": 5500,
+   "nm": 450,
+   "cars": "X5 and X7 40i, Z4 M40i, 840i",
+   "years": "2018 to 2026"
+  },
+  {
+   "code": "B58B30",
+   "cc": 2998,
+   "bore": 82,
+   "stroke": 94.6,
+   "kw": 285,
+   "rpm": 5000,
+   "nm": 500,
+   "cars": "M340i, M440i, X3 M40i, M240i",
+   "years": "2019 to present"
+  },
+  {
+   "code": "B58B30",
+   "cc": 2998,
+   "bore": 82,
+   "stroke": 94.6,
+   "kw": 280,
+   "rpm": 5200,
+   "nm": 520,
+   "cars": "X7 40i, 740i G70, 540i G60",
+   "years": "2022 to present"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "spec": "BMW Longlife-01, Longlife-04"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "11.3 litres in the 540i G30",
+   "every": "Lifetime fill (BMW US: change only for repairs)",
+   "note": "10.5 in the M340i G20, 7.8 to 10.5 in the 340i F30. From a third-party list (CarAraC). A heat management module replaces the usual thermostat. Early engines can lose coolant from the low temperature circuit (BMW bulletin SI B17 02 20)."
+  },
+  {
+   "id": "coolant-charge",
+   "name": "Coolant for the charge air",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "4.5 litres in the M340i G20; 4.1 in the 540i G30; 3.5 to 3.9 in the 340i F30",
+   "note": "Separate low temperature circuit for the air to water intercooler. From a third-party list (CarAraC)."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "key": "SMG-E36",
+ "code": "SMG (E36)",
+ "match": [
+  "SMG (E36)"
+ ],
+ "maker": "BMW M",
+ "kind": "Automated manual",
+ "gears": 6,
+ "years": "from 1996",
+ "story": "The first BMW sequential manual, offered on the E36 M3 3.2. A computer worked the clutch.",
+ "cars": [
+  {
+   "car": "E36",
+   "models": "M3 3.2",
+   "years": "from 1996"
+  }
+ ],
+ "doubts": [
+  "BMW training lists the box as GS6S420BG; ratios are the E36 M3 manual table (420G).",
+  "Shift time from Wikipedia only."
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.23
+  },
+  {
+   "gear": "2",
+   "ratio": 2.51
+  },
+  {
+   "gear": "3",
+   "ratio": 1.67
+  },
+  {
+   "gear": "4",
+   "ratio": 1.23
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "6",
+   "ratio": 0.83
+  },
+  {
+   "gear": "R",
+   "ratio": 3.75
+  }
+ ],
+ "max_nm": 499,
+ "ratios_for": "E36 M3 3.2 (six-speed Getrag S6S 420G underneath)",
+ "shift_ms": 250,
+ "how": [
+  "It is the Getrag 420G six-speed manual box with hydraulic parts added.",
+  "A computer works the clutch and moves the gears one step at a time."
+ ],
+ "model": {
+  "kind": "smg",
+  "ratios": {
+   "1": 4.23,
+   "2": 2.51,
+   "3": 1.67,
+   "4": 1.23,
+   "5": 1.0,
+   "6": 0.83,
+   "R": 3.75
+  },
+  "max_nm": 499
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios.",
+ "sources": [
+  "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST505%20E60%20M5%20Complete%20Vehicle/06_M%20Drivetrain.pdf",
+  "https://www.auto-motor-und-sport.de/oldtimer/bmw-3er-e36-youngtimer-kaufen-staerken-schwaechen/technische-daten/",
+  "https://en.wikipedia.org/wiki/Shift_time"
+ ]
+}

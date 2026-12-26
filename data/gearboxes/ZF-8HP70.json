@@ -1,0 +1,281 @@
+{
+ "key": "ZF-8HP70",
+ "code": "ZF 8HP70",
+ "match": [
+  "8HP70",
+  "/ 8HP70"
+ ],
+ "maker": "ZF",
+ "kind": "Automatic",
+ "gears": 8,
+ "years": "from 2008",
+ "story": "The stronger eight-speed and the first to be made. It started in the BMW 760Li.",
+ "max_nm": 700,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.696
+  },
+  {
+   "gear": "2",
+   "ratio": 3.13
+  },
+  {
+   "gear": "3",
+   "ratio": 2.104
+  },
+  {
+   "gear": "4",
+   "ratio": 1.667
+  },
+  {
+   "gear": "5",
+   "ratio": 1.285
+  },
+  {
+   "gear": "6",
+   "ratio": 1.0
+  },
+  {
+   "gear": "7",
+   "ratio": 0.839
+  },
+  {
+   "gear": "8",
+   "ratio": 0.667
+  },
+  {
+   "gear": "R",
+   "ratio": 3.297
+  }
+ ],
+ "after": "8HP75",
+ "cars": [
+  {
+   "car": "E70",
+   "models": "xDrive35i, xDrive50i and others after the facelift",
+   "years": "2010 to 2013"
+  },
+  {
+   "car": "F10",
+   "models": "Option or standard, depending on model",
+   "years": "2010 to 2017"
+  },
+  {
+   "car": "F30",
+   "years": "2012 to 2019"
+  },
+  {
+   "car": "F01"
+  },
+  {
+   "car": "F15"
+  }
+ ],
+ "doubts": [
+  "Ratios are the pilot series; later units have 4.714, 3.143, 2.106. Weight not found.",
+  "Only the 23 and 85 teeth of set 4 are confirmed by Wikipedia; the other counts fit the ratios but are not from a parts list.",
+  "Oil amount not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_8HP_transmission",
+  "https://vs-protech-portal.mmm.azure.zf.com/lubricants/de/te-ml_11-de.pdf"
+ ],
+ "weight_kg": 87,
+ "how": [
+  "Four simple gear sets sit in a row, with the input on the carrier of set 2 and the output on the carrier of set 4.",
+  "Five clutches and brakes are used, three closed at a time.",
+  "Only two are open in each gear, which keeps drag low."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In most gears"
+  }
+ ],
+ "liquids": [
+  {
+   "name": "Gearbox oil",
+   "spec": "ZF LifeguardFluid 8"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Brake A",
+   "v": "Holds the shared sun of sets 1 and 2"
+  },
+  {
+   "k": "Brake B",
+   "v": "Holds the ring of set 1"
+  },
+  {
+   "k": "Clutch C",
+   "v": "Joins the input shaft to the sun of set 4"
+  },
+  {
+   "k": "Clutch D",
+   "v": "Joins the carrier of set 3 to the output shaft"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the sun and ring of set 3, so the set turns as one"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "8hp",
+  "ratios": {
+   "1": 4.696,
+   "2": 3.13,
+   "3": 2.104,
+   "4": 1.667,
+   "5": 1.285,
+   "6": 1.0,
+   "7": 0.839,
+   "8": 0.667,
+   "R": 3.297
+  },
+  "max_nm": 700,
+  "lockup": "most",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 48,
+     "ring": 96
+    },
+    {
+     "id": "2",
+     "sun": 48,
+     "ring": 96
+    },
+    {
+     "id": "3",
+     "sun": 69,
+     "ring": 111
+    },
+    {
+     "id": "4",
+     "sun": 23,
+     "ring": 85
+    }
+   ],
+   "joins": [
+    [
+     "in",
+     "C2"
+    ],
+    [
+     "S1",
+     "S2"
+    ],
+    [
+     "C1",
+     "R4"
+    ],
+    [
+     "R2",
+     "S3"
+    ],
+    [
+     "R3",
+     "S4"
+    ],
+    [
+     "C4",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "brake",
+     "between": [
+      "S1",
+      "case"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "brake",
+     "between": [
+      "R1",
+      "case"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "S4"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "clutch",
+     "between": [
+      "C3",
+      "out"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "S3",
+      "R3"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "A",
+     "B",
+     "C"
+    ],
+    "2": [
+     "A",
+     "B",
+     "E"
+    ],
+    "3": [
+     "B",
+     "C",
+     "E"
+    ],
+    "4": [
+     "B",
+     "D",
+     "E"
+    ],
+    "5": [
+     "B",
+     "C",
+     "D"
+    ],
+    "6": [
+     "C",
+     "D",
+     "E"
+    ],
+    "7": [
+     "A",
+     "C",
+     "D"
+    ],
+    "8": [
+     "A",
+     "D",
+     "E"
+    ],
+    "R": [
+     "A",
+     "B",
+     "D"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out. We worked out the tooth counts from the ratios."
+}

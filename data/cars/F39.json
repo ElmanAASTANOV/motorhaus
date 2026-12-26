@@ -1,0 +1,245 @@
+{
+ "slug": "F39",
+ "position": 51,
+ "name": "X2",
+ "codes": [
+  "F39"
+ ],
+ "series": "X2",
+ "from": 2017,
+ "to": 2023,
+ "bodies": [
+  "SUV coupe"
+ ],
+ "story": "The first X2, a lower and sportier looking relative of the F48 X1. It shares the front drive platform and wheelbase with the X1.",
+ "tone": "#213b68",
+ "photo": {
+  "image": "car/F39",
+  "caption": "2023 BMW X2 sDrive18i (F39) in Misano Blue",
+  "author": "Cutlass",
+  "source": "https://commons.wikimedia.org/wiki/File:2023_BMW_X2_sDrive18i_in_Missano_Blue%2C_front_right%2C_06-08-2025.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Sebastian Simm"
+  },
+  {
+   "k": "Built at",
+   "v": "Regensburg and Shenyang"
+  },
+  {
+   "k": "Design detail",
+   "v": "BMW badge on each rear pillar, as on the 2000 CS and E9 coupes"
+  }
+ ],
+ "size": {
+  "length_mm": "4360",
+  "width_mm": "1824",
+  "height_mm": "1526",
+  "wheelbase_mm": "2670",
+  "weight_kg": "1470 to 1805"
+ },
+ "body_list": [
+  {
+   "name": "SUV coupe",
+   "code": "F39",
+   "from": 2017,
+   "to": 2023
+  }
+ ],
+ "special": [
+  {
+   "name": "M35i",
+   "years": "2019 to 2023",
+   "what": "225 kW, lowered suspension, M brakes and four tailpipes."
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive18i",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 103,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 220,
+   "t100": 9.6,
+   "vmax": 205
+  },
+  {
+   "name": "sDrive20i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 141,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.7,
+   "vmax": 227
+  },
+  {
+   "name": "sDrive28i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 170,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive28i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 170,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M35i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 225,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 4.9,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive25e",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 168,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "sDrive16d",
+   "engine": "B37",
+   "family": "B37",
+   "kw": 85,
+   "from": 2019,
+   "to": 2023,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "sDrive18d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 9.3,
+   "vmax": 207
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.7,
+   "vmax": 221
+  },
+  {
+   "name": "xDrive25d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 170,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Diesel",
+   "nm": 450,
+   "t100": 6.6,
+   "vmax": 237
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "sDrive18i, sDrive18d, xDrive18d"
+  },
+  {
+   "name": "7-speed dual clutch",
+   "gears": 7,
+   "models": "sDrive20i; optional on sDrive18i"
+  },
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "xDrive diesels, M35i, some 20i"
+  },
+  {
+   "name": "6-speed automatic with electric rear axle",
+   "gears": 6,
+   "models": "xDrive25e",
+   "years": "2020 to 2023"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Drive",
+   "v": "Front; all wheels (xDrive) on higher versions"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2018,
+   "model": "all",
+   "what": "First BMW X2."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2016-10",
+   "what": "Concept X2 shown in Paris."
+  },
+  {
+   "when": "2017-10",
+   "what": "Production car revealed."
+  },
+  {
+   "when": "2018-03",
+   "what": "On sale."
+  },
+  {
+   "when": "2020-01",
+   "what": "xDrive25e plug-in hybrid shown."
+  },
+  {
+   "when": "2020-09",
+   "what": "M Mesh Edition shown."
+  },
+  {
+   "when": "2022-01",
+   "what": "Edition GoldPlay shown."
+  },
+  {
+   "when": "2023-10",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "doubts": [
+  "Sources give the xDrive25e 162 or 168 kW.",
+  "Weight from the German infobox."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_X2",
+  "https://de.wikipedia.org/wiki/BMW_F39"
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "slug": "Isetta",
+ "position": 93,
+ "name": "Isetta",
+ "series": "Classic",
+ "from": 1955,
+ "to": 1962,
+ "bodies": [
+  "Microcar"
+ ],
+ "story": "A tiny two-seater with one door at the front, built under licence from the Italian firm Iso, with a BMW motorcycle engine. It was cheap to run and sold very well. It gave BMW money and time while the company was in trouble.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/Isetta",
+  "caption": "1955 BMW Isetta",
+  "author": "Lothar Spurzem",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_Isetta%2C_Bj._1955_%282015-08-26_2997_b_Ausschnitt%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Design",
+   "v": "Iso of Italy (Ermenegildo Preti and Pierluigi Raggi), reworked by BMW"
+  },
+  {
+   "k": "Built",
+   "v": "161,728"
+  },
+  {
+   "k": "Price at launch, 1955",
+   "v": "2,580 DM"
+  },
+  {
+   "k": "Engine",
+   "v": "One cylinder, air-cooled, mounted on the right behind the seat"
+  },
+  {
+   "k": "Body",
+   "v": "Steel, on a tubular frame"
+  }
+ ],
+ "size": {
+  "length_mm": "2285",
+  "width_mm": "1380",
+  "height_mm": "1340",
+  "wheelbase_mm": "1500",
+  "weight_kg": "about 370",
+  "tank_l": "13"
+ },
+ "body_list": [
+  {
+   "name": "Standard",
+   "from": 1955
+  },
+  {
+   "name": "Export, with sliding side windows",
+   "from": 1956,
+   "to": 1962
+  },
+  {
+   "name": "Cabriolet"
+  }
+ ],
+ "special": [
+  {
+   "name": "Three-wheeler",
+   "years": "1959 to 1960",
+   "what": "More than 1,500 with one rear wheel, mostly for Austria, Denmark and England, where it could be driven on a motorcycle licence."
+  },
+  {
+   "name": "Pick-up",
+   "what": "Made from the cabriolet with a 250 kg load bed; few buyers."
+  }
+ ],
+ "models": [
+  {
+   "name": "Isetta 250",
+   "kw": 9,
+   "from": 1955,
+   "to": 1962,
+   "fuel": "Petrol",
+   "nm": 14,
+   "vmax": 85
+  },
+  {
+   "name": "Isetta 300",
+   "kw": 10,
+   "from": 1956,
+   "to": 1962,
+   "fuel": "Petrol",
+   "nm": 18,
+   "vmax": 85
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual with reverse, no synchromesh",
+   "gears": 4,
+   "models": "Isetta 250, 300",
+   "years": "1955 to 1962"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Frame",
+   "v": "Tubular steel frame"
+  },
+  {
+   "k": "Front suspension",
+   "v": "Short swinging arms with coil springs"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Rigid axle on quarter-elliptic leaf springs, telescopic dampers"
+  },
+  {
+   "k": "Steering",
+   "v": "Spindle steering, 2.5 turns lock to lock"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Hydraulic drums"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "One drum for both rear wheels"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, by chain in an oil bath, no differential"
+  },
+  {
+   "k": "Tyres",
+   "v": "4.80-10"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1955,
+   "model": "Isetta",
+   "what": "Seen as the world's first mass-built 3-litre car: BMW quoted about 3.45 l per 100 km."
+  },
+  {
+   "year": 1955,
+   "model": "Isetta",
+   "what": "A 12-volt electrical system, unusual in this class."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1954",
+   "what": "Iso shows the original Isetta."
+  },
+  {
+   "when": "1955-03",
+   "what": "BMW presents its Isetta."
+  },
+  {
+   "when": "1955-04",
+   "what": "Production starts."
+  },
+  {
+   "when": "1956-02",
+   "what": "298 cc engine added."
+  },
+  {
+   "when": "1956-10",
+   "what": "Export version with a new roof and sliding windows."
+  },
+  {
+   "when": "1957",
+   "what": "The four-seat BMW 600 arrives."
+  },
+  {
+   "when": "1962-05",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "1956-10",
+  "changes": [
+   "Larger side windows that slide",
+   "Smaller rear window in safety glass",
+   "New front suspension with upright springs and telescopic dampers"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/Isetta-rear",
+   "kind": "rear",
+   "caption": "BMW Isetta from behind",
+   "author": "Anghy",
+   "source": "https://commons.wikimedia.org/wiki/File:Isettarueckansicht.jpg"
+  },
+  {
+   "image": "photo/Isetta-inside",
+   "kind": "inside",
+   "caption": "BMW Isetta with the front door open",
+   "author": "Wikisympathisant",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-09-03_Isetta.jpg"
+  },
+  {
+   "image": "photo/Isetta-engine",
+   "kind": "engine",
+   "caption": "Isetta engine and gearbox",
+   "author": "Lothar Spurzem",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Isetta_-_Motor_u._Getriebe_(Sp).JPG"
+  },
+  {
+   "image": "photo/Isetta-body",
+   "kind": "body",
+   "caption": "BMW Isetta Cabriolet, US version",
+   "author": "Wikisympathisant",
+   "source": "https://commons.wikimedia.org/wiki/File:2024-08_BMW_Isetta_Convertible_US.jpg"
+  }
+ ],
+ "doubts": [
+  "Power: 8.8 and 9.6 kW in the text, 9 and 9.5 in the table."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Isetta",
+  "https://de.wikipedia.org/wiki/BMW_Isetta"
+ ]
+}

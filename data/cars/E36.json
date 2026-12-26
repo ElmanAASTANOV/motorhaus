@@ -1,0 +1,577 @@
+{
+ "slug": "E36",
+ "position": 2,
+ "name": "3 Series",
+ "codes": [
+  "E36",
+  "E36/2",
+  "E36/4",
+  "E36/3",
+  "E36/2C",
+  "E36/5"
+ ],
+ "series": "3 Series",
+ "from": 1990,
+ "to": 2000,
+ "bodies": [
+  "Sedan",
+  "Coupé",
+  "Convertible",
+  "Touring",
+  "Compact"
+ ],
+ "story": "The third 3 Series, sold from 1990 to 2000 as sedan, coupe, convertible, Touring and Compact hatchback. A wedge shape and a multi-link rear axle made it a big step on from the E30.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/E36",
+  "caption": "BMW 318i sedan (E36), 1991 to 1996",
+  "author": "OSX",
+  "source": "https://commons.wikimedia.org/wiki/File:1991-1996_BMW_318i_(E36)_sedan_(2011-04-02)_01.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Pinky Lai and Boyke Boyer"
+  },
+  {
+   "k": "Built",
+   "v": "2,745,773 (without the Z3)"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich, Regensburg, Rosslyn (South Africa), Spartanburg (USA)"
+  },
+  {
+   "k": "Development",
+   "v": "Began in 1981"
+  },
+  {
+   "k": "Replaced",
+   "v": "E30"
+  },
+  {
+   "k": "Followed by",
+   "v": "E46"
+  }
+ ],
+ "size": {
+  "length_mm": "4210 to 4433",
+  "width_mm": "1698 to 1710",
+  "height_mm": "1335 to 1393",
+  "wheelbase_mm": "2700",
+  "weight_kg": "1140 to 1535"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "from": 1990,
+   "to": 1998
+  },
+  {
+   "name": "Coupe",
+   "from": 1992,
+   "to": 1999
+  },
+  {
+   "name": "Convertible",
+   "from": 1993,
+   "to": 1999
+  },
+  {
+   "name": "Touring",
+   "from": 1995,
+   "to": 1999,
+   "made": 105606
+  },
+  {
+   "name": "Compact",
+   "code": "E36/5",
+   "from": 1994,
+   "to": 2000
+  }
+ ],
+ "special": [
+  {
+   "name": "M3 GT",
+   "years": "1994 to 1995",
+   "what": "Stronger 217 kW M3 coupe."
+  },
+  {
+   "name": "318is Class II",
+   "years": "1994 to 1995",
+   "made": 2500,
+   "what": "Sedan built to homologate the Super Touring race car."
+  },
+  {
+   "name": "Baur TC4",
+   "made": 310,
+   "what": "Four-door convertible conversion by Baur."
+  },
+  {
+   "name": "M3",
+   "years": "1992 to 1999",
+   "what": "Six-cylinder coupe, later also sedan and convertible."
+  }
+ ],
+ "models": [
+  {
+   "name": "316g",
+   "engine": "M43B16",
+   "family": "M43",
+   "kw": 60,
+   "from": 1995,
+   "to": 2000,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "316i",
+   "engine": "M40B16",
+   "family": "M40",
+   "kw": 73,
+   "from": 1990,
+   "to": 1993,
+   "fuel": "Petrol",
+   "nm": 141,
+   "t100": 12.7
+  },
+  {
+   "name": "316i",
+   "engine": "M43B16",
+   "family": "M43",
+   "kw": 75,
+   "from": 1993,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 141,
+   "t100": 12.7
+  },
+  {
+   "name": "316i",
+   "engine": "M43B19",
+   "family": "M43",
+   "kw": 77,
+   "from": 1999,
+   "to": 2000,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "318i",
+   "engine": "M40B18",
+   "family": "M40",
+   "kw": 83,
+   "from": 1990,
+   "to": 1993,
+   "fuel": "Petrol",
+   "nm": 165,
+   "t100": 11.3
+  },
+  {
+   "name": "318i",
+   "engine": "M43B18",
+   "family": "M43",
+   "kw": 85,
+   "from": 1993,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 165,
+   "t100": 11.3
+  },
+  {
+   "name": "318is",
+   "engine": "M42B18",
+   "family": "M42",
+   "kw": 103,
+   "from": 1991,
+   "to": 1996,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.2
+  },
+  {
+   "name": "318is",
+   "engine": "M44B19",
+   "family": "M44",
+   "kw": 103,
+   "from": 1996,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 175,
+   "t100": 10.2
+  },
+  {
+   "name": "318ti",
+   "engine": "M42B18",
+   "family": "M42",
+   "kw": 103,
+   "from": 1991,
+   "to": 1996,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "318ti",
+   "engine": "M44B19",
+   "family": "M44",
+   "kw": 103,
+   "from": 1996,
+   "to": 1999,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "320i",
+   "engine": "M50B20",
+   "family": "M50",
+   "kw": 110,
+   "from": 1990,
+   "to": 1995,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 9.9
+  },
+  {
+   "name": "320i",
+   "engine": "M52B20",
+   "family": "M52",
+   "kw": 110,
+   "from": 1994,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 190,
+   "t100": 9.9
+  },
+  {
+   "name": "323i",
+   "engine": "M52B25",
+   "family": "M52",
+   "kw": 125,
+   "from": 1995,
+   "to": 2000,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 8.0
+  },
+  {
+   "name": "323is",
+   "engine": "M52B25",
+   "family": "M52",
+   "kw": 125,
+   "from": 1998,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 8.0
+  },
+  {
+   "name": "323ti",
+   "engine": "M52B25",
+   "family": "M52",
+   "kw": 125,
+   "from": 1995,
+   "to": 2000,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "325i",
+   "engine": "M50B25",
+   "family": "M50",
+   "kw": 141,
+   "from": 1990,
+   "to": 1995,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 7.9
+  },
+  {
+   "name": "325is",
+   "engine": "M50B25",
+   "family": "M50",
+   "kw": 141,
+   "from": 1992,
+   "to": 1995,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 7.9
+  },
+  {
+   "name": "328i",
+   "engine": "M52B28",
+   "family": "M52",
+   "kw": 142,
+   "from": 1995,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.3
+  },
+  {
+   "name": "328is",
+   "engine": "M52B28",
+   "family": "M52",
+   "kw": 142,
+   "from": 1996,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.3
+  },
+  {
+   "name": "M3",
+   "engine": "S50B30",
+   "family": "S50",
+   "kw": 210,
+   "from": 1992,
+   "to": 1995,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 6.0
+  },
+  {
+   "name": "M3",
+   "engine": "S50B32",
+   "family": "S50",
+   "kw": 236,
+   "from": 1995,
+   "to": 1999,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 5.5
+  },
+  {
+   "name": "M3",
+   "engine": "S50B30US",
+   "family": "S50",
+   "kw": 179,
+   "from": 1995,
+   "to": 1995,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M3",
+   "engine": "S52B32",
+   "family": "S52",
+   "kw": 179,
+   "from": 1996,
+   "to": 1999,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M3 GT",
+   "engine": "S50B30",
+   "family": "S50",
+   "kw": 217,
+   "from": 1994,
+   "to": 1995,
+   "fuel": "Petrol",
+   "nm": 323,
+   "t100": 5.8
+  },
+  {
+   "name": "318tds",
+   "engine": "M41D17",
+   "family": "M41",
+   "kw": 66,
+   "from": 1995,
+   "to": 2000,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "325td",
+   "engine": "M51D25",
+   "family": "M51",
+   "kw": 85,
+   "from": 1991,
+   "to": 1998,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "325tds",
+   "engine": "M51D25",
+   "family": "M51",
+   "kw": 105,
+   "from": 1993,
+   "to": 1999,
+   "fuel": "Diesel"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "code": "ZF S5D 310Z",
+   "gears": 5,
+   "models": "M3 3.0",
+   "years": "1994 to 1995",
+   "gearbox": "ZF-S5-31"
+  },
+  {
+   "name": "5-speed manual",
+   "code": "ZF S5D 320Z",
+   "gears": 5,
+   "models": "M3 (USA)",
+   "years": "1996 to 1999",
+   "gearbox": "ZF-S5-31",
+   "image": "gearbox/unit-S5D-320Z",
+   "cutout": true
+  },
+  {
+   "name": "6-speed manual",
+   "code": "Getrag 420G",
+   "gears": 6,
+   "models": "M3 3.2 (not USA)",
+   "years": "1995 to 1999",
+   "gearbox": "Getrag-420G"
+  },
+  {
+   "name": "SMG",
+   "gears": 6,
+   "models": "M3 3.2",
+   "years": "from 1996"
+  },
+  {
+   "name": "4-speed automatic",
+   "gears": 4
+  },
+  {
+   "name": "5-speed automatic",
+   "gears": 5
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link central-arm axle, first used on the Z1; the Compact kept semi-trailing arms"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Compound discs on the M3 3.2"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear only"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1990,
+   "model": "all",
+   "what": "Multi-link rear axle in a 3 Series."
+  },
+  {
+   "year": 1993,
+   "model": "Compact",
+   "what": "First 3 Series with a hatchback body."
+  },
+  {
+   "year": 1994,
+   "model": "318tds",
+   "what": "First 3 Series with a four-cylinder diesel."
+  },
+  {
+   "year": 1995,
+   "model": "M3 3.2",
+   "what": "First BMW with double VANOS."
+  },
+  {
+   "year": 1995,
+   "model": "M3 3.2",
+   "what": "First 3 Series with a 6-speed manual gearbox."
+  },
+  {
+   "year": 1996,
+   "model": "M3",
+   "what": "BMW's SMG automated gearbox, taken from Formula 1 technology, goes into a production car."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1990-08",
+   "what": "Sedan is shown."
+  },
+  {
+   "when": "1992-03",
+   "what": "Coupe replaces the two-door sedan."
+  },
+  {
+   "when": "1992",
+   "what": "M3 arrives."
+  },
+  {
+   "when": "1993-04",
+   "what": "Convertible."
+  },
+  {
+   "when": "1994",
+   "what": "Compact and four-cylinder diesel."
+  },
+  {
+   "when": "1995-01",
+   "what": "Touring."
+  },
+  {
+   "when": "1995-10",
+   "what": "3.2 litre M3."
+  },
+  {
+   "when": "1996",
+   "what": "Light facelift."
+  },
+  {
+   "when": "1998-02",
+   "what": "E46 begins to take over."
+  },
+  {
+   "when": "2000-09",
+   "what": "Last Compact built."
+  }
+ ],
+ "facelift": {
+  "when": "1996-03",
+  "changes": [
+   "Changed headlights with H7 lamps",
+   "New side indicators",
+   "Revised kidney grille",
+   "Revised front and rear bumpers",
+   "New seat cloths and colours",
+   "Driver airbag became standard"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E36-rear",
+   "kind": "rear",
+   "caption": "E36 sedan, rear three-quarter",
+   "author": "Rudolf Stricker",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E36_rear_20070816.jpg"
+  },
+  {
+   "image": "photo/E36-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a 1993 325is",
+   "author": "Milkmandan",
+   "source": "https://commons.wikimedia.org/wiki/File:1993_bmw_325is_dashboard.jpg"
+  },
+  {
+   "image": "photo/E36-engine",
+   "kind": "engine",
+   "caption": "Six-cylinder engine of a 1993 325is",
+   "author": "Milkmandan",
+   "source": "https://commons.wikimedia.org/wiki/File:1993_bmw_325is_engine.jpg"
+  },
+  {
+   "image": "photo/E36-body",
+   "kind": "body",
+   "caption": "1998 323i Sport Touring",
+   "author": "Calreyn88",
+   "source": "https://commons.wikimedia.org/wiki/File:1998_BMW_323i_Sport_Touring_Auto.jpg"
+  }
+ ],
+ "doubts": [
+  "Top speeds left out: not in the German table.",
+  "Coupe from March 1992 and Touring January 1995 per German Wikipedia; English says Touring March 1995.",
+  "English Wikipedia says the first 6-speed 3 Series was the 1996 M3; German table has the 3.2 from October 1995.",
+  "German text also mentions a 1993 light facelift (bumper, headlight nibs)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E36",
+  "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+ ]
+}

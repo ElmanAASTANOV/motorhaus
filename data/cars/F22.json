@@ -1,0 +1,431 @@
+{
+ "slug": "F22",
+ "position": 28,
+ "name": "2 Series Coupe",
+ "codes": [
+  "F22",
+  "F23",
+  "F87"
+ ],
+ "series": "2 Series",
+ "from": 2014,
+ "to": 2021,
+ "bodies": [
+  "Coupé",
+  "Convertible"
+ ],
+ "story": "The first 2 Series coupe and convertible, taking over from the two-door 1 Series. It kept rear-wheel drive and a 50:50 weight split, and gave the world the first M2.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/F22",
+  "caption": "BMW M235i Coupé (F22)",
+  "author": "EurovisionNim",
+  "source": "https://commons.wikimedia.org/wiki/File:2014-2018_BMW_M235i_%28F22%29_coupe_%282018-07-30%29_01.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Christopher Weil (exterior)"
+  },
+  {
+   "k": "Built at",
+   "v": "Leipzig"
+  }
+ ],
+ "size": {
+  "length_mm": "4432",
+  "width_mm": "1774",
+  "height_mm": "1418",
+  "wheelbase_mm": "2690",
+  "weight_kg": "1340 to 1745",
+  "cd": "0.29",
+  "boot_l": "390",
+  "tank_l": "52"
+ },
+ "body_list": [
+  {
+   "name": "Coupe",
+   "code": "F22",
+   "from": 2013,
+   "to": 2021
+  },
+  {
+   "name": "Convertible",
+   "code": "F23",
+   "from": 2014,
+   "to": 2021
+  },
+  {
+   "name": "M2 Coupe",
+   "code": "F87",
+   "from": 2015,
+   "to": 2021
+  }
+ ],
+ "special": [
+  {
+   "name": "M2",
+   "years": "2015 to 2018",
+   "what": "272 kW straight six (N55), coupe only."
+  },
+  {
+   "name": "M2 CS",
+   "years": "2019 to 2020",
+   "what": "331 kW; 2,200 planned."
+  },
+  {
+   "name": "M235i Track Edition",
+   "years": "2015",
+   "what": "Limited run with limited-slip differential; 50 cars for Canada."
+  }
+ ],
+ "models": [
+  {
+   "name": "218i",
+   "engine": "B38A15M0",
+   "family": "B38",
+   "kw": 100,
+   "from": 2015,
+   "to": 2020,
+   "fuel": "Petrol",
+   "nm": 220,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "218i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 100,
+   "from": 2020,
+   "to": 2021,
+   "fuel": "Petrol",
+   "nm": 220,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "220i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2014,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 290,
+   "t100": 7.2,
+   "vmax": 230
+  },
+  {
+   "name": "220i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 135,
+   "from": 2016,
+   "to": 2021,
+   "fuel": "Petrol",
+   "nm": 290,
+   "t100": 7.2,
+   "vmax": 230
+  },
+  {
+   "name": "228i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 180,
+   "from": 2014,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 5.7,
+   "vmax": 250
+  },
+  {
+   "name": "230i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 185,
+   "from": 2016,
+   "to": 2021,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 5.6,
+   "vmax": 250
+  },
+  {
+   "name": "M235i",
+   "engine": "N55B30O0",
+   "family": "N55",
+   "kw": 240,
+   "from": 2014,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 4.6,
+   "vmax": 250
+  },
+  {
+   "name": "M235i xDrive",
+   "engine": "N55B30O0",
+   "family": "N55",
+   "kw": 240,
+   "from": 2014,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 4.6,
+   "vmax": 250
+  },
+  {
+   "name": "M240i",
+   "engine": "B58B30O0",
+   "family": "B58",
+   "kw": 250,
+   "from": 2016,
+   "to": 2021,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 4.4,
+   "vmax": 250
+  },
+  {
+   "name": "M240i xDrive",
+   "engine": "B58B30O0",
+   "family": "B58",
+   "kw": 250,
+   "from": 2016,
+   "to": 2021,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 4.4,
+   "vmax": 250
+  },
+  {
+   "name": "M2",
+   "engine": "N55B30T0",
+   "family": "N55",
+   "kw": 272,
+   "from": 2016,
+   "to": 2018,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M2 Competition",
+   "engine": "S55",
+   "family": "S55",
+   "kw": 302,
+   "from": 2018,
+   "to": 2021,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M2 CS",
+   "engine": "S55",
+   "family": "S55",
+   "kw": 331,
+   "from": 2020,
+   "to": 2020,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "218d",
+   "engine": "N47D20O1",
+   "family": "N47",
+   "kw": 105,
+   "from": 2014,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 320,
+   "t100": 8.6,
+   "vmax": 213
+  },
+  {
+   "name": "218d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 110,
+   "from": 2015,
+   "to": 2021,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "220d",
+   "engine": "N47D20O1",
+   "family": "N47",
+   "kw": 135,
+   "from": 2014,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 380,
+   "t100": 7.1,
+   "vmax": 230
+  },
+  {
+   "name": "220d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2015,
+   "to": 2021,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "225d",
+   "engine": "N47D20T1",
+   "family": "N47",
+   "kw": 160,
+   "from": 2014,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 450,
+   "t100": 6.3,
+   "vmax": 242
+  },
+  {
+   "name": "225d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 165,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Most models",
+   "years": "2014 to 2021"
+  },
+  {
+   "name": "8-speed automatic (Steptronic)",
+   "gears": 8,
+   "models": "Option or standard, depending on model",
+   "years": "2014 to 2021"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "205/50 R17, 225/45 R17, 245/40 R17, 225/40 R18, 245/35 R18"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2014,
+   "model": "all",
+   "what": "First coupe and convertible sold as the 2 Series."
+  },
+  {
+   "year": 2015,
+   "model": "218i",
+   "what": "First three-cylinder engine in the 2 Series Coupe (B38)."
+  },
+  {
+   "year": 2015,
+   "model": "M2",
+   "what": "First M2."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2013-11",
+   "what": "Coupe production starts."
+  },
+  {
+   "when": "2014-01",
+   "what": "Coupe shown in Detroit."
+  },
+  {
+   "when": "2014-03",
+   "what": "Coupe on sale."
+  },
+  {
+   "when": "2014-10",
+   "what": "Convertible shown in Paris; on sale early 2015."
+  },
+  {
+   "when": "2015-11",
+   "what": "M2 shown."
+  },
+  {
+   "when": "2017-07",
+   "what": "Facelift."
+  },
+  {
+   "when": "2021-07",
+   "what": "Successor G42 shown, coupe only."
+  }
+ ],
+ "facelift": {
+  "when": "2017-07",
+  "changes": [
+   "New hexagonal LED headlights, LED standard",
+   "Revised tail lights",
+   "Redesigned dashboard",
+   "New front, wheels and colours"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/F22-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a BMW 220i Cabriolet Sport (F23)",
+   "author": "Tokumeigakarinoaoshima",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_220i_Cabriolet_Sport_%28F23%29_interior.JPG"
+  },
+  {
+   "image": "photo/F22-body",
+   "kind": "body",
+   "caption": "BMW 225d Cabriolet M Sport (F23)",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_225d_Cabriolet_M_Sport_%28F23%29_%E2%80%93_Frontansicht%2C_18._Oktober_2015%2C_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "image": "photo/F22-rear",
+   "kind": "rear",
+   "caption": "BMW 220i Cabriolet Sport (F23), rear three-quarter, roof down",
+   "author": "Tokumeigakarinoaoshima",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_220i_Cabriolet_Sport_%28F23%29_rear.JPG"
+  }
+ ],
+ "doubts": [
+  "Front suspension: English Wikipedia says MacPherson struts, auto-data says double wishbone; struts used.",
+  "Weight range mixes English (1340 to 1685 kg) and German (up to 1745 kg) figures.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_F22",
+  "https://en.wikipedia.org/wiki/BMW_2_Series_(F22)",
+  "https://www.auto-data.net/en/bmw-2-series-coupe-f22-218i-136hp-steptronic-21031",
+  "https://www.auto-data.net/en/bmw-2-series-coupe-f22-220i-184hp-steptronic-24007",
+  "https://www.auto-data.net/en/bmw-2-series-coupe-f22-228i-245hp-steptronic-19938",
+  "https://www.auto-data.net/en/bmw-2-series-coupe-f22-230i-252hp-steptronic-24035"
+ ]
+}

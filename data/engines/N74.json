@@ -1,0 +1,620 @@
+{
+ "key": "N74",
+ "code": "N74",
+ "layout": "V12",
+ "kind": "V12",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2009 to now",
+ "year": 2009,
+ "size": "6.0 to 6.75 L",
+ "story": "BMW's first turbocharged V12, which replaced the N73. It first powered the F01 760i and several Rolls-Royce models. BMW's own V12 cars ended in 2022; Rolls-Royce still uses it.",
+ "m": false,
+ "photo": {
+  "image": "engine/N74",
+  "caption": "N74 V12 on a stand at the IAA 2017 show",
+  "author": "Olaf Kosinsky",
+  "source": "https://commons.wikimedia.org/wiki/File:2017-09-12_IAA_2017_BMW_by_Olaf_Kosinsky-59_crop.jpg",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, closed deck, 60 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS (sources differ on Valvetronic)"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "Two turbos on the outer sides of the banks"
+  },
+  {
+   "k": "Compression",
+   "v": "10.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "7,000 rpm (6.0 and 6.6)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2009,
+   "what": "BMW's first turbocharged V12"
+  },
+  {
+   "year": 2009,
+   "what": "With it came BMW's first 8-speed automatic, the ZF 8HP90"
+  }
+ ],
+ "before": "N73",
+ "doubts": [
+  "BMW says pistons and rods are taken from the N63, so about 138.5 mm, but no figure is given for N74; rod left out.",
+  "Cut-off 6500 rpm (BMW) against 7000 (en.wikipedia).",
+  "Bank sides come from a page on the earlier M70/M73 V12.",
+  "N74B66: 89 x 88.3; N74B68: 89 x 90.4.",
+  "German says the N74 has Valvetronic; English says it does not.",
+  "English says production from 2008; German from 2009.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant amount for the 760i F01 and Rolls-Royce cars not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Crown shape, pockets and guide count worked out.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N74",
+  "https://de.wikipedia.org/wiki/BMW_N74",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/03_BMW%20Engines%20Introduction.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST915%20N74%20Engine/N74_Engine_web.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.meeknet.co.uk/E32/V12_Distributor_Leads.htm",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://cararac.com/coolant/bmw/7-series.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 12,
+   "bank_angle": 60,
+   "bore": 89.0,
+   "stroke": 80.0,
+   "bore_spacing": 98,
+   "main_journal": 65,
+   "rod_journal": 54,
+   "firing_order": [
+    1,
+    7,
+    5,
+    11,
+    3,
+    9,
+    6,
+    12,
+    2,
+    8,
+    4,
+    10
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_valve": 33.2,
+   "exhaust_valve": 29,
+   "timing_drive": "tooth-roller chain",
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "place": "outside",
+    "count": 2,
+    "scrolls": 1,
+    "cooler": "water",
+    "drive": "vacuum",
+    "water": true,
+    "bar": 0.7,
+    "lag": 0.9,
+    "size": 0.86,
+    "top": 6500,
+    "about": {
+     "lead": "The V of a twelve cylinder is only 60 degrees wide, so the turbos hang on the outside, one for each bank of six. The coolers sit on top of the engine at the back.",
+     "answer": "Each turbo has only half the engine to feed, so its wheels can stay small. The coolers sit on the engine, so the air pipes are short.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "Two, each with one inlet"
+      },
+      {
+       "k": "Where",
+       "v": "On the outside, one for each bank"
+      },
+      {
+       "k": "Flap moved by",
+       "v": "Vacuum box and rod, one for each turbo"
+      },
+      {
+       "k": "Extra valve",
+       "v": "A valve on each turbo lets pressed air back to the inlet when you lift the pedal"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Two, air to coolant, on top at the back"
+      },
+      {
+       "k": "Maker",
+       "v": "Garrett, GT2260S"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "BMW gives up to 0.7 bar, the English Wikipedia 0.8 bar.",
+      "The maker comes from the German Wikipedia."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST915%20N74%20Engine/N74_Engine_web.pdf",
+      "https://de.wikipedia.org/wiki/BMW_N74",
+      "https://en.wikipedia.org/wiki/BMW_N74"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "vee-each",
+    "rows": 1,
+    "links": "tooth",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "coat": "iron",
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 4,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 7,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        74
+       ],
+       [
+        "tens",
+        119,
+        47,
+        38
+       ],
+       [
+        "water",
+        52,
+        146,
+        60,
+        "smooth"
+       ],
+       [
+        "alt",
+        293,
+        85,
+        30
+       ],
+       [
+        "roller",
+        223,
+        58,
+        34
+       ],
+       [
+        "steer",
+        200,
+        -69,
+        58
+       ]
+      ]
+     },
+     {
+      "ribs": 4,
+      "elastic": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        74
+       ],
+       [
+        "ac",
+        -204,
+        -20,
+        54
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   7,
+   5,
+   11,
+   3,
+   9,
+   6,
+   12,
+   2,
+   8,
+   4,
+   10
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the N74B60: bore 89 mm, stroke 80 mm. Not known, so worked out: rod length. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium, closed deck, 60 degree V",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "12"
+    },
+    {
+     "k": "Bore",
+     "v": "89 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "60 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "498 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium, two camshafts per bank, 4 valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "48, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "80 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "12"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 17 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "89 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "80 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "17.3 m/s"
+    },
+    {
+     "k": "Coat",
+     "v": "iron"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts per bank",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Double VANOS (sources differ on Valvetronic)"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Each bank has its own tooth roller chain from the crankshaft. A hydraulic tensioner sits inside each chain loop, presses a tensioning rail and sprays oil on the chain.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "tooth roller, one per bank"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic, inside the chain loop"
+    },
+    {
+     "k": "Rails",
+     "v": "same parts on both banks"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps the long belt tight. The short belt is elastic and needs no roller.",
+   "shows": "belt",
+   "facts": [
+    {
+     "k": "Ribs",
+     "v": "7 on the long belt, 4 on the elastic one"
+    },
+    {
+     "k": "Water pump",
+     "v": "smooth pulley, so that the tips of the ribs wear too"
+    }
+   ]
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well: a heavy ring on rubber calms the twisting of the crankshaft. Here the belt runs on the part that is bolted to the crankshaft, not on the swinging ring. So the belt feels less of the swing and lasts longer. Grooves in the pulley let rain water drain away.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Two turbos on the outer sides of the banks"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with water between them. The hot, pressed air from the turbo runs through the tubes, and the water takes the heat away. An electric pump sends the water to a cooler of its own in front.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N74B60",
+   "cc": 5972,
+   "bore": 89.0,
+   "stroke": 80.0,
+   "kw": 400,
+   "rpm": 5250,
+   "nm": 750,
+   "cars": "760i F01, 760Li F02",
+   "years": "2009 to 2015"
+  },
+  {
+   "code": "N74B66",
+   "cc": 6592,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 420,
+   "rpm": 5250,
+   "nm": 780,
+   "cars": "Rolls-Royce Ghost, Dawn",
+   "years": "2009 to 2023"
+  },
+  {
+   "code": "N74B66",
+   "cc": 6592,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 465,
+   "rpm": 5600,
+   "nm": 800,
+   "cars": "Rolls-Royce Wraith",
+   "years": "2013 to 2023"
+  },
+  {
+   "code": "N74B66",
+   "cc": 6592,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 448,
+   "rpm": 5500,
+   "nm": 800,
+   "cars": "M760Li G12",
+   "years": "2016 to 2018"
+  },
+  {
+   "code": "N74B66",
+   "cc": 6592,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 430,
+   "rpm": 5250,
+   "nm": 850,
+   "cars": "M760Li G12 with particle filter",
+   "years": "2019 to 2022"
+  },
+  {
+   "code": "N74B68",
+   "cc": 6749,
+   "bore": 89.0,
+   "stroke": 90.4,
+   "kw": 420,
+   "rpm": 5000,
+   "nm": 900,
+   "cars": "Rolls-Royce Phantom VIII, Cullinan, Ghost",
+   "years": "2018 on"
+  },
+  {
+   "code": "N74B68",
+   "cc": 6749,
+   "bore": 89.0,
+   "stroke": 90.4,
+   "kw": 441,
+   "rpm": 5000,
+   "nm": 900,
+   "cars": "Black Badge Cullinan and Ghost",
+   "years": "2019 on"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "12.3 to 12.9 litres in the M760Li G12",
+   "note": "From a third-party list (CarAraC)."
+  },
+  {
+   "id": "coolant-charge",
+   "name": "Coolant for the charge air",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "3.5 litres in the M760Li G12",
+   "note": "Separate low temperature circuit. From a third-party list (CarAraC)."
+  }
+ ]
+}

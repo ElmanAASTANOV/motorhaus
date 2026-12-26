@@ -1,0 +1,566 @@
+{
+ "key": "S55",
+ "code": "S55",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2014 to 2021",
+ "year": 2014,
+ "size": "3.0 L",
+ "story": "The M division's turbo six, developed from the N55 for the F80 M3 and F82 M4. It replaced the V8 of the previous M3 and has a stiffer block and two turbos.",
+ "m": true,
+ "photo": {
+  "image": "engine/S55",
+  "caption": "S55 engine shown at the 2014 Washington Auto Show",
+  "author": "BrianBoardman from Alexandria VA (CC BY 2.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:2014_Washington_Auto_Show_(12140974934).jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, closed deck"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Four valves per cylinder, two overhead camshafts"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection; water injection on the M4 GTS"
+  },
+  {
+   "k": "Turbo",
+   "v": "Two turbochargers"
+  },
+  {
+   "k": "Compression",
+   "v": "10.2 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "7600 rpm"
+  }
+ ],
+ "known_for": [
+  "Water injection on the M4 GTS"
+ ],
+ "before": "S65",
+ "after": "S58",
+ "doubts": [
+  "Compression 10.2 rests on web search results (BMW blog and others); the BMW S55 sheet has no readable text.",
+  "Power rpm for the 302 and 317 kW versions is a band starting at the figure shown.",
+  "English infobox names the S54 as predecessor, though the M3 went from the S65 V8 to the S55.",
+  "M2 CS outputs listed with the Competition package figure.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Links, side and guide count worked out from the N55.",
+  "Bowl crown worked out.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_N55",
+  "https://en.wikipedia.org/wiki/BMW_N55",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR9103.html",
+  "https://www.bmwblog.com/technology/bmw-s55-engine/",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://cararac.com/coolant/bmw/4-series.html",
+  "https://cararac.com/coolant/bmw/2-series.html",
+  "https://cararac.com/coolant/bmw/3-series.html",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1404%20S55%20Engine/S55-Engine-Technical-Docs.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 89.6,
+   "rod": 144.3,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "count": 2,
+    "scrolls": 1,
+    "cooler": "water",
+    "coolerAt": "top",
+    "drive": "electric",
+    "water": true,
+    "size": 0.86,
+    "lag": 0.8,
+    "top": 7600,
+    "about": {
+     "lead": "The M engine goes back to two turbos, like the N54: one for cylinders 1 to 3, one for cylinders 4 to 6. Together they weigh 14.2 kg, only 0.1 kg more than the single turbo of the N55.",
+     "answer": "Two small wheels speed up sooner than one large wheel. The electric motors hold the flaps shut with more force, so less gas slips past and the pressure comes sooner.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "Two, each with one inlet"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Weight",
+       "v": "14.2 kg for both"
+      },
+      {
+       "k": "Flap moved by",
+       "v": "Electric motor and rod, one for each turbo"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to coolant, on top of the engine"
+      },
+      {
+       "k": "Maker",
+       "v": "Mitsubishi, TF035 type"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "The BMW paper gives no figure for the boost pressure; a parts seller names 17 psi (1.2 bar).",
+      "The maker comes from Wikipedia, not from BMW."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1404%20S55%20Engine/S55-Engine-Technical-Docs.pdf",
+      "https://de.wikipedia.org/wiki/BMW_S55",
+      "https://wikiwand.com/en/articles/BMW_S55"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        95,
+        70,
+        33
+       ],
+       [
+        "alt",
+        214,
+        99,
+        33
+       ],
+       [
+        "roller",
+        157,
+        -14,
+        32
+       ],
+       [
+        "ac",
+        247,
+        -64,
+        55
+       ],
+       [
+        "roller",
+        112,
+        -88,
+        30
+       ]
+      ]
+     },
+     {
+      "ribs": 4,
+      "elastic": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        46
+       ],
+       [
+        "water",
+        -33,
+        146,
+        46
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 7600,
+  "red_line": 7600,
+  "built": "Built from the measures of the S55B30: bore 84 mm, stroke 89.6 mm, rod 144.3 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium, closed deck",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "497 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Four valves per cylinder, two overhead camshafts",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.2 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "89.6 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,600 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "144.3 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 23 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "89.6 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "22.7 m/s"
+    },
+    {
+     "k": "Maker",
+     "v": "Mahle"
+    },
+    {
+     "k": "Skirt",
+     "v": "full slipper, Grafal coated"
+    },
+    {
+     "k": "Top ring",
+     "v": "nitrided plain ring"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "The camshaft drive matches the N55: one chain from the crankshaft to both cam sprockets, with guide rails and a hydraulic tensioner.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single, as on the N55"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the alternator and air conditioning, the second the water pump. A roller on a sprung arm keeps the long belt tight. The short belt is elastic and needs no roller.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well: a heavy ring on rubber calms the twisting of the crankshaft. The pulley for the long belt sits behind the ring, the small one for the water pump in front of it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection; water injection on the M4 GTS"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Two turbochargers"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with water between them. The hot, pressed air from the turbo runs through the tubes, and the water takes the heat away. An electric pump sends the water to a cooler of its own in front.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "S55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 302,
+   "rpm": 5230,
+   "nm": 550,
+   "cars": "M2 Competition F87",
+   "years": "2018 to 2021"
+  },
+  {
+   "code": "S55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 317,
+   "rpm": 5500,
+   "nm": 550,
+   "cars": "M3 F80, M4 F82",
+   "years": "2014 to 2018"
+  },
+  {
+   "code": "S55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 331,
+   "rpm": 7000,
+   "nm": 550,
+   "cars": "M3 and M4 Competition, M2 CS",
+   "years": "2016 to 2020"
+  },
+  {
+   "code": "S55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 338,
+   "rpm": 6250,
+   "nm": 600,
+   "cars": "M3 CS, M4 CS",
+   "years": "2017 to 2018"
+  },
+  {
+   "code": "S55B30",
+   "cc": 2979,
+   "bore": 84,
+   "stroke": 89.6,
+   "kw": 368,
+   "rpm": 6250,
+   "nm": 600,
+   "cars": "M4 GTS",
+   "years": "2015 to 2017"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "13.9 litres in the M3 F80 and M4 F82",
+   "note": "14.5 litres in the M2 Competition F87. From a third-party list (CarAraC)."
+  },
+  {
+   "id": "coolant-charge",
+   "name": "Coolant for the charge air",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "3.9 litres in the M4 F82 and M2 Competition",
+   "note": "Separate low temperature circuit for the intercooler. From a third-party list (CarAraC)."
+  }
+ ]
+}

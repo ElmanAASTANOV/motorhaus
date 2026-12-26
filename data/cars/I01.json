@@ -1,0 +1,220 @@
+{
+ "slug": "I01",
+ "position": 69,
+ "name": "i3",
+ "codes": [
+  "I01"
+ ],
+ "series": "i",
+ "from": 2013,
+ "to": 2022,
+ "bodies": [
+  "Hatchback"
+ ],
+ "story": "The i3 was BMW's first electric car built in large numbers, with a carbon fibre passenger cell on an aluminium chassis, rear drive and rear-hinged back doors. About 250,000 were made in Leipzig from 2013 to 2022.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/I01",
+  "caption": "2018 BMW i3 after the facelift",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_i3_facelift_%281%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Richard Kim"
+  },
+  {
+   "k": "Built",
+   "v": "About 250,000"
+  },
+  {
+   "k": "Built at",
+   "v": "Leipzig"
+  },
+  {
+   "k": "Battery",
+   "v": "22 kWh, later 33.2 and 42.2 kWh"
+  },
+  {
+   "k": "Range extender",
+   "v": "647 cc two-cylinder petrol engine, optional"
+  }
+ ],
+ "size": {
+  "length_mm": "3999 to 4011",
+  "width_mm": "1775",
+  "height_mm": "1578",
+  "wheelbase_mm": "2570",
+  "weight_kg": "1195 to 1410",
+  "boot_l": "260",
+  "tank_l": "9 (range extender)"
+ },
+ "body_list": [
+  {
+   "name": "Hatchback",
+   "code": "I01",
+   "from": 2013,
+   "to": 2022,
+   "made": 250000
+  }
+ ],
+ "special": [
+  {
+   "name": "i3s",
+   "years": "2017 to 2022",
+   "what": "135 kW, lower sport suspension and wider tyres."
+  }
+ ],
+ "models": [
+  {
+   "name": "i3",
+   "kw": 125,
+   "from": 2013,
+   "to": 2022,
+   "fuel": "Electric",
+   "nm": 250,
+   "t100": 7.2,
+   "vmax": 150
+  },
+  {
+   "name": "i3s",
+   "kw": 137,
+   "from": 2018,
+   "to": 2022,
+   "fuel": "Electric",
+   "nm": 270,
+   "t100": 6.9,
+   "vmax": 160
+  },
+  {
+   "name": "i3 REx",
+   "engine": "W20K06U0",
+   "kw": 125,
+   "from": 2013,
+   "fuel": "Hybrid"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "Single-speed reduction gear",
+   "gears": 1,
+   "models": "all",
+   "years": "2013 to 2022"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with control arms"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link axle"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Hydraulic discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Hydraulic discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "155/70 R19; i3s 175/55 R20 front, 195/50 R20 rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2013,
+   "model": "all",
+   "what": "First mass-production car with most of its body structure in carbon fibre reinforced plastic."
+  },
+  {
+   "year": 2014,
+   "model": "i3 REx",
+   "what": "First car to qualify as a range-extended electric vehicle (BEVx) under California rules."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2011-09",
+   "what": "i3 Concept shown in Frankfurt."
+  },
+  {
+   "when": "2013-07",
+   "what": "Production car shown in New York, London and Beijing."
+  },
+  {
+   "when": "2013-09",
+   "what": "Production starts in Leipzig."
+  },
+  {
+   "when": "2013-11",
+   "what": "First cars handed over in Munich."
+  },
+  {
+   "when": "2016-05",
+   "what": "94 Ah battery."
+  },
+  {
+   "when": "2017-08",
+   "what": "Facelift and i3s shown."
+  },
+  {
+   "when": "2018-09",
+   "what": "120 Ah battery; range extender dropped in Europe."
+  },
+  {
+   "when": "2020-10",
+   "what": "200,000th i3 built."
+  },
+  {
+   "when": "2022-07",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2017-08",
+  "changes": [
+   "New bumpers, the car looks wider",
+   "Full LED headlights as standard",
+   "i3s sport model",
+   "Black A-pillars and roofline"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/I01-rear",
+   "kind": "rear",
+   "caption": "BMW i3, rear three-quarter",
+   "author": "Rutger van der Maar",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_i3_%28rear%29.jpg"
+  },
+  {
+   "image": "photo/I01-inside",
+   "kind": "inside",
+   "caption": "BMW i3 dashboard",
+   "author": "KarleHorn",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_i3_Cockpit.JPG"
+  }
+ ],
+ "doubts": [
+  "End of production: June 2022 (German) against July 2022 (English).",
+  "German and English texts give 647 cc engine output as 28 and 25 kW."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_I01",
+  "https://en.wikipedia.org/wiki/BMW_i3_(hatchback)"
+ ]
+}

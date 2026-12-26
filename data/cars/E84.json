@@ -1,0 +1,350 @@
+{
+ "slug": "E84",
+ "position": 48,
+ "name": "X1",
+ "codes": [
+  "E84"
+ ],
+ "series": "X1",
+ "from": 2009,
+ "to": 2015,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "The first X1, BMW's smallest SUV of its time, using parts from the 1 and 3 Series. Over 730,000 were sold.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/E84",
+  "caption": "BMW X1 (E84), US version",
+  "author": "Jason Lawrence",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_X1_(US,_first_gen)_(cropped).jpg"
+ },
+ "facts": [
+  {
+   "k": "Built",
+   "v": "Over 730,000 sold"
+  },
+  {
+   "k": "Built at",
+   "v": "Leipzig; Shenyang for China"
+  }
+ ],
+ "size": {
+  "length_mm": "4454",
+  "width_mm": "1798",
+  "height_mm": "1545",
+  "wheelbase_mm": "2760",
+  "weight_kg": "1455 to 1670",
+  "cd": "0.32",
+  "boot_l": "420",
+  "tank_l": "63"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "E84",
+   "from": 2009,
+   "to": 2015
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive18i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 110,
+   "from": 2010,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 200,
+   "t100": 10.4,
+   "vmax": 200
+  },
+  {
+   "name": "sDrive20i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2011,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 7.7,
+   "vmax": 220
+  },
+  {
+   "name": "xDrive20i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2011,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 7.9,
+   "vmax": 215
+  },
+  {
+   "name": "xDrive25i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 160,
+   "from": 2010,
+   "to": 2011,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.9,
+   "vmax": 223
+  },
+  {
+   "name": "xDrive28i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2009,
+   "to": 2011,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 6.8,
+   "vmax": 230
+  },
+  {
+   "name": "xDrive28i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 180,
+   "from": 2011,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive35i",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 225,
+   "from": 2013,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "sDrive16d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 85,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 260,
+   "t100": 11.3,
+   "vmax": 189
+  },
+  {
+   "name": "sDrive18d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 105,
+   "from": 2010,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 320,
+   "t100": 9.9,
+   "vmax": 200
+  },
+  {
+   "name": "sDrive20d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 130,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 8.3,
+   "vmax": 218
+  },
+  {
+   "name": "sDrive20d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 135,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive18d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 105,
+   "from": 2010,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 130,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 8.6,
+   "vmax": 213
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 135,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "xDrive23d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 150,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.3,
+   "vmax": 223
+  },
+  {
+   "name": "xDrive25d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 160,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 450,
+   "t100": 6.7,
+   "vmax": 228
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Most four-cylinder models",
+   "years": "2009 to 2015"
+  },
+  {
+   "name": "6-speed automatic",
+   "gears": 6,
+   "models": "Before the facelift, and 25i/28i",
+   "years": "2009 to 2012"
+  },
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "Facelift models",
+   "years": "2012 to 2015"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Struts with anti-roll bar"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs, 312 mm"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs, 300 mm"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear (sDrive) or all wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "Front wheel tires: 225/50 R17, 225/45 R18 Rear wheel tires: 225/50 R17, 225/45 R18, 255/40 R18"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2009,
+   "model": "sDrive",
+   "what": "First BMW X model sold with two-wheel drive."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2009-09",
+   "what": "Shown in Frankfurt."
+  },
+  {
+   "when": "2009-10",
+   "what": "Sales start in Europe."
+  },
+  {
+   "when": "2012",
+   "what": "Production for China starts in Shenyang."
+  },
+  {
+   "when": "2012-07",
+   "what": "Facelift."
+  },
+  {
+   "when": "2014",
+   "what": "Small second update."
+  },
+  {
+   "when": "2015",
+   "what": "Replaced by the F48."
+  }
+ ],
+ "facelift": {
+  "when": "2012-07",
+  "changes": [
+   "Small changes outside and inside",
+   "More engine and equipment choices",
+   "Drivetrain improvements",
+   "Eight-speed automatic offered"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E84-rear",
+   "kind": "rear",
+   "caption": "BMW X1 xDrive23d (E84), rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X1_xDrive23d_%28E84%29_%E2%80%93_Heckansicht%2C_2._Juli_2011%2C_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "image": "photo/E84-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a BMW X1 sDrive18i (E84)",
+   "author": "TTTNIS",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X1_sDrive_18i_interior.jpg"
+  }
+ ],
+ "doubts": [
+  "Sales figure is from German Wikipedia and counts sales, not cars built.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E84",
+  "https://en.wikipedia.org/wiki/BMW_X1_(E84)",
+  "https://www.auto-data.net/en/bmw-x1-e84-18i-150hp-sdrive-steptronic-56783",
+  "https://www.auto-data.net/en/bmw-x1-e84-20i-184hp-sdrive-steptronic-56784",
+  "https://www.auto-data.net/en/bmw-x1-e84-20i-184hp-xdrive-steptronic-56785",
+  "https://www.auto-data.net/en/bmw-x1-e84-25i-218hp-xdrive-steptronic-17315"
+ ]
+}

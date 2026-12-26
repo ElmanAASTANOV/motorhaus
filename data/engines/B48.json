@@ -1,0 +1,572 @@
+{
+ "key": "B48",
+ "code": "B48",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2014 to today",
+ "year": 2014,
+ "size": "1.6 to 2.0 L",
+ "story": "A turbocharged four-cylinder from BMW's modular engine family, which gives petrol and diesel engines 500 cc cylinders and shared parts. It took over from the N20 and powers both BMW and Mini cars.",
+ "m": false,
+ "photo": {
+  "image": "engine/B48",
+  "caption": "B48 four-cylinder petrol engine, sectioned display at the BMW Museum",
+  "author": "Wikisympathisant",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_B48_im_BMW-Museum_2018-06.jpg",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, closed deck, iron coating in the bores; two balance shafts"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic variable lift and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection, 200 bar; 350 bar after the 2018 update"
+  },
+  {
+   "k": "Turbo",
+   "v": "One twin-scroll turbo"
+  },
+  {
+   "k": "Compression",
+   "v": "9.5:1 to 11:1"
+  }
+ ],
+ "known_for": [
+  "The 2018 update brought a one-part timing chain, forged crankshaft and connecting rods, and separate cooling for head and block"
+ ],
+ "firsts": [
+  {
+   "year": 2014,
+   "what": "First used in the Mini Hatch F56"
+  }
+ ],
+ "before": "N20",
+ "doubts": [
+  "Rod 148 mm from aftermarket makers.",
+  "Firing order not listed for B48 by name; B46 sheet gives 1-3-4-2.",
+  "Bore and stroke of the 1.6 L are from the English infobox, which lists both sizes without tying them to a code",
+  "The English power table is marked as needing a source; German table used where they differ",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Worked out from the B46, the same engine in another market.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the B58."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_B48",
+  "https://de.wikipedia.org/wiki/BMW_B48",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR13676.html",
+  "https://fcp-engineering.com/en/b48b20-b58b30/1482-bmw-20-turbo-b48b20-fcp-h-beam-steel-connecting-rods-148mm.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://www.bmwusa.com/content/dam/bmw/marketUS/common/warranty-books/2025/BMW_MY25_Maintenance_with_BEVs.pdf",
+  "https://cararac.com/coolant/bmw/3-series.html",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "rod": 148,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "rear",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "count": 1,
+    "scrolls": 2,
+    "cooler": "water",
+    "coolerAt": "intake",
+    "drive": "electric",
+    "water": true,
+    "size": 0.9,
+    "lag": 0.75,
+    "top": 6000,
+    "about": {
+     "lead": "One turbo with two inlets. The exhaust pipes and the turbine housing are one casting. Cylinders 1 and 4 share one channel, cylinders 2 and 3 the other.",
+     "answer": "The two channels keep the pushes of the cylinders apart, so even a little gas turns the wheel well. BMW calls this pulse charging, and it works best at low revs.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One, with two inlets (twin-scroll)"
+      },
+      {
+       "k": "Where",
+       "v": "Beside the block, on the exhaust side"
+      },
+      {
+       "k": "Flap moved by",
+       "v": "Electric motor and rod"
+      },
+      {
+       "k": "Extra valve",
+       "v": "None: the engine control does its job"
+      },
+      {
+       "k": "Cooling",
+       "v": "Oil and coolant"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to air in the cars with the engine across; the English Wikipedia names an air-to-coolant cooler for the family"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "The BMW paper on the engine fitted across shows an air-to-air cooler below the radiator; Wikipedia gives an air-to-coolant one. We draw the second.",
+      "No figure for the boost pressure found."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf",
+      "https://de.wikipedia.org/wiki/BMW_B48",
+      "https://en.wikipedia.org/wiki/BMW_B48",
+      "https://static.nhtsa.gov/odi/tsbs/2025/MC-11018562-0001.pdf"
+     ],
+     "wear": [
+      {
+       "k": "Electric motor of the flap",
+       "v": "BMW gave longer warranty on it for the B48 in the USA (F39 X2 and F44 2 Series), says a notice from 2025."
+      }
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "shaft-then-cams",
+    "rows": 1,
+    "links": "sleeve",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 4,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        76
+       ],
+       [
+        "water",
+        128,
+        56,
+        47,
+        "back"
+       ],
+       [
+        "tens",
+        221,
+        84,
+        34
+       ],
+       [
+        "alt",
+        263,
+        150,
+        32
+       ],
+       [
+        "ac",
+        246,
+        -70,
+        62
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 6000,
+  "red_line": null,
+  "built": "Built from the measures of the B48A20: bore 82 mm, stroke 94.6 mm, rod 148 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium, closed deck, iron coating in the bores; two balance shafts",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "82 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "500 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "9.5:1 to 11:1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "94.6 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "148 mm"
+    },
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Aluminium pistons with valve reliefs, shaped for direct injection and cooled by oil jets.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "82 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "94.6 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "bowl with valve reliefs"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic variable lift and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "The drive sits at the gearbox end. A lower chain runs from the crankshaft to a middle shaft, and an upper chain runs from there to both cams. Each chain has a guide rail on one side and a sprung hydraulic tensioner on the other.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two, one above the other"
+    },
+    {
+     "k": "Position",
+     "v": "rear, gearbox end"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic with spring"
+    },
+    {
+     "k": "Rails",
+     "v": "plastic"
+    },
+    {
+     "k": "Where",
+     "v": "Back of the engine"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the water pump, alternator and air conditioning. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection, 200 bar; 350 bar after the 2018 update"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One twin-scroll turbo"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with water between them. The hot, pressed air from the turbo runs through the tubes, and the water takes the heat away. An electric pump sends the water to a cooler of its own in front.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "B48B16",
+   "cc": 1597,
+   "bore": 82.0,
+   "stroke": 75.6,
+   "kw": 125,
+   "nm": 250,
+   "cars": "520i G30 (Turkey and Tunisia)",
+   "years": "from 2017"
+  },
+  {
+   "code": "B48B20 / B48A20",
+   "cc": 1998,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "kw": 115,
+   "nm": 250,
+   "cars": "318i G20",
+   "years": "from 2019"
+  },
+  {
+   "code": "B48B20 / B48A20",
+   "cc": 1998,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "kw": 135,
+   "nm": 270,
+   "cars": "320i F30, 120i F20, 520i G30",
+   "years": "from 2015"
+  },
+  {
+   "code": "B48B20 / B48A20",
+   "cc": 1998,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "kw": 141,
+   "nm": 280,
+   "cars": "220i Active Tourer F45, X1 F48, Mini Cooper S",
+   "years": "2014 to 2020"
+  },
+  {
+   "code": "B48B20 / B48A20",
+   "cc": 1998,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "kw": 165,
+   "nm": 310,
+   "cars": "125i F20",
+   "years": "2016 to 2019"
+  },
+  {
+   "code": "B48B20 / B48A20",
+   "cc": 1998,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "kw": 170,
+   "nm": 350,
+   "cars": "225i F45, X1 F48, Mini John Cooper Works",
+   "years": "from 2014"
+  },
+  {
+   "code": "B48B20 / B48A20",
+   "cc": 1998,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "kw": 185,
+   "nm": 350,
+   "cars": "330i F30, 530i G30",
+   "years": "from 2015"
+  },
+  {
+   "code": "B48B20 / B48A20",
+   "cc": 1998,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "kw": 190,
+   "nm": 400,
+   "cars": "730i G11, 330i G20, Z4 sDrive30i",
+   "years": "from 2016"
+  },
+  {
+   "code": "B48B20 / B48A20",
+   "cc": 1998,
+   "bore": 82.0,
+   "stroke": 94.6,
+   "kw": 225,
+   "nm": 450,
+   "cars": "M135i F40, M235i F44, X2 M35i",
+   "years": "from 2019"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "9.8 litres in the 320i and 330i G20",
+   "every": "Lifetime fill (BMW US: change only for repairs)",
+   "note": "7.8 to 9.3 in the 330i F30, 9.0 to 9.9 in the 530i G30. From a third-party list (CarAraC)."
+  },
+  {
+   "id": "coolant-charge",
+   "name": "Coolant for the charge air",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "4.2 litres in the 330i G20; 4.0 to 4.1 in the 530i G30; 3.6 in the 330i F30",
+   "note": "Separate low temperature circuit on many versions. From a third-party list (CarAraC)."
+  }
+ ]
+}

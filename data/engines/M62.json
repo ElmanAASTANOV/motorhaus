@@ -1,0 +1,754 @@
+{
+ "key": "M62",
+ "code": "M62",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1995 to 2005",
+ "year": 1995,
+ "size": "3.5 to 4.8 L",
+ "story": "The V8 that followed the M60, with more size and, from 1998, variable intake timing. It served the 5, 7 and 8 Series and the first X5. Land Rover, Morgan and Bentley also used it.",
+ "m": false,
+ "photo": {
+  "image": "engine/M62",
+  "caption": "M62B44 V8 in an engine bay",
+  "author": "Nslsmith at English Wikipedia",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M62B44.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, mostly Alusil, some early engines Nikasil, 90 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder, single-row timing chain"
+  },
+  {
+   "k": "Valve control",
+   "v": "None at first; VANOS on the intake from 1998 (M62TU)"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection, Bosch Motronic 5.2, later ME7.2 with electronic throttle"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "10.0 to 1; M62B46 10.5 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "3.5: 6,200 rpm; 4.4: 6,100 rpm; 4.6: 6,500 rpm"
+  }
+ ],
+ "known_for": [
+  "Bentley fitted the 4.4 with two turbochargers in the Arnage.",
+  "The M5's S62 was built from this family.",
+  "Fracture-split forged connecting rods",
+  "Base for the M5 S62 engine and for Alpina V8s"
+ ],
+ "before": "M60",
+ "after": "N62",
+ "doubts": [
+  "Rod length 143 mm is from aftermarket rod makers, for M60B40 and M62B44.",
+  "Valve lift, durations and valve angle not found for the 4.4.",
+  "Cross-plane crank is inferred from the firing order.",
+  "BMW lists no VANOS on the exhaust side.",
+  "Start year: English says 1995, German 1996.",
+  "Thermostat temperatures come from a copy of a BMW paper on Scribd, seen only as a search excerpt.",
+  "Coolant change interval: no BMW figure found.",
+  "Guide layout taken from the S62 paper, which shares the design.",
+  "Flat crown worked out.",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them.",
+  "Exhaust: Drawn as the later M62TU; its main catalysts sit further back and are not drawn.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M60."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M62",
+  "https://de.wikipedia.org/wiki/BMW_M62",
+  "https://workshop-manuals.com/bmw/8_series_e31/840i_m62_coupe/fullindex/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/04_M62%20Engine.pdf",
+  "https://fcp-engineering.com/435-m60-m62-n62-m62-m70",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/7_series_e38/735il_m62_sal/3_technical_data/17__cooling_system_(m62)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e38_m62/",
+  "https://workshop-manuals.com/bmw/5_series_e39/535i_m62_sal/3_technical_data/17__cooling_system_(m62)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e39_m62/",
+  "https://workshop-manuals.com/bmw/8_series_e31/840i_m62_coupe/3_technical_data/17__cooling_system_(m62)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e31_m62/",
+  "https://workshop-manuals.com/bmw/x_series_e53/x5_4.4i_m62_offrd/3_technical_data/17__cooling_system_(m62)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e53___m62/",
+  "https://workshop-manuals.com/bmw/5_series_e39/535i_m62_sal/3_technical_data/17__cooling_system_(m62)/0__coolant_checking_cooling_system/2_td__radiator_and_mounting_parts_e39_m62/",
+  "https://www.scribd.com/document/578532687/BMW-Thermostat-TIS-Document",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST035%201999%20System%20Diagnosis/M62%20TU%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 92.0,
+   "stroke": 82.7,
+   "rod": 143.0,
+   "main_journal": 70,
+   "rod_journal": 48,
+   "firing_order": [
+    1,
+    5,
+    4,
+    8,
+    6,
+    3,
+    7,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_valve": 35.0,
+   "exhaust_valve": 30.5,
+   "timing_drive": "single chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "vee-one",
+    "bank_second": true,
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "coat": "iron",
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "near",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "both",
+    "r": 19.5,
+    "axis": [
+     0.62,
+     -0.76,
+     -0.18
+    ],
+    "start": [
+     74,
+     -86.6,
+     22
+    ],
+    "out": 16
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "tension": "hydraulic",
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "tens",
+        118,
+        30,
+        32
+       ],
+       [
+        "water",
+        54,
+        134,
+        56
+       ],
+       [
+        "alt",
+        276,
+        12,
+        32
+       ],
+       [
+        "steer",
+        168,
+        -124,
+        50
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "tens",
+        -122,
+        -30,
+        30
+       ],
+       [
+        "ac",
+        -256,
+        16,
+        54
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   4,
+   8,
+   6,
+   3,
+   7,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 6100,
+  "red_line": 6100,
+  "built": "Built from the measures of the M62B44TU: bore 92 mm, stroke 82.7 mm, rod 143 mm. Not known, so worked out: cylinder spacing. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Alusil",
+   "text": "Aluminium-silicon alloy used without liners; some early engines have Nikasil coated bores.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "92 mm"
+    },
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "550 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium",
+   "text": "Four valves per cylinder with central plugs.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Head height",
+     "v": "140.0 mm"
+    },
+    {
+     "k": "Intake valve seat",
+     "v": "34.5 mm"
+    },
+    {
+     "k": "Valves",
+     "v": "32, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Runs in five main bearings.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Main journals",
+     "v": "70 mm"
+    },
+    {
+     "k": "Rod journals",
+     "v": "48 mm"
+    },
+    {
+     "k": "End float",
+     "v": "0.085 to 0.257 mm"
+    },
+    {
+     "k": "Stroke",
+     "v": "82.7 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,100 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Colour-coded shells.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Main bearing play",
+     "v": "0.020 to 0.050 mm"
+    },
+    {
+     "k": "Rod bearing play",
+     "v": "0.016 to 0.055 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "material": "Forged steel",
+   "text": "Forged rods with cracked caps.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "143 mm (rod makers)"
+    },
+    {
+     "k": "Big end bore",
+     "v": "52 mm"
+    },
+    {
+     "k": "Pin",
+     "v": "22 mm"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "material": "Aluminium, iron-coated skirt",
+   "text": "High-silicon pistons with iron-coated skirts to run in the bare Alusil bores.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "91.98 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "82.7 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "16.8 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Coat",
+     "v": "iron"
+    },
+    {
+     "k": "Rings",
+     "v": "three"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Three rings per piston.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Top ring gap",
+     "v": "0.1 to 0.3 mm"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts per bank",
+   "text": "Two per bank, chain driven.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "None at first; VANOS on the intake from 1998 (M62TU)"
+    }
+   ]
+  },
+  {
+   "id": "followers",
+   "name": "Lifters",
+   "text": "Hydraulic bucket lifters; no clearance to set.",
+   "shows": "cams"
+  },
+  {
+   "id": "valves",
+   "name": "Valves",
+   "text": "Two intake and two exhaust per cylinder.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Intake",
+     "v": "35 mm"
+    },
+    {
+     "k": "Exhaust",
+     "v": "30.5 mm"
+    },
+    {
+     "k": "Stem",
+     "v": "6 mm"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing chains",
+   "text": "One single row chain runs from the crankshaft round the intake cam sprockets of both banks. A short chain on each head turns the exhaust cam. A rail in the middle of the V, a straight rail on one side and a tensioning rail on the other hold the long chain.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Primary chain",
+     "v": "single row, one for both banks"
+    },
+    {
+     "k": "Second chains",
+     "v": "intake to exhaust cam"
+    },
+    {
+     "k": "Guides",
+     "v": "plastic"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "What wears",
+     "v": "The plastic guide rails grow brittle and break."
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on an arm presses on each belt; a spring with an oil damper pushes the arm.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "vanos",
+   "name": "VANOS",
+   "text": "A helical gear unit in each intake sprocket turns the intake camshaft steplessly, using engine oil set by a solenoid. A check valve keeps oil in the unit after shutdown.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Range",
+     "v": "40 crank degrees, intake only"
+    }
+   ]
+  },
+  {
+   "id": "intake",
+   "name": "Intake",
+   "text": "A plastic manifold sits in the V over a sealed valley cover.",
+   "shows": "valves"
+  },
+  {
+   "id": "throttles",
+   "name": "Throttle",
+   "text": "One electric throttle that also controls idle.",
+   "shows": "valves"
+  },
+  {
+   "id": "ignition",
+   "name": "Ignition",
+   "text": "A coil on each spark plug.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Plug",
+     "v": "NGK BKR 6 EK (Europe)"
+    },
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection, Bosch Motronic 5.2, later ME7.2 with electronic throttle"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds with catalysts",
+   "material": "Stainless steel, double walled",
+   "text": "The later M62TU has a small extra catalyst right behind each manifold. It gets hot first and cleans the gas until the main catalysts further back are warm.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "4 into 1 on each bank"
+    },
+    {
+     "k": "First catalysts",
+     "v": "2, thin-wall ceramic, 878 cm³ each"
+    },
+    {
+     "k": "Probes",
+     "v": "Before the first, behind the main catalysts"
+    }
+   ],
+   "shows": "exhaust"
+  },
+  {
+   "id": "oilpump",
+   "name": "Oil pump",
+   "text": "Chain-driven pressure-regulated pump.",
+   "shows": "oil",
+   "facts": [
+    {
+     "k": "Regulated pressure",
+     "v": "4.5 bar"
+    },
+    {
+     "k": "Idle minimum",
+     "v": "0.5 bar"
+    }
+   ]
+  },
+  {
+   "id": "thermostat",
+   "name": "Thermostat",
+   "text": "The updated engine has an electrically heated thermostat run by the engine computer.",
+   "shows": "water"
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computer",
+   "text": "Bosch Motronic ME7.2 (earlier M62: M5.2)."
+  }
+ ],
+ "versions": [
+  {
+   "code": "M62B35",
+   "kw": 173,
+   "nm": 320,
+   "compression": "10.0 to 1",
+   "redline": 6200,
+   "cars": "535i E39, 735i E38",
+   "years": "1996 to 1998",
+   "differs": "84 x 78.9 mm, no VANOS, smaller valves (32 / 28.5 mm)"
+  },
+  {
+   "code": "M62B35TU",
+   "kw": 180,
+   "nm": 345,
+   "compression": "10.0 to 1",
+   "redline": 6200,
+   "cars": "535i E39 (175 kW in 735i E38)",
+   "years": "1998 to 2003",
+   "differs": "3.5 with intake VANOS and electric throttle"
+  },
+  {
+   "code": "M62B44",
+   "kw": 210,
+   "nm": 420,
+   "compression": "10.0 to 1",
+   "redline": 6100,
+   "cars": "540i E39, 740i E38, 840Ci E31",
+   "years": "1996 to 1998",
+   "differs": "4.4 without VANOS"
+  },
+  {
+   "code": "M62B44TU",
+   "kw": 210,
+   "nm": 440,
+   "compression": "10.0 to 1",
+   "redline": 6100,
+   "cars": "540i E39, 740i E38, X5 4.4i E53, Range Rover, Morgan Aero 8",
+   "years": "1998 to 2005",
+   "differs": "Version of this page: intake VANOS, electric throttle, ME7.2"
+  },
+  {
+   "code": "M62B46",
+   "kw": 255,
+   "nm": 480,
+   "compression": "10.5 to 1",
+   "redline": 6500,
+   "cars": "X5 4.6is E53",
+   "years": "2002 to 2003",
+   "differs": "93 x 85 mm, 10.5 mm cam lift, stronger springs, shorter pistons, two-piece oil ring"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "7.5 litres at an oil change with filter"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "12.5 litres in the E38 and 840Ci E31",
+   "note": "540i E39: 12.0 litres, 13.5 with the heat store. X5 E53: 12.5. E31: thermostat opens at 85 degrees C. E38 and E39: map thermostat, opens at 103 degrees C. Cap opens at 2 bar."
+  }
+ ],
+ "service": [
+  {
+   "what": "Valve clearance",
+   "every": "never",
+   "note": "Hydraulic lifters"
+  }
+ ],
+ "torques": [
+  {
+   "what": "Cylinder head bolts (new)",
+   "nm": "30 Nm, then 80 degrees, then 80 degrees"
+  },
+  {
+   "what": "Connecting rod bolts",
+   "nm": "5 Nm, then 20 Nm, then 80 degrees"
+  },
+  {
+   "what": "Vibration damper hub to crankshaft (new bolt)",
+   "nm": "100 Nm, then 60, 60 and 30 degrees"
+  },
+  {
+   "what": "Flywheel to crankshaft, manual",
+   "nm": "105 Nm"
+  },
+  {
+   "what": "Main bearing side screws (new)",
+   "nm": "20 Nm, then 45 degrees"
+  },
+  {
+   "what": "Oil drain plug",
+   "nm": "M12: 25 Nm, M18: 35 Nm, M22: 60 Nm"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Timing chain guides break",
+   "sign": "Rattle from the front; plastic pieces in the sump",
+   "fix": "Replace chains, guides and tensioner",
+   "years": "Often around 130,000 to 160,000 km"
+  },
+  {
+   "what": "VANOS rattle",
+   "sign": "Rattle on cold start, later clanking and rough idle",
+   "fix": "Rebuild or replace the VANOS units",
+   "years": "TU engines"
+  },
+  {
+   "what": "Valley cover and coolant pipes under the intake",
+   "sign": "Coolant loss; brittle plastic cover",
+   "fix": "Reseal and renew the parts when the intake is off"
+  },
+  {
+   "what": "Nikasil bore wear on early engines",
+   "sign": "Low compression, rough running",
+   "fix": "Replacement block with Alusil",
+   "years": "Early engines on high-sulphur fuel"
+  }
+ ]
+}

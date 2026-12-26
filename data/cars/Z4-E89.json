@@ -1,0 +1,279 @@
+{
+ "slug": "Z4-E89",
+ "position": 46,
+ "name": "Z4",
+ "codes": [
+  "E89"
+ ],
+ "series": "Z",
+ "from": 2009,
+ "to": 2016,
+ "bodies": [
+  "Roadster"
+ ],
+ "story": "The second Z4, a roadster with a folding metal roof that replaced both the old soft-top and coupe. It was designed by two women and built in Regensburg.",
+ "tone": "#214d68",
+ "photo": {
+  "image": "car/Z4-E89",
+  "caption": "2011 BMW Z4 sDrive23i M Sport (E89)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2011_BMW_Z4_sDrive23i_M_Sport_Highline_2.5.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Juliane Blasi (exterior), Nadya Arnaout (interior)"
+  },
+  {
+   "k": "Built",
+   "v": "116,045"
+  },
+  {
+   "k": "Built at",
+   "v": "Regensburg"
+  }
+ ],
+ "size": {
+  "length_mm": "4239",
+  "width_mm": "1790",
+  "height_mm": "1291",
+  "wheelbase_mm": "2496",
+  "weight_kg": "1420 to 1600",
+  "cd": "0.34",
+  "boot_l": "180",
+  "tank_l": "55"
+ },
+ "body_list": [
+  {
+   "name": "Roadster",
+   "code": "E89",
+   "from": 2009,
+   "to": 2016,
+   "made": 116045
+  }
+ ],
+ "special": [
+  {
+   "name": "sDrive35is",
+   "years": "2010 to 2016",
+   "what": "250 kW straight six with dual clutch gearbox."
+  },
+  {
+   "name": "Mille Miglia",
+   "years": "2010",
+   "what": "Special sDrive35is made for BMW Italy."
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive18i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 115,
+   "from": 2013,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 240,
+   "t100": 8.1,
+   "vmax": 220
+  },
+  {
+   "name": "sDrive20i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2011,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 6.9,
+   "vmax": 232
+  },
+  {
+   "name": "sDrive23i",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 150,
+   "from": 2009,
+   "to": 2011,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 7.3,
+   "vmax": 239
+  },
+  {
+   "name": "sDrive28i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 180,
+   "from": 2011,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 5.5,
+   "vmax": 250
+  },
+  {
+   "name": "sDrive30i",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 190,
+   "from": 2009,
+   "to": 2011,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 6.1,
+   "vmax": 250
+  },
+  {
+   "name": "sDrive35i",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 225,
+   "from": 2009,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.1,
+   "vmax": 250
+  },
+  {
+   "name": "sDrive35is",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 250,
+   "from": 2010,
+   "to": 2016,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 4.8,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "Most models except 35is",
+   "years": "2009 to 2016"
+  },
+  {
+   "name": "6-speed automatic",
+   "gears": 6,
+   "models": "sDrive23i, sDrive30i",
+   "years": "2009 to 2011"
+  },
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "Four-cylinder models",
+   "years": "2011 to 2016"
+  },
+  {
+   "name": "7-speed dual clutch",
+   "gears": 7,
+   "models": "sDrive35i, sDrive35is",
+   "years": "2009 to 2016"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "225/45 R17"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2009,
+   "model": "all",
+   "what": "First Z car with a folding hard roof."
+  },
+  {
+   "year": 2009,
+   "model": "all",
+   "what": "First BMW designed entirely by two women."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2008-12",
+   "what": "Announced."
+  },
+  {
+   "when": "2009-01",
+   "what": "Public debut in Detroit."
+  },
+  {
+   "when": "2009-05",
+   "what": "Sales start."
+  },
+  {
+   "when": "2010",
+   "what": "sDrive35is added."
+  },
+  {
+   "when": "2011",
+   "what": "Turbo four-cylinders replace the straight sixes in the lower models."
+  },
+  {
+   "when": "2013-03",
+   "what": "Facelift."
+  },
+  {
+   "when": "2016-08",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2013-03",
+  "changes": [
+   "New headlights with LED light rings",
+   "New side indicators",
+   "Black centre vent surrounds and better switches",
+   "New sDrive18i",
+   "New design packages"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/Z4-E89-rear",
+   "kind": "rear",
+   "caption": "BMW Z4 (E89), rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Z4_%28E89%29_rear_20100815.jpg"
+  }
+ ],
+ "doubts": [
+  "auto-data gives 8 gears for the automatic 35i (likely the facelift box is meant). Front suspension left out: the one source (double wishbone) looks doubtful.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E89",
+  "https://en.wikipedia.org/wiki/BMW_Z4_(E89)",
+  "https://www.auto-data.net/en/bmw-z4-e89-lci-facelift-2013-18i-156hp-sdrive-steptronic-26150",
+  "https://www.auto-data.net/en/bmw-z4-e89-20i-184hp-sdrive-steptronic-21257",
+  "https://www.auto-data.net/en/bmw-z4-e89-23i-204hp-sdrive-steptronic-9895",
+  "https://www.auto-data.net/en/bmw-z4-e89-28i-245hp-sdrive-steptronic-21254"
+ ]
+}

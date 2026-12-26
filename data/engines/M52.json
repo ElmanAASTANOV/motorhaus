@@ -1,0 +1,697 @@
+{
+ "key": "M52",
+ "code": "M52",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1994 to 2000",
+ "year": 1994,
+ "size": "2.0 to 2.8 L",
+ "story": "The M50's successor, with an aluminium block in most markets to save weight. The 1998 update added VANOS on both camshafts.",
+ "m": false,
+ "photo": {
+  "image": "engine/M52",
+  "caption": "M52TUB25 in the engine bay of an E46 323i",
+  "author": "BassDicer (CC0)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M52T%C3%9CB25_in_a_BMW_E46_323i_from_the_side.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium; cast iron for most early North American cars; iron liners on the TU"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Two chains; VANOS on the intake, on both camshafts from the TU"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Port injection, Siemens control"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "10.2 to 11.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "6500 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "158 kg (2.0 and 2.5), 163 kg (2.8)"
+  }
+ ],
+ "known_for": [
+  "The all-aluminium 2.8 litre M52 weighs 31 kg less than the 2.5 litre M50.",
+  "Nikasil bore wear in early engines run on high sulphur petrol",
+  "Ward's 10 Best Engines 1997 to 2000"
+ ],
+ "before": "M50",
+ "after": "M54",
+ "doubts": [
+  "Which chain count: German Wikipedia says two single chains.",
+  "The rod length comes from a maker of replacement rods, for the M52TUB28.",
+  "German page runs the family to 2003, English to 2000.",
+  "M52B28 power rpm: 5300 (German) or 5500 (English) before the TU.",
+  "Power figures and years for the M52B24 come from the English page only.",
+  "Coolant change interval: no BMW figure found.",
+  "Drive worked out from the M50 family; check for this engine.",
+  "Flat crown worked out from photos.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them.",
+  "Exhaust: Drawn as the engine of 1994 to 1998, without catalysts in the manifolds.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_M52",
+  "https://en.wikipedia.org/wiki/BMW_M52",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR5149.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e36/320i_m52_conver/3_technical_data/17__cooling_system_(m52)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e36_m52/",
+  "https://workshop-manuals.com/bmw/5_series_e39/520i_m52_sal/3_technical_data/17__cooling_system_(m52)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e39_m52/",
+  "https://workshop-manuals.com/bmw/7_series_e38/728il_m52_sal/3_technical_data/17__cooling_system_(m52)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e38_m52/",
+  "https://workshop-manuals.com/bmw/3_series_e46/320ci_m52tu_coupe/3_technical_data/17__cooling_system_(m52tu)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e46_m52tu_m54/",
+  "https://workshop-manuals.com/bmw/3_series_e36/320i_m52_conver/3_technical_data/11__engine_(m52)/53__thermostat_and_connections/1_td__thermostat_and_connections_m52_b_20/",
+  "https://workshop-manuals.com/bmw/3_series_e36/z3_m52tu_roadst/3_technical_data/11__engine_(m52tu)/53__thermostat_and_connections/1_td__thermostat_and_connections_m52tu_b20/",
+  "https://workshop-manuals.com/bmw/5_series_e39/520i_m52_sal/3_technical_data/17__cooling_system_(m52)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e39_m52/",
+  "https://catatwo.github.io/e46vault/problems/expansion-tank/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics%20%28Archive%201%29/2%20MS41-1%20MS41-2.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 84.0,
+   "rod": 135.0,
+   "bore_spacing": 91.0,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_lift": 9.0,
+   "exhaust_lift": 9.0,
+   "intake_duration": 228,
+   "exhaust_duration": 228,
+   "timing_drive": "single chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "exhaust-then-intake",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 1
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "before",
+    "axis": [
+     0.234,
+     -1,
+     0.2
+    ],
+    "start": [
+     -10,
+     -136,
+     60
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the M52B28: bore 84 mm, stroke 84 mm, rod 135 mm. Not known, so worked out: valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "AlSi9Cu3 aluminium alloy; grey iron for a few markets",
+   "text": "Closed-deck block cast in low pressure moulds, first with a Nikasil bore coating. Later blocks and the TU have iron liners.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinder spacing",
+     "v": "91 mm"
+    },
+    {
+     "k": "Weight saved",
+     "v": "22.7 kg against the M50 block"
+    },
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "466 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "AlSi9Cu3 aluminium alloy",
+   "text": "Aluminium four-valve head. The TU changed the water passages so the head runs cooler than the block.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10.2 to 1"
+    }
+   ]
+  },
+  {
+   "id": "headgasket",
+   "name": "Head gasket",
+   "text": "Seals gas, oil and coolant between block and head.",
+   "shows": "block",
+   "image": "engine-part/M52-headgasket",
+   "caption": "New replacement head gasket (performance maker, not BMW stock). Shop title: Head gasket (MLS) Cometic Gasket for BMW M50 M52 .036\", 85mm",
+   "author": "xtune.eu product photo",
+   "source": "https://xtune.eu/en/7329-head-gasket-mls-cometic-gasket-for-bmw-m50-m52-036-85mm-xtnmt-cm-c4328-036.html"
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "material": "Cast iron or forged steel",
+   "text": "Cast iron on the 2.5 TU, forged steel on the 2.8 TU. Seven main bearings, with the thrust bearing at number six. The 2.0 and 2.5 took over the M50 cranks.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke 2 8 litre",
+     "v": "84 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Thin shell bearings carry the crankshaft and rods on an oil film.",
+   "shows": "crank"
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "material": "Forged steel",
+   "text": "Forged steel, 80 grams lighter each than before.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length 2 8 litre",
+     "v": "135 mm"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons with four valve pockets. Nozzles spray oil under the crowns.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "84 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "18.2 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Rings seal each piston against its bore and scrape off oil.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Two camshafts. The TU turns both.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Lift",
+     "v": "9.0 mm intake and exhaust"
+    },
+    {
+     "k": "Opening",
+     "v": "228 crank degrees each"
+    },
+    {
+     "k": "Valve control",
+     "v": "Two chains; VANOS on the intake, on both camshafts from the TU"
+    }
+   ]
+  },
+  {
+   "id": "followers",
+   "name": "Tappets",
+   "text": "Bucket tappets, lighter than on the M50.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing chains",
+   "text": "A single roller chain runs from the crankshaft to the exhaust cam. A short second chain goes on to the intake cam. A hydraulic tensioner on the exhaust side presses a rail on the long chain, and a guide rail sits opposite.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "two single row chains"
+    },
+    {
+     "k": "Long chain",
+     "v": "crank to exhaust cam"
+    },
+    {
+     "k": "Short chain",
+     "v": "exhaust cam to intake cam"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "vanos",
+   "name": "VANOS",
+   "text": "On/off intake cam shifting at first. From 1998 both cams are shifted without steps.",
+   "shows": "chain"
+  },
+  {
+   "id": "intake",
+   "name": "Intake manifold",
+   "text": "TU: plastic manifold with a resonance flap that gives long runners at low revs and short ones at high revs, plus small swirl bores for idle.",
+   "shows": "valves"
+  },
+  {
+   "id": "throttles",
+   "name": "Throttle",
+   "text": "TU: one motor-driven throttle.",
+   "shows": "valves"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Port injection, Siemens control"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds",
+   "material": "Stainless steel",
+   "text": "Thin stainless steel, about half the weight of the old cast iron part. The TU puts the catalysts into the manifolds.",
+   "shows": "exhaust",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "3 into 1, twice"
+    },
+    {
+     "k": "Catalysts",
+     "v": "2, wound from metal strips 0.04 mm thin (323i and Z3: 1)"
+    },
+    {
+     "k": "Probes",
+     "v": "One before and one after each catalyst"
+    }
+   ]
+  },
+  {
+   "id": "oilpump",
+   "name": "Oil pump",
+   "text": "Duocentric pump; on the TU it sits with its regulator in the oil deflector in the sump.",
+   "shows": "oil"
+  },
+  {
+   "id": "waterpump",
+   "name": "Water pump",
+   "text": "On the TU it feeds the head first and only part of the flow goes through the block.",
+   "shows": "water"
+  },
+  {
+   "id": "thermostat",
+   "name": "Thermostat",
+   "text": "TU: heated, computer controlled thermostat.",
+   "shows": "water"
+  },
+  {
+   "id": "flywheel",
+   "name": "Flywheel",
+   "text": "TU: dual mass flywheel with a self adjusting clutch.",
+   "shows": "flywheel"
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computer",
+   "text": "Siemens MS41.0, then MS42.0 on the TU."
+  }
+ ],
+ "versions": [
+  {
+   "code": "M52B20",
+   "kw": 110,
+   "nm": 190,
+   "compression": "11.0 to 1",
+   "redline": 6500,
+   "cars": "320i E36, 520i E39",
+   "years": "1994 to 1999"
+  },
+  {
+   "code": "M52B20",
+   "kw": 110,
+   "nm": 190,
+   "compression": "11.0 to 1",
+   "redline": 6500,
+   "cars": "320i E46, 520i E39, Z3 2.0i (TU)",
+   "years": "1998 to 2001",
+   "differs": "TU: both camshafts shifted, new intake, iron liners."
+  },
+  {
+   "code": "M52B24",
+   "kw": 135,
+   "nm": 240,
+   "redline": 6500,
+   "cars": "Thailand and some Oceania markets (TU)",
+   "years": "1998 to 2000",
+   "differs": "Stroke of 72 mm, TU only."
+  },
+  {
+   "code": "M52B25",
+   "kw": 125,
+   "nm": 245,
+   "compression": "10.5 to 1",
+   "redline": 6500,
+   "cars": "323i E36, 323ti, 523i E39",
+   "years": "1995 to 2000",
+   "differs": "Larger bore and longer stroke than the 2.0."
+  },
+  {
+   "code": "M52B25",
+   "kw": 125,
+   "nm": 245,
+   "compression": "10.5 to 1",
+   "redline": 6500,
+   "cars": "323i E46, 523i E39, Z3 2.3i (TU)",
+   "years": "1998 to 2000",
+   "differs": "TU: double VANOS, new intake, new cooling circuit."
+  },
+  {
+   "code": "M52B28",
+   "kw": 142,
+   "nm": 280,
+   "compression": "10.2 to 1",
+   "redline": 6500,
+   "cars": "328i E36, 528i E39, 728i E38, Z3 2.8",
+   "years": "1995 to 1999",
+   "differs": "Longest stroke, 84 mm."
+  },
+  {
+   "code": "M52B28",
+   "kw": 142,
+   "nm": 280,
+   "compression": "10.2 to 1",
+   "redline": 6500,
+   "cars": "328i E46, 528i E39, 728i E38, Z3 2.8 (TU)",
+   "years": "1998 to 2001",
+   "differs": "TU: double VANOS, iron liners, electric throttle."
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "6.5 litres",
+   "note": "Figure from third-party capacity lists."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "10.0 litres in the E36, 10.5 litres in the E39",
+   "note": "11.0 litres in the 728i E38, 11.2 with air conditioning. 8.4 litres in the E46 (M52TU). Thermostat opens at 92 degrees C. M52TU: map thermostat stamped 97 degrees C. Cap opens at 2 bar. In the E46 the plastic expansion tank cracks with age."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Petrol"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Bore coating wears",
+   "sign": "Low compression, rough idle",
+   "fix": "Exchange block with iron liners",
+   "years": "January 1995 to March 1998 blocks were the problem; high sulphur petrol"
+  },
+  {
+   "what": "Water pump, thermostat or plastic tanks fail",
+   "sign": "Overheating, which can warp the head",
+   "fix": "Replace the cooling parts"
+  },
+  {
+   "what": "Plastic oil filter housing cracks or its gasket leaks",
+   "sign": "Oil leak, or coolant in the oil",
+   "fix": "New housing or gasket"
+  }
+ ]
+}

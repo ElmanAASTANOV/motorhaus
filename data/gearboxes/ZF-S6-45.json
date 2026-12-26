@@ -1,0 +1,110 @@
+{
+ "key": "ZF-S6-45",
+ "code": "ZF S6-45 (GS6-45)",
+ "aka": [
+  "GS6-45BZ",
+  "GS6-45DZ"
+ ],
+ "match": [
+  "GS6-45",
+  "S6-45"
+ ],
+ "maker": "ZF",
+ "kind": "Manual",
+ "gears": 6,
+ "story": "A ZF six-speed that sits between the S6-37 and S6-53. It serves turbo petrol and larger four-cylinder diesel cars.",
+ "max_nm": 470,
+ "cars": [
+  {
+   "car": "F30",
+   "years": "2012 to 2019",
+   "models": "335i and M3 among others"
+  },
+  {
+   "car": "F20",
+   "models": "M135i, 125d"
+  },
+  {
+   "car": "F10",
+   "models": "525d"
+  },
+  {
+   "car": "F22",
+   "models": "Some models"
+  }
+ ],
+ "doubts": [
+  "Some model pairings come from seller titles.",
+  "Ratios seen only through search summaries of the BMW sheet and TrueCar (TrueCar rounds: 0.85, 3.73); check 6th and reverse.",
+  "Not proved that M135i and M2 ratios belong to the exact GS6-45 code."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_S6-53_transmission",
+  "https://globalparts.co.uk/manual-transmission/7617492/manual-gearbox-bmw-f20-f21-m135i-f30-f31-335i-n55-6-speed-gs6-45bz-k006-7617491",
+  "https://press.bmwgroup.com/usa/article/attachment/T0238507EN_US/391960",
+  "https://www.truecar.com/bmw/m2/specs/"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.11
+  },
+  {
+   "gear": "2",
+   "ratio": 2.315
+  },
+  {
+   "gear": "3",
+   "ratio": 1.542
+  },
+  {
+   "gear": "4",
+   "ratio": 1.179
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "6",
+   "ratio": 0.846
+  },
+  {
+   "gear": "R",
+   "ratio": 3.727
+  }
+ ],
+ "ratios_for": "M2 F87 and M135i (GS6-45BZ family)",
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 4.11,
+   "2": 2.315,
+   "3": 1.542,
+   "4": 1.179,
+   "5": 1.0,
+   "6": 0.846,
+   "R": 3.727
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    "6"
+   ]
+  ],
+  "max_nm": 470
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

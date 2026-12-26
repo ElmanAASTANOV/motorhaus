@@ -1,0 +1,217 @@
+{
+ "slug": "F16",
+ "position": 65,
+ "name": "X6",
+ "codes": [
+  "F16",
+  "F86"
+ ],
+ "series": "X6",
+ "from": 2014,
+ "to": 2019,
+ "bodies": [
+  "SUV coupe"
+ ],
+ "story": "The second X6, the SUV with a sloping coupe-like roof. It shares its base with the X5 of the same time and was built in the United States.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/F16",
+  "caption": "2018 BMW X6 xDrive35i (F16)",
+  "author": "EurovisionNim",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_X6_%28F16%29_xDrive35i_wagon_%282018-10-30%29_01.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Spartanburg (Greer), USA"
+  }
+ ],
+ "size": {
+  "length_mm": "4909",
+  "width_mm": "1989",
+  "height_mm": "1702",
+  "wheelbase_mm": "2933",
+  "weight_kg": "2025 to 2185",
+  "cd": "0.34",
+  "boot_l": "550",
+  "tank_l": "85"
+ },
+ "body_list": [
+  {
+   "name": "SUV coupe",
+   "code": "F16",
+   "from": 2014,
+   "to": 2019
+  },
+  {
+   "name": "X6 M",
+   "code": "F86",
+   "from": 2015,
+   "to": 2019
+  }
+ ],
+ "special": [
+  {
+   "name": "X6 M",
+   "years": "2015 to 2019",
+   "what": "423 kW twin-turbo V8."
+  },
+  {
+   "name": "M50d",
+   "years": "2014 to 2019",
+   "what": "Three-turbo diesel with 280 kW."
+  }
+ ],
+ "models": [
+  {
+   "name": "xDrive35i",
+   "engine": "N55",
+   "family": "N55",
+   "kw": 225,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.4,
+   "vmax": 240
+  },
+  {
+   "name": "xDrive50i",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 331,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 4.8,
+   "vmax": 250
+  },
+  {
+   "name": "X6 M",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 423,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 190,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 560,
+   "t100": 6.7,
+   "vmax": 230
+  },
+  {
+   "name": "xDrive40d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 233,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 630,
+   "t100": 5.8,
+   "vmax": 240
+  },
+  {
+   "name": "M50d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 280,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 740,
+   "t100": 5.2,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "All models",
+   "years": "2014 to 2019"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts and lower arms"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion, electric assistance"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "255/50 R19, 285/45 R19, 275/40 R20, 315/35 R20"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2014-10",
+   "what": "Shown at the Paris Motor Show."
+  },
+  {
+   "when": "2014-11",
+   "what": "First engines go into production."
+  },
+  {
+   "when": "2015-03",
+   "what": "More engines follow."
+  },
+  {
+   "when": "2019-07",
+   "what": "Successor G06 shown."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/F16-rear",
+   "kind": "rear",
+   "caption": "BMW X6 xDrive30d M Sport (F16), 2018, rear three-quarter",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_X6_xDrive30d_M_Sport_Automatic_3.0_Rear.jpg"
+  }
+ ],
+ "doubts": [
+  "No first-time feature found in the sources for this generation.",
+  "Front suspension: German X6 table says MacPherson struts, auto-data says double wishbone.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_F16",
+  "https://en.wikipedia.org/wiki/BMW_X6",
+  "https://www.auto-data.net/en/bmw-x6-f16-35i-306hp-xdrive-steptronic-20580",
+  "https://www.auto-data.net/en/bmw-x6-f16-50i-450hp-xdrive-steptronic-20685",
+  "https://www.auto-data.net/en/bmw-x6-f16-30d-258hp-xdrive-steptronic-20579",
+  "https://www.auto-data.net/en/bmw-x6-f16-40d-313hp-xdrive-steptronic-20684"
+ ]
+}

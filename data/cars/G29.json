@@ -1,0 +1,235 @@
+{
+ "slug": "G29",
+ "position": 47,
+ "name": "Z4",
+ "codes": [
+  "G29"
+ ],
+ "series": "Z",
+ "from": 2018,
+ "to": 2026,
+ "bodies": [
+  "Roadster"
+ ],
+ "story": "The third Z4, a two-seat roadster with a cloth roof again. It was developed with Toyota, whose GR Supra shares the base.",
+ "tone": "#214d68",
+ "photo": {
+  "image": "car/G29",
+  "caption": "2019 BMW Z4 M40i (G29)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_Z4_M40i_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Calvin Luk"
+  },
+  {
+   "k": "Built at",
+   "v": "Magna Steyr, Graz"
+  },
+  {
+   "k": "Shares base with",
+   "v": "Toyota GR Supra"
+  },
+  {
+   "k": "Roof",
+   "v": "Cloth, closes in 10 seconds"
+  },
+  {
+   "k": "Weight distribution",
+   "v": "50:50"
+  }
+ ],
+ "size": {
+  "length_mm": "4324",
+  "width_mm": "1864",
+  "height_mm": "1304",
+  "wheelbase_mm": "2470",
+  "weight_kg": "1480 to 1640",
+  "tank_l": "52"
+ },
+ "body_list": [
+  {
+   "name": "Roadster",
+   "code": "G29",
+   "from": 2018,
+   "to": 2026
+  }
+ ],
+ "special": [
+  {
+   "name": "M40i First Edition",
+   "years": "2019",
+   "what": "Launch edition in Frozen Orange."
+  },
+  {
+   "name": "Edition Pure Impulse",
+   "years": "2024",
+   "what": "M40i with a 6-speed manual and green paint."
+  },
+  {
+   "name": "Concept Touring Coupé",
+   "years": "2023",
+   "what": "One-off shooting brake.",
+   "made": 1
+  },
+  {
+   "name": "Final Edition",
+   "years": "2025 to 2026",
+   "what": "Frozen Matt Black, limited time."
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive20i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 145,
+   "from": 2019,
+   "to": 2026,
+   "fuel": "Petrol",
+   "nm": 320,
+   "t100": 6.8,
+   "vmax": 241
+  },
+  {
+   "name": "sDrive30i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 190,
+   "from": 2019,
+   "to": 2026,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "M40i",
+   "engine": "B58B30",
+   "family": "B58",
+   "kw": 250,
+   "from": 2019,
+   "to": 2026,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 4.5,
+   "vmax": 250
+  },
+  {
+   "name": "M40i",
+   "engine": "B58B30",
+   "family": "B58",
+   "kw": 285,
+   "from": 2020,
+   "to": 2026,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 4.1,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "sDrive20i; M40i from 2024",
+   "years": "2019 to 2026"
+  },
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All models",
+   "years": "2019 to 2026",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs; four-piston calipers on M40i"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Differential",
+   "v": "Electronic sport differential on M40i"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2017-09",
+   "what": "Concept Z4 at the Frankfurt show."
+  },
+  {
+   "when": "2018-08",
+   "what": "Shown at Pebble Beach."
+  },
+  {
+   "when": "2018-11",
+   "what": "Production starts in Graz."
+  },
+  {
+   "when": "2022-09",
+   "what": "Small facelift for model year 2023."
+  },
+  {
+   "when": "2024-03",
+   "what": "Manual M40i Edition Pure Impulse goes on sale."
+  },
+  {
+   "when": "2026-05",
+   "what": "Last Z4 built."
+  }
+ ],
+ "facelift": {
+  "when": "2022-09",
+  "changes": [
+   "Changed kidney grille and front air intakes",
+   "M Sport package, wind deflector, parking sensors and climate control standard",
+   "New colours such as Thundernight metallic"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G29-rear",
+   "kind": "rear",
+   "caption": "2020 BMW Z4 sDrive30i, rear",
+   "author": "Elise240SX",
+   "source": "https://commons.wikimedia.org/wiki/File:2020_BMW_Z4_SDrive30i_in_Black_Sapphire_Metallic%2C_Rear_Right%2C_05-21-2022.jpg"
+  },
+  {
+   "image": "photo/G29-inside",
+   "kind": "inside",
+   "caption": "BMW Z4 (G29) dashboard",
+   "author": "Yannick Leclercq©",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW-G29_Interieur-dash.jpg"
+  },
+  {
+   "image": "photo/G29-engine",
+   "kind": "engine",
+   "caption": "2019 BMW Z4 M40i engine bay (B58)",
+   "author": "TTTNIS",
+   "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_Z4_M40i_engine.jpg"
+  }
+ ],
+ "doubts": [
+  "Manual on sDrive20i listed as standard by the German table."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G29"
+ ]
+}

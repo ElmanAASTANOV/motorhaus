@@ -1,0 +1,267 @@
+{
+ "slug": "G02",
+ "position": 58,
+ "name": "X4",
+ "codes": [
+  "G02",
+  "F98"
+ ],
+ "series": "X4",
+ "from": 2018,
+ "to": 2025,
+ "bodies": [
+  "SUV coupe"
+ ],
+ "story": "The second X4, the coupe-shaped sister of the G01 X3. It grew longer and wider but lost about 50 kg. It had no direct successor with a petrol or diesel engine.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/G02",
+  "caption": "BMW X4 (G02)",
+  "author": "JamesYoung8167",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_X4_G02_Shishi_01_2022-04-23.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Alexander Schneider"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg, Araquari, Rayong and others"
+  },
+  {
+   "k": "Followed",
+   "v": "F26"
+  }
+ ],
+ "size": {
+  "length_mm": "4752",
+  "width_mm": "1918",
+  "height_mm": "1621",
+  "wheelbase_mm": "2864",
+  "weight_kg": "1795 to 2095"
+ },
+ "body_list": [
+  {
+   "name": "SUV coupe",
+   "code": "G02",
+   "from": 2018,
+   "to": 2025
+  },
+  {
+   "name": "X4 M",
+   "code": "F98",
+   "from": 2019,
+   "to": 2025
+  }
+ ],
+ "special": [
+  {
+   "name": "X4 M",
+   "years": "2019 to 2025",
+   "what": "S58 twin turbo straight six, up to 375 kW."
+  },
+  {
+   "name": "M40d",
+   "years": "2018 to 2025",
+   "what": "Six cylinder diesel with an electric M Sport rear differential."
+  }
+ ],
+ "models": [
+  {
+   "name": "xDrive20i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 135,
+   "from": 2018,
+   "to": 2025,
+   "fuel": "Petrol",
+   "nm": 290,
+   "t100": 8.3,
+   "vmax": 215
+  },
+  {
+   "name": "xDrive30i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 185,
+   "from": 2018,
+   "to": 2025,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 6.3,
+   "vmax": 240
+  },
+  {
+   "name": "M40i",
+   "engine": "B58B30M0",
+   "family": "B58",
+   "kw": 265,
+   "from": 2018,
+   "to": 2019,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M40i",
+   "engine": "B58B30O1",
+   "family": "B58",
+   "kw": 285,
+   "from": 2020,
+   "to": 2025,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "X4 M",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 353,
+   "from": 2019,
+   "to": 2025,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 4.2,
+   "vmax": 250
+  },
+  {
+   "name": "X4 M Competition",
+   "engine": "S58",
+   "family": "S58",
+   "kw": 375,
+   "from": 2019,
+   "to": 2025,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.8,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2018,
+   "to": 2025,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 8.0,
+   "vmax": 213
+  },
+  {
+   "name": "xDrive25d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 170,
+   "from": 2018,
+   "to": 2025,
+   "fuel": "Diesel",
+   "nm": 500,
+   "t100": 6.8,
+   "vmax": 230
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "B57D30",
+   "family": "B57",
+   "kw": 195,
+   "from": 2018,
+   "to": 2025,
+   "fuel": "Diesel",
+   "nm": 620,
+   "t100": 5.8,
+   "vmax": 240
+  },
+  {
+   "name": "M40d",
+   "engine": "B57D30",
+   "family": "B57",
+   "kw": 240,
+   "from": 2018,
+   "to": 2025,
+   "fuel": "Diesel",
+   "nm": 680,
+   "t100": 4.9,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All models",
+   "years": "2018 to 2025",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double ball joint front axle"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive) on all models"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2018,
+   "model": "M40d",
+   "what": "First M Performance diesel in the X4."
+  },
+  {
+   "year": 2019,
+   "model": "X4 M",
+   "what": "First full M version of the X4."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2018-02",
+   "what": "Shown online."
+  },
+  {
+   "when": "2018-03",
+   "what": "Public debut in Geneva; production starts in Spartanburg."
+  },
+  {
+   "when": "2018-07",
+   "what": "First cars delivered."
+  },
+  {
+   "when": "2019-02",
+   "what": "X4 M shown."
+  },
+  {
+   "when": "2019-09",
+   "what": "X4 M on sale."
+  },
+  {
+   "when": "2021-08",
+   "what": "Facelift on sale."
+  },
+  {
+   "when": "2025-11",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2021-08",
+  "changes": [
+   "Revised model presented in June 2021"
+  ],
+  "known": true
+ },
+ "doubts": [
+  "Sources give the first M40i 260 or 265 kW.",
+  "Times and speeds are for the first version of each model."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_X4",
+  "https://de.wikipedia.org/wiki/BMW_G02"
+ ]
+}

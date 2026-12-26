@@ -1,0 +1,220 @@
+{
+ "slug": "I20",
+ "position": 72,
+ "name": "iX",
+ "codes": [
+  "I20"
+ ],
+ "series": "i",
+ "from": 2021,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "The iX was BMW's large electric SUV, built on its own platform with an aluminium frame and carbon fibre parts. It grew out of the 2018 Vision iNext concept and was built in Dingolfing.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/I20",
+  "caption": "BMW iX (I20), 2021",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_iX_IAA_2021_1X7A0204.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Battery",
+   "v": "74.4 to 109.4 kWh usable"
+  },
+  {
+   "k": "Range (WLTP)",
+   "v": "408 to 701 km"
+  },
+  {
+   "k": "Successor",
+   "v": "iX5"
+  }
+ ],
+ "size": {
+  "length_mm": "4953 to 4965",
+  "width_mm": "1967 to 1970",
+  "height_mm": "1695",
+  "wheelbase_mm": "3000",
+  "weight_kg": "2440 to 2670",
+  "cd": "0.25 to 0.26"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "I20",
+   "from": 2021,
+   "to": 2026
+  }
+ ],
+ "special": [
+  {
+   "name": "iX M60 / M70",
+   "years": "from 2022",
+   "what": "The sporty versions made with BMW M."
+  }
+ ],
+ "models": [
+  {
+   "name": "iX xDrive40",
+   "kw": 240,
+   "from": 2021,
+   "to": 2025,
+   "fuel": "Electric",
+   "nm": 630,
+   "t100": 6.1,
+   "vmax": 200
+  },
+  {
+   "name": "iX xDrive50",
+   "kw": 385,
+   "from": 2022,
+   "to": 2025,
+   "fuel": "Electric",
+   "nm": 765,
+   "t100": 4.6,
+   "vmax": 200
+  },
+  {
+   "name": "iX M60",
+   "kw": 455,
+   "from": 2022,
+   "to": 2025,
+   "fuel": "Electric",
+   "nm": 1015,
+   "t100": 3.8,
+   "vmax": 250
+  },
+  {
+   "name": "iX xDrive45",
+   "kw": 300,
+   "from": 2026,
+   "fuel": "Electric",
+   "nm": 700,
+   "t100": 5.1,
+   "vmax": 200
+  },
+  {
+   "name": "iX xDrive60",
+   "kw": 400,
+   "from": 2026,
+   "fuel": "Electric",
+   "nm": 765,
+   "t100": 4.6,
+   "vmax": 200
+  },
+  {
+   "name": "iX M70 xDrive",
+   "kw": 485,
+   "from": 2026,
+   "fuel": "Electric",
+   "nm": 1015,
+   "t100": 3.8,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "Single-speed reduction gear",
+   "gears": 1,
+   "models": "all",
+   "years": "2021 to 2026"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Steering",
+   "v": "Electric, variable ratio; rear-wheel steering optional"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels, one motor per axle"
+  },
+  {
+   "k": "Body",
+   "v": "Aluminium frame and carbon fibre"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2018-11",
+   "what": "Vision iNext concept shown in Los Angeles."
+  },
+  {
+   "when": "2020-11",
+   "what": "First three cars built in Dingolfing and shown."
+  },
+  {
+   "when": "2021-07",
+   "what": "Series production starts."
+  },
+  {
+   "when": "2022-01",
+   "what": "M60 shown in Las Vegas."
+  },
+  {
+   "when": "2022-06",
+   "what": "M60 on sale."
+  },
+  {
+   "when": "2025-01",
+   "what": "Facelift shown."
+  },
+  {
+   "when": "2026-04",
+   "what": "Taken off sale in the USA."
+  },
+  {
+   "when": "2026-12",
+   "what": "Orders closed in Germany; production due to end."
+  }
+ ],
+ "facelift": {
+  "when": "2025-01",
+  "changes": [
+   "New exterior details, diagonal lines in the grille",
+   "M Sport package and lit grille frame",
+   "Faster charging and lower rolling resistance",
+   "xDrive45, xDrive60 and M70 replace xDrive40, xDrive50 and M60",
+   "23-inch wheels available"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/I20-rear",
+   "kind": "rear",
+   "caption": "BMW iX M60, rear three-quarter",
+   "author": "© M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_iX_M60_%28I20%29_%E2%80%93_h_02062024.jpg"
+  },
+  {
+   "image": "photo/I20-inside",
+   "kind": "inside",
+   "caption": "BMW iX xDrive dashboard",
+   "author": "Mariordo (Mario Roberto Durán Ortiz)",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_iX_xDrive_dashboard_CRI_12_2021_2737.jpg"
+  }
+ ],
+ "doubts": [
+  "M60 power: 455 kW is the peak figure; the German table gives 397 kW normal, 455 boosted.",
+  "Production end at the close of December 2026 was announced, not yet confirmed."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_iX",
+  "https://en.wikipedia.org/wiki/BMW_iX"
+ ]
+}

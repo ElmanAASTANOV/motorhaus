@@ -1,0 +1,188 @@
+{
+ "slug": "315",
+ "position": 83,
+ "name": "315",
+ "series": "Classic",
+ "from": 1934,
+ "to": 1937,
+ "bodies": [
+  "Sedan",
+  "Convertible",
+  "Roadster"
+ ],
+ "story": "The 315 was the 303 with a bigger 1.5-litre six and more body choices. The 315/1 roadster turned it into a real sports car.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/315",
+  "caption": "BMW 315",
+  "author": "Rj1979",
+  "source": "https://commons.wikimedia.org/wiki/File:01416Krak%C3%B3w.JPG"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Peter Szymanowski (315/1 roadster)"
+  },
+  {
+   "k": "Built",
+   "v": "9,765"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach"
+  },
+  {
+   "k": "Price",
+   "v": "From 3,750 Reichsmarks (saloon)"
+  }
+ ],
+ "size": {
+  "length_mm": "3900",
+  "width_mm": "1440",
+  "height_mm": "1550",
+  "wheelbase_mm": "2400",
+  "weight_kg": "830"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "from": 1934,
+   "to": 1937
+  },
+  {
+   "name": "Tourer",
+   "from": 1934,
+   "to": 1937
+  },
+  {
+   "name": "Cabriolet",
+   "from": 1934,
+   "to": 1937
+  },
+  {
+   "name": "315/1 roadster",
+   "from": 1934,
+   "to": 1936,
+   "made": 242
+  }
+ ],
+ "special": [
+  {
+   "name": "315/1",
+   "years": "1934 to 1936",
+   "what": "Light 750 kg roadster with 40 PS.",
+   "made": 242
+  }
+ ],
+ "models": [
+  {
+   "name": "315",
+   "engine": "M78",
+   "family": "M78",
+   "kw": 25,
+   "from": 1934,
+   "to": 1937,
+   "fuel": "Petrol",
+   "vmax": 100
+  },
+  {
+   "name": "315/1",
+   "engine": "M78",
+   "family": "M78",
+   "kw": 29,
+   "from": 1934,
+   "to": 1936,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, synchromesh on 3rd and 4th",
+   "gears": 4,
+   "models": "315",
+   "years": "1934 to 1937"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones below, a leaf spring across the car above"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on two lengthwise leaf springs"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, worked by cables"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, worked by cables"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1934-03",
+   "what": "315 is shown and replaces the 303."
+  },
+  {
+   "when": "1935",
+   "what": "3,705 built that year."
+  },
+  {
+   "when": "1936",
+   "what": "Last 315/1 roadsters."
+  },
+  {
+   "when": "1937",
+   "what": "Production of the small six ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/315-rear",
+   "kind": "rear",
+   "caption": "315 cabriolet from the rear, 1935",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_315_1935_02.JPG"
+  },
+  {
+   "image": "photo/315-inside",
+   "kind": "inside",
+   "caption": "315/1 roadster cockpit, 1934",
+   "author": "flyz1",
+   "source": "https://commons.wikimedia.org/wiki/File:1934_BMW_315-1_Sport_-_kokpit_-_Automuzeum_Gosty%C5%84.jpg"
+  },
+  {
+   "image": "photo/315-engine",
+   "kind": "engine",
+   "caption": "315 six-cylinder engine",
+   "author": "Gonzosft",
+   "source": "https://commons.wikimedia.org/wiki/File:Bmw-315-motor.jpg"
+  },
+  {
+   "image": "photo/315-body",
+   "kind": "body",
+   "caption": "315/1 roadster from the rear, 1934",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_315-1_1934_02.JPG"
+  }
+ ],
+ "doubts": [
+  "315/1 power 29 kW (40 PS); en infobox says 30 kW.",
+  "No source names a feature BMW used first on this car."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_315",
+  "https://en.wikipedia.org/wiki/BMW_303",
+  "https://en.wikipedia.org/wiki/BMW_M78"
+ ]
+}

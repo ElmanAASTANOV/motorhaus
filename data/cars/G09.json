@@ -1,0 +1,187 @@
+{
+ "slug": "G09",
+ "position": 68,
+ "name": "XM",
+ "codes": [
+  "G09"
+ ],
+ "series": "XM",
+ "from": 2022,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "A large, loud-looking plug-in hybrid SUV from BMW M, built only in the USA. It pairs a V8 or a straight-six with an electric motor.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/G09",
+  "caption": "BMW XM (G09)",
+  "author": "Alexander-93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_XM_%28G09%29_IMG_7778.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designers",
+   "v": "Marcus Syring, Hussein Al-Attar, Boson Huang (outside), Chris Lee (inside)"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg"
+  },
+  {
+   "k": "Name",
+   "v": "Used with Citroën's agreement, after the Citroën XM"
+  },
+  {
+   "k": "Electric range",
+   "v": "82 to 88 km WLTP"
+  },
+  {
+   "k": "Towing",
+   "v": "2,700 kg braked"
+  }
+ ],
+ "size": {
+  "length_mm": "5110",
+  "width_mm": "2005",
+  "height_mm": "1755",
+  "wheelbase_mm": "3105",
+  "weight_kg": "2749"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "G09",
+   "from": 2022
+  }
+ ],
+ "special": [
+  {
+   "name": "XM Label Red",
+   "years": "2023 on",
+   "what": "550 kW and 1000 Nm, limited run.",
+   "made": 500
+  }
+ ],
+ "models": [
+  {
+   "name": "XM",
+   "engine": "S68",
+   "family": "S68",
+   "kw": 480,
+   "from": 2022,
+   "fuel": "Hybrid",
+   "nm": 800
+  },
+  {
+   "name": "XM Label Red",
+   "engine": "S68",
+   "family": "S68",
+   "kw": 550,
+   "from": 2023,
+   "fuel": "Hybrid",
+   "nm": 1000,
+   "t100": 3.8
+  },
+  {
+   "name": "XM 50e",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 350,
+   "from": 2023,
+   "fuel": "Hybrid",
+   "nm": 700,
+   "t100": 5.1
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All XM",
+   "years": "2022 on",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Springs",
+   "v": "Steel springs with adaptive M dampers"
+  },
+  {
+   "k": "Anti-roll",
+   "v": "48-volt active anti-roll bars"
+  },
+  {
+   "k": "Steering",
+   "v": "Active steering"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Six-piston fixed calipers"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Single-piston floating calipers"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels, rear-biased, M Sport differential"
+  },
+  {
+   "k": "Tyres",
+   "v": "275/35 R23 front, 315/30 R23 rear"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2021-11",
+   "what": "Concept XM shown in Miami Beach."
+  },
+  {
+   "when": "2022-12",
+   "what": "Production starts."
+  },
+  {
+   "when": "2023-04",
+   "what": "XM 50e announced."
+  },
+  {
+   "when": "2023-09",
+   "what": "XM Label Red announced."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G09-rear",
+   "kind": "rear",
+   "caption": "2023 BMW XM (G09), rear",
+   "author": "Mr.choppers",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_BMW_XM_in_Black_Sapphire_and_NightGold%2C_rear_right.jpg"
+  },
+  {
+   "image": "photo/G09-inside",
+   "kind": "inside",
+   "caption": "BMW XM interior, China version",
+   "author": "Dinkun Chen",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_XM_%28G09%29_CHINA_VERSION_INTERIOR.jpg"
+  },
+  {
+   "image": "photo/G09-engine",
+   "kind": "engine",
+   "caption": "2023 BMW XM engine bay (S68 V8)",
+   "author": "Mr.choppers",
+   "source": "https://commons.wikimedia.org/wiki/File:S68_engine_in_2023_BMW_XM.jpg"
+  }
+ ],
+ "doubts": [
+  "0 to 100 km/h for the standard XM not filled: source gives 0 to 60 mph only.",
+  "We have no top speeds."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_XM"
+ ]
+}

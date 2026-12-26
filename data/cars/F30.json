@@ -1,0 +1,529 @@
+{
+ "slug": "F30",
+ "position": 5,
+ "name": "3 Series",
+ "codes": [
+  "F30",
+  "F31",
+  "F34",
+  "F35",
+  "F80"
+ ],
+ "series": "3 Series",
+ "from": 2011,
+ "to": 2019,
+ "bodies": [
+  "Sedan",
+  "Touring",
+  "Gran Turismo",
+  "Long sedan"
+ ],
+ "story": "The sixth 3 Series, sold as sedan, Touring and Gran Turismo. Every engine now had a turbo and the steering became electric. The coupe and convertible left to become the 4 Series.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/F30",
+  "caption": "2012 BMW 318d Sport (F30)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2012_BMW_318d_Sport_Automatic_2.0.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Christopher Weil (sedan), Michael de Bono (Touring), Page Beermann (Gran Turismo)"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich, Regensburg, Rosslyn, Shenyang and others; Gran Turismo in Dingolfing"
+  },
+  {
+   "k": "Shown",
+   "v": "Munich, 14 October 2011"
+  },
+  {
+   "k": "Followed",
+   "v": "E90"
+  }
+ ],
+ "size": {
+  "length_mm": "4633",
+  "width_mm": "1811",
+  "height_mm": "1429",
+  "wheelbase_mm": "2810",
+  "weight_kg": "1460 to 1705",
+  "cd": "0.26",
+  "boot_l": "480",
+  "tank_l": "57 to 60"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "code": "F30",
+   "from": 2011,
+   "to": 2018
+  },
+  {
+   "name": "Touring",
+   "code": "F31",
+   "from": 2012,
+   "to": 2019
+  },
+  {
+   "name": "Gran Turismo",
+   "code": "F34",
+   "from": 2013,
+   "to": 2020
+  },
+  {
+   "name": "Long sedan (China)",
+   "code": "F35",
+   "from": 2012
+  }
+ ],
+ "special": [
+  {
+   "name": "M3",
+   "years": "2014 to 2018",
+   "what": "Twin turbo straight six, sedan only, code F80."
+  },
+  {
+   "name": "ActiveHybrid 3",
+   "years": "2012 to 2015",
+   "what": "335i engine with an electric motor, 250 kW together."
+  },
+  {
+   "name": "340i ZHP",
+   "years": "2018",
+   "made": 100,
+   "what": "North American package with 265 kW and limited slip differential."
+  }
+ ],
+ "models": [
+  {
+   "name": "316i",
+   "engine": "N13B16",
+   "family": "N13",
+   "kw": 100,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "318i",
+   "engine": "B38B15",
+   "family": "B38",
+   "kw": 100,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 220,
+   "t100": 8.9,
+   "vmax": 210
+  },
+  {
+   "name": "320i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 135,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 7.2,
+   "vmax": 235
+  },
+  {
+   "name": "320i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 135,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 270,
+   "t100": 7.2,
+   "vmax": 235
+  },
+  {
+   "name": "320i EfficientDynamics",
+   "engine": "N13B16",
+   "family": "N13",
+   "kw": 125,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "328i",
+   "engine": "N20B20",
+   "family": "N20",
+   "kw": 180,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 5.9,
+   "vmax": 250
+  },
+  {
+   "name": "330i",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 185,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 5.9,
+   "vmax": 250
+  },
+  {
+   "name": "335i",
+   "engine": "N55B30M0",
+   "family": "N55",
+   "kw": 225,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 5.5,
+   "vmax": 250
+  },
+  {
+   "name": "340i",
+   "engine": "B58B30M0",
+   "family": "B58",
+   "kw": 240,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.2,
+   "vmax": 250
+  },
+  {
+   "name": "M3",
+   "engine": "S55B30",
+   "family": "S55",
+   "kw": 317,
+   "from": 2014,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 550,
+   "t100": 4.3,
+   "vmax": 250
+  },
+  {
+   "name": "M3 Competition",
+   "engine": "S55B30",
+   "family": "S55",
+   "kw": 331,
+   "from": 2016,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 550,
+   "t100": 4.2,
+   "vmax": 250
+  },
+  {
+   "name": "M3 CS",
+   "engine": "S55B30",
+   "family": "S55",
+   "kw": 338,
+   "from": 2018,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 3.9,
+   "vmax": 280
+  },
+  {
+   "name": "316d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 85,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel",
+   "nm": 260,
+   "t100": 10.9,
+   "vmax": 202
+  },
+  {
+   "name": "316d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 85,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 260,
+   "t100": 10.9,
+   "vmax": 202
+  },
+  {
+   "name": "318d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 105,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "318d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 110,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 320,
+   "t100": 8.6,
+   "vmax": 215
+  },
+  {
+   "name": "320d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 135,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "320d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.3,
+   "vmax": 235
+  },
+  {
+   "name": "320d EfficientDynamics",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 120,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "320d EfficientDynamics",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 120,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "325d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 160,
+   "from": 2013,
+   "to": 2015,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "325d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 165,
+   "from": 2015,
+   "to": 2019,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "330d",
+   "engine": "N57D30O1",
+   "family": "N57",
+   "kw": 190,
+   "from": 2012,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 560,
+   "t100": 5.6,
+   "vmax": 250
+  },
+  {
+   "name": "335d",
+   "engine": "N57D30T1",
+   "family": "N57",
+   "kw": 230,
+   "from": 2013,
+   "to": 2019,
+   "fuel": "Diesel",
+   "nm": 630,
+   "t100": 4.8,
+   "vmax": 250
+  },
+  {
+   "name": "ActiveHybrid 3",
+   "engine": "N55B30HP",
+   "family": "N55",
+   "kw": 250,
+   "from": 2012,
+   "to": 2015,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "330e iPerformance",
+   "engine": "B48B20",
+   "family": "B48",
+   "kw": 185,
+   "from": 2015,
+   "to": 2018,
+   "fuel": "Hybrid"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual, smaller engines",
+   "code": "Getrag GS6-17BG",
+   "gears": 6,
+   "models": "Smaller engines",
+   "years": "2012 to 2019",
+   "gearbox": "Getrag-217"
+  },
+  {
+   "name": "6-speed manual, larger engines",
+   "code": "ZF GS6-45BZ",
+   "gears": 6,
+   "models": "335i, M3 and M3 Competition among others",
+   "years": "2012 to 2019",
+   "gearbox": "ZF-S6-45"
+  },
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP45, 8HP50, 8HP70",
+   "gears": 8,
+   "years": "2012 to 2019",
+   "gearbox": "ZF-8HP45"
+  },
+  {
+   "name": "7-speed dual clutch (M DCT)",
+   "gears": 7,
+   "models": "M3, M3 Competition, M3 CS",
+   "years": "2014 to 2018",
+   "gearbox": "M-DCT"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with two lower links side by side, much of it aluminium"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five links"
+  },
+  {
+   "k": "Steering",
+   "v": "Electric power steering, rack and pinion; variable sport steering optional"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs 300 to 340 mm; M Sport brake optional, up to 370 mm"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs 300 to 330 mm on standard brakes"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive); weight split 50:50"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2011,
+   "model": "all",
+   "what": "First 3 Series with only turbocharged engines."
+  },
+  {
+   "year": 2011,
+   "model": "all",
+   "what": "First 3 Series with electric power steering."
+  },
+  {
+   "year": 2013,
+   "model": "Gran Turismo",
+   "what": "First five-door hatchback body in the 3 Series."
+  },
+  {
+   "year": 2014,
+   "model": "M3",
+   "what": "First M3 with its own model code, F80."
+  },
+  {
+   "year": 2015,
+   "model": "318i",
+   "what": "First three cylinder engine in a 3 Series."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2011-10",
+   "what": "Shown in Munich; sedan production starts."
+  },
+  {
+   "when": "2012-02",
+   "what": "First sedans delivered."
+  },
+  {
+   "when": "2012-05",
+   "what": "Touring shown."
+  },
+  {
+   "when": "2012-11",
+   "what": "ActiveHybrid 3 arrives."
+  },
+  {
+   "when": "2013-06",
+   "what": "Gran Turismo on sale."
+  },
+  {
+   "when": "2014-04",
+   "what": "M3 (F80) production starts."
+  },
+  {
+   "when": "2015-05",
+   "what": "Facelift with new three, four and six cylinder engines."
+  },
+  {
+   "when": "2016-03",
+   "what": "330e plug-in hybrid on sale."
+  },
+  {
+   "when": "2019-06",
+   "what": "Last Touring built."
+  }
+ ],
+ "facelift": {
+  "when": "2015-05",
+  "changes": [
+   "New headlights and tail lights, with LED headlights offered",
+   "New bumpers",
+   "New cabin materials and trim",
+   "318i got a three cylinder, 330i and 340i got new engines",
+   "B47 diesels replaced N47",
+   "Revised front suspension mounts and dampers"
+  ],
+  "known": true
+ },
+ "doubts": [
+  "Size, boot and drag figure are for the sedan; 0.26 is the best value quoted.",
+  "Times and speeds are for the sedan, manual where offered; the 330d, 335d and M3 CS are automatic.",
+  "Manual gearbox codes are listed without saying which model got which.",
+  "We have not found which of the two six-speed manuals each smaller model had."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)",
+  "https://de.wikipedia.org/wiki/BMW_F30"
+ ]
+}

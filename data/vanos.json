@@ -1,0 +1,3461 @@
+{
+ "kinds": [
+  {
+   "kind": "switch",
+   "name": "Piston and slanted teeth, two positions",
+   "steps": [
+    {
+     "focus": "wheel",
+     "name": "The chain turns the wheels",
+     "text": "The crankshaft turns the chain wheels at half its own speed. The wheel of the intake cam is not bolted to its cam: VANOS sits between the two. The exhaust cam is bolted fast."
+    },
+    {
+     "focus": "unit",
+     "name": "Slanted teeth join wheel and cam",
+     "text": "A sleeve sits between the two. It has teeth outside and inside, cut at a slant."
+    },
+    {
+     "focus": "valve",
+     "name": "A solenoid opens the way for oil",
+     "text": "The engine computer switches a solenoid. Its slide lets engine oil to one side of a piston and lets the other side drain. It is on or off, nothing in between."
+    },
+    {
+     "focus": "piston",
+     "name": "Oil pushes the piston",
+     "text": "The piston pushes the sleeve along the shaft. The piston itself does not turn; a small bearing joins it to the sleeve."
+    },
+    {
+     "focus": "cam",
+     "name": "The cam turns against its wheel",
+     "text": "As the sleeve slides, its slanted teeth turn the cam ahead of the wheel. The light blue shape shows where the cam would stand without VANOS."
+    },
+    {
+     "focus": "valves",
+     "name": "The intake valves open sooner",
+     "text": "The cam now presses the valves earlier. How far they open and for how long stays the same."
+    },
+    {
+     "focus": "sensor",
+     "name": "A sensor checks the result",
+     "text": "A toothed disc on each cam passes a sensor. So the engine computer knows where the cam stands and corrects it."
+    }
+   ]
+  },
+  {
+   "kind": "cup",
+   "name": "Piston and slanted teeth, without steps",
+   "steps": [
+    {
+     "focus": "wheel",
+     "name": "The chain turns the wheels",
+     "text": "The crankshaft turns the chain wheels at half its own speed. A wheel is not bolted to its cam: VANOS sits between the two."
+    },
+    {
+     "focus": "unit",
+     "name": "Slanted teeth join wheel and cam",
+     "text": "A sleeve sits between the two. It has teeth outside and inside, cut at a slant."
+    },
+    {
+     "focus": "valve",
+     "name": "A solenoid steers the oil",
+     "text": "The engine computer sends current to a solenoid. It moves a slide that lets engine oil to one side of the piston and lets the other side drain. In the middle the slide shuts both ways and the cam stays where it is."
+    },
+    {
+     "focus": "piston",
+     "name": "Oil pushes the piston",
+     "text": "Oil pushes on one side of the piston and leaves on the other. The piston moves the sleeve along the shaft. It does not turn; a small bearing joins it to the sleeve."
+    },
+    {
+     "focus": "cam",
+     "name": "The cam turns against its wheel",
+     "text": "As the sleeve slides, its slanted teeth turn the cam. The intake cam goes ahead, the exhaust cam goes back. The light blue shape shows where the cam would stand without VANOS."
+    },
+    {
+     "focus": "valves",
+     "name": "The valves open at another moment",
+     "text": "A cam that is turned ahead opens its valves sooner; one that is turned back opens them later. How far they open and for how long stays the same."
+    },
+    {
+     "focus": "sensor",
+     "name": "A sensor checks the result",
+     "text": "A toothed disc on each cam passes a sensor. So the engine computer knows where the cam stands and corrects it."
+    }
+   ]
+  },
+  {
+   "kind": "hub",
+   "name": "Piston inside the chain wheel, without steps",
+   "steps": [
+    {
+     "focus": "wheel",
+     "name": "The chain turns the wheels",
+     "text": "The crankshaft turns the chain wheels at half its own speed. The wheel of the intake cam is not bolted to its cam: VANOS sits between the two. The exhaust cam is bolted fast."
+    },
+    {
+     "focus": "unit",
+     "name": "The piston sits inside the wheel",
+     "text": "A ring-shaped piston fills the space between wheel and cam. It has slanted teeth outside and inside."
+    },
+    {
+     "focus": "valve",
+     "name": "A solenoid steers the oil",
+     "text": "The engine computer sends current to a solenoid. It moves a slide that lets engine oil to one side of the piston and lets the other side drain. The oil reaches the unit through the cam."
+    },
+    {
+     "focus": "piston",
+     "name": "Oil pushes the piston",
+     "text": "Oil on the front side pushes the piston back, oil on the rear side pushes it to the front."
+    },
+    {
+     "focus": "cam",
+     "name": "The cam turns against its wheel",
+     "text": "As the piston slides, its slanted teeth turn the cam ahead of the wheel. The light blue shape shows where the cam would stand without VANOS."
+    },
+    {
+     "focus": "valves",
+     "name": "The intake valves open sooner",
+     "text": "The cam now presses the valves earlier. How far they open and for how long stays the same."
+    },
+    {
+     "focus": "oil",
+     "name": "A valve keeps the oil in",
+     "text": "A valve that lets oil through one way only keeps the unit full when the engine stops. So it does not rattle at the next start."
+    }
+   ]
+  },
+  {
+   "kind": "shaft",
+   "name": "High-pressure piston and splined shaft, without steps",
+   "steps": [
+    {
+     "focus": "wheel",
+     "name": "The chain turns the wheels",
+     "text": "The crankshaft turns the chain wheels at half its own speed. A wheel is not bolted to its cam: VANOS sits between the two."
+    },
+    {
+     "focus": "unit",
+     "name": "Slanted teeth join wheel and cam",
+     "text": "A short shaft sits between the two. Its front part has slanted teeth that run in the wheel, its rear part straight teeth that slide in the cam."
+    },
+    {
+     "focus": "store",
+     "name": "Oil at high pressure",
+     "text": "A pump of its own lifts the oil far above the pressure of the engine oil. So the cams follow the driver fast, even at high revs. A store keeps some of it ready."
+    },
+    {
+     "focus": "valve",
+     "name": "Solenoids steer the oil",
+     "text": "The engine computer sends the oil to one side of the piston and lets the other side drain. We draw one valve for each cam."
+    },
+    {
+     "focus": "piston",
+     "name": "Oil moves the piston",
+     "text": "The piston moves the shaft along its own line."
+    },
+    {
+     "focus": "cam",
+     "name": "The cam turns against its wheel",
+     "text": "As the shaft slides, its slanted teeth turn it, and the cam turns with it. The light blue shape shows where the cam would stand without VANOS."
+    },
+    {
+     "focus": "valves",
+     "name": "The valves open at another moment",
+     "text": "A cam that is turned ahead opens its valves sooner; one that is turned back opens them later. How far they open and for how long stays the same."
+    },
+    {
+     "focus": "sensor",
+     "name": "A sensor checks the result",
+     "text": "A toothed disc on each cam passes a sensor. So the engine computer knows where the cam stands and corrects it."
+    }
+   ]
+  },
+  {
+   "kind": "vane",
+   "name": "Vanes in oil chambers, without steps",
+   "steps": [
+    {
+     "focus": "wheel",
+     "name": "The chain turns the wheels",
+     "text": "The crankshaft turns the chain wheels at half its own speed. A wheel is not bolted to its cam: VANOS sits between the two."
+    },
+    {
+     "focus": "unit",
+     "name": "A wheel within a wheel",
+     "text": "The outer ring turns with the chain. The inner part is bolted to the cam. Its vanes stand in chambers of the ring and have room to move."
+    },
+    {
+     "focus": "valve",
+     "name": "A solenoid steers the oil",
+     "text": "The engine computer sends current to a solenoid. It moves a slide that sends engine oil through the cam to one side of every vane and lets the other side drain."
+    },
+    {
+     "focus": "piston",
+     "name": "Oil pushes the vanes",
+     "text": "The chambers on one side fill, those on the other side empty. When both ways are shut, the oil holds the vanes where they are."
+    },
+    {
+     "focus": "cam",
+     "name": "The cam turns against its wheel",
+     "text": "The vanes turn the inner part, and with it the cam, against the ring. The light blue shape shows where the cam would stand without VANOS."
+    },
+    {
+     "focus": "pin",
+     "name": "A pin locks the unit",
+     "text": "Without oil pressure a spring pushes a pin into its hole, so nothing rattles at the start. The first oil pushes the pin back. A coiled spring helps against the drag of the cam."
+    },
+    {
+     "focus": "valves",
+     "name": "The valves open at another moment",
+     "text": "A cam that is turned ahead opens its valves sooner; one that is turned back opens them later. How far they open and for how long stays the same."
+    },
+    {
+     "focus": "sensor",
+     "name": "A sensor checks the result",
+     "text": "A toothed disc on each cam passes a sensor. So the engine computer knows where the cam stands and corrects it."
+    }
+   ]
+  },
+  {
+   "kind": "vane-central",
+   "name": "Vanes in oil chambers, valve in the middle",
+   "steps": [
+    {
+     "focus": "wheel",
+     "name": "The chain turns the wheels",
+     "text": "The crankshaft turns the chain wheels at half its own speed. A wheel is not bolted to its cam: VANOS sits between the two."
+    },
+    {
+     "focus": "unit",
+     "name": "A wheel within a wheel",
+     "text": "The outer ring turns with the chain. The inner part is bolted to the cam. Its vanes stand in chambers of the ring and have room to move."
+    },
+    {
+     "focus": "valve",
+     "name": "The valve sits in the middle",
+     "text": "The bolt that holds the unit on the cam also holds the oil slide. A solenoid in the cover pushes it. The way to the chambers is short, so the unit answers fast."
+    },
+    {
+     "focus": "piston",
+     "name": "Oil pushes the vanes",
+     "text": "The chambers on one side fill, those on the other side empty. When both ways are shut, the oil holds the vanes where they are."
+    },
+    {
+     "focus": "cam",
+     "name": "The cam turns against its wheel",
+     "text": "The vanes turn the inner part, and with it the cam, against the ring. The light blue shape shows where the cam would stand without VANOS."
+    },
+    {
+     "focus": "pin",
+     "name": "A pin locks the unit",
+     "text": "Without oil pressure a spring pushes a pin into its hole, so nothing rattles at the start. The first oil pushes the pin back. A coiled spring helps against the drag of the cam."
+    },
+    {
+     "focus": "valves",
+     "name": "The valves open at another moment",
+     "text": "A cam that is turned ahead opens its valves sooner; one that is turned back opens them later. How far they open and for how long stays the same."
+    },
+    {
+     "focus": "sensor",
+     "name": "A sensor checks the result",
+     "text": "A toothed disc on each cam passes a sensor. So the engine computer knows where the cam stands and corrects it."
+    }
+   ]
+  },
+  {
+   "kind": "vane-gear",
+   "name": "Vanes in oil chambers, without steps",
+   "steps": [
+    {
+     "focus": "wheel",
+     "name": "A chain, then a gear",
+     "text": "The chain turns the intake unit at half the speed of the crankshaft. A gear on it turns the exhaust unit, so the exhaust cam runs the other way round. The wheels are not bolted to the cams: VANOS sits between them."
+    },
+    {
+     "focus": "unit",
+     "name": "A wheel within a wheel",
+     "text": "The outer ring turns with the chain. The inner part is bolted to the cam. Its vanes stand in chambers of the ring and have room to move."
+    },
+    {
+     "focus": "valve",
+     "name": "A solenoid steers the oil",
+     "text": "The engine computer sends current to a solenoid. It moves a slide that sends engine oil through the cam to one side of every vane and lets the other side drain."
+    },
+    {
+     "focus": "piston",
+     "name": "Oil pushes the vanes",
+     "text": "The chambers on one side fill, those on the other side empty. When both ways are shut, the oil holds the vanes where they are."
+    },
+    {
+     "focus": "cam",
+     "name": "The cam turns against its wheel",
+     "text": "The vanes turn the inner part, and with it the cam, against the ring. The light blue shape shows where the cam would stand without VANOS."
+    },
+    {
+     "focus": "pin",
+     "name": "A pin locks the unit",
+     "text": "Without oil pressure a spring pushes a pin into its hole, so nothing rattles at the start. The first oil pushes the pin back. A coiled spring helps against the drag of the cam."
+    },
+    {
+     "focus": "valves",
+     "name": "The valves open at another moment",
+     "text": "A cam that is turned ahead opens its valves sooner; one that is turned back opens them later. How far they open and for how long stays the same."
+    },
+    {
+     "focus": "sensor",
+     "name": "A sensor checks the result",
+     "text": "A toothed disc on each cam passes a sensor. So the engine computer knows where the cam stands and corrects it."
+    }
+   ]
+  },
+  {
+   "kind": "shaft-gear",
+   "name": "High-pressure piston and splined shaft, without steps",
+   "steps": [
+    {
+     "focus": "wheel",
+     "name": "A chain, then a gear",
+     "text": "The chain turns the intake unit at half the speed of the crankshaft. A gear on it turns the exhaust unit, so the exhaust cam runs the other way round. The wheels are not bolted to the cams: VANOS sits between them."
+    },
+    {
+     "focus": "unit",
+     "name": "Slanted teeth join wheel and cam",
+     "text": "A short shaft sits between the two. Its front part has slanted teeth that run in the wheel, its rear part straight teeth that slide in the cam."
+    },
+    {
+     "focus": "store",
+     "name": "Oil at high pressure",
+     "text": "A pump of its own lifts the oil far above the pressure of the engine oil. So the cams follow the driver fast, even at high revs. A store keeps some of it ready."
+    },
+    {
+     "focus": "valve",
+     "name": "Solenoids steer the oil",
+     "text": "The engine computer sends the oil to one side of the piston and lets the other side drain. We draw one valve for each cam."
+    },
+    {
+     "focus": "piston",
+     "name": "Oil moves the piston",
+     "text": "The piston moves the shaft along its own line."
+    },
+    {
+     "focus": "cam",
+     "name": "The cam turns against its wheel",
+     "text": "As the shaft slides, its slanted teeth turn it, and the cam turns with it. The light blue shape shows where the cam would stand without VANOS."
+    },
+    {
+     "focus": "valves",
+     "name": "The valves open at another moment",
+     "text": "A cam that is turned ahead opens its valves sooner; one that is turned back opens them later. How far they open and for how long stays the same."
+    },
+    {
+     "focus": "sensor",
+     "name": "A sensor checks the result",
+     "text": "A toothed disc on each cam passes a sensor. So the engine computer knows where the cam stands and corrects it."
+    }
+   ]
+  },
+  {
+   "kind": "shaft-one",
+   "name": "High-pressure piston and splined shaft, without steps",
+   "steps": [
+    {
+     "focus": "wheel",
+     "name": "The chain turns the wheels",
+     "text": "The crankshaft turns the chain wheels at half its own speed. The wheel of the intake cam is not bolted to its cam: VANOS sits between the two. The exhaust cam is bolted fast."
+    },
+    {
+     "focus": "unit",
+     "name": "Slanted teeth join wheel and cam",
+     "text": "A short shaft sits between the two. Its front part has slanted teeth that run in the wheel, its rear part straight teeth that slide in the cam."
+    },
+    {
+     "focus": "store",
+     "name": "Oil at high pressure",
+     "text": "A pump of its own lifts the oil far above the pressure of the engine oil. So the cams follow the driver fast, even at high revs. A store keeps some of it ready."
+    },
+    {
+     "focus": "valve",
+     "name": "Solenoids steer the oil",
+     "text": "The engine computer sends the oil to one side of the piston and lets the other side drain. We draw one valve for each cam."
+    },
+    {
+     "focus": "piston",
+     "name": "Oil moves the piston",
+     "text": "The piston moves the shaft along its own line."
+    },
+    {
+     "focus": "cam",
+     "name": "The cam turns against its wheel",
+     "text": "As the shaft slides, its slanted teeth turn it, and the cam turns with it. The light blue shape shows where the cam would stand without VANOS."
+    },
+    {
+     "focus": "valves",
+     "name": "The intake valves open sooner",
+     "text": "The cam now presses the valves earlier. How far they open and for how long stays the same."
+    },
+    {
+     "focus": "sensor",
+     "name": "A sensor checks the result",
+     "text": "A toothed disc on each cam passes a sensor. So the engine computer knows where the cam stands and corrects it."
+    }
+   ]
+  }
+ ],
+ "engines": [
+  {
+   "engine": "M50",
+   "units": [
+    {
+     "name": "M50TU",
+     "how": "switch",
+     "years": "1992 to 1996",
+     "model": {
+      "type": "cup",
+      "i": [
+       105,
+       80
+      ],
+      "e": [
+       105,
+       105
+      ],
+      "li": 9,
+      "le": 9,
+      "di": 228,
+      "de": 228,
+      "top": 6500,
+      "drive": "two-e",
+      "tappet": "bucket",
+      "steps": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "the intake cam, on or off"
+      },
+      {
+       "k": "Intake cam",
+       "v": "25 degrees"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "fixed"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 228, exhaust 228 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9, exhaust 9 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "The engine idles smoothly and pulls more strongly in the middle of the rev range. If VANOS fails, the cam stays late and that extra pull is gone.",
+   "wear": [
+    {
+     "what": "Piston seals",
+     "sign": "The rubber hardens and leaks, on many cars before 160,000 km. The cam then moves too slowly and the engine pulls weakly.",
+     "fix": "new seals or a new unit"
+    },
+    {
+     "what": "Rattle at the front",
+     "sign": "The piston bearing wears, or bolts on the chain wheel come loose.",
+     "fix": "new bearing, new bolts"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "This is the first engine with VANOS. BMW brought it in 1992 with the second version, the M50TU. The first M50 has none.",
+   "built": "The turning range is the real one. Where the peaks lie is our guess. The housing, the oil lines and the run of the chain are simplified.",
+   "note": null,
+   "doubts": [
+    "VANOS: BMW gives a range of 12.5 degrees of the cam for this unit; we did not find where the peaks lie, so the picture places them."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics/06_VANOS.pdf",
+    "https://automotivetechinfo.com/",
+    "https://en.wikipedia.org/wiki/VANOS"
+   ]
+  },
+  {
+   "engine": "M52",
+   "units": [
+    {
+     "name": "M52",
+     "how": "switch",
+     "years": "1994 to 1998",
+     "model": {
+      "type": "cup",
+      "i": [
+       105,
+       80
+      ],
+      "e": [
+       105,
+       105
+      ],
+      "li": 9,
+      "le": 9,
+      "di": 228,
+      "de": 228,
+      "top": 6500,
+      "drive": "two-e",
+      "tappet": "bucket",
+      "steps": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "the intake cam, on or off"
+      },
+      {
+       "k": "Intake cam",
+       "v": "25 degrees"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "fixed"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 228, exhaust 228 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9, exhaust 9 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    },
+    {
+     "name": "M52TU",
+     "how": "cup",
+     "years": "1998 to 2000",
+     "model": {
+      "type": "cup",
+      "i": [
+       120,
+       80
+      ],
+      "e": [
+       80,
+       105
+      ],
+      "li": 9.7,
+      "le": 9,
+      "di": 240,
+      "de": 244,
+      "top": 6500,
+      "drive": "two-e",
+      "tappet": "bucket"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "40 degrees"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "25 degrees"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Piston seals",
+     "sign": "The rubber hardens and leaks, on many cars before 160,000 km. The cam then moves too slowly and the engine pulls weakly.",
+     "fix": "new seals or a new unit"
+    },
+    {
+     "what": "Rattle at the front",
+     "sign": "The piston bearing wears, or bolts on the chain wheel come loose.",
+     "fix": "new bearing, new bolts"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992 on the M50. The M52TU of 1998 turns both cams without steps, on normal engine oil.",
+   "built": "The turning range is the real one. Where the peaks lie is our guess. The housing, the oil lines and the run of the chain are simplified.",
+   "note": null,
+   "doubts": [
+    "VANOS: we did not find where the cam peaks lie; the picture places them. Opening time and lift of the M52TU are drawn after the M54."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics/06_VANOS.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics%20%28Archive%201%29/3%20MS42%20MS43.pdf",
+    "https://automotivetechinfo.com/",
+    "https://www.beisansystems.com/"
+   ]
+  },
+  {
+   "engine": "S52",
+   "units": [
+    {
+     "name": "S52",
+     "how": "switch",
+     "years": "1996 to 2000",
+     "model": {
+      "type": "cup",
+      "i": [
+       105,
+       80
+      ],
+      "e": [
+       105,
+       105
+      ],
+      "li": 9,
+      "le": 9,
+      "di": 228,
+      "de": 228,
+      "top": 7000,
+      "drive": "two-e",
+      "tappet": "bucket",
+      "steps": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "the intake cam, on or off"
+      },
+      {
+       "k": "Intake cam",
+       "v": "25 degrees"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "fixed"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "The engine idles smoothly and pulls more strongly in the middle of the rev range. If VANOS fails, the cam stays late and that extra pull is gone.",
+   "wear": [
+    {
+     "what": "Piston seals",
+     "sign": "The rubber hardens and leaks, on many cars before 160,000 km. The cam then moves too slowly and the engine pulls weakly.",
+     "fix": "new seals or a new unit"
+    },
+    {
+     "what": "Rattle at the front",
+     "sign": "The piston bearing wears, or bolts on the chain wheel come loose.",
+     "fix": "new bearing, new bolts"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The turning range is the real one. Opening time and lift are borrowed from the M50. The housing, the oil lines and the run of the chain are simplified.",
+   "note": null,
+   "doubts": [
+    "VANOS: opening time and lift not found; the picture borrows those of the M50."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics%20%28Archive%201%29/7%20MS%20S52.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "M54",
+   "units": [
+    {
+     "name": "M54",
+     "how": "cup",
+     "years": "2000 to 2006",
+     "model": {
+      "type": "cup",
+      "i": [
+       120,
+       80
+      ],
+      "e": [
+       80,
+       105
+      ],
+      "li": 9.7,
+      "le": 9,
+      "di": 240,
+      "de": 244,
+      "top": 6500,
+      "drive": "two-e",
+      "tappet": "bucket"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "40 degrees"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "25 degrees"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 240, exhaust 244 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.7, exhaust 9 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Piston seals",
+     "sign": "The rubber hardens and leaks, on many cars before 160,000 km. The cam then moves too slowly and the engine pulls weakly.",
+     "fix": "new seals or a new unit"
+    },
+    {
+     "what": "Rattle at the front",
+     "sign": "The piston bearing wears, or bolts on the chain wheel come loose.",
+     "fix": "new bearing, new bolts"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. Since 1998 both cams of the straight six turn without steps.",
+   "built": "The turning range is the real one. Where the peaks lie is our guess. The housing, the oil lines and the run of the chain are simplified.",
+   "note": null,
+   "doubts": [
+    "VANOS: opening time and lift are those of the 3.0 and come from a page that is not BMW's. We did not find where the cam peaks lie; the picture places them."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/03_M54%20Engine.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics/06_VANOS.pdf",
+    "https://automotivetechinfo.com/",
+    "https://www.beisansystems.com/",
+    "https://www.tractortechspecs.com/"
+   ]
+  },
+  {
+   "engine": "M56",
+   "units": [
+    {
+     "name": "M56",
+     "how": "cup",
+     "years": "2002 to 2006",
+     "model": {
+      "type": "cup",
+      "i": [
+       120,
+       80
+      ],
+      "e": [
+       80,
+       105
+      ],
+      "li": 9.7,
+      "le": 9,
+      "di": 240,
+      "de": 244,
+      "top": 6000,
+      "drive": "two-e",
+      "tappet": "bucket"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "40 degrees"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "25 degrees"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Piston seals",
+     "sign": "The rubber hardens and leaks, on many cars before 160,000 km. The cam then moves too slowly and the engine pulls weakly.",
+     "fix": "new seals or a new unit"
+    },
+    {
+     "what": "Rattle at the front",
+     "sign": "The piston bearing wears, or bolts on the chain wheel come loose.",
+     "fix": "new bearing, new bolts"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The turning range is the real one. Opening time and lift are borrowed from the M54. The housing, the oil lines and the run of the chain are simplified.",
+   "note": null,
+   "doubts": [
+    "VANOS: the M56 is built on the M54; its own cam figures were not found."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics/06_VANOS.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "M62",
+   "units": [
+    {
+     "name": "M62TU",
+     "how": "hub",
+     "years": "1998 to 2005",
+     "model": {
+      "type": "hub",
+      "i": [
+       124,
+       84
+      ],
+      "e": [
+       104,
+       104
+      ],
+      "li": 9,
+      "le": 9,
+      "di": 236,
+      "de": 228,
+      "top": 6100,
+      "drive": "two-i",
+      "tappet": "bucket"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "the intake cam, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "40 degrees, peak from 124 to 84 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "fixed, peak 104 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 236, exhaust 228 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9, exhaust 9 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "The engine idles smoothly and pulls more strongly from low revs. If VANOS fails, the cam stays late and that extra pull is gone.",
+   "wear": [
+    {
+     "what": "Rattle on a cold start",
+     "sign": "The unit wears and later clanks; the idle gets rough.",
+     "fix": "rebuild or replace the units"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. The V8 got it in 1998 with the M62TU, on the intake cams only. The first M62 has none.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. The other head has the same unit.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/04_M62%20Engine.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics%20%28Archive%201%29/6%20ME%207-2.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "S50",
+   "units": [
+    {
+     "name": "3.0 (Europe)",
+     "how": "shaft-one",
+     "years": "1992 to 1995",
+     "model": {
+      "type": "shaft",
+      "i": [
+       130,
+       70
+      ],
+      "e": [
+       104,
+       104
+      ],
+      "li": 12,
+      "le": 12,
+      "di": 260,
+      "de": 260,
+      "top": 7200,
+      "drive": "one",
+      "tappet": "bucket",
+      "store": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "the intake cam, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "fixed"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "at high pressure; figure not found"
+      }
+     ]
+    },
+    {
+     "name": "3.2 (Europe)",
+     "how": "shaft",
+     "years": "1995 to 1999",
+     "model": {
+      "type": "shaft",
+      "i": [
+       130,
+       70
+      ],
+      "e": [
+       83,
+       128
+      ],
+      "li": 12,
+      "le": 12,
+      "di": 260,
+      "de": 260,
+      "top": 7600,
+      "drive": "one",
+      "tappet": "bucket",
+      "store": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "at high pressure; figure not found"
+      }
+     ]
+    },
+    {
+     "name": "3.0 (USA)",
+     "how": "switch",
+     "years": "1994 to 1995",
+     "model": {
+      "type": "cup",
+      "i": [
+       105,
+       80
+      ],
+      "e": [
+       105,
+       105
+      ],
+      "li": 9,
+      "le": 9,
+      "di": 228,
+      "de": 228,
+      "top": 7000,
+      "drive": "two-e",
+      "tappet": "bucket",
+      "steps": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "the intake cam, on or off"
+      },
+      {
+       "k": "Intake cam",
+       "v": "25 degrees"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "fixed"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Piston seals",
+     "sign": "The rubber hardens and leaks, on many cars before 160,000 km. The cam then moves too slowly and the engine pulls weakly.",
+     "fix": "new seals or a new unit"
+    },
+    {
+     "what": "Rattle at the front",
+     "sign": "The piston bearing wears, or bolts on the chain wheel come loose.",
+     "fix": "new bearing, new bolts"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "The M3 of 1995 was the first BMW with VANOS on both cams. BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the S54.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the European S50 were not found. The picture borrows them from the S54, which came after it."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics%20%28Archive%201%29/7%20MS%20S52.pdf",
+    "https://automotivetechinfo.com/",
+    "https://www.bmwgroup-classic.com/"
+   ]
+  },
+  {
+   "engine": "S54",
+   "units": [
+    {
+     "name": "S54",
+     "how": "shaft",
+     "years": "2000 to 2008",
+     "model": {
+      "type": "shaft",
+      "i": [
+       130,
+       70
+      ],
+      "e": [
+       83,
+       128
+      ],
+      "li": 12,
+      "le": 12,
+      "di": 260,
+      "de": 260,
+      "top": 8000,
+      "tappet": "finger",
+      "drive": "one",
+      "store": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "60 degrees, peak from 130 to 70 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "45 degrees, peak from 83 to 128 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 260, exhaust 260 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 12, exhaust 12 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "at 100 bar, from a pump of its own"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Tabs and bolts at the exhaust cam",
+     "sign": "The tabs that drive the oil pump wear or break, and bolts on the chain wheel back out.",
+     "fix": "better hub and new bolts"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. The S54 has it on both cams, with a pump driven by the exhaust cam.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified.",
+   "note": null,
+   "doubts": [
+    "VANOS: the S54 has two solenoids for each cam; we draw one valve that does the work of both."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/2%20M3%20DriveLine.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics%20%28Archive%201%29/8%20MS%20S54.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/03_S65B40%2520Engine.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "S62",
+   "units": [
+    {
+     "name": "S62",
+     "how": "shaft",
+     "years": "1998 to 2003",
+     "model": {
+      "type": "shaft",
+      "i": [
+       134,
+       74
+      ],
+      "e": [
+       76,
+       136
+      ],
+      "li": 10.3,
+      "le": 10.2,
+      "di": 252,
+      "de": 252,
+      "top": 7000,
+      "drive": "two-i",
+      "tappet": "bucket",
+      "store": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "60 degrees, peak from 134 to 74 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "60 degrees, peak from 76 to 136 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 10.3, exhaust 10.2 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "at 100 bar, from a pump of its own"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Rattle after the start",
+     "sign": "The store lets its oil go while the car stands. Since the end of 2000 a shut-off valve keeps it in.",
+     "fix": "fit that valve"
+    },
+    {
+     "what": "Solenoids",
+     "sign": "Rough idle, delay and fault codes.",
+     "fix": "test first: a solenoid costs far less than a unit"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. The S62 was the first V8 of BMW with VANOS on both cams.",
+   "built": "The turning range is the real one. Lift is real too; the opening time is our guess. The housing, the oil lines and the run of the chain are simplified. The other head has the same units.",
+   "note": null,
+   "doubts": [
+    "VANOS: how long the valves of the S62 stay open was not found; the picture uses 252 degrees."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST037%20M5%20Complete%20Vehicle/2%20M5%20Engine%20S62B50.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "S85",
+   "units": [
+    {
+     "name": "S85",
+     "how": "shaft-gear",
+     "years": "2005 to 2010",
+     "model": {
+      "type": "shaft",
+      "i": [
+       145,
+       79
+      ],
+      "e": [
+       91,
+       128
+      ],
+      "li": 11.7,
+      "le": 11.5,
+      "di": 268,
+      "de": 260,
+      "top": 8250,
+      "drive": "gear",
+      "tappet": "bucket",
+      "store": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "66 degrees, peak from 145 to 79 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "37 degrees, peak from 91 to 128 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 268, exhaust 260 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 11.7, exhaust 11.5 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "at 115 bar, from a pump of its own"
+      }
+     ]
+    }
+   ],
+   "feel": "The cams follow the right foot very fast: a full turn of the cam in a second is what BMW gives for the speed. If the high pressure is lost, the cams stay in their rest position and the engine loses much of its power.",
+   "wear": [
+    {
+     "what": "Oil lines and solenoids",
+     "sign": "The high-pressure lines can leak and the solenoids can fail. The engine then runs in its emergency mode.",
+     "fix": "find the leak or the weak solenoid"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. The S85 drives its high-pressure pump from the crankshaft.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. The other head has the same units.",
+   "note": null,
+   "doubts": [
+    "VANOS: one BMW paper gives 60 degrees for the intake cam of the S85, two tables give 66 (79 to 145). We use 66."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST505%20E60%20M5%20Complete%20Vehicle/03_M%20Engines.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/03_S65B40%2520Engine.pdf"
+   ]
+  },
+  {
+   "engine": "S65",
+   "units": [
+    {
+     "name": "S65",
+     "how": "vane-gear",
+     "years": "2007 to 2013",
+     "model": {
+      "type": "vane",
+      "i": [
+       130,
+       72
+      ],
+      "e": [
+       81,
+       129
+      ],
+      "li": 11.7,
+      "le": 11.5,
+      "di": 256,
+      "de": 256,
+      "top": 8400,
+      "drive": "gear",
+      "tappet": "bucket",
+      "spring": "e",
+      "vanes": 4,
+      "pin": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "58 degrees, peak from 130 to 72 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "48 degrees, peak from 81 to 129 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 256, exhaust 256 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "The V8 gives up the high-pressure pump of the V10, yet its cams move just as fast: up to a full turn of the cam in a second.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. In the S65 it works with vanes and normal engine oil, not with high pressure as in the S54 and S85.",
+   "built": "The turning range is the real one. The opening time is real too; the lift is borrowed from the S85. The housing, the oil lines and the run of the chain are simplified. The other head has the same units.",
+   "note": null,
+   "doubts": [
+    "VANOS: the valve lift of the S65 was not found; the picture borrows that of the S85."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/03_S65B40%2520Engine.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N62",
+   "units": [
+    {
+     "name": "N62",
+     "how": "vane",
+     "years": "2001 to 2010",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       60
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.85,
+      "le": 9.7,
+      "di": 282,
+      "de": 254,
+      "top": 6500,
+      "vanes": 5,
+      "drive": "one",
+      "tappet": "roller",
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "60 degrees"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "60 degrees"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 282, exhaust 254 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.85, exhaust 9.7 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. The N62 has vanes in place of the piston, and VANOS works together with Valvetronic, which sets how far the intake valves open.",
+   "built": "The turning range is the real one. Opening time and lift are real too; where the peaks lie is our guess. The picture shows full lift: Valvetronic can open the intake valves less. The housing, the oil lines and the run of the chain are simplified. The other head has the same units.",
+   "note": null,
+   "doubts": [
+    "VANOS: we did not find where the cam peaks of the N62 lie; the picture places them."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST042%20E65%20Complete%20Vehicle%20%28Part%202%29/01%20N62%20Engine.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N73",
+   "units": [
+    {
+     "name": "N73",
+     "how": "vane",
+     "years": "2003 to 2016",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       60
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.85,
+      "le": 9.7,
+      "di": 282,
+      "de": 254,
+      "top": 6500,
+      "vanes": 5,
+      "drive": "one",
+      "tappet": "roller",
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.85, exhaust 9.7 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the N62. The lift is real. The other head has the same units.",
+   "note": null,
+   "doubts": [
+    "VANOS: the range of the N73 was not found; the picture borrows that of the N62, an engine of the same generation."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST042%20E65%20Complete%20Vehicle%20%28Part%202%29/04_N73%20Engine%20Workbook.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST042%20E65%20Complete%20Vehicle%20%28Part%202%29/01%20N62%20Engine.pdf"
+   ]
+  },
+  {
+   "engine": "N52",
+   "units": [
+    {
+     "name": "N52",
+     "how": "vane",
+     "years": "2004 to 2015",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       50
+      ],
+      "e": [
+       60,
+       115
+      ],
+      "li": 9.9,
+      "le": 9.7,
+      "di": 255,
+      "de": 263,
+      "top": 7000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 120 to 50 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "55 degrees, peak from 60 to 115 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 255, exhaust 263 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.9, exhaust 9.7 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Bolts of the unit",
+     "sign": "They can come loose or break. BMW called cars back for it in 2014.",
+     "fix": "new bolts, or a new unit if one was loose"
+    },
+    {
+     "what": "The unit itself",
+     "sign": "For US cars built from late 2009 to 2011 BMW gave ten years of warranty on the units.",
+     "fix": "new unit"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. The units of the N52 move from one end to the other in about a third of a second.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology%20%28Archive%201%29/04_N52%20Engine.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/04_Engine%20Mechanical.pdf",
+    "https://static.nhtsa.gov/odi/rcl/2014/RCRIT-14V176-4764.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N51",
+   "units": [
+    {
+     "name": "N51",
+     "how": "vane",
+     "years": "2007 to 2013",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       50
+      ],
+      "e": [
+       60,
+       115
+      ],
+      "li": 9.9,
+      "le": 9.7,
+      "di": 255,
+      "de": 263,
+      "top": 6000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 120 to 50 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "55 degrees, peak from 60 to 115 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Bolts of the unit",
+     "sign": "They can come loose or break. BMW called cars back for it in 2014.",
+     "fix": "new bolts, or a new unit if one was loose"
+    },
+    {
+     "what": "The unit itself",
+     "sign": "For US cars built from late 2009 to 2011 BMW gave ten years of warranty on the units.",
+     "fix": "new unit"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The turning range is the real one. Opening time and lift are borrowed from the N52. The housing, the oil lines and the run of the chain are simplified. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: BMW says the N51 shares the units of the N52; opening time and lift are borrowed from it."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST613%202007%20NG6%20Engines/03_2007%2520Engine%2520Mechanical.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology%20%28Archive%201%29/04_N52%20Engine.pdf",
+    "https://static.nhtsa.gov/odi/rcl/2014/RCRIT-14V176-4764.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N53",
+   "units": [
+    {
+     "name": "N53",
+     "how": "vane",
+     "years": "2006 to 2013",
+     "model": {
+      "type": "vane",
+      "i": [
+       125,
+       70
+      ],
+      "e": [
+       85,
+       130
+      ],
+      "li": 9.7,
+      "le": 9.7,
+      "di": 245,
+      "de": 261,
+      "top": 7000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the N54.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the N53 were not found; the picture borrows those of the N54."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N43",
+   "units": [
+    {
+     "name": "N43",
+     "how": "vane",
+     "years": "2007 to 2013",
+     "model": {
+      "type": "vane",
+      "i": [
+       125,
+       70
+      ],
+      "e": [
+       85,
+       130
+      ],
+      "li": 9.7,
+      "le": 9.7,
+      "di": 245,
+      "de": 261,
+      "top": 7300,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the N54.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the N43 were not found; the picture borrows those of the N54."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N42",
+   "units": [
+    {
+     "name": "N42",
+     "how": "vane",
+     "years": "2001 to 2004",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       60
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.85,
+      "le": 9.7,
+      "di": 255,
+      "de": 254,
+      "top": 6500,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the N62. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the N42 were not found; the picture borrows those of the N62."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N46",
+   "units": [
+    {
+     "name": "N46",
+     "how": "vane",
+     "years": "2003 to 2015",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       60
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.85,
+      "le": 9.7,
+      "di": 255,
+      "de": 254,
+      "top": 6500,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the N62. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the N46 were not found; the picture borrows those of the N62."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N40",
+   "units": [
+    {
+     "name": "N40",
+     "how": "vane",
+     "years": "2001 to 2004",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       60
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.85,
+      "le": 9.7,
+      "di": 255,
+      "de": 254,
+      "top": 6500,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the N62.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the N40 were not found; the picture borrows those of the N62."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N45",
+   "units": [
+    {
+     "name": "N45",
+     "how": "vane",
+     "years": "2003 to 2011",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       60
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.85,
+      "le": 9.7,
+      "di": 255,
+      "de": 254,
+      "top": 6500,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "VANOS lets the engine idle smoothly, pull well from low revs and still breathe freely at high revs. If it fails, the cams stay in their rest position and the car feels slow, as if it started off in third gear.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the N62.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the N45 were not found; the picture borrows those of the N62."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N13",
+   "units": [
+    {
+     "name": "N13",
+     "how": "vane",
+     "years": "2011 to 2016",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       50
+      ],
+      "e": [
+       60,
+       115
+      ],
+      "li": 9.9,
+      "le": 9.3,
+      "di": 258,
+      "de": 252,
+      "top": 6000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the N20. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the N13 were not found; the picture borrows those of the N20."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N54",
+   "units": [
+    {
+     "name": "N54",
+     "how": "vane",
+     "years": "2006 to 2016",
+     "model": {
+      "type": "vane",
+      "i": [
+       125,
+       70
+      ],
+      "e": [
+       85,
+       130
+      ],
+      "li": 9.7,
+      "le": 9.7,
+      "di": 245,
+      "de": 261,
+      "top": 7000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "55 degrees, peak from 125 to 70 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "45 degrees, peak from 85 to 130 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 245, exhaust 261 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.7, exhaust 9.7 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST613%202007%20NG6%20Engines/03_2007%2520Engine%2520Mechanical.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST613%202007%20NG6%20Engines/02_2007%2520Engine%2520Technology.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N55",
+   "units": [
+    {
+     "name": "N55",
+     "how": "vane",
+     "years": "2009 to 2021",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       50
+      ],
+      "e": [
+       60,
+       115
+      ],
+      "li": 9.9,
+      "le": 9.7,
+      "di": 255,
+      "de": 261,
+      "top": 7000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 120 to 50 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "55 degrees, peak from 60 to 115 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 255, exhaust 261 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.9, exhaust 9.7 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Oil leak inside the unit",
+     "sign": "On engines built from September 2009 to November 2011 the unit can leak and the cam moves too slowly. BMW called these cars back in 2014.",
+     "fix": "new bolts or a new unit"
+    },
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: BMW's N55 paper gives 261 degrees for the exhaust valves, its N20 paper 258. We use 261."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST916%20N55%20Engine/N55_Engine_web.pdf",
+    "https://static.nhtsa.gov/odi/rcl/2014/RCRIT-14V176-4764.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "S55",
+   "units": [
+    {
+     "name": "S55",
+     "how": "vane",
+     "years": "2014 to 2021",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       50
+      ],
+      "e": [
+       60,
+       115
+      ],
+      "li": 9.9,
+      "le": 9.7,
+      "di": 255,
+      "de": 261,
+      "top": 7600,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 120 to 50 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "55 degrees, peak from 60 to 115 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 255, exhaust 261 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.9, exhaust 9.7 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1404%20S55%20Engine/S55-Engine-Technical-Docs.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N20",
+   "units": [
+    {
+     "name": "N20",
+     "how": "vane-central",
+     "years": "2011 to 2017",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       50
+      ],
+      "e": [
+       60,
+       115
+      ],
+      "li": 9.9,
+      "le": 9.3,
+      "di": 258,
+      "de": 252,
+      "top": 7000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie",
+      "central": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 120 to 50 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "55 degrees, peak from 60 to 115 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 258, exhaust 252 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.9, exhaust 9.3 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. The N20 brought the oil valve in the middle of the unit; later BMW engines kept it.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1111%20N20%20Engine/N20%20Engine.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N26",
+   "units": [
+    {
+     "name": "N26",
+     "how": "vane-central",
+     "years": "2012 to 2016",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       50
+      ],
+      "e": [
+       60,
+       115
+      ],
+      "li": 9.9,
+      "le": 9.3,
+      "di": 258,
+      "de": 252,
+      "top": 7000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie",
+      "central": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 120 to 50 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "55 degrees, peak from 60 to 115 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 258, exhaust 252 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.9, exhaust 9.3 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: the figures are those of the N20, on which the N26 is built."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1111%20N20%20Engine/N20%20Engine.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N63",
+   "units": [
+    {
+     "name": "2008 to 2013",
+     "how": "vane",
+     "years": null,
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       70
+      ],
+      "e": [
+       73.5,
+       123.5
+      ],
+      "li": 8.8,
+      "le": 9,
+      "di": 231,
+      "de": 252,
+      "top": 6500,
+      "vanes": 5,
+      "spring": "ie",
+      "drive": "one",
+      "tappet": "roller",
+      "pin": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "50 degrees, peak from 120 to 70 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "50 degrees, peak from 73.5 to 123.5 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 231, exhaust 252 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 8.8, exhaust 9 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    },
+    {
+     "name": "2013 to 2016",
+     "how": "vane",
+     "years": null,
+     "model": {
+      "type": "vane",
+      "i": [
+       125,
+       55
+      ],
+      "e": [
+       60,
+       115
+      ],
+      "li": 8.8,
+      "le": 9,
+      "di": 260,
+      "de": 252,
+      "top": 6500,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 125 to 55 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "55 degrees, peak from 60 to 115 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 260, exhaust 252 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 8.8, exhaust 9 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    },
+    {
+     "name": "From 2016",
+     "how": "vane-central",
+     "years": null,
+     "model": {
+      "type": "vane",
+      "i": [
+       125,
+       55
+      ],
+      "e": [
+       60,
+       126
+      ],
+      "li": 8.8,
+      "le": 9,
+      "di": 260,
+      "de": 252,
+      "top": 6500,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie",
+      "central": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 125 to 55 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "66 degrees, peak from 60 to 126 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 260, exhaust 252 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 8.8, exhaust 9 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. The V8 turbo got a wider range in 2013, and the oil valve in the middle of the unit with its third version.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. From 2013 Valvetronic can also open the intake valves less than drawn. The other head has the same units.",
+   "note": null,
+   "doubts": [
+    "VANOS: years of the three N63 units are those of the engine versions; BMW's papers date them by model."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/07_N63%20Engine.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1202%20S63TU%20Engine/S63TU-engine-manual.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1511%20N63TU2%20Engine/N63TU2%20Engine.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "S63", "run": 1,
+   "units": [
+    {
+     "name": "2009 to 2013",
+     "how": "vane",
+     "years": null,
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       70
+      ],
+      "e": [
+       73.5,
+       123.5
+      ],
+      "li": 8.8,
+      "le": 9,
+      "di": 231,
+      "de": 252,
+      "top": 6800,
+      "vanes": 5,
+      "drive": "one",
+      "tappet": "roller",
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "50 degrees, peak from 120 to 70 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "50 degrees, peak from 73.5 to 123.5 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 231, exhaust 252 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 8.8, exhaust 9 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    },
+    {
+     "name": "From 2011",
+     "how": "vane",
+     "years": null,
+     "model": {
+      "type": "vane",
+      "i": [
+       125,
+       55
+      ],
+      "e": [
+       60,
+       115
+      ],
+      "li": 8.8,
+      "le": 9,
+      "di": 260,
+      "de": 252,
+      "top": 7200,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 125 to 55 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "55 degrees, peak from 60 to 115 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 260, exhaust 252 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 8.8, exhaust 9 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50. The second S63 has four vanes in place of five and a lighter unit: 650 in place of 1,050 grams.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. In the second version Valvetronic can also open the intake valves less than drawn. The other head has the same units.",
+   "note": null,
+   "doubts": [
+    "VANOS: BMW's papers cover the first two versions of the S63; for the later ones we found no figures."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST902%20E70%20E71%20M%20Complete%20Vehicle/E70-E71%2520M%2520Complete%2520Vehicle.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1202%20S63TU%20Engine/S63TU-engine-manual.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "N74",
+   "units": [
+    {
+     "name": "N74",
+     "how": "vane",
+     "years": "2009 to now",
+     "model": {
+      "type": "vane",
+      "i": [
+       120,
+       70
+      ],
+      "e": [
+       73.5,
+       123.5
+      ],
+      "li": 8.8,
+      "le": 8.6,
+      "di": 231,
+      "de": 252,
+      "top": 6500,
+      "vanes": 5,
+      "drive": "one",
+      "tappet": "roller",
+      "pin": true,
+      "spring": "ie"
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "50 degrees"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "50 degrees"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 8.8, exhaust 8.6 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The turning range is the real one. The lift is real too; opening time and the place of the peaks are borrowed from the N63. The housing, the oil lines and the run of the chain are simplified. The other head has the same units.",
+   "note": null,
+   "doubts": [
+    "VANOS: for the N74 we did not find where the cam peaks lie or how long the valves stay open; the picture borrows both from the N63."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST915%20N74%20Engine/N74_Engine_web.pdf",
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/07_N63%20Engine.pdf",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "B58",
+   "units": [
+    {
+     "name": "B58",
+     "how": "vane-central",
+     "years": "2015 to now",
+     "model": {
+      "type": "vane",
+      "i": [
+       122.5,
+       52.5
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.9,
+      "le": 9.7,
+      "di": 258.2,
+      "de": 261.9,
+      "top": 7000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie",
+      "central": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 122.5 to 52.5 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "60 degrees, peak from 60 to 120 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 258.2, exhaust 261.9 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.9, exhaust 9.7 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: the figures are those of the second B58 (from 2018); for the first one we found no table."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1505%20B58%20Engine/B58%20Engine.pdf",
+    "https://www.bimmerpost.com/",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "S58",
+   "units": [
+    {
+     "name": "S58",
+     "how": "vane-central",
+     "years": "2019 to now",
+     "model": {
+      "type": "vane",
+      "i": [
+       129.5,
+       59.5
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.9,
+      "le": 9.7,
+      "di": 273.5,
+      "de": 262.3,
+      "top": 7200,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie",
+      "central": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "70 degrees, peak from 129.5 to 59.5 after top"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "60 degrees, peak from 60 to 120 before top"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "intake 273.5, exhaust 262.3 degrees"
+      },
+      {
+       "k": "Valve lift",
+       "v": "intake 9.9, exhaust 9.7 mm"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "Turning range, opening time and lift are the real figures. The housing, the oil lines and the run of the chain are simplified. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [],
+   "sources": [
+    "https://www.bimmerpost.com/",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "B38",
+   "units": [
+    {
+     "name": "B38",
+     "how": "vane-central",
+     "years": "2013 to today",
+     "model": {
+      "type": "vane",
+      "i": [
+       122.5,
+       52.5
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.9,
+      "le": 9.7,
+      "di": 258.2,
+      "de": 261.9,
+      "top": 5800,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie",
+      "central": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the B58. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the B38 were not found; the picture borrows those of the B58."
+   ],
+   "sources": [
+    "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1408%20I12%20Complete%20Vehicle%20_/I8.pdf",
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "B46",
+   "units": [
+    {
+     "name": "B46",
+     "how": "vane-central",
+     "years": "from about 2018",
+     "model": {
+      "type": "vane",
+      "i": [
+       122.5,
+       52.5
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.9,
+      "le": 9.7,
+      "di": 258.2,
+      "de": 261.9,
+      "top": 6000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie",
+      "central": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the B58. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the B46 were not found; the picture borrows those of the B58."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "B48",
+   "units": [
+    {
+     "name": "B48",
+     "how": "vane-central",
+     "years": "2014 to today",
+     "model": {
+      "type": "vane",
+      "i": [
+       122.5,
+       52.5
+      ],
+      "e": [
+       60,
+       120
+      ],
+      "li": 9.9,
+      "le": 9.7,
+      "di": 258.2,
+      "de": 261.9,
+      "top": 6000,
+      "drive": "one",
+      "tappet": "roller",
+      "vanes": 4,
+      "pin": true,
+      "spring": "ie",
+      "central": true
+     },
+     "facts": [
+      {
+       "k": "Turns",
+       "v": "intake and exhaust cams, without steps"
+      },
+      {
+       "k": "Intake cam",
+       "v": "not found"
+      },
+      {
+       "k": "Exhaust cam",
+       "v": "not found"
+      },
+      {
+       "k": "Valves stay open",
+       "v": "not found"
+      },
+      {
+       "k": "Valve lift",
+       "v": "not found"
+      },
+      {
+       "k": "Oil",
+       "v": "from the engine"
+      }
+     ]
+    }
+   ],
+   "feel": "Together with the turbo it gives strong pull from low revs: while both valves are open, fresh air pushes the last burnt gas out and drives the turbine. If VANOS fails, the cams stay in their rest position and the engine loses pull.",
+   "wear": [
+    {
+     "what": "Blocked solenoid",
+     "sign": "Sludge sticks in the valve and in its small screen. The cam moves late or not at all.",
+     "fix": "clean or replace it, and change the oil often"
+    }
+   ],
+   "first": "BMW first used VANOS in 1992, on the intake cam of the M50.",
+   "built": "The parts are those BMW uses in engines of this generation. We found no figures for this engine, so the picture borrows those of the B58. The picture shows full lift: Valvetronic can open the intake valves less.",
+   "note": null,
+   "doubts": [
+    "VANOS: range, opening time and lift of the B48 were not found; the picture borrows those of the B58."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS",
+    "https://automotivetechinfo.com/"
+   ]
+  },
+  {
+   "engine": "S68",
+   "units": [],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": null,
+   "note": "The S68 turns its cams too. Sources say that electric motors do it, not oil. We have found no BMW paper that shows the parts, so we do not draw them.",
+   "doubts": [
+    "VANOS: our sources say that the S68 turns its cams electrically; BMW's papers on it are not public, so we do not show how the parts work."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS"
+   ]
+  },
+  {
+   "engine": "S70",
+   "units": [],
+   "feel": null,
+   "wear": [],
+   "first": null,
+   "built": null,
+   "note": "The six-litre S70/2 of the McLaren F1 has VANOS on its intake cams; the 5.6-litre S70 of the 850CSi has none. We have found no paper that shows the parts, so we do not draw them.",
+   "doubts": [
+    "VANOS: we found no paper on the VANOS of the S70/2."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VANOS"
+   ]
+  }
+ ]
+}

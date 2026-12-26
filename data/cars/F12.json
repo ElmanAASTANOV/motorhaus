@@ -1,0 +1,245 @@
+{
+ "slug": "F12",
+ "position": 38,
+ "name": "6 Series",
+ "codes": [
+  "F06",
+  "F12",
+  "F13"
+ ],
+ "series": "6 Series",
+ "from": 2011,
+ "to": 2018,
+ "bodies": [
+  "Coupé",
+  "Convertible",
+  "Gran Coupe"
+ ],
+ "story": "The third 6 Series: a big grand tourer sold as convertible, coupe and four-door Gran Coupe. Its M6 was the first with a turbo engine.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/F12",
+  "caption": "2018 BMW 640 (6 Series)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_640_3.0_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Nader Faghihzadeh (exterior), Christian Bauer (interior)"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  }
+ ],
+ "size": {
+  "length_mm": "4894",
+  "width_mm": "1894",
+  "height_mm": "1369",
+  "wheelbase_mm": "2855",
+  "weight_kg": "1765 to 1855",
+  "cd": "0.30",
+  "boot_l": "460",
+  "tank_l": "70"
+ },
+ "body_list": [
+  {
+   "name": "Convertible",
+   "code": "F12",
+   "from": 2011,
+   "to": 2018
+  },
+  {
+   "name": "Coupe",
+   "code": "F13",
+   "from": 2011,
+   "to": 2017
+  },
+  {
+   "name": "Gran Coupe",
+   "code": "F06",
+   "from": 2012,
+   "to": 2018
+  }
+ ],
+ "special": [
+  {
+   "name": "M6",
+   "years": "2012 to 2018",
+   "what": "Twin-turbo 4.4 V8 (S63) with a seven-speed dual clutch, in all three bodies."
+  }
+ ],
+ "models": [
+  {
+   "name": "640i",
+   "engine": "N55",
+   "family": "N55",
+   "kw": 235,
+   "from": 2011,
+   "to": 2018,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 5.2,
+   "vmax": 250
+  },
+  {
+   "name": "650i",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 300,
+   "from": 2011,
+   "to": 2013,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 4.8,
+   "vmax": 250
+  },
+  {
+   "name": "650i",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 331,
+   "from": 2013,
+   "to": 2018,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M6",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 412,
+   "from": 2012,
+   "to": 2018,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "640d",
+   "engine": "N57",
+   "family": "N57",
+   "kw": 230,
+   "from": 2011,
+   "to": 2018,
+   "fuel": "Diesel",
+   "nm": 630,
+   "t100": 5.2,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic (Steptronic)",
+   "gears": 8,
+   "models": "640i, 640d, 650i",
+   "years": "2011 to 2018"
+  },
+  {
+   "name": "7-speed dual clutch (M DCT)",
+   "gears": 7,
+   "models": "M6",
+   "years": "2012 to 2018",
+   "gearbox": "M-DCT"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Rack and pinion"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "225/55 R17, 245/45 R18, 275/45 R18, 245/40 R19, 275/35 R19, 245/35 R20, 275/30 R20"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2012,
+   "model": "M6",
+   "what": "First M6 with a turbocharged engine."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2010-10",
+   "what": "Concept 6 Series Coupe shown in Paris."
+  },
+  {
+   "when": "2011-03",
+   "what": "Convertible on sale."
+  },
+  {
+   "when": "2011-06",
+   "what": "Coupe on sale."
+  },
+  {
+   "when": "2012-05",
+   "what": "Four-door Gran Coupe added."
+  },
+  {
+   "when": "2015-01",
+   "what": "Facelift shown in Detroit."
+  },
+  {
+   "when": "2017-02",
+   "what": "Coupe production ends."
+  },
+  {
+   "when": "2018-09",
+   "what": "Last Gran Coupe."
+  }
+ ],
+ "facelift": {
+  "when": "2015",
+  "changes": [
+   "New bumpers and bonnet",
+   "Adaptive LED headlights",
+   "Mirror turn signals",
+   "10.2 inch touch screen",
+   "All engines meet Euro 6, xDrive offered on all"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/F12-rear",
+   "kind": "rear",
+   "caption": "BMW 650i Cabriolet (F12), rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_650i_Cabriolet_%28F12%29_%E2%80%93_Heckansicht%2C_25._April_2011%2C_D%C3%BCsseldorf.jpg"
+  }
+ ],
+ "doubts": [
+  "Sizes are for the two-door cars; the Gran Coupe is longer.",
+  "Performance rows are xDrive coupe variants.",
+  "Production end dates differ slightly between sources (coupe February or October 2017).",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_F12",
+  "https://en.wikipedia.org/wiki/BMW_6_Series_(F12)",
+  "https://www.auto-data.net/en/bmw-6-series-coupe-f13-640i-320hp-xdrive-steptronic-18613",
+  "https://www.auto-data.net/en/bmw-6-series-coupe-f13-650i-407hp-xdrive-steptronic-17292",
+  "https://www.auto-data.net/en/bmw-6-series-coupe-f13-650i-450hp-xdrive-steptronic-18615",
+  "https://www.auto-data.net/en/bmw-6-series-coupe-f13-640d-313hp-xdrive-steptronic-18617"
+ ]
+}

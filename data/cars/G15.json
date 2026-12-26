@@ -1,0 +1,270 @@
+{
+ "slug": "G15",
+ "position": 41,
+ "name": "8 Series",
+ "codes": [
+  "G14",
+  "G15",
+  "G16",
+  "F91",
+  "F92",
+  "F93"
+ ],
+ "series": "8 Series",
+ "from": 2018,
+ "to": 2026,
+ "bodies": [
+  "Coupé",
+  "Convertible",
+  "Gran Coupe"
+ ],
+ "story": "The return of the 8 Series name after almost two decades, as coupe, convertible and four-door Gran Coupe. It took over from the 6 Series.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/G15",
+  "caption": "2019 BMW 840d xDrive (G15)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_840d_xDrive_Automatic_3.0_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designers",
+   "v": "John Buckingham (coupe, convertible), Jacobo Domínguez (Gran Coupe)"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Platform",
+   "v": "CLAR"
+  },
+  {
+   "k": "Best year",
+   "v": "2,639 (2019, figure from German Wikipedia)"
+  }
+ ],
+ "size": {
+  "length_mm": "4843",
+  "width_mm": "1902",
+  "height_mm": "1341",
+  "wheelbase_mm": "2822",
+  "weight_kg": "1785 to 2125",
+  "tank_l": "68 (diesel 66)"
+ },
+ "body_list": [
+  {
+   "name": "Coupe",
+   "code": "G15",
+   "from": 2018,
+   "to": 2025
+  },
+  {
+   "name": "Convertible",
+   "code": "G14",
+   "from": 2018,
+   "to": 2025
+  },
+  {
+   "name": "Gran Coupe",
+   "code": "G16",
+   "from": 2019,
+   "to": 2025
+  }
+ ],
+ "special": [
+  {
+   "name": "M8",
+   "years": "2019 to 2025",
+   "what": "4.4 V8 from the M5, as coupe, convertible and Gran Coupe."
+  },
+  {
+   "name": "The 8 X Jeff Koons",
+   "years": "2022",
+   "what": "Art edition by Jeff Koons.",
+   "made": 99
+  },
+  {
+   "name": "The 8 Edition Haute Couture",
+   "years": "2021",
+   "what": "Switzerland and Liechtenstein only.",
+   "made": 10
+  },
+  {
+   "name": "Edition M Heritage",
+   "years": "2025",
+   "what": "Shown at Pebble Beach.",
+   "made": 500
+  }
+ ],
+ "models": [
+  {
+   "name": "840i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 250,
+   "from": 2019,
+   "to": 2026,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 5.0,
+   "vmax": 250
+  },
+  {
+   "name": "840i xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 250,
+   "from": 2019,
+   "to": 2026,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 5.0,
+   "vmax": 250
+  },
+  {
+   "name": "M850i xDrive",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 390,
+   "from": 2019,
+   "to": 2026,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 3.7,
+   "vmax": 250
+  },
+  {
+   "name": "M8",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 441,
+   "from": 2019,
+   "to": 2025,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 3.3,
+   "vmax": 250
+  },
+  {
+   "name": "M8 Competition",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 460,
+   "from": 2019,
+   "to": 2025,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 3.2,
+   "vmax": 250
+  },
+  {
+   "name": "840d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 250,
+   "from": 2018,
+   "to": 2026,
+   "fuel": "Diesel"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All models",
+   "years": "2018 to 2025",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones with a split lower link"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link axle"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive) at launch; rear drive on 840i from 2019"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2019,
+   "model": "Gran Coupe",
+   "what": "First 8 Series offered with a six-cylinder engine in the United States."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2018-06",
+   "what": "Coupe shown at Le Mans."
+  },
+  {
+   "when": "2018-07",
+   "what": "Coupe production starts."
+  },
+  {
+   "when": "2018-11",
+   "what": "Convertible shown."
+  },
+  {
+   "when": "2019-06",
+   "what": "M8 shown."
+  },
+  {
+   "when": "2019-07",
+   "what": "Gran Coupe production starts."
+  },
+  {
+   "when": "2022-01",
+   "what": "Facelift shown; on sale in March."
+  }
+ ],
+ "facelift": {
+  "when": "2022-01",
+  "changes": [
+   "M Sport package standard",
+   "Kidney grille with Iconic Glow lighting",
+   "12.3 inch touchscreen",
+   "Multifunction seats"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G15-rear",
+   "kind": "rear",
+   "caption": "2020 BMW 840i xDrive Coupe (G15), rear",
+   "author": "Mr.choppers",
+   "source": "https://commons.wikimedia.org/wiki/File:2020_BMW_840i_xDrive_in_Alpinweiss%2C_rear_left.jpg"
+  },
+  {
+   "image": "photo/G15-inside",
+   "kind": "inside",
+   "caption": "2019 BMW M8 Competition interior",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_M8_Competition_Interior.jpg"
+  },
+  {
+   "image": "photo/G15-body",
+   "kind": "body",
+   "caption": "2020 BMW 840d Gran Coupe (G16), rear",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:2020_BMW_840d_xDrive_Automatic_Gran_Coupe_3.0_Rear.jpg"
+  }
+ ],
+ "doubts": [
+  "English Wikipedia gives production to 2026, German to 2025.",
+  "Times are for the coupe.",
+  "Cabriolet is heavier; weights and sizes given for the range or coupe."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G15",
+  "https://en.wikipedia.org/wiki/BMW_8_Series_(G15)"
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "slug": "3200-CS",
+ "position": 98,
+ "name": "3200 CS",
+ "series": "Classic",
+ "from": 1962,
+ "to": 1965,
+ "bodies": [
+  "Coupé"
+ ],
+ "story": "The last of the big V8 cars: a steel coupé styled and built with Bertone on the old frame of the 502. It came out as the New Class took all the attention, and only about 600 were made.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/3200-CS",
+  "caption": "1961 BMW 3200 CS",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_3200_CS_%281961%29_Classic-Gala_2022_1X7A0178.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Giorgetto Giugiaro, at Bertone"
+  },
+  {
+   "k": "Built",
+   "v": "About 600 (sources say 532 to 603)"
+  },
+  {
+   "k": "Built at",
+   "v": "Bodies by Bertone in Turin, finished in Munich"
+  },
+  {
+   "k": "Price",
+   "v": "Almost 30,000 DM"
+  },
+  {
+   "k": "Engine",
+   "v": "3,168 cc aluminium V8"
+  }
+ ],
+ "size": {
+  "length_mm": "4850",
+  "width_mm": "1760",
+  "height_mm": "1470",
+  "wheelbase_mm": "2835",
+  "weight_kg": "1450",
+  "tank_l": "75"
+ },
+ "body_list": [
+  {
+   "name": "Coupé",
+   "code": "532",
+   "from": 1962,
+   "to": 1965
+  }
+ ],
+ "special": [
+  {
+   "name": "3200 CS Cabriolet",
+   "made": 1,
+   "what": "Built for main shareholder Herbert Quandt as thanks for saving BMW."
+  }
+ ],
+ "models": [
+  {
+   "name": "3200 CS",
+   "engine": "OHV V8",
+   "kw": 118,
+   "from": 1962,
+   "to": 1965,
+   "fuel": "Petrol",
+   "nm": 240,
+   "t100": 14,
+   "vmax": 200
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "gears": 4,
+   "models": "3200 CS",
+   "years": "1962 to 1965"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Frame",
+   "v": "Separate frame, steel body"
+  },
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones, torsion bars"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums"
+  },
+  {
+   "k": "Steering",
+   "v": "No power assistance"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1962,
+   "model": "3200 CS",
+   "what": "The car that brought in the Hofmeister kink at the rear side window, still a BMW mark."
+  },
+  {
+   "year": 1962,
+   "model": "3200 CS",
+   "what": "One of the first German cars with electric windows."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1960",
+   "what": "Two prototypes built."
+  },
+  {
+   "when": "1961",
+   "what": "Shown at the Frankfurt show."
+  },
+  {
+   "when": "1962-02",
+   "what": "Production starts."
+  },
+  {
+   "when": "1965-09",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "changes": [
+   "Wooden dashboard instead of painted metal",
+   "Leather seats as standard",
+   "Fan with viscous coupling",
+   "Gearbox bolted to the engine"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/3200-CS-rear",
+   "kind": "rear",
+   "caption": "BMW 3200 CS, rear three-quarter",
+   "author": "FrankMechelhoff",
+   "source": "https://commons.wikimedia.org/wiki/File:Bertone2a.jpg"
+  },
+  {
+   "image": "photo/3200-CS-inside",
+   "kind": "inside",
+   "caption": "BMW 3200 CS interior",
+   "author": "FrankMechelhoff",
+   "source": "https://commons.wikimedia.org/wiki/File:Bertone4a.jpg"
+  },
+  {
+   "image": "photo/3200-CS-body",
+   "kind": "body",
+   "caption": "The one-off BMW 3200 CS Cabriolet",
+   "author": "Christian Schütt",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_3200_Cabrio.jpg"
+  }
+ ],
+ "doubts": [
+  "Built count differs: 532, about 600 or 603.",
+  "The date of the late update is given only by chassis number 76,176."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_3200_CS",
+  "https://de.wikipedia.org/wiki/BMW_3200_CS"
+ ]
+}

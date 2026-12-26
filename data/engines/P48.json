@@ -1,0 +1,312 @@
+{
+ "key": "P48",
+ "code": "P48",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2019 to 2020",
+ "year": 2019,
+ "size": "2.0 L",
+ "story": "A 2 litre turbo four built only for BMW's DTM touring car racer, the M4 DTM. With half the cylinders and half the size of the V8 before it, it made about 100 kW more.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Sand-cast aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Sand-cast aluminium; steel crankshaft and camshafts"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "One turbo, up to 2.5 bar boost"
+  },
+  {
+   "k": "Red line",
+   "v": "Up to 9500 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "85 kg"
+  }
+ ],
+ "known_for": [
+  "Higher fuel efficiency than the V8, by 10 percent",
+  "Its injection system was later borrowed for the updated B48"
+ ],
+ "firsts": [
+  {
+   "year": 2019,
+   "what": "Replaced the naturally aspirated V8 in the M4 DTM"
+  }
+ ],
+ "before": "P66",
+ "doubts": [
+  "Bore, stroke and rod not found. 9500 rpm is \"speeds possible\", not a red line.",
+  "Coolant data not found: type, amount, thermostat and cap.",
+  "Gear drive from BMW press figures (from a search summary). Pistons worked out.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_M4_DTM",
+  "https://en.wikipedia.org/wiki/BMW_B48",
+  "https://en.wikipedia.org/wiki/BMW_P48_Turbo_engine",
+  "https://press.bmwgroup.com/global/article/detail/T0290205EN/stage-set-for-the-class-1-era:-a-detailed-look-at-the-new-bmw-m4-dtm-for-the-most-powerful-dtm-ever"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bore": 84,
+   "stroke": 84,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "after": "none",
+    "count": 1,
+    "scrolls": 1,
+    "cooler": "air",
+    "drive": "electric",
+    "bar": 2.5,
+    "lag": 0.9,
+    "size": 1.1,
+    "top": 9500,
+    "about": {
+     "lead": "A racing engine for the DTM: two litres, one turbo, more than 600 hp.",
+     "answer": "On the track the revs hardly fall, so the wheels keep turning.",
+     "facts": [
+      {
+       "k": "Turbo",
+       "v": "One"
+      },
+      {
+       "k": "Boost",
+       "v": "Up to 2.5 bar"
+      }
+     ],
+     "built": "We found no drawing of the turbo of this engine. The number is right; its place, size and pipes follow other BMW engines of the same kind.",
+     "doubts": [
+      "BMW does not say where the turbo sits, who makes it or what moves the flap. We draw it like a road car engine."
+     ],
+     "sources": [
+      "https://www.press.bmwgroup.com/global/article/detail/T0299937EN/from-m121-to-p48:-an-overview-of-the-evolution-of-bmw-turbo-engines-in-motor-racing",
+      "https://en.wikipedia.org/wiki/BMW_P48_Turbo"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "gear",
+    "path": "both"
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "box",
+    "jets": true
+   },
+   "block": "aluminium"
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 9500,
+  "red_line": 9500,
+  "built": "Built from the measures of the P48. Not known, so worked out: bore and stroke, rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Sand-cast aluminium",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Sand-cast aluminium; steel crankshaft and camshafts",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Red line",
+     "v": "9,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Race pistons for direct injection.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Crown",
+     "v": "shaped for direct injection"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Gears turn the two steel camshafts, and rocker arms work the valves.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Drive",
+     "v": "gears"
+    },
+    {
+     "k": "Camshafts",
+     "v": "steel, two"
+    },
+    {
+     "k": "Valves",
+     "v": "rocker arms"
+    }
+   ]
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "One turbo, up to 2.5 bar boost"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with thin fins between them. The hot, pressed air from the turbo runs through the tubes. Air from outside blows across the fins and takes the heat away. Cool air takes less room, so more of it goes into the cylinder.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "P48",
+   "kw": 456,
+   "cars": "M4 DTM",
+   "years": "2019 to 2020"
+  }
+ ]
+}

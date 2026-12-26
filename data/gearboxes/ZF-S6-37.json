@@ -1,0 +1,148 @@
+{
+ "key": "ZF-S6-37",
+ "code": "ZF S6-37 (GS6-37)",
+ "aka": [
+  "GS6-37BZ",
+  "GS6-37DZ"
+ ],
+ "match": [
+  "S6-37",
+  "GS6-37"
+ ],
+ "maker": "ZF",
+ "kind": "Manual",
+ "gears": 6,
+ "story": "A ZF six-speed for petrol and diesel cars. The diesel version has a much shorter first gear.",
+ "max_nm": 370,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.35
+  },
+  {
+   "gear": "2",
+   "ratio": 2.496
+  },
+  {
+   "gear": "3",
+   "ratio": 1.665
+  },
+  {
+   "gear": "4",
+   "ratio": 1.234
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "6",
+   "ratio": 0.851
+  },
+  {
+   "gear": "R",
+   "ratio": 3.926
+  }
+ ],
+ "cars": [
+  {
+   "car": "E46"
+  },
+  {
+   "car": "E60",
+   "models": "Most models",
+   "years": "2004 to 2010"
+  },
+  {
+   "car": "E63",
+   "models": "630i, 645Ci, 650i; M6 in the US"
+  },
+  {
+   "car": "E90",
+   "models": "Some models"
+  },
+  {
+   "car": "E87",
+   "models": "120i, 130i, 120d"
+  },
+  {
+   "car": "Z4-E85",
+   "models": "3.0i, 3.0si, M"
+  },
+  {
+   "car": "E83",
+   "models": "Some xDrive models"
+  }
+ ],
+ "doubts": [
+  "No diesel reverse ratio.",
+  "Weight, oil, synchronisers and case not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_S6-37_transmission"
+ ],
+ "ratios_for": "petrol (GS6-37BZ)",
+ "other_ratios": [
+  {
+   "for": "diesel (GS6-37DZ)",
+   "ratios": [
+    {
+     "gear": "1",
+     "ratio": 5.14
+    },
+    {
+     "gear": "2",
+     "ratio": 2.83
+    },
+    {
+     "gear": "3",
+     "ratio": 1.79
+    },
+    {
+     "gear": "4",
+     "ratio": 1.26
+    },
+    {
+     "gear": "5",
+     "ratio": 1.0
+    },
+    {
+     "gear": "6",
+     "ratio": 0.83
+    }
+   ]
+  }
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 4.35,
+   "2": 2.496,
+   "3": 1.665,
+   "4": 1.234,
+   "5": 1.0,
+   "6": 0.851,
+   "R": 3.926
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    "6"
+   ]
+  ],
+  "max_nm": 370
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios."
+}

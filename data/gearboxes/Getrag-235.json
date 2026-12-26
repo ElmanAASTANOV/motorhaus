@@ -1,0 +1,85 @@
+{
+ "key": "Getrag-235",
+ "code": "Getrag 235",
+ "match": [
+  "GETRAG 235",
+  " 235"
+ ],
+ "maker": "Getrag",
+ "kind": "Manual",
+ "gears": 5,
+ "story": "A Getrag five-speed. BMW offered it as an option on the 2002 tii and turbo and in the E12.",
+ "cars": [
+  {
+   "car": "02",
+   "models": "Option on 2002 tii and turbo"
+  },
+  {
+   "car": "E12"
+  }
+ ],
+ "doubts": [
+  "Seen through search summaries; no reverse ratio.",
+  "E12 use may have had other ratios.",
+  "Torque limit, weight, oil and case not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Getrag",
+  "https://metricmechanic.com/products/t3-getrag-235-dogleg-close-ratio-with-porsche-style-synchronizers",
+  "https://the320i.blogspot.com/2011/10/245265260.html"
+ ],
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 3.368
+  },
+  {
+   "gear": "2",
+   "ratio": 2.16
+  },
+  {
+   "gear": "3",
+   "ratio": 1.58
+  },
+  {
+   "gear": "4",
+   "ratio": 1.241
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  }
+ ],
+ "ratios_for": "BMW 2002 optional close-ratio five-speed (235/5)",
+ "specs": [
+  {
+   "k": "Synchronisers",
+   "v": "Porsche-type synchronisers"
+  }
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 3.368,
+   "2": 2.16,
+   "3": 1.58,
+   "4": 1.241,
+   "5": 1.0
+  },
+  "gate": [
+   [
+    "R",
+    "1"
+   ],
+   [
+    "2",
+    "3"
+   ],
+   [
+    "4",
+    "5"
+   ]
+  ]
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios. We have not found the ratio of reverse; the picture uses a usual one."
+}

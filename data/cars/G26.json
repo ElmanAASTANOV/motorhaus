@@ -1,0 +1,199 @@
+{
+ "slug": "G26",
+ "position": 71,
+ "name": "i4",
+ "codes": [
+  "G26"
+ ],
+ "series": "i",
+ "from": 2021,
+ "bodies": [
+  "Gran Coupe"
+ ],
+ "story": "The i4 is the all-electric version of the 4 Series Gran Coupe, a five-door with a sloping tail. It uses an adapted CLAR platform, not one made only for electric cars.",
+ "tone": "#285156",
+ "photo": {
+  "image": "car/G26",
+  "caption": "BMW i4 (G26)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designers",
+   "v": "Seungmo Lim (outside), Chris Lee (inside)"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich"
+  },
+  {
+   "k": "Battery",
+   "v": "83.9 kWh; smaller pack in eDrive35"
+  },
+  {
+   "k": "Cells",
+   "v": "561 kg, partly in the centre tunnel"
+  },
+  {
+   "k": "Fast charging",
+   "v": "Up to 205 kW DC"
+  },
+  {
+   "k": "Safety",
+   "v": "4 stars, Euro NCAP 2022"
+  }
+ ],
+ "size": {
+  "length_mm": "4785",
+  "width_mm": "1852",
+  "height_mm": "1448",
+  "wheelbase_mm": "2856",
+  "weight_kg": "2125 to 2290",
+  "cd": "0.24 to 0.25"
+ },
+ "body_list": [
+  {
+   "name": "Gran Coupe",
+   "code": "G26",
+   "from": 2021,
+   "to": 2026
+  }
+ ],
+ "special": [
+  {
+   "name": "i4 M50 Kith",
+   "years": "2022",
+   "what": "Seven-car edition with the KITH label.",
+   "made": 7
+  }
+ ],
+ "models": [
+  {
+   "name": "i4 eDrive35",
+   "kw": 210,
+   "from": 2022,
+   "fuel": "Electric",
+   "nm": 400,
+   "t100": 6.0,
+   "vmax": 190
+  },
+  {
+   "name": "i4 eDrive40",
+   "kw": 250,
+   "from": 2021,
+   "fuel": "Electric",
+   "nm": 430,
+   "t100": 5.6,
+   "vmax": 190
+  },
+  {
+   "name": "i4 xDrive40",
+   "kw": 295,
+   "from": 2023,
+   "fuel": "Electric",
+   "nm": 600,
+   "t100": 5.1,
+   "vmax": 200
+  },
+  {
+   "name": "i4 M50",
+   "kw": 400,
+   "from": 2021,
+   "fuel": "Electric",
+   "nm": 795,
+   "t100": 3.9,
+   "vmax": 225
+  },
+  {
+   "name": "i4 M60",
+   "kw": 442,
+   "from": 2025,
+   "fuel": "Electric",
+   "nm": 795,
+   "t100": 3.7,
+   "vmax": 225
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "Single-speed",
+   "gears": 1,
+   "models": "All i4",
+   "years": "2021 to 2026"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Drive",
+   "v": "Rear motor (eDrive) or a motor on each axle (xDrive)"
+  },
+  {
+   "k": "Stiffening",
+   "v": "Same reinforced chassis as the 4 Series coupe"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2021,
+   "model": "i4 M50",
+   "what": "First all-electric car from BMW M."
+  },
+  {
+   "year": 2021,
+   "model": "i4",
+   "what": "First battery-electric version of the 4 Series Gran Coupe."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2020-03",
+   "what": "Concept i4 shown online."
+  },
+  {
+   "when": "2021-06",
+   "what": "4 Series Gran Coupe shown."
+  },
+  {
+   "when": "2021-11",
+   "what": "i4 eDrive40 and M50 on sale."
+  },
+  {
+   "when": "2022-08",
+   "what": "eDrive35 production starts."
+  },
+  {
+   "when": "2024-04",
+   "what": "Facelift shown; on sale in July."
+  },
+  {
+   "when": "2025-07",
+   "what": "M60 replaces the M50."
+  },
+  {
+   "when": "2026-12",
+   "what": "i4 production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2024-04",
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G26-rear",
+   "kind": "rear",
+   "caption": "BMW i4 (G26), rear, photographed 2026",
+   "author": "Wikisympathisant",
+   "source": "https://commons.wikimedia.org/wiki/File:2026-08_BMW_i4_rear-left-side.jpg"
+  }
+ ],
+ "doubts": [
+  "Facelift changes are not listed by the sources read.",
+  "End of production (December 2026) as planned by Wikipedia."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_i4",
+  "https://de.wikipedia.org/wiki/BMW_G22"
+ ]
+}

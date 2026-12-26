@@ -1,0 +1,96 @@
+{
+ "key": "viscous",
+ "name": "Viscous lock",
+ "short": "Thick silicone oil drags the slower wheel along. Used in the E30 325iX.",
+ "story": "The four-wheel drive 325iX has a fluid lock that grips as soon as one rear wheel runs away. It acts smoothly and needs no input from the driver.",
+ "years": "1985 to 1991",
+ "how": [
+  "Next to the gears sits a sealed drum full of thick silicone oil.",
+  "Thin steel discs with holes stand close together in it. Half turn with the cage, half with one wheel. They do not touch.",
+  "When one wheel runs away, the discs shear the oil. The oil fights back, and the drag turns the other wheel.",
+  "The faster one wheel spins, the harder the oil holds."
+ ],
+ "specs": [
+  [
+   "Lock",
+   "10 to 100%, rising with slip"
+  ],
+  [
+   "Works by",
+   "Silicone oil, no contact"
+  ],
+  [
+   "Oil in the case",
+   "SAE 90 GL-5"
+  ],
+  [
+   "Shown here",
+   "3.73 to 1"
+  ]
+ ],
+ "parts": [
+  {
+   "focus": "pinion",
+   "name": "Pinion",
+   "text": "The small gear at the end of the propshaft. Two taper roller bearings hold it, and a crushed sleeve between them sets how tight they run."
+  },
+  {
+   "focus": "crown",
+   "name": "Crown wheel",
+   "text": "The large ring gear. It turns the drive by a right angle and slows it down. Its teeth divided by the pinion's teeth give the final drive ratio."
+  },
+  {
+   "focus": "cage",
+   "name": "Cage",
+   "text": "Bolted to the crown wheel and turns with it. It carries the small gears."
+  },
+  {
+   "focus": "bevels",
+   "name": "Bevel gears",
+   "text": "Two large bevel gears, one for each wheel, with small ones between them. In a straight line they stand still in the cage; in a bend the small ones roll."
+  },
+  {
+   "focus": "plates",
+   "name": "Discs in silicone oil",
+   "text": "Thin discs with holes, a hair apart. They pass on force through the oil between them."
+  },
+  {
+   "focus": "shafts",
+   "name": "Drive flanges",
+   "text": "One on each side. The half shafts to the rear wheels bolt on here."
+  },
+  {
+   "focus": "case",
+   "name": "Case, bearings and oil",
+   "text": "Holds the four bearings and the oil. The crown wheel dips into the oil and throws it over the gears."
+  }
+ ],
+ "known_for": [
+  "The viscous units can wear out with age"
+ ],
+ "model": {
+  "kind": "diff",
+  "type": "viscous",
+  "final": 3.73,
+  "teeth": [
+   41,
+   11
+  ]
+ },
+ "cars": [
+  {
+   "car": "E30",
+   "models": "325iX",
+   "years": "1985 to 1991"
+  }
+ ],
+ "sources": [
+  "https://www.e30zone.net/e30wiki/index.php/325iX"
+ ],
+ "doubts": [
+  "The picture is a drawing to scale of the working parts, not a copy of one BMW unit: the case, the sizes and the number of small gears are simplified.",
+  "In the real unit the pinion sits a little below the middle of the crown wheel. The picture puts it on the middle.",
+  "We have not checked the ratio of the 325iX; the picture uses 3.73.",
+  "Lock values and oil come from one owners' site that we could read only in a search summary."
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "slug": "G70",
+ "position": 22,
+ "name": "7 Series and i7",
+ "codes": [
+  "G70",
+  "G73"
+ ],
+ "series": "7 Series",
+ "from": 2022,
+ "bodies": [
+  "Sedan"
+ ],
+ "story": "The G70 is the seventh 7 Series, sold with one long wheelbase and with petrol, diesel, plug-in hybrid or electric drive (i7). Its size, bold front and large rear screen were aimed much at Asian buyers.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/G70",
+  "caption": "BMW M760e xDrive (G70)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_G70_M760e_xDrive_DSC_7348.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  },
+  {
+   "k": "Platform",
+   "v": "CLAR, modified"
+  },
+  {
+   "k": "Battery (i7)",
+   "v": "101.7 kWh, from 2026 112.5 kWh usable"
+  },
+  {
+   "k": "Rear screen",
+   "v": "31.3 inch, optional"
+  }
+ ],
+ "size": {
+  "length_mm": "5391 to 5395",
+  "width_mm": "1950",
+  "height_mm": "1544 to 1550",
+  "wheelbase_mm": "3215",
+  "weight_kg": "2150 to 2845",
+  "cd": "0.24 (best, electric)",
+  "tank_l": "60 to 74"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "code": "G70",
+   "from": 2022
+  }
+ ],
+ "special": [
+  {
+   "name": "i7 M70 xDrive",
+   "years": "from 2023",
+   "what": "Electric top model."
+  },
+  {
+   "name": "7 Series Protection",
+   "years": "from 2023",
+   "what": "Armoured version, certified VR10 (i7: VR9)."
+  }
+ ],
+ "models": [
+  {
+   "name": "735i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 200,
+   "from": 2022,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "740i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 280,
+   "from": 2022,
+   "fuel": "Petrol",
+   "nm": 540,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "760i xDrive",
+   "engine": "S68",
+   "family": "S68",
+   "kw": 400,
+   "from": 2022,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 4.2,
+   "vmax": 250
+  },
+  {
+   "name": "750e xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 360,
+   "from": 2023,
+   "fuel": "Hybrid",
+   "nm": 700,
+   "t100": 4.8,
+   "vmax": 250
+  },
+  {
+   "name": "M760e xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 420,
+   "from": 2023,
+   "fuel": "Hybrid",
+   "nm": 800,
+   "t100": 4.3,
+   "vmax": 250
+  },
+  {
+   "name": "740d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 210,
+   "from": 2023,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "i7 eDrive50",
+   "kw": 335,
+   "from": 2023,
+   "fuel": "Electric",
+   "nm": 650,
+   "t100": 5.5,
+   "vmax": 205
+  },
+  {
+   "name": "i7 xDrive60",
+   "kw": 400,
+   "from": 2022,
+   "fuel": "Electric",
+   "nm": 745,
+   "t100": 4.7,
+   "vmax": 240
+  },
+  {
+   "name": "i7 M70 xDrive",
+   "kw": 485,
+   "from": 2023,
+   "fuel": "Electric",
+   "nm": 1100,
+   "t100": 3.7,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed Steptronic automatic",
+   "gears": 8,
+   "models": "all with a combustion engine",
+   "years": "from 2022"
+  },
+  {
+   "name": "Single-speed reduction gear",
+   "gears": 1,
+   "models": "i7",
+   "years": "from 2022"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones, air springs, electronic dampers"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle, air springs, electronic dampers"
+  },
+  {
+   "k": "Steering",
+   "v": "Electric, variable ratio; all-wheel steering optional"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "19 inch wheels, up to 22 inch optional"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2022-04",
+   "what": "Shown in Munich."
+  },
+  {
+   "when": "2022-11",
+   "what": "Sales start, i7 xDrive60 first in Europe."
+  },
+  {
+   "when": "2023-03",
+   "what": "Diesel and plug-in hybrids in Europe."
+  },
+  {
+   "when": "2023-04",
+   "what": "i7 M70 xDrive shown in Shanghai."
+  },
+  {
+   "when": "2023-07",
+   "what": "i7 M70 and eDrive50 on sale."
+  },
+  {
+   "when": "2023-12",
+   "what": "Hands-off Level 3 driving offered as an option."
+  },
+  {
+   "when": "2026-04",
+   "what": "Facelift shown in Beijing."
+  }
+ ],
+ "facelift": {
+  "when": "2026-04",
+  "changes": [
+   "Panoramic iDrive display across the base of the windscreen",
+   "i7 battery 112.5 kWh, range up to 728 km",
+   "Charging up to 250 kW",
+   "New model names and engine versions from mid 2026"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G70-rear",
+   "kind": "rear",
+   "caption": "BMW 740d (G70), rear three-quarter",
+   "author": "Alexander-93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G70_740d_DSC_6000.jpg"
+  },
+  {
+   "image": "photo/G70-inside",
+   "kind": "inside",
+   "caption": "BMW 7 Series (G70) cockpit",
+   "author": "Damian B Oh",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G70_BMW_Individual_Merino_Leather_Amarone_%2813%29.jpg"
+  }
+ ],
+ "doubts": [
+  "735i, 740i and 760i are not sold in Europe.",
+  "Performance figures are for the pre-facelift cars.",
+  "Start year of the Protection version not checked against a date."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G70"
+ ]
+}

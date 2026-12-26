@@ -1,0 +1,181 @@
+{
+ "slug": "2000-CS",
+ "position": 76,
+ "name": "New Class coupé (2000 C / CS)",
+ "series": "New Class and 02",
+ "from": 1965,
+ "to": 1970,
+ "bodies": [
+  "Coupé"
+ ],
+ "story": "The coupé of the New Class, with the 2.0-litre engine and bodies built by Karmann. It offered comfort with a sporty heart. It grew into the six-cylinder E9 coupé.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/2000-CS",
+  "caption": "BMW 2000 CS",
+  "author": "Rudolf Stricker",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_2000_CS_1.jpg"
+ },
+ "facts": [
+  {
+   "k": "Design",
+   "v": "BMW, under Wilhelm Hofmeister"
+  },
+  {
+   "k": "Built",
+   "v": "About 13,700"
+  },
+  {
+   "k": "Built at",
+   "v": "Bodies by Karmann, Osnabrück"
+  },
+  {
+   "k": "Replaced by",
+   "v": "E9 coupé (2800 CS)"
+  }
+ ],
+ "size": {
+  "length_mm": "4530",
+  "width_mm": "1675",
+  "height_mm": "1360",
+  "wheelbase_mm": "2550",
+  "weight_kg": "1180"
+ },
+ "body_list": [
+  {
+   "name": "Coupé",
+   "code": "120",
+   "from": 1965,
+   "to": 1970,
+   "made": 13700
+  }
+ ],
+ "special": [
+  {
+   "name": "2000 C",
+   "years": "1967 to 1968",
+   "made": 443,
+   "what": "The rarest version: 100 PS with a manual gearbox."
+  }
+ ],
+ "models": [
+  {
+   "name": "2000 C",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 74,
+   "from": 1967,
+   "to": 1968,
+   "fuel": "Petrol",
+   "nm": 157,
+   "vmax": 172
+  },
+  {
+   "name": "2000 CA",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 74,
+   "from": 1965,
+   "to": 1970,
+   "fuel": "Petrol",
+   "nm": 157,
+   "t100": 15,
+   "vmax": 172
+  },
+  {
+   "name": "2000 CS",
+   "engine": "M10",
+   "family": "M10",
+   "kw": 88,
+   "from": 1965,
+   "to": 1970,
+   "fuel": "Petrol",
+   "nm": 167,
+   "t100": 10.5,
+   "vmax": 185
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual, fully synchronised",
+   "gears": 4,
+   "models": "2000 C, CS",
+   "years": "1965 to 1970"
+  },
+  {
+   "name": "3-speed automatic",
+   "gears": 3,
+   "models": "2000 CA",
+   "years": "1965 to 1970"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with lower arms; anti-roll bar on the CS"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Semi-trailing arms with coil springs; anti-roll bar on the CS"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1965,
+   "model": "2000 CS",
+   "what": "The 2.0-litre version of the M10 engine came with the coupé, months before the saloon got it."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1965-06",
+   "what": "Coupé presented."
+  },
+  {
+   "when": "1965-11",
+   "what": "Body production starts at Karmann."
+  },
+  {
+   "when": "1967-05",
+   "what": "2000 C with manual gearbox and 100 PS added."
+  },
+  {
+   "when": "1968-09",
+   "what": "The E9 2800 CS appears; the CA and CS stay on as cheaper choices."
+  },
+  {
+   "when": "1970",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/2000-CS-rear",
+   "kind": "rear",
+   "caption": "BMW 2000 CS from behind",
+   "author": "Stahlkocher",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_2000_CS_champagne_h.jpg"
+  },
+  {
+   "image": "photo/2000-CS-inside",
+   "kind": "inside",
+   "caption": "BMW 2000 CS dashboard",
+   "author": "Marcello migliavh",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_2000CS_interno.jpg"
+  }
+ ],
+ "doubts": [
+  "2000 C count: 443 in the text, 3,692 in one table.",
+  "The 'first' on the 2.0 engine follows from the text: the saloon came six months after the coupé."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_Neue_Klasse"
+ ]
+}

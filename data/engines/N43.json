@@ -1,0 +1,455 @@
+{
+ "key": "N43",
+ "code": "N43",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2007 to 2013",
+ "year": 2007,
+ "size": "1.6 to 2.0 L",
+ "story": "A four with direct injection that burns a lean mix at light load, and no Valvetronic. It cut fuel use sharply against the N45. It was not sold where fuel is high in sulphur.",
+ "m": false,
+ "photo": {
+  "image": "engine/N43",
+  "caption": "N43B20 four in a BMW E88, engine bay",
+  "author": "Phosmux",
+  "source": "https://commons.wikimedia.org/wiki/File:Motorraum_eines_BMW_E88.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts, 4 valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "VANOS, no Valvetronic"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection, lean burn at part load"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Red line",
+   "v": "7,300 rpm"
+  }
+ ],
+ "known_for": [
+  "Timing chain guides can break and block the oil strainer",
+  "Trouble with injectors, ignition coils and the NOx sensor"
+ ],
+ "before": "N46",
+ "after": "N13",
+ "doubts": [
+  "Firing order not listed for this engine by name in the sources read.",
+  "N43B16: 82 x 75.6.",
+  "1.6 size: German 1,597 cc, English 1,599 cc.",
+  "German says to 2013; fam list says 2011.",
+  "Thermostat temperature not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Worked out from the N42 and N53 family.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst right behind the manifold is drawn the usual way.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the N55."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N43",
+  "https://de.wikipedia.org/wiki/BMW_N43",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/1_series_e87/116i_n43_5-door/3_technical_data/17__cooling_system_(n43)/00__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e81_e87_e88___n43/",
+  "https://workshop-manuals.com/bmw/3_series_e90/316i_n43_sal/3_technical_data/17__cooling_system_(n43)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e90_e91_e92_e93___n43/",
+  "https://workshop-manuals.com/bmw/5_series_e60/520i_n43_sal/3_technical_data/17__cooling_system_(n43)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e60_e61___n43/",
+  "https://workshop-manuals.com/bmw/1_series_e87/116i_n43_5-door/3_technical_data/17__cooling_system_(n43)/00__coolant_checking_cooling_system/2_td__radiator_and_mounting_parts_n42_n40_n46_n45_n43/",
+  "https://workshop-manuals.com/bmw/1_series_e81/116i_n43_3-door/3_technical_data/11__engine_(n43)/40__oil_supply/1_td__oil_supply_n43___b20/",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "near",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "both",
+    "axis": [
+     0.78,
+     -0.7,
+     0.26
+    ],
+    "start": [
+     62,
+     -114.6,
+     60
+    ]
+   },
+   "belts": {
+    "style": "bowl",
+    "windows": 0,
+    "bolts": 8,
+    "runs": [
+     {
+      "ribs": 6,
+      "double": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        102,
+        58,
+        32
+       ],
+       [
+        "alt",
+        231,
+        52,
+        28
+       ],
+       [
+        "roller",
+        178,
+        -10,
+        26
+       ],
+       [
+        "ac",
+        281,
+        -94,
+        54
+       ],
+       [
+        "steer",
+        175,
+        -158,
+        45
+       ],
+       [
+        "roller",
+        80,
+        -108,
+        25
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 7300,
+  "red_line": 7300,
+  "built": "Built from the measures of the N43B20: bore 84 mm, stroke 90 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two camshafts, 4 valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "90 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "7,300 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "4"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 22 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "90 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "21.9 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "bowl for direct injection"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "VANOS, no Valvetronic"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A single row chain runs from the crankshaft round both cam sprockets, with guide rails and a hydraulic tensioner.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One ribbed belt runs round the crank pulley and turns the alternator, air conditioning and steering pump. The belt has ribs on both sides, so its back can turn a wheel too. A roller on a sprung arm keeps the belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection, lean burn at part load"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "N43B16",
+   "cc": 1597,
+   "bore": 82.0,
+   "stroke": 75.6,
+   "kw": 90,
+   "rpm": 6000,
+   "nm": 160,
+   "cars": "116i E87, 316i E90",
+   "years": "2007 to 2013"
+  },
+  {
+   "code": "N43B20",
+   "cc": 1995,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 90,
+   "rpm": 6000,
+   "nm": 185,
+   "cars": "116i E87",
+   "years": "2009 to 2013"
+  },
+  {
+   "code": "N43B20",
+   "cc": 1995,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 105,
+   "rpm": 6000,
+   "nm": 190,
+   "cars": "118i E87, 318i E90",
+   "years": "2007 to 2013"
+  },
+  {
+   "code": "N43B20",
+   "cc": 1995,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "kw": 125,
+   "rpm": 6700,
+   "nm": 210,
+   "cars": "120i E87, 320i E90, 520i E60",
+   "years": "2007 to 2013"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "4.25 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "7.0 to 7.6 litres in the E87",
+   "note": "E90: 8.4 (manual) to 9.2 (automatic). E60: 7.4 to 7.8. Cap opens at 2 bar."
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "slug": "F48",
+ "position": 49,
+ "name": "X1",
+ "codes": [
+  "F48",
+  "F49"
+ ],
+ "series": "X1",
+ "from": 2015,
+ "to": 2022,
+ "bodies": [
+  "SUV",
+  "Long SUV"
+ ],
+ "story": "The second X1. It moved to a front wheel drive base with engines mounted across the car, which made it a more upright and roomy small SUV.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/F48",
+  "caption": "BMW X1 xDrive25d (F48)",
+  "author": "ThomasGigold",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_X1_xDrive25d_%28F48%29_-_Frontansicht_%28cropped%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Calvin Luk"
+  },
+  {
+   "k": "Built at",
+   "v": "Regensburg, Born (VDL Nedcar), Shenyang and others"
+  },
+  {
+   "k": "Followed",
+   "v": "E84"
+  }
+ ],
+ "size": {
+  "length_mm": "4439",
+  "cd": "0.28 to 0.29",
+  "wheelbase_mm": "2670",
+  "tank_l": "51 to 61"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "F48",
+   "from": 2015,
+   "to": 2022
+  },
+  {
+   "name": "Long wheelbase SUV (China)",
+   "code": "F49",
+   "from": 2016
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive18i",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 105,
+   "from": 2015,
+   "to": 2022,
+   "fuel": "Petrol",
+   "nm": 220,
+   "t100": 9.6,
+   "vmax": 205
+  },
+  {
+   "name": "sDrive20i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 141,
+   "from": 2015,
+   "to": 2022,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 7.6,
+   "vmax": 226
+  },
+  {
+   "name": "xDrive20i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 141,
+   "from": 2015,
+   "to": 2022,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive25i",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 170,
+   "from": 2016,
+   "to": 2022,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 6.5,
+   "vmax": 235
+  },
+  {
+   "name": "xDrive25e",
+   "engine": "B38",
+   "family": "B38",
+   "kw": 168,
+   "from": 2019,
+   "to": 2022,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "xDrive25Le",
+   "engine": "B38",
+   "family": "B38",
+   "from": 2016,
+   "to": 2022,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "sDrive16d",
+   "engine": "B37",
+   "family": "B37",
+   "kw": 85,
+   "from": 2015,
+   "to": 2022,
+   "fuel": "Diesel",
+   "nm": 270,
+   "t100": 11.1,
+   "vmax": 190
+  },
+  {
+   "name": "sDrive18d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 110,
+   "from": 2015,
+   "to": 2022,
+   "fuel": "Diesel",
+   "nm": 330,
+   "t100": 9.3,
+   "vmax": 205
+  },
+  {
+   "name": "sDrive20d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 140,
+   "from": 2015,
+   "to": 2022,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.9,
+   "vmax": 222
+  },
+  {
+   "name": "xDrive25d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 170,
+   "from": 2016,
+   "to": 2022,
+   "fuel": "Diesel",
+   "nm": 450,
+   "t100": 6.6,
+   "vmax": 235
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "sDrive16d, 18d, 18i"
+  },
+  {
+   "name": "7-speed dual clutch",
+   "gears": 7,
+   "models": "sDrive20i; 18i from late 2020"
+  },
+  {
+   "name": "8-speed automatic",
+   "code": "Aisin",
+   "gears": 8,
+   "models": "xDrive versions, sDrive20d",
+   "gearbox": "Aisin-8"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with aluminium and steel parts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link axle, light steel"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Front (sDrive) or all wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2015,
+   "model": "all",
+   "what": "First X1 with a front wheel drive base."
+  },
+  {
+   "year": 2016,
+   "model": "xDrive25Le",
+   "what": "New all wheel drive plug-in hybrid for the Chinese long wheelbase X1."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2015-06",
+   "what": "Production starts."
+  },
+  {
+   "when": "2015-09",
+   "what": "Shown at the Frankfurt show."
+  },
+  {
+   "when": "2016-05",
+   "what": "Long wheelbase version on sale in China."
+  },
+  {
+   "when": "2019-05",
+   "what": "Facelift shown."
+  },
+  {
+   "when": "2020-03",
+   "what": "Plug-in hybrid sold outside China."
+  },
+  {
+   "when": "2022-06",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2019-05",
+  "changes": [
+   "New LED headlights offered",
+   "New bumpers",
+   "New wheels",
+   "Larger kidney grille"
+  ],
+  "known": true
+ },
+ "doubts": [
+  "Sources give the xDrive25e 162 or 168 kW.",
+  "Width and height not taken: not read in the sources used."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_X1_(F48)",
+  "https://de.wikipedia.org/wiki/BMW_F48"
+ ]
+}

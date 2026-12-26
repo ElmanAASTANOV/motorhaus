@@ -1,0 +1,378 @@
+{
+ "slug": "E23",
+ "position": 16,
+ "name": "7 Series",
+ "codes": [
+  "E23"
+ ],
+ "series": "7 Series",
+ "from": 1977,
+ "to": 1986,
+ "bodies": [
+  "Sedan"
+ ],
+ "story": "The first 7 Series, built from 1977 to 1986 to replace the big E3 sedans. It was BMW's test bed for car electronics, with an on-board computer, ABS and engine management arriving here first.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/E23",
+  "caption": "1977 BMW 733i (E23)",
+  "author": "Rutger van der Maar",
+  "source": "https://commons.wikimedia.org/wiki/File:1977_BMW_733i_%28E23%29_%2852830035314%29.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Developed under Paul Bracq; exterior by Manfred Rennen"
+  },
+  {
+   "k": "Built",
+   "v": "285,029"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing; also Rosslyn (South Africa)"
+  },
+  {
+   "k": "Replaced",
+   "v": "E3 sedans"
+  },
+  {
+   "k": "Followed by",
+   "v": "E32"
+  }
+ ],
+ "size": {
+  "length_mm": "4860 (US cars 5014)",
+  "width_mm": "1800",
+  "height_mm": "1430",
+  "wheelbase_mm": "2795",
+  "weight_kg": "1470 to 1700",
+  "cd": "0.40",
+  "boot_l": "480",
+  "tank_l": "90 to 100"
+ },
+ "body_list": [
+  {
+   "name": "Sedan",
+   "from": 1977,
+   "to": 1986,
+   "made": 285029
+  }
+ ],
+ "special": [
+  {
+   "name": "745i",
+   "years": "1979 to 1986",
+   "what": "Turbocharged six with 185 kW, automatic only."
+  },
+  {
+   "name": "South African 745i",
+   "years": "1983 to 1987",
+   "made": 192,
+   "what": "Unblown M88 engine from the M1 line, 210 kW."
+  },
+  {
+   "name": "725i",
+   "made": 921,
+   "what": "Made for government fleets limited to 2.5 litres."
+  },
+  {
+   "name": "L7",
+   "years": "to 1987",
+   "what": "Luxury 735i for the US market."
+  }
+ ],
+ "models": [
+  {
+   "name": "725i",
+   "engine": "M30B25",
+   "family": "M30",
+   "kw": 110,
+   "from": 1981,
+   "to": 1986,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "728",
+   "engine": "M30B28V",
+   "family": "M30",
+   "kw": 125,
+   "from": 1977,
+   "to": 1979,
+   "fuel": "Petrol",
+   "nm": 233,
+   "t100": 10.1,
+   "vmax": 192
+  },
+  {
+   "name": "728i",
+   "engine": "M30B28",
+   "family": "M30",
+   "kw": 135,
+   "from": 1979,
+   "to": 1986,
+   "fuel": "Petrol",
+   "nm": 235,
+   "t100": 9.5,
+   "vmax": 195
+  },
+  {
+   "name": "730",
+   "engine": "M30B30V",
+   "family": "M30",
+   "kw": 135,
+   "from": 1977,
+   "to": 1979,
+   "fuel": "Petrol",
+   "nm": 255,
+   "t100": 9.6,
+   "vmax": 200
+  },
+  {
+   "name": "732i",
+   "engine": "M30B32",
+   "family": "M30",
+   "kw": 145,
+   "from": 1979,
+   "to": 1986,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 8.7,
+   "vmax": 205
+  },
+  {
+   "name": "733i",
+   "engine": "M30B32",
+   "family": "M30",
+   "kw": 145,
+   "from": 1977,
+   "to": 1982,
+   "fuel": "Petrol",
+   "nm": 280,
+   "t100": 8.9,
+   "vmax": 205
+  },
+  {
+   "name": "733i (US)",
+   "engine": "M30B32",
+   "family": "M30",
+   "kw": 132,
+   "from": 1978,
+   "to": 1984,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "735i",
+   "engine": "M90",
+   "kw": 160,
+   "from": 1979,
+   "to": 1982,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 7.9,
+   "vmax": 217
+  },
+  {
+   "name": "735i",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 160,
+   "from": 1982,
+   "to": 1986,
+   "fuel": "Petrol",
+   "nm": 310,
+   "t100": 7.9,
+   "vmax": 217
+  },
+  {
+   "name": "735i (US)",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 136,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "L7 (US)",
+   "engine": "M30B34",
+   "family": "M30",
+   "kw": 136,
+   "from": 1985,
+   "to": 1987,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "745i",
+   "engine": "M102",
+   "family": "M102",
+   "kw": 185,
+   "from": 1980,
+   "to": 1982,
+   "fuel": "Petrol",
+   "nm": 380,
+   "t100": 7.9,
+   "vmax": 227
+  },
+  {
+   "name": "745i",
+   "engine": "M106",
+   "family": "M106",
+   "kw": 185,
+   "from": 1983,
+   "to": 1986,
+   "fuel": "Petrol",
+   "nm": 380,
+   "t100": 7.9,
+   "vmax": 227
+  },
+  {
+   "name": "745i (South Africa)",
+   "engine": "M88/3",
+   "family": "M88",
+   "kw": 210,
+   "from": 1984,
+   "to": 1986,
+   "fuel": "Petrol"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "4-speed manual",
+   "gears": 4
+  },
+  {
+   "name": "5-speed manual",
+   "code": "Getrag",
+   "gears": 5
+  },
+  {
+   "name": "3-speed automatic",
+   "code": "ZF 3HP22",
+   "gears": 3,
+   "models": "745i with M102",
+   "gearbox": "ZF-3HP22"
+  },
+  {
+   "name": "4-speed automatic",
+   "code": "ZF 4HP22",
+   "gears": 4,
+   "models": "745i with M106",
+   "gearbox": "ZF-4HP22"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts with two lower links, a new design"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Independent, updated in 1982"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "195/70 R14 and 205/70 R14; Michelin TRX optional"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1977,
+   "model": "all",
+   "what": "First BMW with an on-board computer, service interval indicator and Check Control panel."
+  },
+  {
+   "year": 1977,
+   "model": "all",
+   "what": "First BMW with the double-joint front axle."
+  },
+  {
+   "year": 1977,
+   "model": "all",
+   "what": "First BMW to offer anti-lock brakes (ABS)."
+  },
+  {
+   "year": 1979,
+   "model": "732i",
+   "what": "First BMW with Bosch Motronic, one computer for fuel injection and ignition."
+  },
+  {
+   "year": 1985,
+   "model": "all",
+   "what": "First BMW to offer a driver airbag (option)."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1977",
+   "what": "Production and sales start."
+  },
+  {
+   "when": "1979",
+   "what": "732i with Bosch Motronic and the turbocharged 745i."
+  },
+  {
+   "when": "1982-09",
+   "what": "Facelift for the 1983 model year."
+  },
+  {
+   "when": "1983",
+   "what": "South African 745i with the M88 engine."
+  },
+  {
+   "when": "1985-04",
+   "what": "Driver airbag optional."
+  },
+  {
+   "when": "1986",
+   "what": "E32 takes over."
+  }
+ ],
+ "facelift": {
+  "when": "1982-09",
+  "changes": [
+   "Wider, more angular kidney grille",
+   "New front spoiler and bumpers",
+   "New dashboard and instruments",
+   "Updated rear suspension",
+   "New 3.4 litre engine in the 735i"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E23-rear",
+   "kind": "rear",
+   "caption": "E23 sedan, rear three-quarter",
+   "author": "Rudolf Stricker",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E23_rear_20080730.jpg"
+  },
+  {
+   "image": "photo/E23-inside",
+   "kind": "inside",
+   "caption": "Instruments of a 745iA (E23)",
+   "author": "Freud",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_745iA_Cockpit.jpg"
+  },
+  {
+   "image": "photo/E23-engine",
+   "kind": "engine",
+   "caption": "Six-cylinder engine of an E23 728",
+   "author": "MatthiasWiki95",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_E23_728_Motorabdeckung.jpg"
+  }
+ ],
+ "doubts": [
+  "ABS and the other 1977 items are dated to the model launch; the source gives no option year.",
+  "Driver airbag date April 1985 per English Wikipedia."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E23",
+  "https://en.wikipedia.org/wiki/BMW_7_Series_(E23)",
+  "https://www.auto-data.net/en/bmw-7-series-model-945"
+ ]
+}

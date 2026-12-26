@@ -1,0 +1,311 @@
+{
+ "key": "P60",
+ "code": "P60",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2001 to 2005",
+ "year": 2001,
+ "size": "4.0 L",
+ "story": "A 4.0 litre racing V8 that BMW Motorsport made for the E46 M3 GTR, after the straight six could not keep up in American GT racing. A milder version went into a very small run of road cars built to meet the rules.",
+ "m": false,
+ "photo": {
+  "image": "engine/P60",
+  "caption": "P60B40 racing V8 in the BMW Museum, Munich",
+  "author": "Jiří Sedláček",
+  "source": "https://commons.wikimedia.org/wiki/File:Touring_race_engine_P60_B40_in_BMW-Museum_in_Munich,_Bayern.JPG",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Fuel feed",
+   "v": "Dry sump oil system, kept in the road car"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  }
+ ],
+ "known_for": [
+  "Road car project stopped after the race rules changed at the end of 2001"
+ ],
+ "firsts": [
+  {
+   "year": 2001,
+   "what": "M3 GTR with this V8 won the GT class of the American Le Mans Series"
+  },
+  {
+   "year": 2004,
+   "what": "M3 GTR won the 24 Hours Nurburgring, and again in 2005"
+  }
+ ],
+ "doubts": [
+  "Rod length not found.",
+  "Cylinder numbering by bank not stated in the source.",
+  "Stroke and firing order rest on en.wikipedia.",
+  "Road car power: German E46 table 257 kW (350 PS) at 7,250; English article 285 kW at 7,000. German used.",
+  "No bore, stroke or weight found.",
+  "Coolant data not found: type, amount, thermostat and cap.",
+  "BMW M says chain drive; how the chains run is not stated. One per bank is a guess.",
+  "Pistons worked out.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: A racing engine; whether it ran with a catalyst is not known, so none is drawn."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_M3",
+  "https://de.wikipedia.org/wiki/BMW_E46",
+  "https://en.wikipedia.org/wiki/BMW_P60B40",
+  "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-gtr-strassenversion.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 94.0,
+   "stroke": 72.0,
+   "firing_order": [
+    1,
+    8,
+    3,
+    6,
+    4,
+    5,
+    2,
+    7
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "vee-each",
+    "links": "roller"
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "axis": [
+     0.62,
+     -0.76,
+     -0.18
+    ],
+    "start": [
+     60,
+     -149.4,
+     -40
+    ]
+   }
+  },
+  "order": [
+   1,
+   8,
+   3,
+   6,
+   4,
+   5,
+   2,
+   7
+  ],
+  "order_known": true,
+  "top_rpm": 7200,
+  "red_line": null,
+  "built": "Built from the measures of the P60B40: bore 94 mm, stroke 72 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Bore",
+     "v": "94 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "500 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "32, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "12 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "72 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "8"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Light race pistons with four valve pockets.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "94 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "72 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts per bank",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Chains drive the four camshafts.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Drive",
+     "v": "chain"
+    },
+    {
+     "k": "Camshafts",
+     "v": "four"
+    }
+   ]
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Dry sump oil system, kept in the road car"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "P60B40",
+   "cc": 3997,
+   "kw": 330,
+   "cars": "M3 GTR race car E46",
+   "years": "2001"
+  },
+  {
+   "code": "P60B40",
+   "cc": 3997,
+   "kw": 257,
+   "rpm": 7250,
+   "nm": 365,
+   "cars": "M3 GTR road car E46",
+   "years": "2001"
+  }
+ ]
+}

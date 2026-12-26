@@ -1,0 +1,4400 @@
+{
+ "S54": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 1,
+   "also": [
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast",
+   "height": 32.3,
+   "pin": 21,
+   "weight": 470
+  },
+  "timing_text": "One double roller chain runs from the crankshaft round both cam sprockets. An aluminium guide rail sits on the intake side. A hydraulic tensioner on the exhaust side pushes a two part tensioning rail against the chain.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double roller chain"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cam sprockets"
+   },
+   {
+    "k": "Guide",
+    "v": "one aluminium rail, intake side"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic, on a long and a short rail"
+   }
+  ],
+  "piston_text": "Cast aluminium with four valve pockets and a graphite coat on the slipper skirt. Nozzles spray oil under each crown.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "raised, four valve pockets"
+   },
+   {
+    "k": "Skirt",
+    "v": "slipper, graphite coated"
+   },
+   {
+    "k": "Weight",
+    "v": "about 470 g"
+   },
+   {
+    "k": "Pin",
+    "v": "21 mm"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST609%20Motorsport%20Technology%20Workbook%20%28Archive%201%29/03_M%2520Engines.pdf"
+  ],
+  "doubts": [
+   "Tensioner side and guide side read from the drawing on page 82, seen from the front.",
+   "Raised crown taken from the 11.5 to 1 compression and photos, not from text.",
+   "Compression height 32.3 mm is from Mahle replacement pistons.",
+   "BMW does not say whether 470 g includes pin and rings."
+  ]
+ },
+ "S62": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-one",
+   "bank_second": true,
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "second single roller chain on each head from intake to exhaust cam",
+    "oil pump by chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron and tin",
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "One double roller chain runs from the crankshaft round the intake cams of both banks. A V shaped rail sits in the middle, a straight rail on cylinders 5 to 8, and a curved tensioning rail on cylinders 1 to 4. A short single chain on each head turns the exhaust cam, with its own tensioner between the two sprockets.",
+  "timing_facts": [
+   {
+    "k": "Primary chain",
+    "v": "double roller, one for both banks"
+   },
+   {
+    "k": "Second chains",
+    "v": "single roller, intake to exhaust cam"
+   },
+   {
+    "k": "Guides",
+    "v": "V rail in the middle, straight rail on bank 2"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic"
+   }
+  ],
+  "timing_wear": "Chain guide rails wear with age.",
+  "piston_text": "Short skirt pistons with a tin based coat to run in Alusil bores. Oil jets cool them, and the two banks use different pistons because the pin sits off centre.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Skirt",
+    "v": "short, iron and tin coated"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST037%20M5%20Complete%20Vehicle/2%20M5%20Engine%20S62B50.pdf"
+  ],
+  "doubts": [
+   "Flat crown with four pockets worked out from the engine family and compression.",
+   "Tensioner on the outer (exhaust) side of bank 1 to 4 worked out from a front view."
+  ]
+ },
+ "M54": {
+  "timing": {
+   "kind": "chain",
+   "path": "exhaust-then-intake",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 1,
+   "also": [
+    "second single chain from exhaust to intake cam with its own tensioner",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "A single chain runs from the crankshaft to the exhaust cam. A short second chain goes on to the intake cam. A hydraulic tensioner on the exhaust side keeps the long chain tight, with a plain guide rail on the intake side.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single row chains"
+   },
+   {
+    "k": "Long chain",
+    "v": "crank to exhaust cam"
+   },
+   {
+    "k": "Short chain",
+    "v": "exhaust cam to intake cam"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Light cast aluminium pistons with four valve pockets. The skirt is shorter than on the M52 and has a graphite coat.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Skirt",
+    "v": "short, graphite coated"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/03_M54%20Engine.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf"
+  ],
+  "doubts": [
+   "Tensioner side and guide count worked out from the engine family.",
+   "Flat crown worked out from photos.",
+   "M54 uses the same piston family with a shorter skirt (BMW paper)."
+  ]
+ },
+ "M50": {
+  "timing": {
+   "kind": "chain",
+   "path": "exhaust-then-intake",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 1,
+   "also": [
+    "second single chain from exhaust to intake cam",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "A single roller chain runs from the crankshaft to the exhaust cam. A short second chain goes on to the intake cam. A hydraulic tensioner on the exhaust side presses a rail on the long chain, and a guide rail sits opposite.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single row chains"
+   },
+   {
+    "k": "Long chain",
+    "v": "crank to exhaust cam"
+   },
+   {
+    "k": "Short chain",
+    "v": "exhaust cam to intake cam"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets. Nozzles spray oil under the crowns.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf"
+  ],
+  "doubts": [
+   "Drive worked out from the M50 family; check for this engine.",
+   "Flat crown worked out from photos."
+  ]
+ },
+ "M52": {
+  "timing": {
+   "kind": "chain",
+   "path": "exhaust-then-intake",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 1,
+   "also": [
+    "second single chain from exhaust to intake cam",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "A single roller chain runs from the crankshaft to the exhaust cam. A short second chain goes on to the intake cam. A hydraulic tensioner on the exhaust side presses a rail on the long chain, and a guide rail sits opposite.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single row chains"
+   },
+   {
+    "k": "Long chain",
+    "v": "crank to exhaust cam"
+   },
+   {
+    "k": "Short chain",
+    "v": "exhaust cam to intake cam"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets. Nozzles spray oil under the crowns.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf"
+  ],
+  "doubts": [
+   "Drive worked out from the M50 family; check for this engine.",
+   "Flat crown worked out from photos."
+  ]
+ },
+ "M56": {
+  "timing": {
+   "kind": "chain",
+   "path": "exhaust-then-intake",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 1,
+   "also": [
+    "second single chain from exhaust to intake cam",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "A single roller chain runs from the crankshaft to the exhaust cam. A short second chain goes on to the intake cam. A hydraulic tensioner on the exhaust side presses a rail on the long chain, and a guide rail sits opposite.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single row chains"
+   },
+   {
+    "k": "Long chain",
+    "v": "crank to exhaust cam"
+   },
+   {
+    "k": "Short chain",
+    "v": "exhaust cam to intake cam"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets. Nozzles spray oil under the crowns.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/03_M54%20Engine.pdf"
+  ],
+  "doubts": [
+   "The M56 is the low emission M54; taken from the M54."
+  ]
+ },
+ "S50": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 1,
+   "also": [
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 4,
+   "skirt": "slipper",
+   "jets": true
+  },
+  "timing_text": "On the European S50 one double chain runs from the crankshaft round both cam sprockets. A guide rail sits on the intake side and a hydraulic tensioner presses a rail on the exhaust side.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cam sprockets"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "High compression pistons with four valve pockets. Oil jets cool them.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "raised, four valve pockets"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Worked out from the S54, which grew from the European S50. Not read.",
+   "The US S50 is different: it uses the two single chains of the M50."
+  ]
+ },
+ "S52": {
+  "timing": {
+   "kind": "chain",
+   "path": "exhaust-then-intake",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 1,
+   "also": [
+    "second single chain from exhaust to intake cam",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "A single roller chain runs from the crankshaft to the exhaust cam. A short second chain goes on to the intake cam. A hydraulic tensioner on the exhaust side presses a rail on the long chain, and a guide rail sits opposite.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single row chains"
+   },
+   {
+    "k": "Long chain",
+    "v": "crank to exhaust cam"
+   },
+   {
+    "k": "Short chain",
+    "v": "exhaust cam to intake cam"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets. Nozzles spray oil under the crowns.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST034%20E46%20Complete%20Vehicle/9%20Engines.pdf"
+  ],
+  "doubts": [
+   "Worked out from the M52 it is built on."
+  ]
+ },
+ "N52": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "vacuum pump",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "jets": true,
+   "made": "cast",
+   "coat": "iron"
+  },
+  "timing_text": "One single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and a short upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Guides",
+    "v": "long rail and clip on upper rail"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve reliefs. Oil jets cool the underside.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology%20%28Archive%201%29/04_N52%20Engine.pdf"
+  ],
+  "doubts": [
+   "Chain type (sleeve) and tensioner side worked out, not read.",
+   "Iron coat on the piston worked out from the Alusil bores."
+  ]
+ },
+ "N51": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "vacuum pump",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "jets": true,
+   "made": "cast",
+   "coat": "iron"
+  },
+  "timing_text": "One single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and a short upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Guides",
+    "v": "long rail and clip on upper rail"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve reliefs. Oil jets cool the underside.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology%20%28Archive%201%29/04_N52%20Engine.pdf"
+  ],
+  "doubts": [
+   "Chain type (sleeve) and tensioner side worked out, not read.",
+   "Worked out from the N52, same family.",
+   "Iron coat on the piston worked out from the Alusil bores."
+  ]
+ },
+ "N53": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "vacuum pump",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "jets": true,
+   "made": "cast",
+   "coat": "iron"
+  },
+  "timing_text": "One single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and a short upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Guides",
+    "v": "long rail and clip on upper rail"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons shaped for fuel injected straight into the cylinder. Oil jets cool the underside.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl for direct injection"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology%20%28Archive%201%29/04_N52%20Engine.pdf"
+  ],
+  "doubts": [
+   "Chain type (sleeve) and tensioner side worked out, not read.",
+   "Worked out from the N52, same family.",
+   "Iron coat on the piston worked out from the Alusil bores."
+  ]
+ },
+ "N55": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil and vacuum pump by a second chain"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "One single row chain runs from the crankshaft to both cam sprockets. Plastic rails guide it and a hydraulic tensioner keeps it tight. A second chain drives the oil pump.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   },
+   {
+    "k": "Oil pump",
+    "v": "own chain"
+   }
+  ],
+  "piston_text": "Full slipper skirt piston, 82.5 mm, with a graphite coat and a steel insert for the top ring. Oil jets cool the crown.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "slipper, graphite coated"
+   },
+   {
+    "k": "Top ring",
+    "v": "plain, in a steel insert"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST916%20N55%20Engine/N55_Engine_web.pdf"
+  ],
+  "doubts": [
+   "Chain path, links, tensioner side and guide count worked out from N54/N55 family.",
+   "Bowl crown worked out: direct injection."
+  ]
+ },
+ "N63": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each",
+   "rows": 1,
+   "links": "tooth",
+   "tensioner": "hydraulic",
+   "guides": 2,
+   "also": [
+    "oil pump by chain from the rear of the crank"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "jets": true,
+   "made": "cast",
+   "coat": "iron"
+  },
+  "timing_text": "Each bank has its own tooth roller chain from the crankshaft to both cam sprockets. Each chain has a tensioning rail, a slide rail and a hydraulic tensioner that also sprays oil on the chain.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "one per bank"
+   },
+   {
+    "k": "Type",
+    "v": "tooth roller chain"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic, with oil spray"
+   },
+   {
+    "k": "Rails",
+    "v": "same parts on both banks"
+   }
+  ],
+  "timing_wear": "Chains stretch and plastic rails wear on early N63 engines.",
+  "piston_text": "Cast aluminium pistons for direct injection, cooled by double oil jets. Each jet serves a pair of facing cylinders.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "shaped for direct injection"
+   },
+   {
+    "k": "Cooling",
+    "v": "double oil jets"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/07_N63%20Engine.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1511%20N63TU2%20Engine/N63TU2%20Engine.pdf"
+  ],
+  "doubts": [
+   "Guide count is per chain and worked out.",
+   "Crown, pockets and skirt worked out.",
+   "Iron coat on the piston worked out from the Alusil bores.",
+   "The later N63TU2 uses a single row sleeve chain, not the tooth roller chain."
+  ]
+ },
+ "S65": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each-gear",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "gear_from": "intake",
+   "also": [
+    "gears from each intake cam to its exhaust cam",
+    "oil return pump by gear, oil pump by chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron and tin",
+   "jets": true,
+   "made": "cast",
+   "weight": 480
+  },
+  "timing_text": "Each bank has a double roller chain from the crankshaft to the intake cam. Gears on the intake cam turn the exhaust cam. A hydraulic tensioner keeps each chain tight.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "one double roller chain per bank"
+   },
+   {
+    "k": "Exhaust cams",
+    "v": "driven by gears"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic, one per bank"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with an iron coat and a tin run-in layer. A piston with pin and rings weighs about 480 g.",
+  "piston_facts": [
+   {
+    "k": "Coat",
+    "v": "iron with tin on top"
+   },
+   {
+    "k": "Weight",
+    "v": "about 480 g with pin and rings"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/03_S65B40%2520Engine.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST609%20Motorsport%20Technology%20Workbook%20%28Archive%201%29/03_M%2520Engines.pdf"
+  ],
+  "doubts": [
+   "Flat crown with four pockets worked out.",
+   "Tensioner side and guide count not read."
+  ]
+ },
+ "S85": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each-gear",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "gear_from": "intake",
+   "also": [
+    "gears from each intake cam to its exhaust cam",
+    "VANOS high pressure pump driven from the crank"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron and tin",
+   "jets": true,
+   "made": "cast",
+   "weight": 480
+  },
+  "timing_text": "Each bank has a single roller chain from the crankshaft to the intake cam. Gears turn the exhaust cam from the intake cam. A hydraulic tensioner presses a rail on each chain.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "one single roller chain per bank"
+   },
+   {
+    "k": "Exhaust cams",
+    "v": "driven by gears"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic"
+   },
+   {
+    "k": "Crank sprocket",
+    "v": "forged as part of the crankshaft"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with a 10 micron iron coat and a 2 micron tin layer. Double hook oil nozzles cool them.",
+  "piston_facts": [
+   {
+    "k": "Coat",
+    "v": "iron with tin on top"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST609%20Motorsport%20Technology%20Workbook%20%28Archive%201%29/03_M%2520Engines.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/03_S65B40%2520Engine.pdf"
+  ],
+  "doubts": [
+   "Flat crown with four pockets worked out.",
+   "Weight 480 g is stated for the S65, which shares the piston design.",
+   "Tensioner side and guide count not read."
+  ]
+ },
+ "S70": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-one",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 2,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron",
+   "made": "cast"
+  },
+  "timing_text": "One single row chain runs from the crankshaft round the one cam in each head. Plastic guide tubes and tensioning rails hold it, and a hydraulic tensioner keeps it tight.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row, one for both banks"
+   },
+   {
+    "k": "Cams",
+    "v": "one in each head"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Light aluminium pistons with a 0.1 mm iron coat. They differ between the banks because the pin sits off centre.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl towards the spark plug"
+   },
+   {
+    "k": "Coat",
+    "v": "iron, 0.1 mm"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Taken from the M70 paper; the S70B56 shares its layout. The McLaren S70/2 is a different engine with two cams per head."
+  ]
+ },
+ "M70": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-one",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 2,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron",
+   "made": "cast"
+  },
+  "timing_text": "One single row chain runs from the crankshaft round the one cam in each head. Plastic guide tubes and tensioning rails hold it, and a hydraulic tensioner keeps it tight.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row, one for both banks"
+   },
+   {
+    "k": "Cams",
+    "v": "one in each head"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Light aluminium pistons with a 0.1 mm iron coat. They differ between the banks because the pin sits off centre.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl towards the spark plug"
+   },
+   {
+    "k": "Coat",
+    "v": "iron, 0.1 mm"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Guide count and pocket count worked out."
+  ]
+ },
+ "B58": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil and vacuum pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "The drive sits at the gearbox end. A lower chain runs from the crankshaft to a middle sprocket, and an upper chain runs from there to both cams. Each chain has a guide rail on one side and a sprung hydraulic tensioner on the other.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single sleeve chains"
+   },
+   {
+    "k": "Position",
+    "v": "rear, gearbox end"
+   },
+   {
+    "k": "Guides",
+    "v": "one plastic rail per chain"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic with spring"
+   }
+  ],
+  "piston_text": "Aluminium pistons of the same build as the B48, shaped for direct injection. Oil jets cool them.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl with valve reliefs"
+   },
+   {
+    "k": "Skirt",
+    "v": "coated"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1505%20B58%20Engine/B58%20Engine.pdf"
+  ],
+  "doubts": [
+   "Crown, coat and pockets worked out from the Bx8 family.",
+   "The later B58TU uses one long single chain to both cams instead of two chains."
+  ]
+ },
+ "N47": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "cam_gears": true,
+   "to": "intake",
+   "also": [
+    "high pressure fuel pump on the middle sprocket",
+    "oil and vacuum pump by its own chain",
+    "gears from intake cam to exhaust cam"
+   ]
+  },
+  "piston": {
+   "crown": "omega",
+   "pockets": 0,
+   "skirt": "full",
+   "coated": true,
+   "jets": true,
+   "gallery": true,
+   "made": "cast"
+  },
+  "timing_text": "The drive sits at the rear. A lower chain runs from the crankshaft to the fuel pump sprocket, and an upper chain runs from there to the intake cam. Gears turn the exhaust cam. Each chain has a plastic guide rail and a hydraulic tensioner.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single sleeve chains"
+   },
+   {
+    "k": "Position",
+    "v": "rear, flywheel end"
+   },
+   {
+    "k": "Middle sprocket",
+    "v": "fuel pump"
+   },
+   {
+    "k": "Exhaust cam",
+    "v": "driven by gear"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic"
+   }
+  ],
+  "timing_wear": "On the N47 the chain and its plastic rails wear, and the engine has to come out to change them.",
+  "piston_text": "Aluminium diesel pistons with a deep bowl in the crown. A cooling channel inside the crown takes oil from a jet below.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "deep diesel bowl"
+   },
+   {
+    "k": "Cooling",
+    "v": "channel fed by oil jet"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1306%20N57TU%20Engine/N57TU%20Engine.pdf"
+  ],
+  "doubts": [
+   "Piston details worked out from common diesel practice.",
+   "Drive read for N57TU; the paper says N47TU is the same."
+  ]
+ },
+ "N57": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "cam_gears": true,
+   "to": "intake",
+   "also": [
+    "high pressure fuel pump on the middle sprocket",
+    "oil and vacuum pump by its own chain",
+    "gears from intake cam to exhaust cam"
+   ]
+  },
+  "piston": {
+   "crown": "omega",
+   "pockets": 0,
+   "skirt": "full",
+   "coated": true,
+   "jets": true,
+   "gallery": true,
+   "made": "cast"
+  },
+  "timing_text": "The drive sits at the rear. A lower chain runs from the crankshaft to the fuel pump sprocket, and an upper chain runs from there to the intake cam. Gears turn the exhaust cam. Each chain has a plastic guide rail and a hydraulic tensioner.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single sleeve chains"
+   },
+   {
+    "k": "Position",
+    "v": "rear, flywheel end"
+   },
+   {
+    "k": "Middle sprocket",
+    "v": "fuel pump"
+   },
+   {
+    "k": "Exhaust cam",
+    "v": "driven by gear"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Aluminium diesel pistons with a deep bowl in the crown. A cooling channel inside the crown takes oil from a jet below.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "deep diesel bowl"
+   },
+   {
+    "k": "Cooling",
+    "v": "channel fed by oil jet"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1306%20N57TU%20Engine/N57TU%20Engine.pdf"
+  ],
+  "doubts": [
+   "Piston details worked out from common diesel practice."
+  ]
+ },
+ "M60": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-one",
+   "bank_second": true,
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "second double chain on each head from intake to exhaust cam"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "made": "cast"
+  },
+  "timing_text": "One double roller chain runs from the crankshaft round the intake cams of both banks. A second double chain on each head turns the exhaust cam. Plastic faced rails keep the chain in place.",
+  "timing_facts": [
+   {
+    "k": "Primary chain",
+    "v": "double roller, one for both banks"
+   },
+   {
+    "k": "Second chains",
+    "v": "double roller, intake to exhaust cam"
+   },
+   {
+    "k": "Rails",
+    "v": "plastic faced"
+   },
+   {
+    "k": "Sprockets",
+    "v": "rubber damped"
+   }
+  ],
+  "piston_text": "Light aluminium pistons with four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Chains read from the BMW M60 paper; guide count and tensioner side taken from the later M62 and S62 layout.",
+   "Crown and skirt worked out."
+  ]
+ },
+ "M62": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-one",
+   "bank_second": true,
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "second single chain on each head from intake to exhaust cam",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron",
+   "made": "cast"
+  },
+  "timing_text": "One single row chain runs from the crankshaft round the intake cam sprockets of both banks. A short chain on each head turns the exhaust cam. A rail in the middle of the V, a straight rail on one side and a tensioning rail on the other hold the long chain.",
+  "timing_facts": [
+   {
+    "k": "Primary chain",
+    "v": "single row, one for both banks"
+   },
+   {
+    "k": "Second chains",
+    "v": "intake to exhaust cam"
+   },
+   {
+    "k": "Guides",
+    "v": "plastic"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "timing_wear": "The plastic guide rails grow brittle and break.",
+  "piston_text": "High silicon aluminium pistons with an iron coat on the skirt to run in bare Alusil bores.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Coat",
+    "v": "iron"
+   },
+   {
+    "k": "Rings",
+    "v": "three"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST036%20X5%20Complete%20Vehicle/04_M62%20Engine.pdf"
+  ],
+  "doubts": [
+   "Guide layout taken from the S62 paper, which shares the design.",
+   "Flat crown worked out."
+  ]
+ },
+ "M67": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each-gear",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "gear_from": "intake",
+   "also": [
+    "gears from intake to exhaust cam",
+    "fuel pump by gear from the bank 2 intake cam",
+    "oil pump by chain"
+   ]
+  },
+  "piston": {
+   "crown": "omega",
+   "pockets": 4,
+   "skirt": "full",
+   "jets": true,
+   "gallery": true,
+   "made": "cast"
+  },
+  "timing_text": "Each bank has its own chain from the crankshaft to the intake cam. Gears turn the exhaust cam. A tensioner set into each head from outside presses an aluminium tensioning rail with a plastic face.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "one bush roller chain per bank"
+   },
+   {
+    "k": "Exhaust cams",
+    "v": "driven by gears"
+   },
+   {
+    "k": "Tensioners",
+    "v": "two, set into the heads"
+   },
+   {
+    "k": "Fuel pump",
+    "v": "gear driven"
+   }
+  ],
+  "piston_text": "Diesel pistons with a bowl in the middle and a cooling channel in the crown. The two banks have different valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "diesel bowl"
+   },
+   {
+    "k": "Cooling",
+    "v": "channel in the crown"
+   },
+   {
+    "k": "Banks",
+    "v": "different valve pockets"
+   }
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1566689/Bmw-M57.html?page=33"
+  ],
+  "doubts": [
+   "Guide count not read. Number of valve pockets worked out."
+  ]
+ },
+ "M73": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-one",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 2,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron",
+   "made": "cast"
+  },
+  "timing_text": "One single row chain runs from the crankshaft round the one cam in each head. Plastic guide tubes and tensioning rails hold it, and a hydraulic tensioner keeps it tight.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row, one for both banks"
+   },
+   {
+    "k": "Cams",
+    "v": "one in each head"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Light aluminium pistons with a 0.1 mm iron coat. They differ between the banks because the pin sits off centre.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl towards the spark plug"
+   },
+   {
+    "k": "Coat",
+    "v": "iron, 0.1 mm"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Worked out from the M70, the engine it grew from. Guide count, side and crown shape not read."
+  ]
+ },
+ "N62": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each",
+   "rows": 1,
+   "links": "tooth",
+   "tensioner": "hydraulic",
+   "guides": 2,
+   "also": [
+    "oil pump by its own roller chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron",
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "Each bank has its own toothed chain from the crankshaft to both VANOS sprockets. Each has a tensioning rail, a guide rail and a short upper guide that sprays oil. A hydraulic tensioner presses each tensioning rail.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "toothed, one per bank"
+   },
+   {
+    "k": "Guides",
+    "v": "guide rail and upper guide per bank"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic"
+   },
+   {
+    "k": "Oil pump",
+    "v": "separate roller chain"
+   }
+  ],
+  "piston_text": "Light cast aluminium pistons with valve reliefs and three rings. Oil jets spray under the exhaust side of the crown.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "valve reliefs"
+   },
+   {
+    "k": "Rings",
+    "v": "three"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST042%20E65%20Complete%20Vehicle%20%28Part%202%29/01%20N62%20Engine.pdf"
+  ],
+  "doubts": [
+   "Iron coat worked out from the Alusil bores."
+  ]
+ },
+ "N73": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "guides": 2,
+   "also": [
+    "oil pump by its own roller chain"
+   ]
+  },
+  "piston": {
+   "crown": "guide",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron",
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "Each bank has its own roller chain from the crankshaft to both VANOS sprockets. Each chain has an upper guide rail, a guide rail and a tensioning rail. The tensioners are the same as on the N62.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "roller, one per bank"
+   },
+   {
+    "k": "Guides",
+    "v": "per bank, plus upper guide"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic, as on N62"
+   },
+   {
+    "k": "Oil pump",
+    "v": "separate chain"
+   }
+  ],
+  "piston_text": "Domed pistons with valve reliefs. A hollow in the crown steers the mixture under the spark plug.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "domed, with a mixture hollow"
+   },
+   {
+    "k": "Coat",
+    "v": "iron"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST047%202003%20System%20Diagnosis/1%20N73%20Engine.pdf"
+  ],
+  "doubts": [
+   "Guide count taken from the N62 design.",
+   "The paper calls the crown domed, with a recess that steers the fuel mixture; \"guide\" or \"dome\" both fit."
+  ]
+ },
+ "N74": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each",
+   "rows": 1,
+   "links": "tooth",
+   "tensioner": "hydraulic",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "coat": "iron",
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "Each bank has its own tooth roller chain from the crankshaft. A hydraulic tensioner sits inside each chain loop, presses a tensioning rail and sprays oil on the chain.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "tooth roller, one per bank"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic, inside the chain loop"
+   },
+   {
+    "k": "Rails",
+    "v": "same parts on both banks"
+   }
+  ],
+  "piston_text": "Iron coated pistons for Alusil bores, cooled by oil jets.",
+  "piston_facts": [
+   {
+    "k": "Coat",
+    "v": "iron"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST915%20N74%20Engine/N74_Engine_web.pdf"
+  ],
+  "doubts": [
+   "Crown shape, pockets and guide count worked out."
+  ]
+ },
+ "S63": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each",
+   "rows": 1,
+   "links": "tooth",
+   "tensioner": "hydraulic",
+   "guides": 2,
+   "also": [
+    "oil pump by chain from the rear of the crank"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "jets": true,
+   "made": "cast",
+   "coat": "iron"
+  },
+  "timing_text": "Each bank has its own tooth roller chain from the crankshaft to both cam sprockets. Each chain has a tensioning rail, a slide rail and a hydraulic tensioner that also sprays oil on the chain.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "one per bank"
+   },
+   {
+    "k": "Type",
+    "v": "tooth roller chain"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic, with oil spray"
+   },
+   {
+    "k": "Rails",
+    "v": "same parts on both banks"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons for direct injection, cooled by double oil jets. Each jet serves a pair of facing cylinders.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "shaped for direct injection"
+   },
+   {
+    "k": "Cooling",
+    "v": "double oil jets"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/07_N63%20Engine.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1511%20N63TU2%20Engine/N63TU2%20Engine.pdf"
+  ],
+  "doubts": [
+   "Worked out from the N63 family; the S63 paper on disk could not be read as text."
+  ]
+ },
+ "S68": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": false,
+   "jets": true,
+   "made": "cast",
+   "coat": "iron"
+  },
+  "timing_text": "Each bank has its own chain from the crankshaft to both cam sprockets, with guide rails and a hydraulic tensioner. Electric motors now set the cam timing.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "one per bank"
+   },
+   {
+    "k": "Cam timing",
+    "v": "electric"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons for direct injection, cooled by double oil jets. Each jet serves a pair of facing cylinders.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "shaped for direct injection"
+   },
+   {
+    "k": "Cooling",
+    "v": "double oil jets"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/07_N63%20Engine.pdf",
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1511%20N63TU2%20Engine/N63TU2%20Engine.pdf"
+  ],
+  "doubts": [
+   "Worked out from the N63 and S63 family; not read for the S68."
+  ]
+ },
+ "M10": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "spring",
+   "guides": 1
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 0,
+   "made": "cast"
+  },
+  "timing_text": "A chain runs from the crankshaft up to the single camshaft. A curved tensioning rail on one side is pushed by a sprung plunger, and a guide rail sits on the other.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, in the head"
+   },
+   {
+    "k": "Tensioner",
+    "v": "sprung plunger"
+   },
+   {
+    "k": "Rails",
+    "v": "one guide, one tensioning"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with a raised crown in most versions. The shape changed with compression ratio.",
+  "piston_facts": [
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Crown",
+    "v": "raised on most versions"
+   }
+  ],
+  "sources": [
+   "https://www.bimmerworld.com/Engine/Camshafts/BMW-Slide-Rail-11311253236-E30-E34.html"
+  ],
+  "doubts": [
+   "Double row taken from parts lists that offer a duplex chain for M10 and M30; single row chains also exist.",
+   "Tensioner side not read.",
+   "Crown shape worked out."
+  ]
+ },
+ "M30": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "spring",
+   "guides": 1
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 0,
+   "made": "cast"
+  },
+  "timing_text": "A double chain runs from the crankshaft to the single camshaft. A sprung plunger presses a tensioning rail, with a plain guide rail on the other side.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, in the head"
+   },
+   {
+    "k": "Tensioner",
+    "v": "sprung plunger"
+   },
+   {
+    "k": "Rails",
+    "v": "one guide, one tensioning"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons whose raised crowns fit the shaped combustion chamber.",
+  "piston_facts": [
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Crown",
+    "v": "raised"
+   }
+  ],
+  "sources": [
+   "https://de.wikipedia.org/wiki/BMW_M30",
+   "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-BMW-M10-M30-11311262273.html"
+  ],
+  "doubts": [
+   "Double row from German Wikipedia and parts lists.",
+   "Tensioner side and crown shape worked out."
+  ]
+ },
+ "M102": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "spring",
+   "guides": 1
+  },
+  "piston": {
+   "crown": "dish",
+   "pockets": 0,
+   "made": "cast"
+  },
+  "timing_text": "A double chain runs from the crankshaft to the single camshaft. A sprung plunger presses a tensioning rail, with a plain guide rail on the other side.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, in the head"
+   },
+   {
+    "k": "Tensioner",
+    "v": "sprung plunger"
+   },
+   {
+    "k": "Rails",
+    "v": "one guide, one tensioning"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with a hollow crown to lower the compression for the turbo.",
+  "piston_facts": [
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Crown",
+    "v": "hollow, for low compression"
+   }
+  ],
+  "sources": [
+   "https://de.wikipedia.org/wiki/BMW_M30",
+   "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-BMW-M10-M30-11311262273.html"
+  ],
+  "doubts": [
+   "Worked out from the M30 it is built on.",
+   "Dish crown worked out from the low compression."
+  ]
+ },
+ "M106": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "spring",
+   "guides": 1
+  },
+  "piston": {
+   "crown": "dish",
+   "pockets": 0,
+   "made": "cast",
+   "jets": true
+  },
+  "timing_text": "A double chain runs from the crankshaft to the single camshaft. A sprung plunger presses a tensioning rail, with a plain guide rail on the other side.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, in the head"
+   },
+   {
+    "k": "Tensioner",
+    "v": "sprung plunger"
+   },
+   {
+    "k": "Rails",
+    "v": "one guide, one tensioning"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with a hollow crown to lower the compression for the turbo.",
+  "piston_facts": [
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   },
+   {
+    "k": "Crown",
+    "v": "hollow, for low compression"
+   }
+  ],
+  "sources": [
+   "https://de.wikipedia.org/wiki/BMW_M30",
+   "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-BMW-M10-M30-11311262273.html"
+  ],
+  "doubts": [
+   "Worked out from the M30 it is built on.",
+   "Dish crown worked out from the low compression."
+  ]
+ },
+ "M88": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 4
+  },
+  "timing_text": "A single row chain runs from the crankshaft round both cam sprockets. Guide rails hold its runs and a tensioner presses one rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic piston"
+   }
+  ],
+  "piston_text": "Pistons with a raised crown and four valve pockets for high compression.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "raised, four valve pockets"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMW_M88"
+  ],
+  "doubts": [
+   "Sources disagree: English Wikipedia says single row, German says duplex.",
+   "Guide count, tensioner type and piston details worked out."
+  ]
+ },
+ "S38": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 4
+  },
+  "timing_text": "A double row chain runs from the crankshaft round both cam sprockets. Guide rails hold its runs and a tensioner presses one rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic piston"
+   }
+  ],
+  "piston_text": "Pistons with a raised crown and four valve pockets for high compression.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "raised, four valve pockets"
+   }
+  ],
+  "sources": [
+   "https://www.m5board.com/threads/s50b32-chain-tensioner-upgrade-for-the-s38b36-and-s38b38.128111/"
+  ],
+  "doubts": [
+   "Duplex chain from our engine data; guide count and piston worked out."
+  ],
+  "timing_wear": "The tensioner takes up slack late at cold start and the plastic rails wear."
+ },
+ "S14": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 4
+  },
+  "timing_text": "A double row chain runs from the crankshaft round both cam sprockets. Sliding rails and tensioning rails hold it, and a tensioner presses the lower rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic piston"
+   },
+   {
+    "k": "Rails",
+    "v": "upper and lower"
+   }
+  ],
+  "piston_text": "Pistons with a raised crown and four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "raised, four valve pockets"
+   }
+  ],
+  "sources": [
+   "https://www.autodoc.co.uk/car-parts/timing-chain-10511/bmw/3er-reihe/3-e30/35-m3-2-3"
+  ],
+  "doubts": [
+   "Guide count and crown worked out; the E30 M3 manual names upper and lower rails."
+  ]
+ },
+ "M42": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "made": "cast"
+  },
+  "timing_text": "A double row chain runs from the crankshaft round both cam sprockets. Plastic rails guide it and a hydraulic tensioner keeps it tight.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   },
+   {
+    "k": "Change",
+    "v": "an early lower idler wheel became a curved rail in 1993"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-M42-E30-318is-E36-318i-is-thru-1995.html"
+  ],
+  "doubts": [
+   "Early M42 engines had a lower idler wheel in place of one rail.",
+   "Guide count and piston crown worked out."
+  ]
+ },
+ "M44": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "made": "cast"
+  },
+  "timing_text": "A double row chain runs from the crankshaft round both cam sprockets. Plastic rails guide it and a hydraulic tensioner keeps it tight.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://www.bimmerworld.com/Engine/Camshafts/Timing-Chain-Tensioner-Rail-M42-E30-318is-E36-318i-is-thru-1995.html"
+  ],
+  "doubts": [
+   "Worked out from the M42; chain rows from our engine data."
+  ]
+ },
+ "M43": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 2,
+   "made": "cast"
+  },
+  "timing_text": "A single row chain runs from the crankshaft to the one camshaft. Plastic rails guide it and a hydraulic tensioner keeps it tight.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   },
+   {
+    "k": "Service",
+    "v": "no set change interval"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons for a two valve head.",
+  "piston_facts": [
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Guide count, side and piston shape worked out."
+  ]
+ },
+ "N42": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "made": "cast"
+  },
+  "timing_text": "A single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and an upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Worked out from the N42 family; not read."
+  ]
+ },
+ "N46": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "made": "cast"
+  },
+  "timing_text": "A single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and an upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Worked out from the N42 family; not read."
+  ]
+ },
+ "N40": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "made": "cast"
+  },
+  "timing_text": "A single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and an upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Worked out from the N42 family; not read."
+  ]
+ },
+ "N45": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "made": "cast"
+  },
+  "timing_text": "A single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and an upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons with four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   },
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Worked out from the N42 family; not read."
+  ]
+ },
+ "N43": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "made": "cast"
+  },
+  "timing_text": "A single row chain runs from the crankshaft round both cam sprockets, with guide rails and a hydraulic tensioner.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Pistons shaped for fuel injected straight into the cylinder.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl for direct injection"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Worked out from the N42 and N53 family."
+  ]
+ },
+ "N13": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "made": "cast",
+   "jets": true
+  },
+  "timing_text": "A single chain runs from the crankshaft round both cam sprockets, with a fixed guide, an upper guide and a hydraulic tensioner.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Pistons with a bowl for direct injection, cooled by oil jets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl for direct injection"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Worked out from the Prince engine family shared with PSA; not read."
+  ],
+  "timing_wear": "Chain tensioners and guides are known to wear early on this engine family."
+ },
+ "N20": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "counterbalance shafts by their own tooth chain with a tensioner",
+    "oil pump by gear from a counterbalance shaft"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "One chain runs from the crankshaft to both VANOS sprockets, with a tensioning rail and a hydraulic tensioner that sprays oil on the chain. A second, toothed chain turns the two balance shafts and through them the oil pump.",
+  "timing_facts": [
+   {
+    "k": "Cam chain",
+    "v": "single, crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic, with oil spray"
+   },
+   {
+    "k": "Second chain",
+    "v": "tooth chain to balance shafts"
+   },
+   {
+    "k": "Oil pump",
+    "v": "gear driven"
+   }
+  ],
+  "timing_wear": "The chain guides and tensioner wear on N20 engines, mostly early ones, and the chain can jump.",
+  "piston_text": "Full slipper skirt pistons of 84 mm. The pin sits off centre and the valve reliefs differ between intake and exhaust.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full slipper"
+   },
+   {
+    "k": "Pin",
+    "v": "set off centre"
+   },
+   {
+    "k": "Rings",
+    "v": "three"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1111%20N20%20Engine/N20%20Engine.pdf"
+  ],
+  "doubts": [
+   "Sleeve links, side, guide count and bowl crown worked out."
+  ]
+ },
+ "N26": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "counterbalance shafts by their own tooth chain with a tensioner",
+    "oil pump by gear from a counterbalance shaft"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "One chain runs from the crankshaft to both VANOS sprockets, with a tensioning rail and a hydraulic tensioner that sprays oil on the chain. A second, toothed chain turns the two balance shafts and through them the oil pump.",
+  "timing_facts": [
+   {
+    "k": "Cam chain",
+    "v": "single, crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic, with oil spray"
+   },
+   {
+    "k": "Second chain",
+    "v": "tooth chain to balance shafts"
+   },
+   {
+    "k": "Oil pump",
+    "v": "gear driven"
+   }
+  ],
+  "timing_wear": "The chain guides and tensioner wear on N20 engines, mostly early ones, and the chain can jump.",
+  "piston_text": "Full slipper skirt pistons of 84 mm. The pin sits off centre and the valve reliefs differ between intake and exhaust.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full slipper"
+   },
+   {
+    "k": "Pin",
+    "v": "set off centre"
+   },
+   {
+    "k": "Rings",
+    "v": "three"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1111%20N20%20Engine/N20%20Engine.pdf"
+  ],
+  "doubts": [
+   "The N26 is the low emission N20; drive taken from the N20."
+  ]
+ },
+ "N54": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil and vacuum pump by a second chain"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "One single row chain runs from the crankshaft to both cam sprockets. Plastic rails guide it and a hydraulic tensioner keeps it tight. A second chain drives the oil pump.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single row"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   },
+   {
+    "k": "Oil pump",
+    "v": "own chain"
+   }
+  ],
+  "piston_text": "Pistons with crowns shaped for piezo direct injection, cooled by oil jets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "shaped for direct injection"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST613%202007%20NG6%20Engines/03_2007%2520Engine%20Mechanical.pdf"
+  ],
+  "doubts": [
+   "Worked out from the N52 and N55 family."
+  ]
+ },
+ "S55": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true
+  },
+  "timing_text": "The camshaft drive matches the N55: one chain from the crankshaft to both cam sprockets, with guide rails and a hydraulic tensioner.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single, as on the N55"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Tensioner",
+    "v": "hydraulic"
+   }
+  ],
+  "piston_text": "Mahle full slipper skirt pistons of 84 mm in a high silicon aluminium alloy, with a Grafal coat. Oil jets cool them.",
+  "piston_facts": [
+   {
+    "k": "Maker",
+    "v": "Mahle"
+   },
+   {
+    "k": "Skirt",
+    "v": "full slipper, Grafal coated"
+   },
+   {
+    "k": "Top ring",
+    "v": "nitrided plain ring"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1404%20S55%20Engine/S55-Engine-Technical-Docs.pdf"
+  ],
+  "doubts": [
+   "Links, side and guide count worked out from the N55.",
+   "Bowl crown worked out."
+  ]
+ },
+ "S58": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "forged",
+   "pin": 23
+  },
+  "timing_text": "At the gearbox end one bush roller chain of 154 links runs from the crankshaft to both cams. A slide rail, a guide rail and a tensioning rail with a hydraulic tensioner hold it. The oil pump has a chain of its own.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "single bush roller, 154 links"
+   },
+   {
+    "k": "Position",
+    "v": "rear"
+   },
+   {
+    "k": "Rails",
+    "v": "slide, guide and tensioning"
+   },
+   {
+    "k": "Oil pump chain",
+    "v": "58 links"
+   }
+  ],
+  "piston_text": "Forged Mahle slipper pistons of 84 mm with a Grafal coat. The oil jets can be switched off at part load.",
+  "piston_facts": [
+   {
+    "k": "Made",
+    "v": "forged, Mahle"
+   },
+   {
+    "k": "Pin",
+    "v": "23 mm with a hard carbon coat"
+   },
+   {
+    "k": "Skirt",
+    "v": "Grafal coated"
+   },
+   {
+    "k": "Cooling",
+    "v": "switchable oil jets"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Read from the BMW S58 paper. Bowl crown worked out.",
+   "Slide rail counted with the upper guide; guides = 2 fixed rails."
+  ]
+ },
+ "B46": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil and vacuum pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "The drive sits at the gearbox end. A lower chain runs from the crankshaft to a middle shaft, and an upper chain runs from there to both cams. Each chain has a guide rail on one side and a sprung hydraulic tensioner on the other.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two, one above the other"
+   },
+   {
+    "k": "Position",
+    "v": "rear, gearbox end"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic with spring"
+   },
+   {
+    "k": "Rails",
+    "v": "plastic"
+   }
+  ],
+  "piston_text": "Aluminium pistons with valve reliefs, shaped for direct injection and cooled by oil jets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl with valve reliefs"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+  ],
+  "doubts": [
+   "Crown bowl and coat worked out."
+  ]
+ },
+ "B48": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil and vacuum pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "The drive sits at the gearbox end. A lower chain runs from the crankshaft to a middle shaft, and an upper chain runs from there to both cams. Each chain has a guide rail on one side and a sprung hydraulic tensioner on the other.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two, one above the other"
+   },
+   {
+    "k": "Position",
+    "v": "rear, gearbox end"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic with spring"
+   },
+   {
+    "k": "Rails",
+    "v": "plastic"
+   }
+  ],
+  "piston_text": "Aluminium pistons with valve reliefs, shaped for direct injection and cooled by oil jets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl with valve reliefs"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+  ],
+  "doubts": [
+   "Worked out from the B46, the same engine in another market."
+  ]
+ },
+ "B38": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "oil and vacuum pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "slipper",
+   "coated": true,
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "The drive sits at the gearbox end. A lower chain runs from the crankshaft to a middle shaft, and an upper chain runs from there to both cams. Each chain has a guide rail on one side and a sprung hydraulic tensioner on the other.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two, one above the other"
+   },
+   {
+    "k": "Position",
+    "v": "rear, gearbox end"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic with spring"
+   },
+   {
+    "k": "Rails",
+    "v": "plastic"
+   }
+  ],
+  "piston_text": "Aluminium pistons with valve reliefs, shaped for direct injection and cooled by oil jets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "bowl with valve reliefs"
+   },
+   {
+    "k": "Cooling",
+    "v": "oil spray from below"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+  ],
+  "doubts": [
+   "Worked out from the Bx8 family, which shares the drive."
+  ]
+ },
+ "B37": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "fuel pump on the middle shaft",
+    "gears from intake to exhaust cam",
+    "oil and vacuum pump by its own chain"
+   ],
+   "cam_gears": true,
+   "to": "intake"
+  },
+  "piston": {
+   "crown": "omega",
+   "pockets": 0,
+   "skirt": "full",
+   "coated": true,
+   "jets": true,
+   "gallery": true,
+   "made": "cast"
+  },
+  "timing_text": "The drive sits at the rear. A lower chain runs from the crankshaft to the fuel pump shaft, and an upper chain goes on to the intake cam. Gears turn the exhaust cam. Each chain has a guide rail and a tensioner.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two, one above the other"
+   },
+   {
+    "k": "Position",
+    "v": "rear, gearbox end"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic with spring"
+   },
+   {
+    "k": "Rails",
+    "v": "plastic"
+   }
+  ],
+  "piston_text": "Aluminium diesel pistons with a deep bowl and a cooling channel in the crown.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "deep diesel bowl"
+   },
+   {
+    "k": "Cooling",
+    "v": "channel fed by oil jet"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+  ],
+  "doubts": [
+   "Two part drive stated for Bx8 diesels; cam gears and piston worked out from the N47 and N57."
+  ]
+ },
+ "B47": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "fuel pump on the middle shaft",
+    "gears from intake to exhaust cam",
+    "oil and vacuum pump by its own chain"
+   ],
+   "cam_gears": true,
+   "to": "intake"
+  },
+  "piston": {
+   "crown": "omega",
+   "pockets": 0,
+   "skirt": "full",
+   "coated": true,
+   "jets": true,
+   "gallery": true,
+   "made": "cast"
+  },
+  "timing_text": "The drive sits at the rear. A lower chain runs from the crankshaft to the fuel pump shaft, and an upper chain goes on to the intake cam. Gears turn the exhaust cam. Each chain has a guide rail and a tensioner.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two, one above the other"
+   },
+   {
+    "k": "Position",
+    "v": "rear, gearbox end"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic with spring"
+   },
+   {
+    "k": "Rails",
+    "v": "plastic"
+   }
+  ],
+  "piston_text": "Aluminium diesel pistons with a deep bowl and a cooling channel in the crown.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "deep diesel bowl"
+   },
+   {
+    "k": "Cooling",
+    "v": "channel fed by oil jet"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+  ],
+  "doubts": [
+   "Two part drive stated for Bx8 diesels; cam gears and piston worked out from the N47 and N57."
+  ]
+ },
+ "B57": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "fuel pump on the middle shaft",
+    "gears from intake to exhaust cam",
+    "oil and vacuum pump by its own chain"
+   ],
+   "cam_gears": true,
+   "to": "intake"
+  },
+  "piston": {
+   "crown": "omega",
+   "pockets": 0,
+   "skirt": "full",
+   "coated": true,
+   "jets": true,
+   "gallery": true,
+   "made": "cast"
+  },
+  "timing_text": "The drive sits at the rear. A lower chain runs from the crankshaft to the fuel pump shaft, and an upper chain goes on to the intake cam. Gears turn the exhaust cam. Each chain has a guide rail and a tensioner.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two, one above the other"
+   },
+   {
+    "k": "Position",
+    "v": "rear, gearbox end"
+   },
+   {
+    "k": "Tensioners",
+    "v": "hydraulic with spring"
+   },
+   {
+    "k": "Rails",
+    "v": "plastic"
+   }
+  ],
+  "piston_text": "Aluminium diesel pistons with a deep bowl and a cooling channel in the crown.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "deep diesel bowl"
+   },
+   {
+    "k": "Cooling",
+    "v": "channel fed by oil jet"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1508%20F48%20Complete%20Vehicle/02_B46%20Engine.pdf"
+  ],
+  "doubts": [
+   "Two part drive stated for Bx8 diesels; cam gears and piston worked out from the N47 and N57."
+  ]
+ },
+ "M47": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "fuel pump on the middle sprocket",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "omega",
+   "pockets": 0,
+   "skirt": "full",
+   "jets": true,
+   "gallery": true,
+   "made": "cast"
+  },
+  "timing_text": "A lower chain runs from the crankshaft to the fuel pump sprocket, and an upper chain runs from there to both cam sprockets. One double acting tensioner between the chains presses an aluminium tensioning rail on each, with a guide rail opposite.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two bush roller chains"
+   },
+   {
+    "k": "Middle sprocket",
+    "v": "fuel pump"
+   },
+   {
+    "k": "Tensioner",
+    "v": "one, acting on both chains"
+   },
+   {
+    "k": "Rails",
+    "v": "aluminium with plastic face"
+   }
+  ],
+  "piston_text": "Diesel pistons with a bowl in the middle of the crown and a cooling channel inside.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "central bowl"
+   },
+   {
+    "k": "Cooling",
+    "v": "channel in the crown"
+   },
+   {
+    "k": "Metal",
+    "v": "aluminium"
+   }
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1566689/Bmw-M57.html?page=33"
+  ],
+  "doubts": [
+   "Read from the BMW paper for the first M57. Later M57TU2 and M47TU2 chain only the intake cam and gear the exhaust cam to it.",
+   "Pocket count worked out.",
+   "M47 taken from the M57 design."
+  ]
+ },
+ "M57": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "sleeve",
+   "tensioner": "hydraulic",
+   "tensioner_side": "exhaust",
+   "guides": 2,
+   "also": [
+    "fuel pump on the middle sprocket",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "omega",
+   "pockets": 0,
+   "skirt": "full",
+   "jets": true,
+   "gallery": true,
+   "made": "cast"
+  },
+  "timing_text": "A lower chain runs from the crankshaft to the fuel pump sprocket, and an upper chain runs from there to both cam sprockets. One double acting tensioner between the chains presses an aluminium tensioning rail on each, with a guide rail opposite.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two bush roller chains"
+   },
+   {
+    "k": "Middle sprocket",
+    "v": "fuel pump"
+   },
+   {
+    "k": "Tensioner",
+    "v": "one, acting on both chains"
+   },
+   {
+    "k": "Rails",
+    "v": "aluminium with plastic face"
+   }
+  ],
+  "piston_text": "Diesel pistons with a bowl in the middle of the crown and a cooling channel inside.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "central bowl with a higher cone than M47"
+   },
+   {
+    "k": "Cooling",
+    "v": "channel in the crown"
+   },
+   {
+    "k": "Metal",
+    "v": "aluminium"
+   }
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1566689/Bmw-M57.html?page=33"
+  ],
+  "doubts": [
+   "Read from the BMW paper for the first M57. Later M57TU2 and M47TU2 chain only the intake cam and gear the exhaust cam to it.",
+   "Pocket count worked out."
+  ]
+ },
+ "M51": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "guides": 2,
+   "also": [
+    "injection pump on the middle sprocket",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "swirl",
+   "pockets": 0,
+   "skirt": "full",
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "A lower chain runs from the crankshaft to the injection pump, and an upper chain runs from there to the single camshaft. Rails guide both chains and tensioners keep them tight.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single row chains"
+   },
+   {
+    "k": "Middle sprocket",
+    "v": "injection pump"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one"
+   }
+  ],
+  "piston_text": "Diesel pistons with a small recess under the swirl chamber.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "swirl chamber recess"
+   }
+  ],
+  "sources": [
+   "https://www.autodoc.de/autoteile/steuerkette-10511/bmw/5er-reihe/5-e39/5053-525-tds"
+  ],
+  "doubts": [
+   "Two chains and single rows from parts lists; rails, tensioner and piston worked out."
+  ]
+ },
+ "M41": {
+  "timing": {
+   "kind": "chain",
+   "path": "shaft-then-cams",
+   "rows": 1,
+   "links": "roller",
+   "tensioner": "hydraulic",
+   "guides": 2,
+   "also": [
+    "injection pump on the middle sprocket",
+    "oil pump by its own chain"
+   ]
+  },
+  "piston": {
+   "crown": "swirl",
+   "pockets": 0,
+   "skirt": "full",
+   "jets": true,
+   "made": "cast"
+  },
+  "timing_text": "A lower chain runs from the crankshaft to the injection pump, and an upper chain runs from there to the single camshaft. Rails guide both chains and tensioners keep them tight.",
+  "timing_facts": [
+   {
+    "k": "Chains",
+    "v": "two single row chains"
+   },
+   {
+    "k": "Middle sprocket",
+    "v": "injection pump"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one"
+   }
+  ],
+  "piston_text": "Diesel pistons with a small recess under the swirl chamber.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "swirl chamber recess"
+   }
+  ],
+  "sources": [
+   "https://www.autodoc.de/autoteile/steuerkette-10511/bmw/5er-reihe/5-e39/5053-525-tds"
+  ],
+  "doubts": [
+   "Two chains and single rows from parts lists; rails, tensioner and piston worked out."
+  ]
+ },
+ "M20": {
+  "timing": {
+   "kind": "belt",
+   "path": "both",
+   "links": "tooth",
+   "tensioner": "roller",
+   "also": [
+    "intermediate shaft for oil pump and distributor"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 2,
+   "made": "cast"
+  },
+  "timing_text": "A toothed belt runs from the crankshaft to the camshaft and an intermediate shaft. A roller on a spring sets the belt tension.",
+  "timing_facts": [
+   {
+    "k": "Drive",
+    "v": "toothed belt"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one"
+   },
+   {
+    "k": "Tensioner",
+    "v": "roller with spring"
+   }
+  ],
+  "timing_wear": "The belt must be changed on time; if it breaks, valves hit pistons.",
+  "piston_text": "Cast aluminium pistons for a two valve head.",
+  "piston_facts": [
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://www.bimmerworld.com/Engine/Pulleys/Timing-Belt-Tensioner-Roller-11311468743.html"
+  ],
+  "doubts": [
+   "Guide: none. Crown and pockets worked out; it varies with engine size."
+  ]
+ },
+ "M21": {
+  "timing": {
+   "kind": "belt",
+   "path": "both",
+   "links": "tooth",
+   "tensioner": "roller",
+   "also": [
+    "injection pump"
+   ]
+  },
+  "piston": {
+   "crown": "swirl",
+   "pockets": 0,
+   "made": "cast"
+  },
+  "timing_text": "A toothed belt runs from the crankshaft to the camshaft and drives the injection pump. A sprung roller keeps it tight.",
+  "timing_facts": [
+   {
+    "k": "Drive",
+    "v": "toothed belt"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one"
+   },
+   {
+    "k": "Also drives",
+    "v": "injection pump"
+   }
+  ],
+  "timing_wear": "The belt must be changed on time; if it breaks, valves hit pistons.",
+  "piston_text": "Diesel pistons with a small recess under the swirl chamber.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "swirl chamber recess"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Tensioner and piston worked out."
+  ]
+ },
+ "M40": {
+  "timing": {
+   "kind": "belt",
+   "path": "both",
+   "links": "tooth",
+   "tensioner": "roller",
+   "also": [
+    "water pump"
+   ]
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 2,
+   "made": "cast"
+  },
+  "timing_text": "A toothed belt runs from the crankshaft to the one camshaft and turns the water pump. A sprung roller sets the tension.",
+  "timing_facts": [
+   {
+    "k": "Drive",
+    "v": "toothed belt"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one"
+   },
+   {
+    "k": "Also drives",
+    "v": "water pump"
+   },
+   {
+    "k": "Tensioner",
+    "v": "sprung roller"
+   }
+  ],
+  "timing_wear": "The belt must be changed on time; if it breaks, valves hit pistons.",
+  "piston_text": "Cast aluminium pistons for a two valve head.",
+  "piston_facts": [
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://archive.org/details/BMWTechnicalTrainingDocuments"
+  ],
+  "doubts": [
+   "Water pump drive, tensioner and crown worked out."
+  ]
+ },
+ "Glas-V8": {
+  "timing": {
+   "kind": "belt",
+   "path": "vee-each",
+   "links": "tooth"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 2,
+   "made": "cast"
+  },
+  "timing_text": "Each bank has its own toothed belt from the crankshaft to the one camshaft in that head.",
+  "timing_facts": [
+   {
+    "k": "Drive",
+    "v": "two toothed belts"
+   },
+   {
+    "k": "Cams",
+    "v": "one in each head"
+   }
+  ],
+  "piston_text": "Cast aluminium pistons.",
+  "piston_facts": [
+   {
+    "k": "Metal",
+    "v": "cast aluminium"
+   }
+  ],
+  "sources": [
+   "https://www.zwischengas.com/en/articles/cars/Glas-2600-V8-von-1965-Mit-Mut-Leistung-und-Komfort-zum-Traumwagen-.html"
+  ],
+  "doubts": [
+   "One belt per cam bank from a 1965 magazine note. Tensioner and pistons not known."
+  ]
+ },
+ "M328": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A double chain runs from the crankshaft to the camshaft in the block. Pushrods work the valves, some of them across the head.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "in the block"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://de.wikipedia.org/wiki/BMW_328"
+  ],
+  "doubts": [
+   "Raised crown worked out from the dome shaped chambers. Tensioner not known."
+  ]
+ },
+ "M78": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A chain runs from the crankshaft to the camshaft in the block, and pushrods work the valves.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "to the camshaft"
+   },
+   {
+    "k": "Camshaft",
+    "v": "in the block"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMW_M78"
+  ],
+  "doubts": [
+   "Chain rows worked out from the M328, which grew from the M78. Tensioner and piston not known."
+  ]
+ },
+ "M335": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A chain runs from the crankshaft to the camshaft in the block, and pushrods work the valves.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "to the camshaft"
+   },
+   {
+    "k": "Camshaft",
+    "v": "in the block"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMW_M78"
+  ],
+  "doubts": [
+   "Chain rows worked out from the M328, which grew from the M78. Tensioner and piston not known."
+  ]
+ },
+ "M337": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A chain runs from the crankshaft to the camshaft in the block, and pushrods work the valves.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "to the camshaft"
+   },
+   {
+    "k": "Camshaft",
+    "v": "in the block"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMW_M78"
+  ],
+  "doubts": [
+   "Chain rows worked out from the M328, which grew from the M78. Tensioner and piston not known."
+  ]
+ },
+ "M68": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "The crankshaft drives the camshaft in the block, and pushrods work the valves.",
+  "timing_facts": [
+   {
+    "k": "Camshaft",
+    "v": "in the block"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [],
+  "doubts": [
+   "No source read for the drive. Chain is a guess; it may be gears."
+  ]
+ },
+ "OHV-V8": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A double chain runs from the crankshaft to one camshaft in the middle of the V. Pushrods and rockers work the valves.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, in the V"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://www.autozeitung.de/bmw-502-740i-e32-v8-m60-motor-technik-77915.html"
+  ],
+  "doubts": [
+   "Duplex chain from a magazine article about the 502. Tensioner and crown not known."
+  ]
+ },
+ "M502": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A double chain runs from the crankshaft to one camshaft in the middle of the V. Pushrods and rockers work the valves.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, in the V"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://www.autozeitung.de/bmw-502-740i-e32-v8-m60-motor-technik-77915.html"
+  ],
+  "doubts": [
+   "Duplex chain from a magazine article about the 502. Tensioner and crown not known."
+  ]
+ },
+ "M503": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A double chain runs from the crankshaft to one camshaft in the middle of the V. Pushrods and rockers work the valves.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, in the V"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://www.autozeitung.de/bmw-502-740i-e32-v8-m60-motor-technik-77915.html"
+  ],
+  "doubts": [
+   "Duplex chain from a magazine article about the 502. Tensioner and crown not known."
+  ]
+ },
+ "M506": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A double chain runs from the crankshaft to one camshaft in the middle of the V. Pushrods and rockers work the valves.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, in the V"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://www.autozeitung.de/bmw-502-740i-e32-v8-m60-motor-technik-77915.html"
+  ],
+  "doubts": [
+   "Duplex chain from a magazine article about the 502. Tensioner and crown not known."
+  ]
+ },
+ "M507": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 2,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A double chain runs from the crankshaft to one camshaft in the middle of the V. Pushrods and rockers work the valves.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "double row"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, in the V"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://www.autozeitung.de/bmw-502-740i-e32-v8-m60-motor-technik-77915.html"
+  ],
+  "doubts": [
+   "Duplex chain from a magazine article about the 502. Tensioner and crown not known."
+  ]
+ },
+ "600-flat-twin": {
+  "timing": {
+   "kind": "gear",
+   "path": "both"
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "Gears turn a camshaft in the middle of the engine, and pushrods work the valves on both sides.",
+  "timing_facts": [
+   {
+    "k": "Drive",
+    "v": "gears"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, central"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMW_700"
+  ],
+  "doubts": [
+   "Gear drive from our engine data (motorcycle R67 family). Crown worked out."
+  ]
+ },
+ "700-flat-twin": {
+  "timing": {
+   "kind": "gear",
+   "path": "both"
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "Gears turn a camshaft in the middle of the engine, and pushrods work the valves on both sides.",
+  "timing_facts": [
+   {
+    "k": "Drive",
+    "v": "gears"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one, central"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMW_700"
+  ],
+  "doubts": [
+   "Gear drive from our engine data (motorcycle R67 family). Crown worked out."
+  ]
+ },
+ "Isetta-single": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "dome",
+   "pockets": 0,
+   "skirt": "full",
+   "made": "cast"
+  },
+  "timing_text": "A chain runs from the crankshaft to the camshaft, and pushrods work the two valves.",
+  "timing_facts": [
+   {
+    "k": "Drive",
+    "v": "chain"
+   },
+   {
+    "k": "Camshaft",
+    "v": "one"
+   }
+  ],
+  "piston_text": "Plain cast pistons with full skirts.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "full"
+   },
+   {
+    "k": "Metal",
+    "v": "light alloy"
+   }
+  ],
+  "sources": [
+   "https://club.autodoc.co.uk/manuals/engine/timing-chain/bmw/isetta"
+  ],
+  "doubts": [
+   "From parts lists that offer a single row chain; engine comes from the R25 motorcycle. Crown worked out."
+  ]
+ },
+ "W20": {
+  "timing": {
+   "kind": "chain",
+   "path": "both",
+   "rows": 1,
+   "links": "tooth",
+   "tensioner": "spring",
+   "guides": 2
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "box",
+   "jets": true,
+   "made": "cast",
+   "pin": 18,
+   "weight": 200
+  },
+  "timing_text": "A toothed chain runs from a small wheel on the crankshaft round both cam sprockets. An upper chain guide and a guide rail hold it, and a sprung tensioner presses the tensioning rail.",
+  "timing_facts": [
+   {
+    "k": "Chain",
+    "v": "toothed"
+   },
+   {
+    "k": "Path",
+    "v": "crank to both cams"
+   },
+   {
+    "k": "Guides",
+    "v": "upper guide and one rail"
+   },
+   {
+    "k": "Tensioner",
+    "v": "torsion spring"
+   }
+  ],
+  "piston_text": "Cast box pistons weighing only 200 g, with an 18 mm pin set 0.8 mm off centre.",
+  "piston_facts": [
+   {
+    "k": "Skirt",
+    "v": "box"
+   },
+   {
+    "k": "Weight",
+    "v": "200 g"
+   },
+   {
+    "k": "Pin",
+    "v": "18 mm"
+   },
+   {
+    "k": "Rings",
+    "v": "three"
+   }
+  ],
+  "sources": [
+   "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1403a%20I1%20Complete%20Vehicle/12_W20%20Engine.pdf"
+  ],
+  "doubts": [
+   "Crown and pockets worked out."
+  ]
+ },
+ "P48": {
+  "timing": {
+   "kind": "gear",
+   "path": "both",
+   "also": [
+    "fuel pump"
+   ]
+  },
+  "piston": {
+   "crown": "bowl",
+   "pockets": 4,
+   "skirt": "box",
+   "jets": true
+  },
+  "timing_text": "Gears turn the two steel camshafts, and rocker arms work the valves.",
+  "timing_facts": [
+   {
+    "k": "Drive",
+    "v": "gears"
+   },
+   {
+    "k": "Camshafts",
+    "v": "steel, two"
+   },
+   {
+    "k": "Valves",
+    "v": "rocker arms"
+   }
+  ],
+  "piston_text": "Race pistons for direct injection.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "shaped for direct injection"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMW_P48_Turbo_engine",
+   "https://press.bmwgroup.com/global/article/detail/T0290205EN/stage-set-for-the-class-1-era:-a-detailed-look-at-the-new-bmw-m4-dtm-for-the-most-powerful-dtm-ever"
+  ],
+  "doubts": [
+   "Gear drive from BMW press figures (from a search summary). Pistons worked out."
+  ]
+ },
+ "P60": {
+  "timing": {
+   "kind": "chain",
+   "path": "vee-each",
+   "links": "roller"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper"
+  },
+  "timing_text": "Chains drive the four camshafts.",
+  "timing_facts": [
+   {
+    "k": "Drive",
+    "v": "chain"
+   },
+   {
+    "k": "Camshafts",
+    "v": "four"
+   }
+  ],
+  "piston_text": "Light race pistons with four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   }
+  ],
+  "sources": [
+   "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-gtr-strassenversion.html"
+  ],
+  "doubts": [
+   "BMW M says chain drive; how the chains run is not stated. One per bank is a guess.",
+   "Pistons worked out."
+  ]
+ },
+ "P66": {
+  "timing": {
+   "kind": "gear",
+   "path": "vee-each"
+  },
+  "piston": {
+   "crown": "flat",
+   "pockets": 4,
+   "skirt": "slipper"
+  },
+  "timing_text": "The crankshaft turns the four camshafts. How it does so is not published.",
+  "timing_facts": [
+   {
+    "k": "Camshafts",
+    "v": "four"
+   }
+  ],
+  "piston_text": "Light race pistons with four valve pockets.",
+  "piston_facts": [
+   {
+    "k": "Crown",
+    "v": "four valve pockets"
+   }
+  ],
+  "sources": [],
+  "doubts": [
+   "Nothing read on the drive. Gear drive and pistons are guesses."
+  ]
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "slug": "Z4-E85",
+ "position": 45,
+ "name": "Z4",
+ "codes": [
+  "E85",
+  "E86"
+ ],
+ "series": "Z",
+ "from": 2002,
+ "to": 2008,
+ "bodies": [
+  "Roadster",
+  "Coupé"
+ ],
+ "story": "The successor to the Z3: a larger, stiffer two-seater with sharp creased styling. A fixed-roof Coupé and M versions came with the 2006 facelift.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/Z4-E85",
+  "caption": "BMW Z4 2.2i (E85)",
+  "author": "M 93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_Z4_2.2i_(E85)_%E2%80%93_Frontansicht_(2),_26._Juni_2011,_Mettmann.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Anders Warming (roadster), Tomasz Sycha (coupé), under Chris Bangle"
+  },
+  {
+   "k": "Built",
+   "v": "197,950 (180,856 roadsters, 17,094 coupés)"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg (Greer), South Carolina"
+  },
+  {
+   "k": "Price at launch",
+   "v": "From €29,900"
+  }
+ ],
+ "size": {
+  "length_mm": "4091",
+  "width_mm": "1781",
+  "height_mm": "1299",
+  "wheelbase_mm": "2495",
+  "weight_kg": "1220 to 1420",
+  "cd": "0.35"
+ },
+ "body_list": [
+  {
+   "name": "Roadster",
+   "code": "E85",
+   "from": 2002,
+   "to": 2008,
+   "made": 180856
+  },
+  {
+   "name": "Coupé",
+   "code": "E86",
+   "from": 2006,
+   "to": 2008,
+   "made": 17094
+  }
+ ],
+ "special": [
+  {
+   "name": "Z4 M Roadster",
+   "years": "2006 to 2008",
+   "made": 5070,
+   "what": "252 kW six from the E46 M3."
+  },
+  {
+   "name": "Z4 M Coupé",
+   "years": "2006 to 2008",
+   "what": "Same engine under a fixed roof."
+  },
+  {
+   "name": "Alpina Roadster S",
+   "years": "2003 to 2005",
+   "what": "3.3 litre with 221 kW."
+  }
+ ],
+ "models": [
+  {
+   "name": "2.0i",
+   "engine": "N46B20",
+   "family": "N46",
+   "kw": 110,
+   "from": 2005,
+   "to": 2008,
+   "fuel": "Petrol",
+   "nm": 200,
+   "t100": 8.2,
+   "vmax": 220
+  },
+  {
+   "name": "2.2i",
+   "engine": "M54B22",
+   "family": "M54",
+   "kw": 125,
+   "from": 2003,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 210,
+   "t100": 7.7,
+   "vmax": 225
+  },
+  {
+   "name": "2.5i",
+   "engine": "M54B25",
+   "family": "M54",
+   "kw": 141,
+   "from": 2003,
+   "to": 2006,
+   "fuel": "Petrol",
+   "nm": 245,
+   "t100": 7.0,
+   "vmax": 235
+  },
+  {
+   "name": "2.5i",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 130,
+   "from": 2006,
+   "to": 2008,
+   "fuel": "Petrol",
+   "nm": 230,
+   "t100": 7.1,
+   "vmax": 229
+  },
+  {
+   "name": "2.5si",
+   "engine": "N52B25",
+   "family": "N52",
+   "kw": 160,
+   "from": 2006,
+   "to": 2008,
+   "fuel": "Petrol",
+   "nm": 250,
+   "t100": 6.5,
+   "vmax": 240
+  },
+  {
+   "name": "3.0i",
+   "engine": "M54B30",
+   "family": "M54",
+   "kw": 170,
+   "from": 2002,
+   "to": 2005,
+   "fuel": "Petrol",
+   "nm": 300,
+   "t100": 5.9,
+   "vmax": 250
+  },
+  {
+   "name": "3.0si",
+   "engine": "N52B30",
+   "family": "N52",
+   "kw": 195,
+   "from": 2006,
+   "to": 2008,
+   "fuel": "Petrol",
+   "nm": 315,
+   "t100": 5.7,
+   "vmax": 250
+  },
+  {
+   "name": "Z4 M",
+   "engine": "S54B32",
+   "family": "S54",
+   "kw": 252,
+   "from": 2006,
+   "to": 2008,
+   "fuel": "Petrol",
+   "nm": 365,
+   "t100": 5.0,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "code": "Getrag S5D250G",
+   "gears": 5,
+   "models": "2.2i, 2.5i",
+   "years": "2002 to 2005",
+   "gearbox": "Getrag-250G",
+   "image": "gearbox/unit-S5D-250G",
+   "cutout": true
+  },
+  {
+   "name": "6-speed manual",
+   "code": "Getrag and ZF",
+   "gears": 6,
+   "models": "2.0i, 3.0i, all after the facelift"
+  },
+  {
+   "name": "5-speed automatic",
+   "code": "ZF 5HP19",
+   "gears": 5,
+   "models": "2.2i, 2.5i, 3.0i",
+   "years": "2003 to 2005",
+   "gearbox": "ZF-5HP19"
+  },
+  {
+   "name": "6-speed automatic",
+   "code": "ZF 6HP19",
+   "gears": 6,
+   "models": "2.5si, 3.0si",
+   "years": "2006 to 2008",
+   "gearbox": "ZF-6HP19"
+  },
+  {
+   "name": "6-speed SMG",
+   "gears": 6,
+   "models": "2.5i, 3.0i"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "MacPherson struts"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Electric power steering; hydraulic on the Z4 M"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "Run-flat; Z4 M: 225/45 front, 255/40 rear, not run-flat"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2002,
+   "model": "all",
+   "what": "BMW's first use of electric power steering."
+  },
+  {
+   "year": 2006,
+   "model": "Z4 Coupé",
+   "what": "The closed version is more than twice as stiff as the roadster."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2002-09",
+   "what": "Shown at the Paris show."
+  },
+  {
+   "when": "2002-10",
+   "what": "Sales start in the United States."
+  },
+  {
+   "when": "2003-03",
+   "what": "Sales start in Germany."
+  },
+  {
+   "when": "2005-04",
+   "what": "Four-cylinder 2.0i arrives."
+  },
+  {
+   "when": "2006-01",
+   "what": "Facelift shown at Detroit."
+  },
+  {
+   "when": "2006-04",
+   "what": "M Coupé production starts."
+  },
+  {
+   "when": "2008-08",
+   "what": "Last car built."
+  }
+ ],
+ "facelift": {
+  "when": "2006-01",
+  "changes": [
+   "New bumpers and headlights, tail lights with LEDs",
+   "N52 six-cylinder engines replace the M54",
+   "Six-speed manual on all models",
+   "Coupé, Z4 M and 'si' models added",
+   "Hill start assist and electronic oil level check"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/Z4-E85-rear",
+   "kind": "rear",
+   "caption": "BMW Z4 2.2i E85 roadster, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Z4_2.2i_%28E85%29_%E2%80%93_Heckansicht%2C_26._Juni_2011%2C_Mettmann.jpg"
+  },
+  {
+   "image": "photo/Z4-E85-inside",
+   "kind": "inside",
+   "caption": "Interior of a BMW Z4 M Roadster",
+   "author": "Hatsukari715",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Z4_M_Roadster_Interior.JPG"
+  }
+ ],
+ "doubts": [
+  "Height is within the German range 1268 to 1302.",
+  "M 0 to 100: German 5.0 s, English 4.8 s."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E85",
+  "https://en.wikipedia.org/wiki/BMW_Z4_(E85)"
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "slug": "G07",
+ "position": 67,
+ "name": "X7",
+ "codes": [
+  "G07"
+ ],
+ "series": "X7",
+ "from": 2018,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "BMW's first X7, its largest SUV, with three rows of seats as standard. It is built in Spartanburg.",
+ "tone": "#543f2d",
+ "photo": {
+  "image": "car/G07",
+  "caption": "BMW X7 (G07)",
+  "author": "Alexander-93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_G07_1X7A1696.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Julien Sarreméjean; facelift by Anders Thøgersen"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg and others"
+  },
+  {
+   "k": "Previewed by",
+   "v": "X7 Concept iPerformance, Frankfurt 2017"
+  },
+  {
+   "k": "Best year",
+   "v": "3,286 (2024, figure from German Wikipedia)"
+  },
+  {
+   "k": "Seats",
+   "v": "Three rows standard"
+  }
+ ],
+ "size": {
+  "length_mm": "5151",
+  "width_mm": "2000",
+  "height_mm": "1805",
+  "wheelbase_mm": "3105",
+  "weight_kg": "2395 to 2675",
+  "boot_l": "326 (2120 with seats folded)",
+  "tank_l": "83 (diesel 80)"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "G07",
+   "from": 2018
+  }
+ ],
+ "special": [
+  {
+   "name": "Edition Dark Shadow",
+   "years": "2020",
+   "what": "Limited edition.",
+   "made": 500
+  },
+  {
+   "name": "UAE 50th Year Edition",
+   "years": "2021",
+   "what": "For the United Arab Emirates.",
+   "made": 50
+  }
+ ],
+ "models": [
+  {
+   "name": "xDrive40i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 250,
+   "from": 2018,
+   "to": 2022,
+   "fuel": "Petrol",
+   "nm": 450,
+   "t100": 6.1,
+   "vmax": 245
+  },
+  {
+   "name": "xDrive40i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 280,
+   "from": 2023,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive50i",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 340,
+   "from": 2019,
+   "to": 2020,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "M50i",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 390,
+   "from": 2020,
+   "to": 2022,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 4.7,
+   "vmax": 250
+  },
+  {
+   "name": "M60i",
+   "engine": "S68",
+   "family": "S68",
+   "kw": 390,
+   "from": 2023,
+   "fuel": "Petrol",
+   "nm": 750,
+   "t100": 4.7,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 195,
+   "from": 2018,
+   "to": 2020,
+   "fuel": "Diesel",
+   "nm": 620,
+   "t100": 7.0,
+   "vmax": 227
+  },
+  {
+   "name": "xDrive40d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 250,
+   "from": 2020,
+   "to": 2022,
+   "fuel": "Diesel",
+   "nm": 700,
+   "t100": 6.1,
+   "vmax": 245
+  },
+  {
+   "name": "xDrive40d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 259,
+   "from": 2023,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "M50d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 294,
+   "from": 2018,
+   "to": 2020,
+   "fuel": "Diesel",
+   "nm": 760,
+   "t100": 5.4,
+   "vmax": 250
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All models",
+   "years": "2018 on",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link axle"
+  },
+  {
+   "k": "Springs",
+   "v": "Self-levelling air suspension, each wheel controlled on its own"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive)"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2018,
+   "model": "all",
+   "what": "The first BMW X7."
+  },
+  {
+   "year": 2022,
+   "model": "all",
+   "what": "BMW's new split headlights made their debut on the facelift."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2017-09",
+   "what": "X7 Concept shown in Frankfurt."
+  },
+  {
+   "when": "2018-10",
+   "what": "Production model shown."
+  },
+  {
+   "when": "2018-12",
+   "what": "Production starts."
+  },
+  {
+   "when": "2020-07",
+   "what": "Edition Dark Shadow shown."
+  },
+  {
+   "when": "2022-04",
+   "what": "Facelift shown."
+  },
+  {
+   "when": "2022-08",
+   "what": "Facelifted car launched."
+  }
+ ],
+ "facelift": {
+  "when": "2022-04",
+  "changes": [
+   "Split headlights",
+   "New curved screen dashboard",
+   "48-volt mild hybrid on all engines",
+   "Matrix LED headlights and illuminated kidney grille optional",
+   "M60i replaces M50i"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G07-rear",
+   "kind": "rear",
+   "caption": "BMW X7 (G07), rear, photographed in China",
+   "author": "Jengtingchen",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X7_China_002.jpg"
+  }
+ ],
+ "doubts": [
+  "English source says the split headlights were also featured on the new 7 Series, so which came first is not certain."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G07",
+  "https://en.wikipedia.org/wiki/BMW_X7"
+ ]
+}

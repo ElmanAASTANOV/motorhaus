@@ -1,0 +1,534 @@
+{
+ "key": "S85",
+ "code": "S85",
+ "layout": "V10",
+ "kind": "V10",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2005 to 2010",
+ "year": 2005,
+ "size": "5.0 L",
+ "story": "A free-breathing 5.0 litre V10 made only for BMW M, with ideas taken from Formula One. It revs to 8,250 rpm and powered the E60 M5 and E63 M6. It is BMW's only V10 in a road car.",
+ "m": true,
+ "photo": {
+  "image": "engine/S85",
+  "caption": "S85 V10 on a stand at a BMW show display, cover reads M V10",
+  "author": "Ton1~commonswiki",
+  "source": "https://commons.wikimedia.org/wiki/File:MoteurBMWV10Motorsport.JPG",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium with a bedplate and grey iron inserts, 90 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS driven by a high-pressure system"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "10 electric single throttles, Siemens MS S65 control"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "12.0 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "8,250 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "240 kg"
+  }
+ ],
+ "known_for": [
+  "Early wear of the connecting rod bearings, around 80,000 km",
+  "VANOS solenoids and oil lines can fail",
+  "Throttle actuator gears wear out",
+  "Ionic current knock sensing through the spark plugs"
+ ],
+ "firsts": [
+  {
+   "year": 2005,
+   "what": "BMW's first production V10"
+  },
+  {
+   "year": 2005,
+   "what": "First petrol V10 offered in a production estate car"
+  },
+  {
+   "year": 2005,
+   "what": "Won International Engine of the Year"
+  }
+ ],
+ "before": "S62",
+ "after": "S63",
+ "doubts": [
+  "Which side of the car holds bank 1 is not stated in the sources read.",
+  "Rod length from an aftermarket maker (FCP), not a BMW sheet.",
+  "English infobox gives 378 kW; both data tables give 373 kW, used here.",
+  "Coolant amount not found.",
+  "Thermostat temperature not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Flat crown with four pockets worked out.",
+  "Weight 480 g is stated for the S65, which shares the piston design.",
+  "Tensioner side and guide count not read.",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_S85",
+  "https://de.wikipedia.org/wiki/BMW_S85",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST505%20E60%20M5%20Complete%20Vehicle/03_M%20Engines.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/03_S65B40%2520Engine.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://fcp-engineering.com/en/s85/1952-bmw-m5-e60-50-v10-s85b50-fcp-h-beam-steel-connecting-rods-1407mm.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/5_series_e60/m5_s85_sal/3_technical_data/17__cooling_system_(s85)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_e60_e61_e63_e64___m54_n52_s85/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST609%20Motorsport%20Technology%20Workbook%20%28Archive%201%29/03_M%2520Engines.pdf",
+  "https://www.bimmerworld.com/Exhaust/Catalytic-Converters/Catalytic-Converter-Bank-1-Cylinders-1-5-E60-M5-E63-E64-M6.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 10,
+   "bank_angle": 90,
+   "bore": 92.0,
+   "stroke": 75.2,
+   "rod": 140.7,
+   "bore_spacing": 98,
+   "main_journal": 60,
+   "rod_journal": 49,
+   "firing_order": [
+    1,
+    6,
+    5,
+    10,
+    2,
+    7,
+    3,
+    8,
+    4,
+    9
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "vee-each-gear",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "gear_from": "intake"
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "coat": "iron and tin",
+    "jets": true,
+    "made": "cast",
+    "weight": 480
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "near",
+     "bricks": 1,
+     "stuff": "metal"
+    },
+    "probes": "both",
+    "r": 20,
+    "axis": [
+     0.66,
+     -0.726,
+     -0.26
+    ],
+    "start": [
+     60,
+     -117,
+     12
+    ],
+    "out": 16
+   },
+   "belts": {
+    "style": "open",
+    "windows": 6,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        -66,
+        101,
+        40
+       ],
+       [
+        "water",
+        -19,
+        212,
+        72
+       ],
+       [
+        "roller",
+        118,
+        78,
+        36
+       ],
+       [
+        "alt",
+        206,
+        40,
+        36
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        72
+       ],
+       [
+        "tens",
+        -118,
+        -53,
+        36
+       ],
+       [
+        "ac",
+        -296,
+        -95,
+        62
+       ],
+       [
+        "steer",
+        -191,
+        25,
+        56
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   6,
+   5,
+   10,
+   2,
+   7,
+   3,
+   8,
+   4,
+   9
+  ],
+  "order_known": true,
+  "top_rpm": 8200,
+  "red_line": 8250,
+  "built": "Built from the measures of the S85B50: bore 92 mm, stroke 75.2 mm, rod 140.7 mm. Not known, so worked out: valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium with a bedplate and grey iron inserts, 90 degree V",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "10"
+    },
+    {
+     "k": "Bore",
+     "v": "92 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "500 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium, two camshafts per bank, 4 valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "40, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "12 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "75.2 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "8,250 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "140.7 mm"
+    },
+    {
+     "k": "How many",
+     "v": "10"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 21 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "92 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "75.2 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "20.7 m/s"
+    },
+    {
+     "k": "Coat",
+     "v": "iron with tin on top"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts per bank",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Double VANOS driven by a high-pressure system"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Each bank has a single roller chain from the crankshaft to the intake cam. Gears turn the exhaust cam from the intake cam. A hydraulic tensioner presses a rail on each chain.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "one single roller chain per bank"
+    },
+    {
+     "k": "Exhaust cams",
+     "v": "driven by gears"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic"
+    },
+    {
+     "k": "Crank sprocket",
+     "v": "forged as part of the crankshaft"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump and alternator, the second the air conditioning and steering pump. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "10 electric single throttles, Siemens MS S65 control"
+    }
+   ]
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds",
+   "material": "Stainless steel, 0.8 mm wall",
+   "text": "Five pipes of equal length join into one on each bank. Pressure from the inside presses them into shape. One catalyst per bank sits close to the engine.",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "5 into 1 on each bank"
+    },
+    {
+     "k": "Wall",
+     "v": "0.8 mm"
+    },
+    {
+     "k": "Probes",
+     "v": "2 before, 2 after the catalysts"
+    }
+   ],
+   "shows": "exhaust"
+  }
+ ],
+ "versions": [
+  {
+   "code": "S85B50",
+   "cc": 4999,
+   "bore": 92.0,
+   "stroke": 75.2,
+   "kw": 373,
+   "rpm": 7750,
+   "nm": 520,
+   "cars": "M5 E60/E61, M6 E63/E64",
+   "years": "2005 to 2010"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "9.3 litres",
+   "note": "oil pan capacity as given in BMW training text"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "note": "Cap opens at 2 bar."
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "slug": "E71",
+ "position": 64,
+ "name": "X6",
+ "codes": [
+  "E71",
+  "E72"
+ ],
+ "series": "X6",
+ "from": 2008,
+ "to": 2014,
+ "bodies": [
+  "SUV coupé"
+ ],
+ "story": "The first X6: an all-wheel-drive SUV with a sloping coupé roof, which BMW called a Sports Activity Coupé. It brought a new rear differential that shifts drive between the rear wheels.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/E71",
+  "caption": "BMW X6 xDrive30d (E71)",
+  "author": "M 93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_X6_xDrive30d_(E71)_%E2%80%93_Frontansicht,_26._M%C3%A4rz_2011,_D%C3%BCsseldorf.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Pierre Leclercq"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg (Greer); Kaliningrad for Russia"
+  },
+  {
+   "k": "Seats",
+   "v": "Four; five as an option from 2012 model year"
+  },
+  {
+   "k": "Production",
+   "v": "December 2007 to June 2014"
+  }
+ ],
+ "size": {
+  "length_mm": "4877",
+  "width_mm": "1983",
+  "height_mm": "1690",
+  "wheelbase_mm": "2933",
+  "weight_kg": "2145 to 2525"
+ },
+ "body_list": [
+  {
+   "name": "SUV coupé",
+   "code": "E71",
+   "from": 2008,
+   "to": 2014
+  },
+  {
+   "name": "ActiveHybrid",
+   "code": "E72",
+   "from": 2010,
+   "to": 2011
+  }
+ ],
+ "special": [
+  {
+   "name": "X6 M",
+   "years": "2009 to 2014",
+   "what": "4.4 twin-turbo V8 with 408 kW."
+  },
+  {
+   "name": "ActiveHybrid X6",
+   "years": "2010 to 2011",
+   "what": "V8 with two electric motors, 357 kW, can drive up to 60 km/h on electricity."
+  }
+ ],
+ "models": [
+  {
+   "name": "X6 M",
+   "engine": "S63B44",
+   "family": "S63",
+   "kw": 408,
+   "from": 2009,
+   "to": 2014,
+   "fuel": "Petrol",
+   "nm": 680,
+   "t100": 4.7,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive35i",
+   "engine": "N54B30",
+   "family": "N54",
+   "kw": 225,
+   "from": 2008,
+   "to": 2010,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.7,
+   "vmax": 240
+  },
+  {
+   "name": "xDrive35i",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 225,
+   "from": 2010,
+   "to": 2014,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.7,
+   "vmax": 240
+  },
+  {
+   "name": "xDrive50i",
+   "engine": "N63B44",
+   "family": "N63",
+   "kw": 300,
+   "from": 2008,
+   "to": 2014,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "ActiveHybrid X6",
+   "engine": "N63B44",
+   "family": "N63",
+   "kw": 357,
+   "from": 2009,
+   "to": 2011,
+   "fuel": "Hybrid",
+   "nm": 780,
+   "t100": 5.6,
+   "vmax": 236
+  },
+  {
+   "name": "M50d",
+   "engine": "N57S",
+   "family": "N57",
+   "kw": 280,
+   "from": 2012,
+   "to": 2014,
+   "fuel": "Diesel",
+   "nm": 740,
+   "t100": 5.3,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 173,
+   "from": 2008,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 520,
+   "t100": 8.0,
+   "vmax": 210
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "N57D30OL",
+   "family": "N57",
+   "kw": 180,
+   "from": 2010,
+   "to": 2014,
+   "fuel": "Diesel",
+   "nm": 540,
+   "t100": 7.5,
+   "vmax": 222
+  },
+  {
+   "name": "xDrive35d",
+   "engine": "M57D30TÜ2",
+   "family": "M57",
+   "kw": 210,
+   "from": 2008,
+   "to": 2010,
+   "fuel": "Diesel",
+   "nm": 580,
+   "t100": 6.9,
+   "vmax": 236
+  },
+  {
+   "name": "xDrive40d",
+   "engine": "N57D30TOP",
+   "family": "N57",
+   "kw": 225,
+   "from": 2010,
+   "to": 2014,
+   "fuel": "Diesel",
+   "nm": 600,
+   "t100": 6.5,
+   "vmax": 236
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "6-speed automatic",
+   "gears": 6,
+   "models": "Before March 2010; X6 M throughout",
+   "years": "2008 to 2014"
+  },
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "All but X6 M from March 2010",
+   "years": "2010 to 2014"
+  },
+  {
+   "name": "Two-mode automatic",
+   "models": "ActiveHybrid X6",
+   "years": "2010 to 2011"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Self-levelling air springs as an option"
+  },
+  {
+   "k": "Steering",
+   "v": "Power steering; Active Steering as an option"
+  },
+  {
+   "k": "Front brakes",
+   "v": "X6 M: 400 mm discs, four-piston fixed calipers"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "X6 M: single-piston floating calipers"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive) with Dynamic Performance Control"
+  },
+  {
+   "k": "Tyres",
+   "v": "X6 M: 275/40 R20 front, 315/35 R20 rear, run-flat"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2008,
+   "model": "all",
+   "what": "The first 'Sports Activity Coupé'."
+  },
+  {
+   "year": 2008,
+   "model": "all",
+   "what": "First BMW with Dynamic Performance Control."
+  },
+  {
+   "year": 2008,
+   "model": "xDrive50i",
+   "what": "World first: two turbos placed between the banks of a V8."
+  },
+  {
+   "year": 2009,
+   "model": "X6 M",
+   "what": "With the X5 M, the first M car with xDrive and an automatic."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2007-09",
+   "what": "Concept X6 shown at Frankfurt."
+  },
+  {
+   "when": "2007-12",
+   "what": "Production starts."
+  },
+  {
+   "when": "2008-01",
+   "what": "Production car shown at Detroit."
+  },
+  {
+   "when": "2008-05",
+   "what": "Sales under way in Europe."
+  },
+  {
+   "when": "2009-09",
+   "what": "X6 M goes on sale."
+  },
+  {
+   "when": "2010-04",
+   "what": "ActiveHybrid X6 and new engines."
+  },
+  {
+   "when": "2012-07",
+   "what": "Facelift and M50d."
+  },
+  {
+   "when": "2014-06",
+   "what": "Production ends."
+  }
+ ],
+ "facelift": {
+  "when": "2012-07",
+  "changes": [
+   "Light rings and tail lights in LED style",
+   "Slightly changed front and rear bumpers",
+   "New M50d diesel with three turbos"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/E71-rear",
+   "kind": "rear",
+   "caption": "BMW X6 xDrive30d E71, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X6_xDrive30d_%28E71%29_%E2%80%93_Heckansicht%2C_26._M%C3%A4rz_2011%2C_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "image": "photo/E71-inside",
+   "kind": "inside",
+   "caption": "Cockpit of a BMW X6 xDrive35d",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X6_xDrive35d_Cockpit.jpg"
+  }
+ ],
+ "doubts": [
+  "German gives 0-100 for xDrive35i as 6.7 s; BMW figures for the later N55 may differ.",
+  "We have no total build count."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_E71",
+  "https://en.wikipedia.org/wiki/BMW_X6"
+ ]
+}

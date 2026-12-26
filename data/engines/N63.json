@@ -1,0 +1,654 @@
+{
+ "key": "N63",
+ "code": "N63",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2008 to now",
+ "year": 2008,
+ "size": "4.4 L",
+ "story": "A twin-turbo 4.4 litre V8 with direct injection that replaced the N62. It put the turbochargers inside the V, which made the engine narrow and the exhaust paths short. It was updated three times.",
+ "m": false,
+ "photo": {
+  "image": "engine/N63",
+  "caption": "N63 (updated version) V8 in an engine bay",
+  "author": "Dr.DOHC",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_N63_(T%C3%9C).jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, closed deck, 90 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder, chain driven"
+  },
+  {
+   "k": "Valve control",
+   "v": "VANOS; Valvetronic added in 2012"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "Two turbos inside the V, water-cooled charge air"
+  },
+  {
+   "k": "Compression",
+   "v": "10.0 to 1; some versions 10.5 to 1"
+  }
+ ],
+ "known_for": [
+  "Many faults and recalls: valve stem seals, timing chain stretch, injectors",
+  "BMW ran a repair campaign in North America in December 2014"
+ ],
+ "firsts": [
+  {
+   "year": 2008,
+   "what": "First production car engine with the turbos inside the V"
+  },
+  {
+   "year": 2008,
+   "what": "BMW's first turbocharged petrol V8"
+  }
+ ],
+ "before": "N62",
+ "after": "S68",
+ "doubts": [
+  "Which side of the car holds bank 1 is not stated in the sources read.",
+  "Rod 138.5 mm is listed for N63TU and later; early N63 may differ.",
+  "crank bearings and weights are from the N63TU2 text.",
+  "English infobox says production ran to 2026; German and family list leave it open.",
+  "The 340 kW peak speed is given as a range 5,250 to 6,000 rpm and left out.",
+  "Cap pressure not found.",
+  "CarAraC gives 9.5 to 11.6 litres for the 550i F10, so no single figure is used.",
+  "Thermostat temperature for N63 engines before the TU2 not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Guide count is per chain and worked out.",
+  "Crown, pockets and skirt worked out.",
+  "Iron coat on the piston worked out from the Alusil bores.",
+  "The later N63TU2 uses a single row sleeve chain, not the tooth roller chain.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "The belts are drawn as in the first N63. From 2016 it has no steering pump, and one belt with seven ribs turns everything."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N63",
+  "https://de.wikipedia.org/wiki/BMW_N63",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/03_BMW%20Engines%20Introduction.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1511%20N63TU2%20Engine/N63TU2%20Engine.pdf",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR11938.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://cararac.com/coolant/bmw/7-series.html",
+  "https://cararac.com/coolant/bmw/x7.html",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://cararac.com/coolant/bmw/x5.html",
+  "https://cararac.com/coolant/bmw/8-series.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10230724-9999.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/07_N63%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "rod": 138.5,
+   "bore_spacing": 98,
+   "main_journal": 65,
+   "rod_journal": 54,
+   "firing_order": [
+    1,
+    5,
+    4,
+    8,
+    6,
+    3,
+    7,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_valve": 33,
+   "exhaust_valve": 29,
+   "timing_drive": "tooth-roller chain",
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "place": "hotv",
+    "count": 2,
+    "cooler": "water",
+    "water": true,
+    "bar": 0.8,
+    "rpm": 175000,
+    "heat": 950,
+    "lag": 0.7,
+    "size": 0.82,
+    "sets": [
+     {
+      "name": "First version, 2008",
+      "scrolls": 1,
+      "drive": "vacuum"
+     },
+     {
+      "name": "From 2015 (N63TU2)",
+      "scrolls": 2,
+      "drive": "electric",
+      "bar": null,
+      "rpm": null,
+      "feed": [
+       [
+        [
+         1,
+         6
+        ],
+        [
+         4,
+         7
+        ]
+       ],
+       [
+        [
+         2,
+         8
+        ],
+        [
+         3,
+         5
+        ]
+       ]
+      ]
+     }
+    ],
+    "top": 6500,
+    "about": {
+     "lead": "The two turbos sit in the V, where other engines have their intake. So the exhaust leaves the heads on the inside and the fresh air comes in on the outside. The first version has one plain turbo for each bank. From 2015 each turbo has two inlets.",
+     "answer": "The turbos sit right next to the exhaust valves, so the pipes are short and the gas arrives hot and fast. The flaps stay shut at idle, so the wheels already turn when you press the pedal.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "Two, one over each bank"
+      },
+      {
+       "k": "Where",
+       "v": "In the V, between the two banks"
+      },
+      {
+       "k": "Exhaust gas",
+       "v": "Up to 950 degrees C at the turbine"
+      },
+      {
+       "k": "Flap moved by",
+       "v": "Vacuum box at first, an electric motor from 2015"
+      },
+      {
+       "k": "Extra valve",
+       "v": "Electric valves let pressed air back to the inlet; dropped later"
+      },
+      {
+       "k": "Cooling",
+       "v": "Oil and coolant; a pump runs on after you switch off"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to coolant, one for each bank; takes out up to 80 degrees"
+      },
+      {
+       "k": "Maker",
+       "v": "Honeywell from 2015"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "We draw the exhaust pipes of the 2015 version across the V as on the S63, because BMW took its turbos from there; the paper does not show the pipes.",
+      "0.8 bar, 175,000 turns and 950 degrees are BMW figures for the first version."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/07_N63%20Engine.pdf",
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1511%20N63TU2%20Engine/N63TU2%20Engine.pdf",
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/05_NG%20Engine%20Technology.pdf",
+      "https://de.wikipedia.org/wiki/BMW_N63",
+      "https://en.wikipedia.org/wiki/BMW_N63"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "vee-each",
+    "rows": 1,
+    "links": "tooth",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "jets": true,
+    "made": "cast",
+    "coat": "iron"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 4,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 7,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        74
+       ],
+       [
+        "tens",
+        123,
+        8,
+        38
+       ],
+       [
+        "water",
+        46,
+        142,
+        60
+       ],
+       [
+        "alt",
+        -5,
+        345,
+        30
+       ],
+       [
+        "steer",
+        231,
+        -74,
+        62
+       ]
+      ]
+     },
+     {
+      "ribs": 4,
+      "elastic": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        74
+       ],
+       [
+        "ac",
+        -188,
+        -8,
+        52
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   4,
+   8,
+   6,
+   3,
+   7,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the N63B44O0: bore 89 mm, stroke 88.3 mm, rod 138.5 mm. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium, closed deck, 90 degree V",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Bore",
+     "v": "89 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "549 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium, two camshafts per bank, 4 valves per cylinder, chain driven",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "32, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "88.3 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "138.5 mm"
+    },
+    {
+     "k": "How many",
+     "v": "8"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 19 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "89 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "88.3 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "19.1 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "shaped for direct injection"
+    },
+    {
+     "k": "Cooling",
+     "v": "double oil jets"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts per bank",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "VANOS; Valvetronic added in 2012"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Each bank has its own tooth roller chain from the crankshaft to both cam sprockets. Each chain has a tensioning rail, a slide rail and a hydraulic tensioner that also sprays oil on the chain.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "one per bank"
+    },
+    {
+     "k": "Type",
+     "v": "tooth roller chain"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic, with oil spray"
+    },
+    {
+     "k": "Rails",
+     "v": "same parts on both banks"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "What wears",
+     "v": "Chains stretch and plastic rails wear on early N63 engines."
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps the long belt tight. The short belt is elastic and needs no roller.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Four bolts hold it. Take them out and the pulley can slide to one side: this lets the elastic belt go on without a special tool. Half a turn of the engine pulls the pulley back to the middle.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Two turbos inside the V, water-cooled charge air"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with water between them. The hot, pressed air from the turbo runs through the tubes, and the water takes the heat away. An electric pump sends the water to a cooler of its own in front.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "N63B44",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 300,
+   "rpm": 5500,
+   "nm": 600,
+   "cars": "X6 xDrive50i E71, 750i F01, 550i F10",
+   "years": "2008 to 2013"
+  },
+  {
+   "code": "N63B44",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 331,
+   "rpm": 5500,
+   "nm": 650,
+   "cars": "750i F01, 550i F10, X5 xDrive50i F15, 650i F12",
+   "years": "2013 to 2018"
+  },
+  {
+   "code": "N63B44",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 340,
+   "nm": 650,
+   "cars": "X5 and X7 xDrive50i G05, G07",
+   "years": "2019 to 2020"
+  },
+  {
+   "code": "N63B44",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 390,
+   "rpm": 5500,
+   "nm": 750,
+   "cars": "M850i G15, 750i G11, M550i G30",
+   "years": "2018 to 2026"
+  },
+  {
+   "code": "N63B40",
+   "cc": 3982,
+   "bore": 89.0,
+   "stroke": 80.0,
+   "kw": 300,
+   "rpm": 5500,
+   "nm": 600,
+   "cars": "650i F12, China only",
+   "years": "2013 to 2016"
+  },
+  {
+   "code": "N63B40",
+   "cc": 3982,
+   "bore": 89.0,
+   "stroke": 80.0,
+   "kw": 331,
+   "rpm": 5500,
+   "nm": 650,
+   "cars": "750i F01 and X5 F15, China",
+   "years": "2012 to 2017"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "13.5 litres in the 750i F01",
+   "note": "14.9 in the X5 F15 50i, 9.2 to 9.4 in the 750i G11 and M550i G30, 11.9 to 13.2 in the M850i G15. All from a third-party list (CarAraC). N63TU2 map thermostat: starts to open at 105 degrees C, fully open at 120. The low temperature circuit can leak (N63R engine, BMW bulletin SI B17 06 17)."
+  },
+  {
+   "id": "coolant-charge",
+   "name": "Coolant for the charge air",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "3.5 litres in the 750i G11 and M550i G30; 5.4 litres in the X5 and X7 G05 and G07",
+   "note": "Separate low temperature circuit for the charge air coolers. From a third-party list (CarAraC)."
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "slug": "F07",
+ "position": 12,
+ "name": "5 Series Gran Turismo",
+ "codes": [
+  "F07"
+ ],
+ "series": "5 Series",
+ "from": 2009,
+ "to": 2017,
+ "bodies": [
+  "Gran Turismo"
+ ],
+ "story": "A tall five-door with a hatch, sitting between sedan, Touring and SUV, on the long 7 Series wheelbase. Just under 150,000 were made before the 6 Series Gran Turismo took over.",
+ "tone": "#424454",
+ "photo": {
+  "image": "car/F07",
+  "caption": "BMW 5 Series Gran Turismo (F07)",
+  "author": "M 93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_5er_GT_(F07)_front_20100508.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Christopher Weil"
+  },
+  {
+   "k": "Built",
+   "v": "Nearly 150,000"
+  },
+  {
+   "k": "Built at",
+   "v": "Dingolfing"
+  }
+ ],
+ "size": {
+  "length_mm": "4998",
+  "width_mm": "1901",
+  "height_mm": "1559",
+  "wheelbase_mm": "3070",
+  "weight_kg": "1875 to 2140",
+  "cd": "0.31",
+  "boot_l": "440",
+  "tank_l": "70"
+ },
+ "body_list": [
+  {
+   "name": "Gran Turismo",
+   "code": "F07",
+   "from": 2009,
+   "to": 2017
+  }
+ ],
+ "models": [
+  {
+   "name": "535i",
+   "engine": "N55B30",
+   "family": "N55",
+   "kw": 225,
+   "from": 2009,
+   "to": 2017,
+   "fuel": "Petrol",
+   "nm": 400,
+   "t100": 6.3,
+   "vmax": 250
+  },
+  {
+   "name": "550i",
+   "engine": "N63B44",
+   "family": "N63",
+   "kw": 300,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 5.4,
+   "vmax": 250
+  },
+  {
+   "name": "550i",
+   "engine": "N63B44TÜ",
+   "family": "N63",
+   "kw": 330,
+   "from": 2012,
+   "to": 2017,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "520d",
+   "engine": "N47D20",
+   "family": "N47",
+   "kw": 135,
+   "from": 2012,
+   "to": 2017,
+   "fuel": "Diesel",
+   "nm": 380,
+   "t100": 8.9,
+   "vmax": 213
+  },
+  {
+   "name": "530d",
+   "engine": "N57D30",
+   "family": "N57",
+   "kw": 180,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Diesel",
+   "nm": 540,
+   "t100": 6.9,
+   "vmax": 235
+  },
+  {
+   "name": "530d",
+   "engine": "N57D30",
+   "family": "N57",
+   "kw": 190,
+   "from": 2012,
+   "to": 2017,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "535d",
+   "engine": "N57D30",
+   "family": "N57",
+   "kw": 220,
+   "from": 2009,
+   "to": 2012,
+   "fuel": "Diesel",
+   "nm": 600,
+   "t100": 6,
+   "vmax": 250
+  },
+  {
+   "name": "535d",
+   "engine": "N57D30",
+   "family": "N57",
+   "kw": 230,
+   "from": 2012,
+   "to": 2017,
+   "fuel": "Diesel"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "gears": 8,
+   "models": "All models",
+   "years": "2009 to 2017"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Double wishbones"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Multi-link"
+  },
+  {
+   "k": "Steering",
+   "v": "Electric power steering; rear-wheel steering optional"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear, or all wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "245/55 R18 Y"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2009,
+   "model": "all",
+   "what": "First four-door BMW with frameless windows."
+  },
+  {
+   "year": 2009,
+   "model": "all",
+   "what": "First 5 Series with a hatchback tail, with a two-way tailgate."
+  },
+  {
+   "year": 2009,
+   "model": "535i",
+   "what": "First use of the N55 turbo straight six."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2009-03",
+   "what": "Concept shown in Geneva."
+  },
+  {
+   "when": "2009-09",
+   "what": "Production starts; shown in Frankfurt."
+  },
+  {
+   "when": "2009-10",
+   "what": "Sales start in Germany."
+  },
+  {
+   "when": "2010",
+   "what": "535d added."
+  },
+  {
+   "when": "2013",
+   "what": "Facelift, shown in Frankfurt."
+  },
+  {
+   "when": "2017",
+   "what": "Replaced by the 6 Series Gran Turismo G32."
+  }
+ ],
+ "facelift": {
+  "when": "2013",
+  "changes": [
+   "Reworked model, shown at the Frankfurt show (IAA)"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/F07-rear",
+   "kind": "rear",
+   "caption": "BMW 535i Gran Turismo (F07), rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_535i_GT_%28F07%29_rear-2_20101016.jpg"
+  }
+ ],
+ "doubts": [
+  "Few sources cover the tailgate, gearbox years and facelift.",
+  "Frankfurt public debut of the production car; concept was in Geneva.",
+  "Performance figures are from auto-data.net, one variant per model (often the automatic or xDrive one)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_5er_Gran_Turismo",
+  "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)",
+  "https://www.auto-data.net/en/bmw-5-series-gran-turismo-f07-535i-306hp-xdrive-steptronic-19989",
+  "https://www.auto-data.net/en/bmw-5-series-gran-turismo-f07-550i-407hp-xdrive-steptronic-19984",
+  "https://www.auto-data.net/en/bmw-5-series-gran-turismo-f07-550i-450hp-xdrive-steptronic-19986",
+  "https://www.auto-data.net/en/bmw-5-series-gran-turismo-f07-520d-184hp-steptronic-17755"
+ ]
+}

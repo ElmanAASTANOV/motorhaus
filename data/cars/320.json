@@ -1,0 +1,131 @@
+{
+ "slug": "320",
+ "position": 88,
+ "name": "320",
+ "series": "Classic",
+ "from": 1937,
+ "to": 1938,
+ "bodies": [
+  "Sedan",
+  "Convertible"
+ ],
+ "story": "The 320 replaced the 319 and 329 with a longer two-door saloon and cabriolet in the style of the 326. It kept a six-cylinder engine with 45 PS.",
+ "tone": "#682129",
+ "photo": {
+  "image": "car/320",
+  "caption": "1938 BMW 320 Cabriolet",
+  "author": "Thesupermat",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2016_-_BMW_320_cabriolet_-_1938_-_001.jpg"
+ },
+ "facts": [
+  {
+   "k": "Built",
+   "v": "4,185"
+  },
+  {
+   "k": "Built at",
+   "v": "Eisenach"
+  },
+  {
+   "k": "Price",
+   "v": "4,500 Reichsmarks (saloon)"
+  }
+ ],
+ "size": {
+  "length_mm": "4500",
+  "width_mm": "1540",
+  "height_mm": "1500",
+  "wheelbase_mm": "2750",
+  "weight_kg": "1000"
+ },
+ "body_list": [
+  {
+   "name": "Saloon",
+   "from": 1937,
+   "to": 1938
+  },
+  {
+   "name": "Cabriolet",
+   "from": 1937,
+   "to": 1938
+  }
+ ],
+ "models": [
+  {
+   "name": "320",
+   "engine": "M78",
+   "family": "M78",
+   "kw": 33,
+   "from": 1937,
+   "to": 1938,
+   "fuel": "Petrol"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Wishbones below, a leaf spring across the car above"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Solid axle on two lengthwise leaf springs"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Drums, hydraulic"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Drums, hydraulic"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear wheels"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1937-07",
+   "what": "The 320 appears with the 1.9-litre six."
+  },
+  {
+   "when": "1937",
+   "what": "After 640 cars the 2.0-litre engine of the 326, with one carburettor, takes over."
+  },
+  {
+   "when": "1938",
+   "what": "2,660 built, its main year."
+  },
+  {
+   "when": "1939-01",
+   "what": "The 321 replaces it."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/320-rear",
+   "kind": "rear",
+   "caption": "320 cabriolet from the rear, 1937",
+   "author": "MartinHansV",
+   "source": "https://commons.wikimedia.org/wiki/File:MHV_BMW_320_1937_02.JPG"
+  },
+  {
+   "image": "photo/320-inside",
+   "kind": "inside",
+   "caption": "320 cabriolet interior, 1938",
+   "author": "Thesupermat",
+   "source": "https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2016_-_BMW_320_cabriolet_-_1938_-_004.jpg"
+  }
+ ],
+ "doubts": [
+  "No true 'first' found.",
+  "Gearbox: source gives no detail beyond BMW's usual four-speed; count of gears not stated on the 320 page."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_320",
+  "https://en.wikipedia.org/wiki/BMW_M78"
+ ]
+}

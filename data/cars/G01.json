@@ -1,0 +1,345 @@
+{
+ "slug": "G01",
+ "position": 55,
+ "name": "X3",
+ "codes": [
+  "G01",
+  "F97",
+  "G08"
+ ],
+ "series": "X3",
+ "from": 2017,
+ "to": 2024,
+ "bodies": [
+  "SUV"
+ ],
+ "story": "The third X3, bigger than the F25 yet up to 55 kg lighter. It brought the first full M version of the X3 and the electric iX3.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/G01",
+  "caption": "2018 BMW X3 xDrive20d M Sport (G01)",
+  "author": "Vauxford",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_X3_xDrive20d_M_Sport_Automatic_2.0_Front.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Calvin Luk"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg, Rosslyn, Shenyang and others; iX3 only in China"
+  },
+  {
+   "k": "Weight split",
+   "v": "50:50"
+  },
+  {
+   "k": "Followed",
+   "v": "F25"
+  }
+ ],
+ "size": {
+  "length_mm": "4708",
+  "width_mm": "1891",
+  "height_mm": "1676",
+  "wheelbase_mm": "2864",
+  "weight_kg": "1715 to 2010",
+  "cd": "0.29 to 0.32",
+  "tank_l": "50 to 68"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "G01",
+   "from": 2017,
+   "to": 2024
+  },
+  {
+   "name": "X3 M",
+   "code": "F97",
+   "from": 2019,
+   "to": 2024
+  },
+  {
+   "name": "iX3",
+   "code": "G08",
+   "from": 2020,
+   "to": 2025
+  }
+ ],
+ "special": [
+  {
+   "name": "X3 M",
+   "years": "2019 to 2024",
+   "what": "S58 twin turbo straight six, up to 375 kW."
+  },
+  {
+   "name": "iX3",
+   "years": "2020 to 2025",
+   "what": "Rear drive electric version built in China; driving sounds by composer Hans Zimmer."
+  }
+ ],
+ "models": [
+  {
+   "name": "sDrive20i",
+   "engine": "B48B20M0",
+   "family": "B48",
+   "kw": 135,
+   "from": 2018,
+   "to": 2024,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive20i",
+   "engine": "B48B20M0",
+   "family": "B48",
+   "kw": 135,
+   "from": 2018,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 290,
+   "t100": 8.3,
+   "vmax": 215
+  },
+  {
+   "name": "sDrive30i",
+   "engine": "B48B20O0",
+   "family": "B48",
+   "kw": 185,
+   "from": 2018,
+   "to": 2024,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive30i",
+   "engine": "B48B20O0",
+   "family": "B48",
+   "kw": 185,
+   "from": 2018,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 350,
+   "t100": 6.3,
+   "vmax": 240
+  },
+  {
+   "name": "M40i",
+   "engine": "B58B30M0",
+   "family": "B58",
+   "kw": 265,
+   "from": 2018,
+   "to": 2019,
+   "fuel": "Petrol",
+   "nm": 500,
+   "t100": 4.8,
+   "vmax": 250
+  },
+  {
+   "name": "M40i",
+   "engine": "B58B30O1",
+   "family": "B58",
+   "kw": 285,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "X3 M",
+   "engine": "S58B30T0",
+   "family": "S58",
+   "kw": 353,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 600,
+   "t100": 4.2,
+   "vmax": 250
+  },
+  {
+   "name": "X3 M Competition",
+   "engine": "S58B30T0",
+   "family": "S58",
+   "kw": 375,
+   "from": 2019,
+   "to": 2024,
+   "fuel": "Petrol",
+   "nm": 650,
+   "t100": 3.8,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive30e",
+   "engine": "B48B20O0",
+   "family": "B48",
+   "kw": 210,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Hybrid"
+  },
+  {
+   "name": "sDrive18d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 112,
+   "from": 2018,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 350,
+   "t100": 9.7,
+   "vmax": 198
+  },
+  {
+   "name": "xDrive20d",
+   "engine": "B47D20",
+   "family": "B47",
+   "kw": 140,
+   "from": 2018,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 8.0,
+   "vmax": 213
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "B57D30O0",
+   "family": "B57",
+   "kw": 195,
+   "from": 2018,
+   "to": 2024,
+   "fuel": "Diesel",
+   "nm": 620,
+   "t100": 5.8,
+   "vmax": 240
+  },
+  {
+   "name": "M40d",
+   "engine": "B57D30T0",
+   "family": "B57",
+   "kw": 235,
+   "from": 2018,
+   "to": 2024,
+   "fuel": "Diesel"
+  },
+  {
+   "name": "iX3",
+   "kw": 210,
+   "from": 2020,
+   "to": 2024,
+   "fuel": "Electric",
+   "nm": 400,
+   "t100": 6.8,
+   "vmax": 180
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "Almost all models",
+   "years": "2017 to 2024",
+   "gearbox": "ZF-8HP"
+  },
+  {
+   "name": "6-speed manual",
+   "gears": 6,
+   "models": "sDrive18d in some markets"
+  },
+  {
+   "name": "Single speed",
+   "gears": 1,
+   "models": "iX3",
+   "years": "2021 to 2025"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Lightweight five-link axle"
+  },
+  {
+   "k": "Front brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Rear brakes",
+   "v": "Ventilated discs"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive) on almost all; rear on sDrive and iX3"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2017,
+   "model": "M40i",
+   "what": "First M Performance model in the X3."
+  },
+  {
+   "year": 2019,
+   "model": "X3 M",
+   "what": "First full M version of the X3."
+  },
+  {
+   "year": 2020,
+   "model": "iX3",
+   "what": "First all-electric X3, with a motor that needs no rare earths."
+  },
+  {
+   "year": 2019,
+   "model": "X3 M",
+   "what": "First car here with the new S58 straight six."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2017-06",
+   "what": "Shown at the Spartanburg plant."
+  },
+  {
+   "when": "2017-11",
+   "what": "In showrooms."
+  },
+  {
+   "when": "2018-04",
+   "what": "iX3 concept shown; building starts in China and South Africa."
+  },
+  {
+   "when": "2019-09",
+   "what": "X3 M and X3 M Competition on sale."
+  },
+  {
+   "when": "2020-07",
+   "what": "Production iX3 shown."
+  },
+  {
+   "when": "2021-06",
+   "what": "Facelift shown."
+  },
+  {
+   "when": "2024-06",
+   "what": "Successor G45 shown."
+  }
+ ],
+ "facelift": {
+  "when": "2021-08",
+  "changes": [
+   "New headlights and tail lights",
+   "New front and rear ends",
+   "12.3 inch screen",
+   "iX3 got a standard M Sport package"
+  ],
+  "known": true
+ },
+ "doubts": [
+  "Length, width and height from the English infobox.",
+  "Times and speeds are for the first version of each model; some later ones differ."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_X3",
+  "https://de.wikipedia.org/wiki/BMW_G01"
+ ]
+}

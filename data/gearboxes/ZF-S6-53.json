@@ -1,0 +1,163 @@
+{
+ "key": "ZF-S6-53",
+ "code": "ZF S6-53 (GS6-53)",
+ "aka": [
+  "GS6-53BZ",
+  "GS6-53DZ"
+ ],
+ "match": [
+  "S6-53",
+  "GS6-53"
+ ],
+ "maker": "ZF",
+ "kind": "Manual",
+ "gears": 6,
+ "story": "The heavy ZF six-speed. It takes the torque of big diesels, turbo sixes and V8s.",
+ "max_nm": 600,
+ "weight_kg": 50,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.055
+  },
+  {
+   "gear": "2",
+   "ratio": 2.396
+  },
+  {
+   "gear": "3",
+   "ratio": 1.582
+  },
+  {
+   "gear": "4",
+   "ratio": 1.192
+  },
+  {
+   "gear": "5",
+   "ratio": 1.0
+  },
+  {
+   "gear": "6",
+   "ratio": 0.872
+  },
+  {
+   "gear": "R",
+   "ratio": 3.677
+  }
+ ],
+ "specs": [
+  {
+   "k": "Case",
+   "v": "Die-cast aluminium"
+  },
+  {
+   "k": "Synchronisers",
+   "v": "All gears and reverse, one to three cones each"
+  }
+ ],
+ "cars": [
+  {
+   "car": "E46"
+  },
+  {
+   "car": "E60",
+   "models": "Most models",
+   "years": "2004 to 2010"
+  },
+  {
+   "car": "E63",
+   "models": "630i, 645Ci, 650i; M6 in the US"
+  },
+  {
+   "car": "E90",
+   "models": "335i, 325d, 330d, M3"
+  },
+  {
+   "car": "F10",
+   "models": "550i, 530d, M5"
+  },
+  {
+   "car": "E87",
+   "models": "135i, 123d"
+  },
+  {
+   "car": "Z4-E89",
+   "models": "sDrive35i"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_S6-53_transmission",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST709%204th%20Generation%20M3%20Complete%20Vehicle/05_4th%2520Generation%2520M3%2520Drivetrain.pdf"
+ ],
+ "ratios_for": "E92 M3 and 335i (GS6-53BZ)",
+ "other_ratios": [
+  {
+   "for": "diesel (GS6-53DZ)",
+   "ratios": [
+    {
+     "gear": "1",
+     "ratio": 5.08
+    },
+    {
+     "gear": "2",
+     "ratio": 2.804
+    },
+    {
+     "gear": "3",
+     "ratio": 1.783
+    },
+    {
+     "gear": "4",
+     "ratio": 1.26
+    },
+    {
+     "gear": "5",
+     "ratio": 1.0
+    },
+    {
+     "gear": "6",
+     "ratio": 0.835
+    },
+    {
+     "gear": "R",
+     "ratio": 4.607
+    }
+   ]
+  }
+ ],
+ "model": {
+  "kind": "manual",
+  "ratios": {
+   "1": 4.055,
+   "2": 2.396,
+   "3": 1.582,
+   "4": 1.192,
+   "5": 1.0,
+   "6": 0.872,
+   "R": 3.677
+  },
+  "gate": [
+   [
+    "R",
+    ""
+   ],
+   [
+    "1",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "5",
+    "6"
+   ]
+  ],
+  "max_nm": 600
+ },
+ "built": "The shafts, sleeves and forks sit as in the real gearbox and every gear turns at its true speed. The shapes are simplified, and we worked out the tooth counts from the ratios.",
+ "doubts": [
+  "Oil type and amount not found."
+ ]
+}

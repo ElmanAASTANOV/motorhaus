@@ -1,0 +1,488 @@
+{
+ "key": "S38",
+ "code": "S38",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1986 to 1995",
+ "year": 1986,
+ "size": "3.5 to 3.8 L",
+ "story": "The catalyst and later high-power development of the M88 six. It first served markets with tighter exhaust rules, then grew to 3.6 and 3.8 litres for the E34 M5.",
+ "m": true,
+ "photo": {
+  "image": "engine/S38",
+  "caption": "S38B36 in the engine bay of an E34 M5",
+  "author": "M536 (CC BY-SA 3.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:E34M5S38B36.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Duplex chain, shim and bucket tappets, one throttle per cylinder"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Bosch Motronic injection; variable length intake on the S38B36"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "9.8 to 1 (B35), 10.0 to 1 (B36), 10.5 to 1 (B38)"
+  },
+  {
+   "k": "Built at",
+   "v": "BMW M GmbH"
+  }
+ ],
+ "known_for": [
+  "Six separate throttle bodies",
+  "Coil on plug ignition on the 3.8 litre"
+ ],
+ "before": "M88",
+ "doubts": [
+  "S38B38: bore 94.6, stroke 90.0, compression 10.5.",
+  "Rod 144 mm is the aftermarket replacement length for S38; no split by B36 or B38 given.",
+  "S38B35 (US) has compression 9.8 and a different chain story; figures here are the B36.",
+  "S38B35 start: 1984 (German) or 1986 (English table).",
+  "S38B36 power is 232 kW by the DIN rule and 230 kW by the ECE rule; US cars had 229 kW.",
+  "Coolant amount for M5 E28, M6 E24 and M635 CSi not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Duplex chain from our engine data; guide count and piston worked out.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The place of the catalyst and the probe is drawn the usual way.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_S38",
+  "https://en.wikipedia.org/wiki/BMW_S38",
+  "https://de.wikipedia.org/wiki/BMW_M88",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR5156.html",
+  "https://www.unixnerd.co.uk/s38.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/5_series_e34/m5_s38_sal/3_technical_data/17__cooling_system_(s38)/0__coolant_checking_cooling_system/2_td__coolant_cooling_system_test_e34_s38/",
+  "https://workshop-manuals.com/bmw/5_series_e34/m5_s38_sal/3_technical_data/11__engine_(s38)/53__thermostat_and_connections/1_td__thermostat_and_connections_s38___b38/",
+  "https://workshop-manuals.com/bmw/5_series_e34/m5_s38_sal/3_technical_data/17__cooling_system_(s38)/0__coolant_checking_cooling_system/4_td__radiator_and_mounting_parts_e34_s38/",
+  "https://workshop-manuals.com/bmw/5_series_e34/m5_s38_sal/3_technical_data/11__engine_(s38)/40__oil_supply/2_td__oil_supply_s38_b_35/",
+  "https://www.m5board.com/threads/s50b32-chain-tensioner-upgrade-for-the-s38b36-and-s38b38.128111/"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 93.4,
+   "stroke": 86.0,
+   "rod": 144,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_drive": "double chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "dome",
+    "pockets": 4
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "metal"
+    },
+    "probes": "before",
+    "axis": [
+     0.3,
+     -0.88,
+     0.3
+    ],
+    "start": [
+     -10,
+     -141.4,
+     57
+    ]
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "water",
+        0,
+        146,
+        58
+       ],
+       [
+        "alt",
+        184,
+        96,
+        36
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "steer",
+        176,
+        -66,
+        54
+       ]
+      ]
+     },
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        66
+       ],
+       [
+        "ac",
+        -198,
+        -22,
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 6900,
+  "red_line": null,
+  "built": "Built from the measures of the S38B36: bore 93.4 mm, stroke 86 mm, rod 144 mm. Not known, so worked out: cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "93.4 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "589 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium, two overhead camshafts, four valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "86 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "144 mm"
+    },
+    {
+     "k": "How many",
+     "v": "6"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Pistons with a raised crown and four valve pockets for high compression.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "93.4 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "86 mm"
+    },
+    {
+     "k": "Crown",
+     "v": "raised, four valve pockets"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Duplex chain, shim and bucket tappets, one throttle per cylinder"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A double row chain runs from the crankshaft round both cam sprockets. Guide rails hold its runs and a tensioner presses one rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic piston"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "What wears",
+     "v": "The tensioner takes up slack late at cold start and the plastic rails wear."
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Three V-belts run round the crank pulley. The first turns the water pump and alternator, the second the steering pump, the third the air conditioning. The alternator sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft, together with the vibration damper: a heavy ring on a layer of rubber that calms the twisting of the crankshaft.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Bosch Motronic injection; variable length intake on the S38B36"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "S38B35",
+   "cc": 3453,
+   "bore": 93.4,
+   "stroke": 84,
+   "kw": 191,
+   "rpm": 6500,
+   "nm": 330,
+   "cars": "M5 E28 and M6 E24 (North America), M635 CSi with catalyst",
+   "years": "1986 to 1989"
+  },
+  {
+   "code": "S38B36",
+   "cc": 3535,
+   "bore": 93.4,
+   "stroke": 86,
+   "kw": 232,
+   "rpm": 6900,
+   "nm": 360,
+   "cars": "M5 E34",
+   "years": "1988 to 1992"
+  },
+  {
+   "code": "S38B38",
+   "cc": 3795,
+   "bore": 94.6,
+   "stroke": 90,
+   "kw": 250,
+   "rpm": 6900,
+   "nm": 400,
+   "cars": "M5 E34 saloon and Touring",
+   "years": "1991 to 1995"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "amount": "5.75 litres with filter",
+   "note": "BMW workshop data."
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "13.3 litres in the M5 E34",
+   "note": "Thermostat opens at 79 or 80 degrees C, by engine version. Cap opens at 2 bar."
+  }
+ ]
+}

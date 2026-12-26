@@ -1,0 +1,541 @@
+{
+ "key": "N46",
+ "code": "N46",
+ "layout": "Straight four",
+ "kind": "Four",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2003 to 2015",
+ "year": 2003,
+ "size": "1.8 to 2.0 L",
+ "story": "A reworked N42 that kept Valvetronic and double VANOS, with changes to crankshaft, rods, valve gear and electronics. It stayed on sale long after the N43 in countries with high-sulphur fuel.",
+ "m": false,
+ "photo": {
+  "image": "engine/N46",
+  "caption": "N46 four in an engine bay",
+  "author": "Chris1287",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_N46.JPG",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts, 4 valves per cylinder, roller rockers"
+  },
+  {
+   "k": "Valve control",
+   "v": "Valvetronic and double VANOS"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Manifold injection; fuel mix also controlled by the exhaust sensors at full load"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Red line",
+   "v": "6,500 rpm"
+  }
+ ],
+ "known_for": [
+  "It stayed in production until 2015 where petrol had too much sulphur for the direct injection N43.",
+  "Cleaner than the N42 at full load"
+ ],
+ "before": "N42",
+ "after": "N43",
+ "doubts": [
+  "Rod length not found in any source.",
+  "Firing order from a general Russian BMW four cylinder page, not an N46 paper.",
+  "End year: German table 2012, English 2015.",
+  "Top version: 125 kW (German), 127 or 115 kW (English).",
+  "2007 top version: German 125 kW, English table 127 kW and text 115 kW; German used.",
+  "End year: German table 2012, English 2015; fam list says 2007.",
+  "Thermostat temperature not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Worked out from the N42 family; not read.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: The catalyst right behind the manifold is drawn the usual way.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N46",
+  "https://de.wikipedia.org/wiki/BMW_N46",
+  "https://www.bmwman.ru/en/3er/E46_g/power/engine-4/tehnicheskie-dannye",
+  "https://workshop-manuals.com/bmw/1_series_e87/120i_n46_5-door/3_technical_data/11__engine_(n46)/24__connecting_rod_with_bearing/2_td__connecting_rods_and_bearings_n46/",
+  "https://europremiumparts.com/blogs/bmw-buying-guides/bmw-n46-engine-guide-reliability-common-problems-tuning-potential",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/1_series_e87/118i_n46_5-door/3_technical_data/17__cooling_system_(n46)/00__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e81_e87_e88___n46_n46t/",
+  "https://workshop-manuals.com/bmw/3_series_e90/318i_n46_sal/3_technical_data/17__cooling_system_(n46)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e90_e91_e92_e93___n46_n46t/",
+  "https://workshop-manuals.com/bmw/x_series_e83/x3_2.0i_n46_offrd/3_technical_data/17__cooling_system_(n46)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e83___n46/",
+  "https://workshop-manuals.com/bmw/z_series_e85/z4_2.0i_n46_roadst/3_technical_data/17__cooling_system_(n46)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e85___n46/",
+  "https://cararac.com/coolant/bmw/3-series.html",
+  "https://workshop-manuals.com/bmw/3_series_e90/318i_n46_sal/3_technical_data/17__cooling_system_(n46)/11__engine_radiator_with_attachment/1_td__radiator_and_mounting_parts_n42_n40_n46_n45_n43/",
+  "https://archive.org/details/BMWTechnicalTrainingDocuments"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 4,
+   "bank_angle": 0,
+   "bore": 84.0,
+   "stroke": 90.0,
+   "firing_order": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 1,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 4,
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "tube",
+    "cat": {
+     "at": "near",
+     "bricks": 1,
+     "stuff": "ceramic"
+    },
+    "probes": "both",
+    "axis": [
+     0.78,
+     -0.7,
+     0.26
+    ],
+    "start": [
+     62,
+     -114.6,
+     60
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 6500,
+  "red_line": 6500,
+  "built": "Built from the measures of the N46B20: bore 84 mm, stroke 90 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Block",
+   "material": "Aluminium",
+   "text": "Aluminium block.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "4"
+    },
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "499 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium",
+   "text": "Aluminium head with two camshafts, four valves per cylinder and the Valvetronic gear.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 4 per cylinder"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Revised from the N42.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "90 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,500 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Bearings",
+   "text": "Thin shell bearings carry the crankshaft and rods on an oil film.",
+   "shows": "crank"
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Big end bore 53.6 mm and pin bush 20 mm in the workshop data.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Big end bore",
+     "v": "53.6 mm"
+    },
+    {
+     "k": "Pin bush bore",
+     "v": "20 mm"
+    },
+    {
+     "k": "Weight spread",
+     "v": "within 5 g in one engine"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Cast aluminium pistons with four valve pockets.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Bore",
+     "v": "84 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "90 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "19.5 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "four valve pockets"
+    },
+    {
+     "k": "Metal",
+     "v": "cast aluminium"
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Rings seal each piston against its bore and scrape off oil.",
+   "shows": "pistons"
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts",
+   "text": "Two camshafts, both turned by VANOS.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Valvetronic and double VANOS"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A single row chain runs from the crankshaft round both VANOS sprockets. A guide rail and an upper guide hold it, and a hydraulic tensioner presses the tensioning rail.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "single row"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cams"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "vanos",
+   "name": "Valvetronic and double VANOS",
+   "text": "Valvetronic varies how far the intake valves open and so controls power. VANOS shifts both cams.",
+   "shows": "chain",
+   "image": "engine-part/N46-vanos",
+   "caption": "New replacement VANOS cam sprocket unit, one of the two. Shop title: Camshaft Gear Sprocket Assy Vanos Exhaust MV for BMW N40 N42 N45 N46",
+   "author": "xtune.eu product photo",
+   "source": "https://xtune.eu/en/3527-camshaft-gear-sprocket-assy-vanos-exhaust-mv-for-bmw-n40-n42-n45-n46-f5496.html"
+  },
+  {
+   "id": "intake",
+   "name": "Intake manifold",
+   "text": "Revised from the N42.",
+   "shows": "valves"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Manifold injection; fuel mix also controlled by the exhaust sensors at full load"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "N46B18",
+   "kw": 85,
+   "nm": 175,
+   "redline": 6500,
+   "cars": "316i and 316ti E46",
+   "years": "2003 to 2005",
+   "differs": "Shorter stroke of 81 mm, 1796 cc."
+  },
+  {
+   "code": "N46B20",
+   "kw": 95,
+   "nm": 180,
+   "redline": 6500,
+   "cars": "118i E87, 318i E90",
+   "years": "2004 to 2007"
+  },
+  {
+   "code": "N46B20",
+   "kw": 105,
+   "nm": 200,
+   "redline": 6500,
+   "cars": "318i E46",
+   "years": "2004 to 2006"
+  },
+  {
+   "code": "N46B20",
+   "kw": 110,
+   "nm": 200,
+   "redline": 6500,
+   "cars": "318Ci E46, 120i E87, 320i E90, X3 2.0i E83, Z4 2.0i E85",
+   "years": "2004 to 2012"
+  },
+  {
+   "code": "N46B20",
+   "kw": 125,
+   "nm": 210,
+   "redline": 6500,
+   "cars": "120i E87, 320i E90, 520i E60 (some markets)",
+   "years": "2007 to 2012"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "spec": "BMW Longlife-01 or Longlife-04"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "7.2 to 7.8 litres in the 118i and 120i E87",
+   "note": "E90: 7.2 (manual) to 8.0 (automatic). X3 E83: 8.6. Z4 E85: 8.0. E46: 7.5 (CarAraC, a third-party list). Cap opens at 2 bar."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Petrol"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Valve stem seals or oil rings wear",
+   "sign": "Oil use, blue smoke",
+   "fix": "New seals or rings"
+  },
+  {
+   "what": "Oil leaks",
+   "sign": "Oil on the engine",
+   "fix": "New gaskets"
+  },
+  {
+   "what": "Eccentric shaft sensor soaked in oil",
+   "sign": "Rough idle, Valvetronic fault codes",
+   "fix": "Seal the valve cover and replace the sensor"
+  }
+ ]
+}

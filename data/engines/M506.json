@@ -1,0 +1,355 @@
+{
+ "key": "M506",
+ "code": "M506",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "1955 to 1963",
+ "year": 1955,
+ "story": "The single carburettor 3.2 litre V8 for the big saloons: the 2.6 litre engine with a wider bore.",
+ "m": false,
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, 90 degrees, wet cast iron liners"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, overhead valves in wedge-shaped chambers"
+  },
+  {
+   "k": "Valve control",
+   "v": "One central camshaft with pushrods and rockers"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Zenith 32 NDIX; 36 NDIX from 1961"
+  },
+  {
+   "k": "Compression",
+   "v": "7.2:1, then 9.0:1 from 1961"
+  }
+ ],
+ "before": "M502",
+ "doubts": [
+  "Rod length and firing order not found.",
+  "Bank angle 90 from de.wikipedia 501/502.",
+  "Match of compression to this engine code rests on en.wikipedia application text; 507 also 9.0.",
+  "Coolant data not found: type, amount, thermostat and cap.",
+  "Duplex chain from a magazine article about the 502. Tensioner and crown not known.",
+  "Exhaust: The shape of the exhaust manifold is drawn the usual way; no factory drawing was found.",
+  "Exhaust: No catalyst is drawn; the engine is older than BMW's catalysts.",
+  "We have not found a plan of the belts of this engine. The drawing shows the usual layout of its time; what the belts turn depends on the car and its options."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_OHV_V8_engine",
+  "https://de.wikipedia.org/wiki/BMW_501/502",
+  "https://www.autozeitung.de/bmw-502-740i-e32-v8-m60-motor-technik-77915.html"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 82.0,
+   "stroke": 75.0,
+   "cams": "ohv",
+   "valves_per_cylinder": 2,
+   "timing_side": "front",
+   "injection": "carburettor",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller"
+   },
+   "piston": {
+    "crown": "flat",
+    "pockets": 0,
+    "skirt": "full",
+    "made": "cast"
+   },
+   "block": "aluminium",
+   "exhaust": {
+    "kind": "log",
+    "iron": true,
+    "axis": [
+     0.9,
+     -0.34,
+     -0.27
+    ],
+    "drop": 4.4
+   },
+   "belts": {
+    "style": "vee",
+    "windows": 6,
+    "dynamo": true,
+    "runs": [
+     {
+      "vee": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        64
+       ],
+       [
+        "water",
+        0,
+        152,
+        60
+       ],
+       [
+        "alt",
+        112,
+        262,
+        40
+       ]
+      ]
+     }
+    ],
+    "damp": false
+   }
+  },
+  "order": [
+   1,
+   5,
+   4,
+   8,
+   6,
+   3,
+   7,
+   2
+  ],
+  "order_known": false,
+  "top_rpm": 5400,
+  "red_line": null,
+  "built": "Built from the measures of the BMW 506 V8: bore 82 mm, stroke 75 mm. Not known, so worked out: rod length, cylinder spacing, valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium, 90 degrees, wet cast iron liners",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Bore",
+     "v": "82 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "396 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium, overhead valves in wedge-shaped chambers",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "16, 2 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "7.2 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "75 mm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "How many",
+     "v": "8"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "Plain cast pistons with full skirts.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "82 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "75 mm"
+    },
+    {
+     "k": "Skirt",
+     "v": "full"
+    },
+    {
+     "k": "Metal",
+     "v": "light alloy"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshaft",
+   "material": "One camshaft low in the engine, with pushrods",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "One central camshaft with pushrods and rockers"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "A double chain runs from the crankshaft to one camshaft in the middle of the V. Pushrods and rockers work the valves.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double row"
+    },
+    {
+     "k": "Camshaft",
+     "v": "one, in the V"
+    }
+   ]
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "One V-belt runs round the crank pulley and turns the water pump and dynamo. The dynamo sits on a slotted strap. Swing it out and the belt is tight.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The pulley sits on the nose of the crankshaft and turns with it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Zenith 32 NDIX; 36 NDIX from 1961"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "M506/1",
+   "cc": 3168,
+   "bore": 82.0,
+   "stroke": 75.0,
+   "kw": 88,
+   "rpm": 4900,
+   "nm": 214,
+   "cars": "3.2",
+   "years": "1955 to 1961"
+  },
+  {
+   "code": "M506/140",
+   "cc": 3168,
+   "bore": 82.0,
+   "stroke": 75.0,
+   "kw": 103,
+   "rpm": 5400,
+   "nm": 242,
+   "cars": "3200 L",
+   "years": "1961 to 1963"
+  }
+ ]
+}

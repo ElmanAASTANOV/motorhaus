@@ -1,0 +1,1083 @@
+{
+ "key": "S54",
+ "code": "S54",
+ "layout": "Straight six",
+ "kind": "Six",
+ "turbo": false,
+ "fuel": "Petrol",
+ "years": "2000 to 2008",
+ "year": 2000,
+ "size": "3.2 L",
+ "story": "The high-revving iron block six of the E46 M3, developed from the S50 and not from the M54. It was the last naturally aspirated M straight six.",
+ "m": true,
+ "photo": {
+  "image": "engine/S54",
+  "caption": "S54 engine",
+  "author": "Jiří Sedláček (CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_S54.jpg",
+  "cutout": true
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Cast iron"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two overhead camshafts, four valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS, finger followers"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "One throttle per cylinder, Siemens control"
+  },
+  {
+   "k": "Turbo",
+   "v": "None"
+  },
+  {
+   "k": "Compression",
+   "v": "11.5 to 1"
+  },
+  {
+   "k": "Red line",
+   "v": "8000 rpm"
+  },
+  {
+   "k": "Weight",
+   "v": "212 kg"
+  }
+ ],
+ "known_for": [
+  "The oil pump sprocket nut has a left hand thread.",
+  "BMW supplies only one connecting rod weight class, matched within 4 grams.",
+  "The crank position wheel rides inside the crankcase, bolted to the crankshaft.",
+  "After the 2004 service action BMW gave all 2001 to 2003 S54 engines in the US a 6 year, 100,000 mile warranty on oil-fed parts.",
+  "The S54 grew from the E36 M3 engine, not from the aluminium M54.",
+  "The tachometer warning lights start at 4000 rpm on a cold engine and go out as the oil warms.",
+  "Carbon fibre intake on the CSL version",
+  "Also used by Wiesmann"
+ ],
+ "before": "S50",
+ "after": "S65",
+ "doubts": [
+  "BMW US training paper gives 355 Nm and 333 hp for the E46 M3; the European figure is 365 Nm and 252 kW.",
+  "Exhaust VANOS: text says 45 degrees range, spread table 83 to 128 degrees; both agree.",
+  "Compression height 32.3 mm is from Mahle replacement pistons, not a BMW paper.",
+  "We have no figures for cam duration, valve angle, idle speed, engine tilt and head bolt torque.",
+  "Rod bolt torque applies to the M11 bolts of the service action; other build dates may differ.",
+  "Spark plug interval differs between sellers.",
+  "Throttle per cylinder is carried over from the S50; the S54 pages list electronic throttle control.",
+  "Year range: the pages give 2000 to 2011 because of Wiesmann.",
+  "Weight from the German infobox only.",
+  "Coolant change interval: no BMW figure found.",
+  "Tensioner side and guide side read from the drawing on page 82, seen from the front.",
+  "Raised crown taken from the 11.5 to 1 compression and photos, not from text.",
+  "Compression height 32.3 mm is from Mahle replacement pistons.",
+  "BMW does not say whether 470 g includes pin and rings.",
+  "Exhaust: The catalyst is drawn closer to the engine than it sits in the car.",
+  "Exhaust: The bends of the pipes are drawn by eye; BMW gives no measures for them.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the M54."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_S54",
+  "https://en.wikipedia.org/wiki/BMW_M54",
+  "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/2%20M3%20DriveLine.pdf",
+  "https://cdn.shopify.com/s/files/1/0533/1684/5721/files/Recall_1_of_2_SBI_110203.pdf",
+  "https://en.wikipedia.org/wiki/BMW_M3",
+  "https://www.mahle.com/media/usa/motorsports/bmw-s54-b32-webpage.pdf",
+  "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST041%20M3%20Complete%20Vehicle/1%20M3%20Complete%20Vehicle.pdf",
+  "https://www.bimmerworld.com/Engine/BMW-Engine-Internals/Crankshaft-S54-Engine-E46-M3-Z3M-Z4M.html",
+  "https://www.bimmerworld.com/Engine/Camshafts/E46-M3-Rocker-Arm-Cam-Follower-Genuine-BMW-11337833259.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://workshop-manuals.com/bmw/3_series_e46/m3_csl_s54_coupe/3_technical_data/17__cooling_system_(s54)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e46_s54/",
+  "https://workshop-manuals.com/bmw/z_series_e86/m_coupe_s54_coupe/3_technical_data/17__cooling_system_(s54)/0__coolant_checking_cooling_system/1_td__coolant_cooling_system_test_e85_e86___s54/",
+  "https://workshop-manuals.com/bmw/3_series_e36/m_coupe_s54_coupe/3_technical_data/11__engine_(s54)/53__thermostat_and_connections/1_td__thermostat_and_connections_s54/",
+  "https://workshop-manuals.com/bmw/3_series_e46/m3_csl_s54_coupe/3_technical_data/17__cooling_system_(s54)/0__coolant_checking_cooling_system/2_td__radiator_and_mounting_parts_e46_e85_e86___s54_n52/",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST609%20Motorsport%20Technology%20Workbook%20%28Archive%201%29/03_M%2520Engines.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST505%20E60%20M5%20Complete%20Vehicle/03_M%20Engines.pdf",
+  "https://www.turnermotorsport.com/"
+ ],
+ "model": {
+  "spec": {
+   "layout": "inline",
+   "cylinders": 6,
+   "bank_angle": 0,
+   "bore": 87.0,
+   "stroke": 91.0,
+   "rod": 139.0,
+   "bore_spacing": 91.0,
+   "compression_height": 32.3,
+   "main_journal": 60.0,
+   "rod_journal": 49.0,
+   "firing_order": [
+    1,
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "intake_valve": 35.0,
+   "exhaust_valve": 30.5,
+   "intake_lift": 12.0,
+   "exhaust_lift": 12.0,
+   "timing_drive": "double chain",
+   "timing_side": "front",
+   "injection": "port",
+   "fuel": "Petrol",
+   "timing": {
+    "kind": "chain",
+    "path": "both",
+    "rows": 2,
+    "links": "roller",
+    "tensioner": "hydraulic",
+    "tensioner_side": "exhaust",
+    "guides": 1
+   },
+   "piston": {
+    "crown": "dome",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": true,
+    "jets": true,
+    "made": "cast",
+    "height": 32.3,
+    "pin": 21,
+    "weight": 470
+   },
+   "block": "iron",
+   "exhaust": {
+    "kind": "tube",
+    "groups": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ],
+    "cat": {
+     "at": "far",
+     "bricks": 1,
+     "stuff": "metal"
+    },
+    "probes": "both",
+    "axis": [
+     0.3,
+     -0.88,
+     0.2
+    ],
+    "start": [
+     -10,
+     -153.4,
+     60
+    ]
+   },
+   "belts": {
+    "style": "open",
+    "windows": 5,
+    "bolts": 6,
+    "runs": [
+     {
+      "ribs": 6,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        104,
+        62,
+        34
+       ],
+       [
+        "water",
+        -4,
+        124,
+        50
+       ],
+       [
+        "alt",
+        196,
+        142,
+        29
+       ],
+       [
+        "roller",
+        216,
+        79,
+        30
+       ],
+       [
+        "steer",
+        192,
+        -38,
+        53
+       ]
+      ]
+     },
+     {
+      "ribs": 5,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        62
+       ],
+       [
+        "tens",
+        -95,
+        -80,
+        32
+       ],
+       [
+        "ac",
+        -210,
+        -17,
+        50
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "order_known": true,
+  "top_rpm": 8000,
+  "red_line": 8000,
+  "built": "Built from the measures of the S54B32: bore 87 mm, stroke 91 mm, rod 139 mm. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "exhaust",
+    "name": "Exhaust"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Cast iron",
+   "text": "An iron block takes the high combustion and crank loads at 8000 rpm. Nozzles bolted into it spray oil under each piston.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Bore spacing",
+     "v": "91 mm"
+    },
+    {
+     "k": "Bare weight",
+     "v": "about 48 kg"
+    },
+    {
+     "k": "Knock sensors",
+     "v": "3"
+    },
+    {
+     "k": "Cylinders",
+     "v": "6"
+    },
+    {
+     "k": "Bore",
+     "v": "87 mm"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "541 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder head",
+   "material": "Aluminium",
+   "text": "One-piece cross-flow head with a central spark plug. BMW does not permit machining it.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves per cylinder",
+     "v": "4"
+    },
+    {
+     "k": "Camshaft bearings",
+     "v": "7 per shaft"
+    },
+    {
+     "k": "Coolant flow",
+     "v": "cross flow, exhaust side to intake side"
+    },
+    {
+     "k": "Valves",
+     "v": "24, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "11.5 to 1"
+    }
+   ]
+  },
+  {
+   "id": "headgasket",
+   "name": "Head gasket",
+   "material": "Multi layer steel (the part pictured)",
+   "text": "Seals the six cylinders, oil and coolant between block and head.",
+   "shows": "block",
+   "image": "engine-part/S54-headgasket",
+   "caption": "Cometic aftermarket MLS gasket for S54, 87.5 mm bore, not the BMW part",
+   "author": "Cometic",
+   "source": "https://www.bmptuning.com/products/c4505-056"
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "material": "Forged steel",
+   "text": "The crank position wheel is bolted to the counterweight at the sixth rod journal. The thrust bearing sits at main journal 6.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "91 mm"
+    },
+    {
+     "k": "Counterweights",
+     "v": "12"
+    },
+    {
+     "k": "Main bearings",
+     "v": "7, 60 mm"
+    },
+    {
+     "k": "Rod journals",
+     "v": "49 mm"
+    },
+    {
+     "k": "End play",
+     "v": "0.08 to 0.16 mm"
+    },
+    {
+     "k": "BMW part number",
+     "v": "11217832125"
+    },
+    {
+     "k": "Red line",
+     "v": "8,000 rpm"
+    }
+   ]
+  },
+  {
+   "id": "bearings",
+   "name": "Crank and rod bearings",
+   "text": "Plain shells carry the crank and rods on a film of oil. They are the best known weak point of this engine.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Main clearance",
+     "v": "0.02 to 0.05 mm"
+    },
+    {
+     "k": "Rod shell colours",
+     "v": "blue on the rod side, red on the cap side (service action shells)"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "material": "Forged steel, cracked cap",
+   "text": "The cap is broken off the rod, so the rough faces locate it without sleeves. Bolts are tightened by angle.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "139 mm"
+    },
+    {
+     "k": "Big end bore",
+     "v": "49 mm"
+    },
+    {
+     "k": "Small end",
+     "v": "21 mm with bush"
+    },
+    {
+     "k": "Weight match",
+     "v": "within 4 g"
+    }
+   ],
+   "image": "engine-part/S54-rods",
+   "caption": "CP-Carrillo aftermarket H-beam rods for S54, not the BMW rods",
+   "author": "CP-Carrillo",
+   "source": "https://r44performance.com/products/cp-carrillo-connecting-rod-set-bmw-s54"
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "material": "Cast aluminium, graphite coated",
+   "text": "Full skirt pistons with valve pockets, cooled by oil jets. The arrow on the crown points to the front.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "86.965 mm"
+    },
+    {
+     "k": "Weight",
+     "v": "about 470 g"
+    },
+    {
+     "k": "Compression height",
+     "v": "32.3 mm"
+    },
+    {
+     "k": "Wrist pin",
+     "v": "21 mm, tapered inside"
+    },
+    {
+     "k": "Compression ratio",
+     "v": "11.5 to 1"
+    },
+    {
+     "k": "Travel",
+     "v": "91 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "24.3 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "raised, four valve pockets"
+    },
+    {
+     "k": "Skirt",
+     "v": "slipper, graphite coated"
+    },
+    {
+     "k": "Pin",
+     "v": "21 mm"
+    },
+    {
+     "k": "Cooling",
+     "v": "oil spray from below"
+    }
+   ],
+   "image": "engine-part/S54-pistons",
+   "caption": "Mahle forged replacement piston, 87.00 mm, factory compression; the BMW piston is cast",
+   "author": "Mahle",
+   "source": "https://www.bmptuning.com/products/930286125"
+  },
+  {
+   "id": "rings",
+   "name": "Piston rings",
+   "text": "Two compression rings seal the gas and one oil ring scrapes the wall.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Top ring",
+     "v": "1.2 mm high"
+    },
+    {
+     "k": "Second ring",
+     "v": "stepped face, 1.5 mm"
+    },
+    {
+     "k": "Oil ring",
+     "v": "bevelled, spring loaded, 2 mm"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Hollow cast iron, heat treated journals and lobes",
+   "text": "Oil grooves in the lobes feed the followers. The two shafts have the same duration and lift but do not swap.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Lift",
+     "v": "12 mm, both"
+    },
+    {
+     "k": "Intake spread",
+     "v": "70 to 130 degrees"
+    },
+    {
+     "k": "Exhaust spread",
+     "v": "83 to 128 degrees"
+    },
+    {
+     "k": "Valve control",
+     "v": "Double VANOS, finger followers"
+    }
+   ],
+   "image": "engine-part/S54-camshafts",
+   "caption": "5150 AutoSport aftermarket turbo camshafts for S54, not BMW shafts",
+   "author": "5150 AutoSport",
+   "source": "https://r44performance.com/products/bmw-s54-turbo-camshafts"
+  },
+  {
+   "id": "followers",
+   "name": "Finger followers",
+   "material": "Steel (rocker shafts hollow)",
+   "text": "Each cam lobe pushes a finger that pivots on a shaft and opens one valve. A small shim under the finger sets the clearance.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Shim",
+     "v": "9 mm diameter, 1.72 to 2.52 mm in 0.04 mm steps"
+    },
+    {
+     "k": "BMW part number",
+     "v": "11337833259"
+    }
+   ],
+   "image": "engine-part/S54-followers",
+   "caption": "Genuine BMW S54 rocker arm",
+   "author": "BimmerWorld",
+   "source": "https://www.bimmerworld.com/Engine/Camshafts/E46-M3-Rocker-Arm-Cam-Follower-Genuine-BMW-11337833259.html"
+  },
+  {
+   "id": "valves",
+   "name": "Valves",
+   "material": "Exhaust stems filled with sodium",
+   "text": "Light valves keep the moving mass low. Sodium in the exhaust stems carries heat away.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Intake head",
+     "v": "35 mm"
+    },
+    {
+     "k": "Exhaust head",
+     "v": "30.5 mm"
+    },
+    {
+     "k": "Stem",
+     "v": "6 mm"
+    },
+    {
+     "k": "Lift",
+     "v": "12 mm"
+    }
+   ],
+   "image": "engine-part/S54-valves",
+   "caption": "Supertech aftermarket black nitrided intake valves for S54",
+   "author": "Supertech",
+   "source": "https://www.bmptuning.com/products/bmivn-1040-12"
+  },
+  {
+   "id": "springs",
+   "name": "Valve springs",
+   "text": "Two progressive springs close each valve. Paint stripes face the head on assembly.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Per valve",
+     "v": "2, progressive"
+    }
+   ],
+   "image": "engine-part/S54-springs",
+   "caption": "Supertech aftermarket dual valve spring for S54",
+   "author": "Supertech",
+   "source": "https://www.bmptuning.com/products/sprk-2521-2bm-st"
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "material": "Double roller chain, aluminium guide rail",
+   "text": "One double roller chain runs from the crankshaft round both cam sprockets. An aluminium guide rail sits on the intake side. A hydraulic tensioner on the exhaust side pushes a two part tensioning rail against the chain.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chain",
+     "v": "double roller chain"
+    },
+    {
+     "k": "Path",
+     "v": "crank to both cam sprockets"
+    },
+    {
+     "k": "Guide",
+     "v": "one aluminium rail, intake side"
+    },
+    {
+     "k": "Tensioner",
+     "v": "hydraulic, on a long and a short rail"
+    },
+    {
+     "k": "Crank sprocket part number",
+     "v": "11211401036"
+    }
+   ],
+   "image": "engine-part/S54-timing",
+   "caption": "Genuine BMW S54 crankshaft sprocket",
+   "author": "BimmerWorld",
+   "source": "https://www.bimmerworld.com/Engine/BMW-Oil-System/Crankshaft-Sprocket-E46-M3-MZ3-S54-Z4M-11211401036.html"
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps each belt tight as it warms up and wears.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "vanos",
+   "name": "Double VANOS",
+   "text": "A radial piston pump driven by the exhaust cam builds the pressure. Pistons push splined shafts that turn the cam sprockets, with no fixed steps.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Oil pressure",
+     "v": "100 bar"
+    },
+    {
+     "k": "Intake range",
+     "v": "60 degrees"
+    },
+    {
+     "k": "Exhaust range",
+     "v": "45 degrees"
+    },
+    {
+     "k": "Solenoids",
+     "v": "4"
+    }
+   ],
+   "image": "engine-part/S54-vanos",
+   "caption": "Genuine BMW S54 VANOS unit",
+   "author": "BimmerWorld",
+   "source": "https://www.bimmerworld.com/Engine/Camshafts/BMW-At-Adjustment-Unit-11367838161-E46-E85-E86.html"
+  },
+  {
+   "id": "intake",
+   "name": "Air intake",
+   "material": "Plastic plenum; carbon fibre on the CSL",
+   "text": "A large one-piece plenum with trumpets inside feeds the six throttles through rubber sleeves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Air metering",
+     "v": "hot film meter; pressure sensor on the CSL"
+    }
+   ],
+   "image": "engine-part/S54-intake",
+   "caption": "S54B32HP CSL engine with the carbon fibre airbox",
+   "author": "Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_S54.jpg"
+  },
+  {
+   "id": "throttles",
+   "name": "Six throttles",
+   "text": "Each cylinder has its own throttle close to the valve. A separate idle valve feeds them through an outside air pipe.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Throttle bodies",
+     "v": "6, one per cylinder"
+    },
+    {
+     "k": "Control",
+     "v": "one electric actuator for all six"
+    }
+   ]
+  },
+  {
+   "id": "injectors",
+   "name": "Fuel injectors",
+   "text": "One injector per cylinder on a rail with no return line.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Make",
+     "v": "Bosch, 4 hole plate"
+    },
+    {
+     "k": "Fuel pressure",
+     "v": "5 bar"
+    },
+    {
+     "k": "BMW part number",
+     "v": "13647830975"
+    }
+   ],
+   "image": "engine-part/S54-injectors",
+   "caption": "BMW and Bosch S54 injector",
+   "author": "BimmerWorld",
+   "source": "https://www.bimmerworld.com/Intake-Fuel/Fuel-Filters/BMW-Injection-Valve-Genuine-13647830975-E46-M3-E85.html"
+  },
+  {
+   "id": "ignition",
+   "name": "Ignition",
+   "text": "A coil sits on each plug. Three knock sensors watch for knock cylinder by cylinder.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Coils",
+     "v": "6 pencil coils"
+    },
+    {
+     "k": "Original coil maker",
+     "v": "Bremi"
+    },
+    {
+     "k": "Spark plug",
+     "v": "NGK DCPR8EKP, two side electrodes"
+    },
+    {
+     "k": "Firing order",
+     "v": "1-5-3-6-2-4"
+    },
+    {
+     "k": "Fuel feed",
+     "v": "One throttle per cylinder, Siemens control"
+    }
+   ],
+   "image": "engine-part/S54-ignition",
+   "caption": "Bosch replacement pencil coil listed for S54",
+   "author": "BimmerWorld",
+   "source": "https://www.bimmerworld.com/Engine/Ignition/Ignition-Coil-E9X-E60-X3-X5-X6-Z4-BMW-12137594937.html"
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust manifolds",
+   "material": "Stainless steel",
+   "text": "Two steel manifolds join three cylinders each. The two channels stay apart up to the silencer at the rear. In Europe the catalysts sit in the front pipes; on US engines they are part of the manifolds.",
+   "shows": "exhaust",
+   "facts": [
+    {
+     "k": "Joins",
+     "v": "3 into 1, twice"
+    },
+    {
+     "k": "Probes",
+     "v": "One before and one after each catalyst"
+    },
+    {
+     "k": "Manifolds",
+     "v": "2, three cylinders each (US engine)"
+    }
+   ],
+   "image": "engine-part/S54-exhaust",
+   "caption": "5150 AutoSport aftermarket long tube header for E46 M3, not the BMW manifold",
+   "author": "5150 AutoSport",
+   "source": "https://r44performance.com/products/bmw-s54-long-tube-headers"
+  },
+  {
+   "id": "oilpump",
+   "name": "Oil pump",
+   "text": "One chamber moves oil from the front of the pan to the rear sump, the other feeds the engine. This stops starvation in hard cornering and braking.",
+   "shows": "oil",
+   "facts": [
+    {
+     "k": "Stages",
+     "v": "2, supply and scavenge"
+    },
+    {
+     "k": "Drive",
+     "v": "single row chain from the crank"
+    },
+    {
+     "k": "BMW part number",
+     "v": "11417838123"
+    }
+   ]
+  },
+  {
+   "id": "sump",
+   "name": "Oil pan",
+   "text": "It has a small front sump with its own pickup and the main sump behind. A level and temperature sensor sits inside.",
+   "shows": "oil",
+   "facts": [
+    {
+     "k": "Sumps",
+     "v": "front and main rear"
+    },
+    {
+     "k": "BMW part number",
+     "v": "11137838130"
+    }
+   ]
+  },
+  {
+   "id": "waterpump",
+   "name": "Water pump",
+   "text": "A high flow pump pushes coolant through the block and across the head.",
+   "shows": "water",
+   "facts": [
+    {
+     "k": "BMW part number",
+     "v": "11517838118"
+    }
+   ],
+   "image": "engine-part/S54-waterpump",
+   "caption": "Genuine BMW S54 water pump with gasket",
+   "author": "BimmerWorld",
+   "source": "https://www.bimmerworld.com/Cooling/Water-Pumps/Water-Pump-with-Profile-Gasket-Genuine-BMW-E46-M3.html"
+  },
+  {
+   "id": "thermostat",
+   "name": "Thermostat",
+   "text": "It holds coolant temperature. A second one in the filter housing controls flow to the oil cooler.",
+   "shows": "water",
+   "facts": [
+    {
+     "k": "Opening temperature",
+     "v": "80 C"
+    },
+    {
+     "k": "Oil cooler thermostat",
+     "v": "95 C, in the oil filter housing"
+    }
+   ],
+   "image": "engine-part/S54-thermostat",
+   "caption": "Wahler thermostat for S54 with O-ring",
+   "author": "BimmerWorld",
+   "source": "https://www.bimmerworld.com/Cooling/Thermostats/Thermostat-11-53-1-318-274.html"
+  },
+  {
+   "id": "balance",
+   "name": "Vibration damper",
+   "text": "A torsional damper on the crank nose, designed for the high engine speed.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Bolts",
+     "v": "4, tightened by angle"
+    }
+   ]
+  },
+  {
+   "id": "flywheel",
+   "name": "Flywheel",
+   "text": "The two masses take out shudder before it reaches the gearbox.",
+   "shows": "flywheel",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "dual mass, hydraulically damped"
+    }
+   ]
+  },
+  {
+   "id": "ecu",
+   "name": "Engine computer",
+   "text": "One processor handles load, throttle and ignition, the other the mixture and emissions.",
+   "facts": [
+    {
+     "k": "Name",
+     "v": "Siemens MSS54"
+    },
+    {
+     "k": "Processors",
+     "v": "two 32 bit"
+    },
+    {
+     "k": "Pins",
+     "v": "134"
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "code": "S54B32",
+   "kw": 252,
+   "nm": 365,
+   "compression": "11.5 to 1",
+   "redline": 8000,
+   "cars": "M3 E46, Z4 M, Wiesmann MF3",
+   "years": "2000 to 2011",
+   "differs": "The base version. The Z4 M uses a Siemens MSS70 computer."
+  },
+  {
+   "code": "S54B32HP",
+   "kw": 265,
+   "nm": 370,
+   "compression": "11.5 to 1",
+   "redline": 8000,
+   "cars": "M3 CSL E46; Wiesmann MF3 anniversary model",
+   "years": "2003 to 2004 (CSL)",
+   "differs": "Carbon fibre intake, sharper camshafts, pressure sensor in place of the air mass meter, lighter exhaust manifold and slightly different exhaust valves."
+  },
+  {
+   "code": "S54B32US",
+   "kw": 248,
+   "nm": 355,
+   "compression": "11.5 to 1",
+   "redline": 8000,
+   "cars": "M3 E46 North America",
+   "years": "2000 to 2006",
+   "differs": "Catalysts sit in the exhaust manifolds to meet US emission rules."
+  },
+  {
+   "code": "S54B32 (Z3)",
+   "kw": 239,
+   "nm": 354,
+   "compression": "11.5 to 1",
+   "redline": 7600,
+   "cars": "Z3 M Roadster and Coupe",
+   "years": "2001 to 2002",
+   "differs": "Different exhaust, air filter housing and intake to fit under the lower hood."
+  }
+ ],
+ "liquids": [
+  {
+   "id": "oil",
+   "name": "Engine oil",
+   "spec": "Castrol TWS Motorsport or Formula RS SAE 10W-60",
+   "amount": "5.5 litres with filter",
+   "note": "BMW part 07510009420. About 1.3 litres lie between the two dipstick marks."
+  },
+  {
+   "id": "oilfilter",
+   "name": "Oil filter",
+   "spec": "BMW 11427833769"
+  },
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW antifreeze G48 (blue), mixed 50:50 with water",
+   "amount": "10.0 litres in the M3 E46",
+   "note": "10.8 litres in the Z4 M E85 and E86 with manual gearbox. Thermostat starts to open at 80 degrees C. Cap opens at 2 bar."
+  },
+  {
+   "id": "fuel",
+   "name": "Fuel",
+   "spec": "Premium unleaded"
+  }
+ ],
+ "service": [
+  {
+   "what": "Valve clearance",
+   "note": "intake 0.18 to 0.23 mm, exhaust 0.28 to 0.33 mm, engine below 35 C"
+  },
+  {
+   "what": "Spark plugs",
+   "every": "60,000 miles (parts seller quoting BMW)",
+   "note": "NGK DCPR8EKP"
+  },
+  {
+   "what": "Oil level check",
+   "note": "warm engine, idle 15 seconds, stop, wait 1 minute, then dip"
+  }
+ ],
+ "torques": [
+  {
+   "what": "Connecting rod bolts M11x1.25 (2004 service action, 10/2001 to 02/2002 engines only)",
+   "nm": "5 Nm, then 30 Nm, then 70 degrees"
+  },
+  {
+   "what": "Oil pump sprocket nut, left hand thread",
+   "nm": "25 Nm"
+  },
+  {
+   "what": "Oil pan screws M6",
+   "nm": "10 Nm"
+  }
+ ],
+ "faults": [
+  {
+   "what": "Connecting rod bearing wear",
+   "sign": "BMW names assembly dirt and oil pump tolerances; damaged bearings overheat and the engine can fail",
+   "fix": "BMW service action: new oil pump, new rod bearings, new computer software",
+   "years": "build 10/2001 to 02/2002 for the action; wear is reported on other years too"
+  },
+  {
+   "what": "VANOS exhaust hub tabs and sprocket bolts",
+   "sign": "tabs wear or break, bolts back out into the timing drive",
+   "fix": "upgraded hub and new bolts"
+  },
+  {
+   "what": "Upper chain guide wear",
+   "sign": "chain wears through the plastic of the guide",
+   "fix": "new guide"
+  },
+  {
+   "what": "Follower pad wear",
+   "sign": "even the thickest shim no longer gives the right clearance",
+   "fix": "new rocker arms"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "key": "GM-6L45",
+ "code": "GM 6L45 / 6L50",
+ "aka": [
+  "GA6L45R"
+ ],
+ "match": [
+  "6L45",
+  "6L50"
+ ],
+ "maker": "GM",
+ "kind": "Automatic",
+ "gears": 6,
+ "years": "from 2006",
+ "story": "A GM six-speed automatic. BMW used it in smaller petrol cars.",
+ "max_nm": 500,
+ "ratios": [
+  {
+   "gear": "1",
+   "ratio": 4.065
+  },
+  {
+   "gear": "2",
+   "ratio": 2.371
+  },
+  {
+   "gear": "3",
+   "ratio": 1.551
+  },
+  {
+   "gear": "4",
+   "ratio": 1.157
+  },
+  {
+   "gear": "5",
+   "ratio": 0.853
+  },
+  {
+   "gear": "6",
+   "ratio": 0.674
+  },
+  {
+   "gear": "R",
+   "ratio": 3.2
+  }
+ ],
+ "cars": [
+  {
+   "car": "E87",
+   "models": "Optional"
+  },
+  {
+   "car": "E90",
+   "models": "Optional; standard on 335d"
+  }
+ ],
+ "doubts": [
+  "Ratios and 500 Nm from the comparison table in the ZF 6HP article.",
+  "Weight not found.",
+  "Tooth counts were worked out from the exact ratio fractions Wikipedia gives, not read from a parts list.",
+  "Oil, amount and weight not found."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/ZF_6HP_transmission",
+  "https://globalparts.co.uk/automatic-transmission/",
+  "https://en.wikipedia.org/wiki/GM_6L_transmission"
+ ],
+ "how": [
+  "A front gear set with its sun held turns one shaft slower than the engine side.",
+  "A rear pair of sets with a shared carrier and ring mixes that slow speed with input speed to give six gears and reverse.",
+  "The ring of the rear pair drives the output."
+ ],
+ "specs": [
+  {
+   "k": "Converter lock",
+   "v": "In most gears"
+  }
+ ],
+ "elements": [
+  {
+   "k": "Clutch A",
+   "v": "Joins the front carrier to the small rear sun"
+  },
+  {
+   "k": "Clutch B",
+   "v": "Joins the front carrier to the large rear sun"
+  },
+  {
+   "k": "Brake C",
+   "v": "Holds the large rear sun"
+  },
+  {
+   "k": "Brake D",
+   "v": "Holds the rear carrier"
+  },
+  {
+   "k": "Clutch E",
+   "v": "Joins the input shaft to the rear carrier"
+  }
+ ],
+ "model": {
+  "kind": "auto",
+  "plan": "lepelletier",
+  "ratios": {
+   "1": 4.065,
+   "2": 2.371,
+   "3": 1.551,
+   "4": 1.157,
+   "5": 0.853,
+   "6": 0.674,
+   "R": 3.2
+  },
+  "max_nm": 500,
+  "lockup": "most",
+  "tree": {
+   "sets": [
+    {
+     "id": "1",
+     "sun": 49,
+     "ring": 89
+    },
+    {
+     "id": "2",
+     "sun": 47,
+     "ring": 97
+    },
+    {
+     "id": "3",
+     "sun": 37,
+     "ring": 97,
+     "pinions": 2
+    }
+   ],
+   "joins": [
+    [
+     "in",
+     "R1"
+    ],
+    [
+     "S1",
+     "case"
+    ],
+    [
+     "C2",
+     "C3"
+    ],
+    [
+     "R2",
+     "R3"
+    ],
+    [
+     "R2",
+     "out"
+    ]
+   ],
+   "elements": [
+    {
+     "id": "A",
+     "kind": "clutch",
+     "between": [
+      "C1",
+      "S3"
+     ]
+    },
+    {
+     "id": "B",
+     "kind": "clutch",
+     "between": [
+      "C1",
+      "S2"
+     ]
+    },
+    {
+     "id": "E",
+     "kind": "clutch",
+     "between": [
+      "in",
+      "C2"
+     ]
+    },
+    {
+     "id": "C",
+     "kind": "brake",
+     "between": [
+      "S2",
+      "case"
+     ]
+    },
+    {
+     "id": "D",
+     "kind": "brake",
+     "between": [
+      "C2",
+      "case"
+     ]
+    }
+   ],
+   "gears": {
+    "1": [
+     "A",
+     "D"
+    ],
+    "2": [
+     "A",
+     "C"
+    ],
+    "3": [
+     "A",
+     "B"
+    ],
+    "4": [
+     "A",
+     "E"
+    ],
+    "5": [
+     "B",
+     "E"
+    ],
+    "6": [
+     "C",
+     "E"
+    ],
+    "R": [
+     "B",
+     "D"
+    ]
+   }
+  }
+ },
+ "built": "Every part turns at the speed its teeth give it. The shapes are simplified, and one-way clutches are left out. We worked out the tooth counts from the ratios."
+}

@@ -1,0 +1,352 @@
+{
+ "slug": "G05",
+ "position": 62,
+ "name": "X5",
+ "codes": [
+  "G05",
+  "G18",
+  "F95"
+ ],
+ "series": "X5",
+ "from": 2018,
+ "to": 2026,
+ "bodies": [
+  "SUV",
+  "Long SUV"
+ ],
+ "story": "The fourth X5, built in Spartanburg on the CLAR platform. It grew again and offered plug-in hybrids, air springs on both axles and a small series with a hydrogen fuel cell.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/G05",
+  "caption": "BMW X5 xDrive45e (G05)",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_G05_45e_IMG_3714.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designers",
+   "v": "Anders Thøgersen (outside), Eva Günther (inside)"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg, Shenyang and others"
+  },
+  {
+   "k": "Platform",
+   "v": "CLAR"
+  },
+  {
+   "k": "Third row",
+   "v": "Optional"
+  }
+ ],
+ "size": {
+  "length_mm": "4922",
+  "width_mm": "2004",
+  "height_mm": "1745",
+  "wheelbase_mm": "2975",
+  "weight_kg": "2135 to 2510",
+  "boot_l": "645",
+  "tank_l": "83 (diesel 80)"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "G05",
+   "from": 2018,
+   "to": 2026
+  },
+  {
+   "name": "Long SUV",
+   "code": "G18",
+   "from": 2022
+  }
+ ],
+ "special": [
+  {
+   "name": "X5 M",
+   "years": "2020 to 2026",
+   "what": "4.4 twin-turbo V8, also as Competition."
+  },
+  {
+   "name": "iX5 Hydrogen",
+   "years": "2022 on",
+   "what": "295 kW fuel cell car in small numbers."
+  }
+ ],
+ "models": [
+  {
+   "name": "xDrive30Li",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 195,
+   "from": 2019,
+   "to": 2026,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "sDrive40i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 250,
+   "from": 2019,
+   "to": 2026,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive40i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 250,
+   "from": 2018,
+   "to": 2020,
+   "fuel": "Petrol",
+   "t100": 5.5
+  },
+  {
+   "name": "xDrive40i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 245,
+   "from": 2021,
+   "to": 2023,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive40i",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 280,
+   "from": 2023,
+   "to": 2026,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "xDrive50i",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 340,
+   "from": 2018,
+   "to": 2020,
+   "fuel": "Petrol",
+   "t100": 4.7
+  },
+  {
+   "name": "M50i",
+   "engine": "N63",
+   "family": "N63",
+   "kw": 390,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Petrol",
+   "t100": 4.3
+  },
+  {
+   "name": "M60i",
+   "engine": "S68",
+   "family": "S68",
+   "kw": 390,
+   "from": 2023,
+   "to": 2026,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "X5 M",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 441,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Petrol",
+   "t100": 3.9,
+   "vmax": 250
+  },
+  {
+   "name": "X5 M Competition",
+   "engine": "S63",
+   "family": "S63",
+   "kw": 460,
+   "from": 2020,
+   "to": 2023,
+   "fuel": "Petrol",
+   "t100": 3.8
+  },
+  {
+   "name": "X5 M Competition",
+   "engine": "S68",
+   "family": "S68",
+   "kw": 460,
+   "from": 2024,
+   "to": 2026,
+   "fuel": "Petrol",
+   "t100": 3.8
+  },
+  {
+   "name": "xDrive45e",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 290,
+   "from": 2019,
+   "to": 2023,
+   "fuel": "Hybrid",
+   "nm": 600,
+   "t100": 5.6,
+   "vmax": 235
+  },
+  {
+   "name": "xDrive50e",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 360,
+   "from": 2023,
+   "to": 2026,
+   "fuel": "Hybrid",
+   "nm": 700,
+   "t100": 4.8,
+   "vmax": 250
+  },
+  {
+   "name": "xDrive25d",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 170,
+   "from": 2018,
+   "to": 2023,
+   "fuel": "Diesel",
+   "t100": 7.5,
+   "vmax": 222
+  },
+  {
+   "name": "xDrive30d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 195,
+   "from": 2018,
+   "to": 2026,
+   "fuel": "Diesel",
+   "t100": 6.5,
+   "vmax": 230
+  },
+  {
+   "name": "xDrive40d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 250,
+   "from": 2018,
+   "to": 2026,
+   "fuel": "Diesel",
+   "t100": 5.5,
+   "vmax": 245
+  },
+  {
+   "name": "M50d",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 294,
+   "from": 2018,
+   "to": 2020,
+   "fuel": "Diesel",
+   "t100": 5.2,
+   "vmax": 250
+  },
+  {
+   "name": "iX5 Hydrogen",
+   "kw": 295,
+   "from": 2023,
+   "fuel": "Electric"
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed automatic",
+   "code": "ZF 8HP",
+   "gears": 8,
+   "models": "All petrol, diesel and hybrid models",
+   "years": "2018 to 2026",
+   "gearbox": "ZF-8HP"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "Aluminium double wishbones"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Springs",
+   "v": "Steel with adaptive dampers; air springs on both axles optional"
+  },
+  {
+   "k": "Steering",
+   "v": "Four-wheel steering optional"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive); rear (sDrive) in North America"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2018-06",
+   "what": "Shown."
+  },
+  {
+   "when": "2018-11",
+   "what": "On sale."
+  },
+  {
+   "when": "2019-09",
+   "what": "Plug-in hybrid xDrive45e on sale."
+  },
+  {
+   "when": "2020-04",
+   "what": "X5 M on sale."
+  },
+  {
+   "when": "2022-08",
+   "what": "Small series of iX5 Hydrogen starts."
+  },
+  {
+   "when": "2023-02",
+   "what": "Facelift shown; on sale in April."
+  }
+ ],
+ "facelift": {
+  "when": "2023-02",
+  "changes": [
+   "New grille and bumper",
+   "Redesigned headlights and tail lights",
+   "New wheels",
+   "Highway Assistant driving aid",
+   "S68 V8 and stronger plug-in hybrid"
+  ],
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G05-rear",
+   "kind": "rear",
+   "caption": "2019 BMW X5 xDrive30d M Sport (G05), rear",
+   "author": "Chanokchon",
+   "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_X5_xDrive_30d_M_Sport_%28Rear%29.jpg"
+  },
+  {
+   "image": "photo/G05-inside",
+   "kind": "inside",
+   "caption": "2019 BMW X5 30d dashboard",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_X5_30d_M_Sport_3.0_Interior.jpg"
+  }
+ ],
+ "doubts": [
+  "Facelift date: German page shows April 2023 market launch, English says production from March 2023.",
+  "Torque left out where the source table gave none."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G05",
+  "https://en.wikipedia.org/wiki/BMW_X5_(G05)"
+ ]
+}

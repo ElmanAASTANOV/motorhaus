@@ -1,0 +1,210 @@
+{
+ "slug": "G45",
+ "position": 56,
+ "name": "X3",
+ "codes": [
+  "G45",
+  "G48"
+ ],
+ "series": "X3",
+ "from": 2024,
+ "bodies": [
+  "SUV",
+  "Long SUV"
+ ],
+ "story": "The G45 is the fourth X3, still on the CLAR platform, with petrol, diesel and plug-in hybrid power. The electric X3 moved to the separate iX3.",
+ "tone": "#2d4f70",
+ "photo": {
+  "image": "car/G45",
+  "caption": "BMW X3 20 (G45)",
+  "author": "Alexander-93",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_G45_20_IMG_3794.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designers",
+   "v": "Jacek Peplowski, Martin Simmet, Serkan Budur (exterior); Misha Klimov, Erik Melldahl (interior)"
+  },
+  {
+   "k": "Built at",
+   "v": "Spartanburg, Rosslyn and Araquari; long version in Shenyang"
+  },
+  {
+   "k": "Platform",
+   "v": "CLAR"
+  }
+ ],
+ "size": {
+  "length_mm": "4755",
+  "width_mm": "1920",
+  "height_mm": "1660",
+  "wheelbase_mm": "2865",
+  "weight_kg": "1905 to 2140",
+  "cd": "0.27 to 0.28",
+  "boot_l": "570 (plug-in hybrid 470)",
+  "tank_l": "50 to 65"
+ },
+ "body_list": [
+  {
+   "name": "SUV",
+   "code": "G45",
+   "from": 2024
+  },
+  {
+   "name": "Long SUV (China)",
+   "code": "G48",
+   "from": 2025
+  }
+ ],
+ "models": [
+  {
+   "name": "20 xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 153,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 330,
+   "t100": 7.8,
+   "vmax": 215
+  },
+  {
+   "name": "30 xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 187,
+   "from": 2024,
+   "fuel": "Petrol"
+  },
+  {
+   "name": "M50 xDrive",
+   "engine": "B58",
+   "family": "B58",
+   "kw": 293,
+   "from": 2024,
+   "fuel": "Petrol",
+   "nm": 580,
+   "t100": 4.6,
+   "vmax": 250
+  },
+  {
+   "name": "30e xDrive",
+   "engine": "B48",
+   "family": "B48",
+   "kw": 220,
+   "from": 2024,
+   "fuel": "Hybrid",
+   "nm": 450,
+   "t100": 6.2,
+   "vmax": 215
+  },
+  {
+   "name": "20d xDrive",
+   "engine": "B47",
+   "family": "B47",
+   "kw": 145,
+   "from": 2024,
+   "fuel": "Diesel",
+   "nm": 400,
+   "t100": 7.7,
+   "vmax": 215
+  },
+  {
+   "name": "40d xDrive",
+   "engine": "B57",
+   "family": "B57",
+   "kw": 223,
+   "from": 2024,
+   "fuel": "Diesel",
+   "nm": 670,
+   "t100": 5.4,
+   "vmax": 245
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "8-speed Steptronic automatic",
+   "gears": 8,
+   "models": "all",
+   "years": "from 2024"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Rear suspension",
+   "v": "Five-link axle"
+  },
+  {
+   "k": "Suspension",
+   "v": "Steel springs; sport setup and adaptive dampers optional"
+  },
+  {
+   "k": "Drive",
+   "v": "All wheels (xDrive)"
+  },
+  {
+   "k": "Tyres",
+   "v": "18 inch wheels as standard"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 2025,
+   "model": "G48",
+   "what": "First X3 sold with a long wheelbase (China)."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2024-06",
+   "what": "Shown."
+  },
+  {
+   "when": "2024-08",
+   "what": "Long version for China shown."
+  },
+  {
+   "when": "2024-11",
+   "what": "Sales start."
+  },
+  {
+   "when": "2025-02",
+   "what": "Long version on sale in China."
+  },
+  {
+   "when": "2025-05",
+   "what": "40d xDrive diesel added."
+  },
+  {
+   "when": "2025-10",
+   "what": "Euro NCAP test, five stars."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/G45-rear",
+   "kind": "rear",
+   "caption": "BMW X3 20 (G45), rear three-quarter",
+   "author": "Alexander Migl",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G45_20_DSC_7122.jpg"
+  },
+  {
+   "image": "photo/G45-inside",
+   "kind": "inside",
+   "caption": "BMW X3 30e xDrive (G45) cockpit",
+   "author": "Ethan Llamas",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_X3_G45_xDrive30e_PHEV_M_Sport_Package_Dune_Grey_Metallic_03.jpg"
+  }
+ ],
+ "doubts": [
+  "30 xDrive is sold in North America only.",
+  "Rosslyn and Araquari production years not checked."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_G45",
+  "https://en.wikipedia.org/wiki/BMW_X3_(G45)"
+ ]
+}

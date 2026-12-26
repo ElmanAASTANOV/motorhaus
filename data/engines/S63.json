@@ -1,0 +1,607 @@
+{
+ "key": "S63",
+ "code": "S63",
+ "layout": "V8",
+ "kind": "V8",
+ "turbo": true,
+ "fuel": "Petrol",
+ "years": "2009 to 2026",
+ "year": 2009,
+ "size": "4.4 L",
+ "story": "The BMW M form of the N63 twin-turbo V8. An exhaust manifold that crosses between the banks feeds two twin-scroll turbos evenly. It powered the X5 M, X6 M, M5, M6 and M8.",
+ "m": true,
+ "photo": {
+  "image": "engine/S63",
+  "caption": "S63 V8 in a BMW M5, engine bay",
+  "author": "Alexander Migl",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_M5_Motor_IMG_0365.jpg",
+  "cutout": false
+ },
+ "specs": [
+  {
+   "k": "Block",
+   "v": "Aluminium, 90 degree V"
+  },
+  {
+   "k": "Head and valves",
+   "v": "Aluminium, two camshafts per bank, 4 valves per cylinder"
+  },
+  {
+   "k": "Valve control",
+   "v": "Double VANOS; Valvetronic from the F10 M5 on"
+  },
+  {
+   "k": "Fuel feed",
+   "v": "Direct injection"
+  },
+  {
+   "k": "Turbo",
+   "v": "Two twin-scroll turbos inside the V; 1.3 bar first, 1.5 bar on the F10 M5"
+  },
+  {
+   "k": "Compression",
+   "v": "9.3 to 1 first, 10.0 to 1 from the F10 M5"
+  },
+  {
+   "k": "Red line",
+   "v": "6,800 rpm first, 7,200 rpm from the F10 M5"
+  }
+ ],
+ "known_for": [
+  "Cross-bank exhaust manifold"
+ ],
+ "firsts": [
+  {
+   "year": 2011,
+   "what": "First BMW M engine with Valvetronic"
+  }
+ ],
+ "before": "S85",
+ "after": "S68",
+ "doubts": [
+  "Which side of the car holds bank 1 is not stated in the sources read.",
+  "First S63 (X5 M E70): compression 9.3.",
+  "S63 T4 flat-or-cross crank note: de.wikipedia mentions a flat crank only for a race version.",
+  "Bore spacing 98 is the N63 figure; S63 shares the block family.",
+  "rpm figures are the lower end of the peak power range.",
+  "English S63 box names S62 as predecessor; S85 article names S63 as its successor, used here.",
+  "Thermostat temperature not found.",
+  "Cap pressure not found.",
+  "Coolant change interval: no BMW figure found.",
+  "Worked out from the N63 family; the S63 paper on disk could not be read as text.",
+  "The exhaust behind the turbo is drawn the usual way, not from a drawing of this engine.",
+  "We have not found a plan of the belts of this engine, so they are drawn like those of the N63."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/BMW_N63",
+  "https://de.wikipedia.org/wiki/BMW_N63",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/02_Engine%20Diagnosis.pdf",
+  "https://www.bimmerworld.com/Engine/Engine-Performance/CP-Carillo-PRO-H-Connecting-Rod-Set-SCR11938.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Blue-Antifreeze.html",
+  "https://www.bimmerworld.com/Fluids/BMW-Coolant-Antifreeze/Genuine-BMW-Coolant-Antifreeze-Green-1-Gallon-Jug.html",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218366-9999.pdf",
+  "https://cararac.com/coolant/bmw/5-series.html",
+  "https://cararac.com/coolant/bmw/x5.html",
+  "https://static.nhtsa.gov/odi/tsbs/2024/MC-11000498-0001.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST501%20New%20Engine%20Technology/07_N63%20Engine.pdf",
+  "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1511%20N63TU2%20Engine/N63TU2%20Engine.pdf"
+ ],
+ "model": {
+  "spec": {
+   "layout": "v",
+   "cylinders": 8,
+   "bank_angle": 90,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "rod": 138.5,
+   "bore_spacing": 98,
+   "firing_order": [
+    1,
+    5,
+    4,
+    8,
+    6,
+    3,
+    7,
+    2
+   ],
+   "cams": "dohc",
+   "valves_per_cylinder": 4,
+   "timing_side": "front",
+   "injection": "direct",
+   "fuel": "Petrol",
+   "turbo": {
+    "place": "hotv",
+    "count": 2,
+    "scrolls": 2,
+    "cooler": "water",
+    "drive": "vacuum",
+    "water": true,
+    "bar": 1.5,
+    "heat": 1020,
+    "lag": 0.6,
+    "size": 0.84,
+    "feed": [
+     [
+      [
+       1,
+       6
+      ],
+      [
+       4,
+       7
+      ]
+     ],
+     [
+      [
+       2,
+       8
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    ],
+    "top": 6800,
+    "about": {
+     "lead": "Both turbos sit in the V and each has two inlets. Pipes cross from one bank to the other, so each turbo gets a push from the exhaust every half turn of the crankshaft, evenly.",
+     "answer": "Short pipes in the V, two inlets for each turbo, and pipes that cross the V so that the pushes come evenly. BMW holds a patent on these pipes.",
+     "facts": [
+      {
+       "k": "Turbos",
+       "v": "Two, each with two inlets (twin-scroll)"
+      },
+      {
+       "k": "Where",
+       "v": "In the V, between the two banks"
+      },
+      {
+       "k": "Exhaust pipes",
+       "v": "Cylinders 1 and 6, 4 and 7 feed one turbo; 2 and 8, 3 and 5 the other"
+      },
+      {
+       "k": "Exhaust gas",
+       "v": "Up to 1,020 degrees C at the turbine"
+      },
+      {
+       "k": "Boost",
+       "v": "1.3 bar in the first S63, 1.5 bar in the F10 M5"
+      },
+      {
+       "k": "Flap moved by",
+       "v": "Vacuum box and rod; later versions have an electric motor"
+      },
+      {
+       "k": "Charge-air cooler",
+       "v": "Air to coolant, one for each bank"
+      }
+     ],
+     "built": "We drew the turbo, its wheels and the pipes by eye from drawings and photos, in the right place and number. We have no measures of the wheels.",
+     "doubts": [
+      "The two BMW papers do not agree on the side: the first gives cylinders 1, 6, 4 and 7 to the right turbo, the one for the F10 M5 to the left. We draw the second.",
+      "The boost figures come from Wikipedia; the German page gives 1.2 bar for the first version."
+     ],
+     "sources": [
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST902%20E70%20E71%20M%20Complete%20Vehicle/E70-E71%2520M%2520Complete%2520Vehicle.pdf",
+      "https://archive.org/download/BMWTechnicalTrainingDocuments/ST1202%20S63TU%20Engine/S63TU-engine-manual.pdf",
+      "https://de.wikipedia.org/wiki/BMW_N63",
+      "https://en.wikipedia.org/wiki/BMW_N63"
+     ]
+    }
+   },
+   "timing": {
+    "kind": "chain",
+    "path": "vee-each",
+    "rows": 1,
+    "links": "tooth",
+    "tensioner": "hydraulic",
+    "guides": 2
+   },
+   "piston": {
+    "crown": "bowl",
+    "pockets": 4,
+    "skirt": "slipper",
+    "coated": false,
+    "jets": true,
+    "made": "cast",
+    "coat": "iron"
+   },
+   "block": "aluminium",
+   "belts": {
+    "style": "bowl",
+    "windows": 4,
+    "bolts": 4,
+    "runs": [
+     {
+      "ribs": 7,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        74
+       ],
+       [
+        "tens",
+        123,
+        8,
+        38
+       ],
+       [
+        "water",
+        46,
+        142,
+        60
+       ],
+       [
+        "alt",
+        -5,
+        345,
+        30
+       ],
+       [
+        "steer",
+        231,
+        -74,
+        62
+       ]
+      ]
+     },
+     {
+      "ribs": 4,
+      "elastic": true,
+      "run": [
+       [
+        "crank",
+        0,
+        0,
+        74
+       ],
+       [
+        "ac",
+        -188,
+        -8,
+        52
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "order": [
+   1,
+   5,
+   4,
+   8,
+   6,
+   3,
+   7,
+   2
+  ],
+  "order_known": true,
+  "top_rpm": 6800,
+  "red_line": 6800,
+  "built": "Built from the measures of the S63B44 (S63TU): bore 89 mm, stroke 88.3 mm, rod 138.5 mm. Not known, so worked out: valve sizes. Shapes are simplified.",
+  "focus": [
+   {
+    "id": "crank",
+    "name": "Crankshaft"
+   },
+   {
+    "id": "rods",
+    "name": "Connecting rods"
+   },
+   {
+    "id": "pistons",
+    "name": "Pistons"
+   },
+   {
+    "id": "block",
+    "name": "Cylinders"
+   },
+   {
+    "id": "valves",
+    "name": "Valves"
+   },
+   {
+    "id": "cams",
+    "name": "Camshafts"
+   },
+   {
+    "id": "chain",
+    "name": "Timing drive"
+   },
+   {
+    "id": "belt",
+    "name": "Belts"
+   },
+   {
+    "id": "turbo",
+    "name": "Turbo"
+   },
+   {
+    "id": "cooler",
+    "name": "Intercooler"
+   },
+   {
+    "id": "ignition",
+    "name": "Spark plugs"
+   },
+   {
+    "id": "flywheel",
+    "name": "Flywheel"
+   },
+   {
+    "id": "oil",
+    "name": "Oil"
+   },
+   {
+    "id": "water",
+    "name": "Coolant"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "block",
+   "name": "Engine block",
+   "material": "Aluminium, 90 degree V",
+   "text": "Holds the cylinders and the crankshaft.",
+   "shows": "block",
+   "facts": [
+    {
+     "k": "Cylinders",
+     "v": "8"
+    },
+    {
+     "k": "Bore",
+     "v": "89 mm"
+    },
+    {
+     "k": "Angle between the banks",
+     "v": "90 degrees"
+    },
+    {
+     "k": "One cylinder holds",
+     "v": "549 cc"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Cylinder heads",
+   "material": "Aluminium, two camshafts per bank, 4 valves per cylinder",
+   "text": "Closes the cylinders at the top and carries the valves.",
+   "shows": "valves",
+   "facts": [
+    {
+     "k": "Valves",
+     "v": "32, 4 per cylinder"
+    },
+    {
+     "k": "Compression",
+     "v": "10 to 1"
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft",
+   "text": "Turns the push of the pistons into rotation. Two turns make one full cycle.",
+   "shows": "crank",
+   "facts": [
+    {
+     "k": "Stroke",
+     "v": "88.3 mm"
+    },
+    {
+     "k": "Red line",
+     "v": "6,800 rpm"
+    }
+   ]
+  },
+  {
+   "id": "rods",
+   "name": "Connecting rods",
+   "text": "Join each piston to the crankshaft.",
+   "shows": "rods",
+   "facts": [
+    {
+     "k": "Length",
+     "v": "138.5 mm"
+    },
+    {
+     "k": "How many",
+     "v": "8"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "name": "Pistons",
+   "text": "The burning charge pushes them down. At the red line each one moves 20 metres in a second.",
+   "shows": "pistons",
+   "facts": [
+    {
+     "k": "Diameter",
+     "v": "89 mm"
+    },
+    {
+     "k": "Travel",
+     "v": "88.3 mm"
+    },
+    {
+     "k": "Mean speed at the red line",
+     "v": "20.0 m/s"
+    },
+    {
+     "k": "Crown",
+     "v": "shaped for direct injection"
+    },
+    {
+     "k": "Cooling",
+     "v": "double oil jets"
+    }
+   ]
+  },
+  {
+   "id": "camshafts",
+   "name": "Camshafts",
+   "material": "Two overhead camshafts per bank",
+   "text": "Open and close the valves. They turn at half the speed of the crankshaft.",
+   "shows": "cams",
+   "facts": [
+    {
+     "k": "Valve control",
+     "v": "Double VANOS; Valvetronic from the F10 M5 on"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "name": "Timing drive",
+   "text": "Each bank has its own tooth roller chain from the crankshaft to both cam sprockets. Each chain has a tensioning rail, a slide rail and a hydraulic tensioner that also sprays oil on the chain.",
+   "shows": "chain",
+   "facts": [
+    {
+     "k": "Chains",
+     "v": "one per bank"
+    },
+    {
+     "k": "Type",
+     "v": "tooth roller chain"
+    },
+    {
+     "k": "Tensioners",
+     "v": "hydraulic, with oil spray"
+    },
+    {
+     "k": "Rails",
+     "v": "same parts on both banks"
+    }
+   ]
+  },
+  {
+   "id": "tensioner",
+   "name": "Guide rails and tensioner",
+   "text": "Rails guide the chain on its way and keep it from swinging. The tensioner is a small piston: a spring and oil pressure push it against the movable rail, and the rail presses on the chain. A ball lets oil in but not out, so the piston does not give way.",
+   "shows": "chain"
+  },
+  {
+   "id": "belts",
+   "name": "Belt drive",
+   "text": "Two ribbed belts run round the crank pulley. The first turns the water pump, alternator and steering pump, the second the air conditioning. A roller on a sprung arm keeps the long belt tight. The short belt is elastic and needs no roller.",
+   "shows": "belt"
+  },
+  {
+   "id": "damper",
+   "name": "Crank pulley",
+   "text": "The crank pulley is a vibration damper as well. Every power stroke twists the crankshaft a little. A heavy ring on a layer of rubber swings against this and calms it.",
+   "shows": "belt"
+  },
+  {
+   "id": "ignition",
+   "name": "Fuel and spark",
+   "text": "One spark lights the mixture in each cylinder every second turn.",
+   "shows": "ignition",
+   "facts": [
+    {
+     "k": "Fuel feed",
+     "v": "Direct injection"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "text": "Exhaust gas spins a wheel that presses more air into the cylinders.",
+   "facts": [
+    {
+     "k": "Type",
+     "v": "Two twin-scroll turbos inside the V; 1.3 bar first, 1.5 bar on the F10 M5"
+    }
+   ],
+   "shows": "turbo"
+  },
+  {
+   "id": "cooler",
+   "name": "Intercooler",
+   "text": "A block of flat tubes with water between them. The hot, pressed air from the turbo runs through the tubes, and the water takes the heat away. An electric pump sends the water to a cooler of its own in front.",
+   "shows": "cooler"
+  }
+ ],
+ "versions": [
+  {
+   "code": "S63B44",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 408,
+   "rpm": 6000,
+   "nm": 680,
+   "cars": "X5 M E70, X6 M E71",
+   "years": "2010 to 2013"
+  },
+  {
+   "code": "S63B44",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 412,
+   "rpm": 6000,
+   "nm": 680,
+   "cars": "M5 F10, M6 F12, F13, F06",
+   "years": "2011 to 2018"
+  },
+  {
+   "code": "S63B44",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 423,
+   "rpm": 6000,
+   "nm": 750,
+   "cars": "X5 M F85, X6 M F86",
+   "years": "2015 to 2019"
+  },
+  {
+   "code": "S63B44",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 441,
+   "rpm": 5600,
+   "nm": 750,
+   "cars": "M5 F90, M8, X5 M F95, X6 M F96",
+   "years": "2018 to 2026"
+  },
+  {
+   "code": "S63B44",
+   "cc": 4395,
+   "bore": 89.0,
+   "stroke": 88.3,
+   "kw": 460,
+   "rpm": 5600,
+   "nm": 750,
+   "cars": "M5 and M8 Competition versions",
+   "years": "2019 to 2026"
+  }
+ ],
+ "liquids": [
+  {
+   "id": "coolant",
+   "name": "Coolant",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "18.5 litres in the M5 F10",
+   "note": "11.5 litres in the M5 F90, 16.8 in the X5 M F85. From a third-party list (CarAraC). The expansion tank can leak on F90, F91, F92, F93, F95 and F96 cars (BMW bulletins SI B17 02 22 and SI B17 03 24)."
+  },
+  {
+   "id": "coolant-charge",
+   "name": "Coolant for the charge air",
+   "spec": "BMW HT-12 (green) for cars built from August 2018, G48 (blue) before; mixed 50:50 with water",
+   "amount": "4.5 litres in the M5 F90",
+   "note": "Separate low temperature circuit. From a third-party list (CarAraC)."
+  }
+ ]
+}

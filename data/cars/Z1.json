@@ -1,0 +1,194 @@
+{
+ "slug": "Z1",
+ "position": 42,
+ "name": "Z1",
+ "codes": [
+  "Z1"
+ ],
+ "series": "Z",
+ "from": 1989,
+ "to": 1991,
+ "bodies": [
+  "Roadster"
+ ],
+ "story": "A small experimental roadster from BMW's think tank, BMW Technik, built to try new ideas. Its doors slide down into the sills and its plastic body panels unbolt.",
+ "tone": "#682129",
+ "photo": {
+  "image": "car/Z1",
+  "caption": "BMW Z1",
+  "author": "MrWalkr",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_BMW_Z1_HCC21.jpg"
+ },
+ "facts": [
+  {
+   "k": "Designer",
+   "v": "Harm Lagaay"
+  },
+  {
+   "k": "Project boss",
+   "v": "Ulrich Bez"
+  },
+  {
+   "k": "Built",
+   "v": "8,000, all left-hand drive"
+  },
+  {
+   "k": "Built at",
+   "v": "Munich, by hand"
+  },
+  {
+   "k": "Sold in Germany",
+   "v": "6,443"
+  },
+  {
+   "k": "Price",
+   "v": "DM 83,000 (1989)"
+  }
+ ],
+ "size": {
+  "length_mm": "3921",
+  "width_mm": "1690",
+  "wheelbase_mm": "2447",
+  "weight_kg": "1250",
+  "cd": "0.36 roof up, 0.43 roof down",
+  "tank_l": "58"
+ },
+ "body_list": [
+  {
+   "name": "Roadster",
+   "code": "E30 (Z)",
+   "from": 1989,
+   "to": 1991,
+   "made": 8000
+  }
+ ],
+ "special": [
+  {
+   "name": "Alpina RLE",
+   "made": 66,
+   "what": "2.7 litre with 147 kW; eight more cars were converted later."
+  },
+  {
+   "name": "Art Car",
+   "years": "1991",
+   "made": 1,
+   "what": "Painted by the artist A. R. Penck."
+  }
+ ],
+ "models": [
+  {
+   "name": "Z1",
+   "engine": "M20B25",
+   "family": "M20",
+   "kw": 125,
+   "from": 1989,
+   "to": 1991,
+   "fuel": "Petrol",
+   "nm": 222,
+   "t100": 7.9,
+   "vmax": 225
+  }
+ ],
+ "gearboxes": [
+  {
+   "name": "5-speed manual",
+   "code": "Getrag 260/5",
+   "gears": 5,
+   "models": "Z1",
+   "years": "1989 to 1991",
+   "gearbox": "Getrag-260"
+  }
+ ],
+ "chassis": [
+  {
+   "k": "Front suspension",
+   "v": "From the E30 325i"
+  },
+  {
+   "k": "Rear suspension",
+   "v": "New multi-link Z-axle"
+  },
+  {
+   "k": "Drive",
+   "v": "Rear"
+  },
+  {
+   "k": "Tyres",
+   "v": "205/55 VR 15 front and rear"
+  }
+ ],
+ "firsts": [
+  {
+   "year": 1987,
+   "model": "Z1",
+   "what": "The first BMW Z roadster."
+  },
+  {
+   "year": 1989,
+   "model": "Z1",
+   "what": "Debut of the Z-axle rear suspension, later used on the E36 3 Series."
+  },
+  {
+   "year": 1989,
+   "model": "Z1",
+   "what": "Doors that slide down into the sills and can stay open while driving."
+  }
+ ],
+ "timeline": [
+  {
+   "when": "1986",
+   "what": "BMW shows the project to the public."
+  },
+  {
+   "when": "1987-09",
+   "what": "Production form shown at the Frankfurt show."
+  },
+  {
+   "when": "1988-10",
+   "what": "Production starts."
+  },
+  {
+   "when": "1989",
+   "what": "Deliveries of the series run."
+  },
+  {
+   "when": "1991-06",
+   "what": "Last car built after 8,000."
+  }
+ ],
+ "facelift": {
+  "known": true
+ },
+ "photos": [
+  {
+   "image": "photo/Z1-rear",
+   "kind": "rear",
+   "caption": "BMW Z1, rear three-quarter",
+   "author": "M 93",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Z1_%E2%80%93_Heckansicht%2C_7._Mai_2011%2C_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "image": "photo/Z1-inside",
+   "kind": "inside",
+   "caption": "Dashboard of a 1990 BMW Z1",
+   "author": "Vauxford",
+   "source": "https://commons.wikimedia.org/wiki/File:1990_BMW_Z1_2.5_Interior.jpg"
+  },
+  {
+   "image": "photo/Z1-engine",
+   "kind": "engine",
+   "caption": "Engine bay of a BMW Z1 with the 2.5 litre six",
+   "author": "dave_7",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_Z1-engine.jpg"
+  }
+ ],
+ "doubts": [
+  "Wheelbase: German infobox says 2400 mm, English 2447 mm; 2447 used.",
+  "Height left out: German says 1277 mm, English 1227 mm.",
+  "Production start: March 1989 (infobox) or October 1988 (text)."
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/BMW_Z1",
+  "https://en.wikipedia.org/wiki/BMW_Z1"
+ ]
+}
